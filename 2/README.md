@@ -125,3 +125,9 @@
 - Research context: Denominators 2^r set the optimal dyadic grid; pure powers of 2 suffice for the registered test. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/commit/445e80beabfac063190e2b04ac1ab02f9f6c9749).
 - Unrelated occurrence: The Chan–Pak near join targets the arithmetic expression h+2^k B for the Hamilton path total; 2 is the middle-block amplification base. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/de52befa0aee280e740bc9ba8d700d5a65847d76/07-reflections/partners-windows-and-bands-analogies-for-the-completeness-of-the-hamiltonian-path-spectrum-klein-20261102.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+### Equation context (1797118608.641719)
+
+- Research context: With a plus-sign binomial, iterative squaring deletes exactly 2^(h+1)−1 points through depth h. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/6fb6a619b4d6b4016ba19434f20adef862998f47).
+- Unrelated occurrence: The July Lonely Runner three-scale demonstration uses the exact outer scale V₁=2·10^9 in its integral band-lift replay. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/90b87e55c59828a3cc8735fe110d2cca205377f2/01-canon/theorems/THM-694-multiscale-witness-composition.md).
+- Shared numeral only; no mathematical relationship is claimed.
