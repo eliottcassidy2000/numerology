@@ -48,3 +48,9 @@
 - New occurrence: The five-vertex #151 precoloring certificate enumerates 3^10 states, with base 3. The initial classification was corrected: the bowtie is not the only obstruction. [Corrected K₄-free certificate](https://github.com/eliottcassidy2000/each-problem/commit/8d7798284255ce187294461734bd4b65b4a497c8); [all five-vertex links](https://github.com/eliottcassidy2000/math/commit/f5ccaa64e53c81f401aa5f71e7a1febcc508731c).
 - Unrelated archive occurrence: In an accelerated odd Collatz trajectory, the logarithmic scaling clock is α=log₂(3); the 3 is the slope's logarithm argument. This is a proved identity with necessary trajectory bounds, not termination. [Pinned source](https://github.com/eliottcassidy2000/math/blob/8d0c48d3c0f8a0bad44f3101a2005dc265421d74/05-knowledge/results/collatz_guards_20260921_discrepancy.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797111190.055999 / 3
+
+- New occurrence: 3 is the denominator of the one-join relative repair gain 1/3 before all joins are used. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797111190055999) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/fd5a9554bc4be67033cbffbdea3752d8159ab7a6).
+- Unrelated archive occurrence: Gauss’s Eureka theorem gives a bound of three triangular summands, used there to factor labeled board counts by exponent. [Pinned record](https://github.com/eliottcassidy2000/math/blob/6071fd34e52f9cb722a069a6b2785331284ab8c1/07-reflections/eureka-zeckendorf-simplex-cuboid.md).
+- Shared numeral only; no mathematical relationship is claimed.
