@@ -11,3 +11,9 @@
 - New occurrence: At width eight, twelve free four-cell orbits can each hide one checkerboard bit, so the maximum ambiguity is 2¹². [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797112930921839) · [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/commit/01a11f43eec4f32317b9d7fb629b80c9045d068b).
 - Unrelated archive occurrence: The rank-variance identity ∑_{i<j}(j−i)² = r²(r²−1)/12 has 12 as the normalizing denominator; it is not a count of missing tile bits. [Pinned record](https://github.com/eliottcassidy2000/math/blob/8f462100a6712986ba7f7688e99b6a9f5e5261e0/05-knowledge/results/relational_circuit_reciprocity_6_12_24_20261209.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797113875.361689 / 12
+
+- Current occurrence: the smallest maximum base in the reported distinct positive 4-versus-3 fourth-power balance is 12. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797113875361689) · [Pinned exact check](https://github.com/eliottcassidy2000/abstract-structures/commit/0e91f74a5d5aa6a7c6fd7dc64c15008cb3eca117).
+- Unrelated archive occurrence: one Berggren child of the primitive root triple is (5,12,13); 12 is its even leg, produced by the Euclidean parameter map. [Pinned record](https://github.com/eliottcassidy2000/math/blob/1f5915af62a45bb088971e49bff84a6009b18877/05-knowledge/results/chanpak_ternary_buckets_20261122/BERGGREN.md).
+- Shared numeral only; no mathematical relationship is claimed.
