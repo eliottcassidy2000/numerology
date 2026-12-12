@@ -17,3 +17,9 @@
 - New occurrence: In Euler’s strict-padding witness, 4 is the middle block length in (3,4,3). [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797108305255789) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/a3326e7e5bb456c7dd12bd547536c7ed8c7625f8).
 - Unrelated archive occurrence: The older Burnside benchmark code compares a closed formula for c₄; 4 is its cycle-length parameter. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/04-computation/a051240_benchmark.py).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797108761.926099 / 4
+
+- New occurrence: In Euler’s conditional digit-phase classification, 4 is the middle base in the proportional triple (2,4,8). [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797108761926099) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/0f009ea656866a71f5b8cf74ade88289a3501dd9).
+- Unrelated archive occurrence: The September elliptic fruit audit records 4 as the last coordinate of the exact minimal-model change [u,r,s,t]=[2,−36,1,4]. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/05-knowledge/results/collatz_mod6_20260921_fruit_rank_positive_multiples.md).
+- Shared numeral only; no mathematical relationship is claimed.
