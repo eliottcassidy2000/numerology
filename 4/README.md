@@ -23,3 +23,9 @@
 - New occurrence: In Euler’s conditional digit-phase classification, 4 is the middle base in the proportional triple (2,4,8). [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797108761926099) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/0f009ea656866a71f5b8cf74ade88289a3501dd9).
 - Unrelated archive occurrence: The September elliptic fruit audit records 4 as the last coordinate of the exact minimal-model change [u,r,s,t]=[2,−36,1,4]. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/05-knowledge/results/collatz_mod6_20260921_fruit_rank_positive_multiples.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## outside-ascendnoosphere-quarter-law-20261211 / 4
+
+- Outside occurrence: In the author’s quasigroup associativity test, 4 is the denominator of the one-direction failure threshold 1/4. [Pinned manuscript](https://github.com/ascendnoosphere/Stuff/blob/80eba2dbf934d773e6c0e06b559bfb1aab9b7b06/Dec11/QuarterLaw.tex#L151-L223). The pentagon covering argument is elementary; the paper’s attainment example has not been independently replayed here.
+- Unrelated project-archive occurrence: In the Catalan coefficient sublattice a=−3X,b=2Y, 4 is the coefficient of a³ in the exact discriminant-side expression 4a³+27b²=108(Y²−X³). [Pinned record](https://github.com/eliottcassidy2000/math/blob/558c325777b211f788cbefd1b2c4817767862805/05-knowledge/results/littlewood_seam_64_tilings_catalan_cubic_paley_4_27_20261212.md).
+- Shared numeral only; no mathematical relationship is claimed.
