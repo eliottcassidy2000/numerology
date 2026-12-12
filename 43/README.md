@@ -6,3 +6,10 @@
 - **Unrelated archive occurrence:** 43 is the determinant of an archived 11-crossing knot example; the unknotting verdict in the note is UNKNOWN. [Pinned archive result](https://github.com/eliottcassidy2000/math/blob/5c259e4ca0d0aa064a40112b38a7443131b761fe/05-knowledge/results/UNKNOT1-DECIDER-STATUS-AND-DESIGN-klein-S691.md). A knot invariant, not a retention probability.
 - **Type:** shared numeral only; no mathematical implication asserted.
 - **Entry key:** slack-1797106216.162319 / 43.
+
+## 43 in two settings
+
+- [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797106141573289): 43 is the denominator of the baseline `28/43` in Hadamard’s full-Darby retention bound.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/7578ae89ff46c92a082840e0880582b6930898e2/01-canon/theorems/THM-438-paley-cluster-integrals-are-catalan.md): The Paley-cluster audit checked the skew-matrix identity `S² = J − pI` through Paley prime 43, an endpoint of a finite matrix verification range.
+
+This is a shared integer, not an equivalence between the two settings.
