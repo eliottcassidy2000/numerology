@@ -84,3 +84,9 @@
 - Research context: The deterministic fan bound keeps the coefficient floor(sqrt(2e/3)). [Pinned proof](https://github.com/eliottcassidy2000/math/commit/81e11e7e2480ba19345dd7ba8911eb98ffb429bb).
 - Unrelated occurrence: The Witt/necklace table gives M(4,2)=3 primitive binary necklaces of length four. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/56030c366ed557b628ca44438ad618a329b04992/05-knowledge/results/witt_necklace_s90at.out).
 - Shared numeral only; no mathematical relationship is claimed.
+
+### Equation context (1797116063.420749)
+
+- Research context: Each excluded quartic case has a weighted moment difference of 1 modulo 3. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/commit/0985fbc1e5b8401293138a0a73712b54fe7c0e20).
+- Unrelated occurrence: The June Mordell–Tornheim tail calculation evaluates its unweighted sum at 12ζ(3). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/d352dc4f0014e98da072066d52dc36c7b894fb50/05-knowledge/hypotheses/HYP-2808-lrc14-rtail-tornheim-uniform.md).
+- Shared numeral only; no mathematical relationship is claimed.
