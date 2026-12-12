@@ -59,3 +59,9 @@
 - Research context: The period-R heat example has block order d=2^R+1. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/6860715749c8baf526b2d89de71b58eec89a6034).
 - Unrelated occurrence: The triangular aliquot carrier has s(91)=1+7+13=21. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/8f7e73b7589c84362992545318c6defb6c48db57/04-computation/vieta_perfect_aliquot_carriers_s644.py).
 - Shared numeral only; no mathematical relationship is claimed.
+
+### Equation context (1797116063.420749)
+
+- Research context: Each excluded quartic case has a weighted moment difference of 1 modulo 3. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/commit/0985fbc1e5b8401293138a0a73712b54fe7c0e20).
+- Unrelated occurrence: The even-sign Kummer plane is characterized by δ₁δ₂δ₃=+1. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2829451ea8f0467787566ab164ceaaeb5826f845/01-canon/theorems/THM-2766-quadratic-cubic-pullback-even-sign-kummer-plane-and-weyl-d3-s4.md).
+- Shared numeral only; no mathematical relationship is claimed.
