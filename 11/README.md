@@ -12,3 +12,9 @@
 - New occurrence: In the four-port full defect law 11n²/24 − Θ(n^(3/2)), 11 is the numerator of the leading coefficient. [Pinned result](https://github.com/eliottcassidy2000/math/commit/10683bac0d444bc1b0a7c55f5d0995b6daac35d2).
 - Unrelated archive occurrence: The relative unit 3/2 has order 11 modulo 23². The pinned calculation compares 3¹¹ and 2¹¹ and checks the exact order. The 11 is a multiplicative period. [Pinned record](https://github.com/eliottcassidy2000/math/blob/de24642982a06107f1dd277b83b87ecee9ded248/05-knowledge/results/23_89_3851_pythagorean_phase_20261208/README.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797114933.839259 / 11
+
+- New occurrence: For a Paley reference at order q≥11, a whole erased square is recoverable on regular targets; four missing comparisons can hide a legal ambiguity only if they contain a triangle. Here 11 is the order cutoff. [Pinned result](https://github.com/eliottcassidy2000/math/commit/88e05efe1afc7eb10297bc28e88240e198c3bacc).
+- Unrelated occurrence: For the archived ordinary level-11 curve reduced at 3, d=1+2π has d²=−11 and norm 11, so the corresponding separable isogeny kernel has order 11. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/8c44c2ad842b29a3bb249c0d79d7509da2a15717/05-knowledge/results/five_eleven_fifteen_thirtythree_frobenius_and_relays_20261208.md).
+- Shared numeral only; no mathematical relationship is claimed.
