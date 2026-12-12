@@ -5,3 +5,9 @@
 - New occurrence: Hadamard’s codegree is r·20^a·6^b, where 20 comes from an equal coordinate. [Source result](https://github.com/eliottcassidy2000/math/commit/ecd2300c08300be5846180c22df2f23a2eadb93b).
 - Unrelated archive occurrence: The December Pollock sparse-scale note bounds a prime-counting comparison error by 20Lz^(3/2); this is a bound coefficient, not a book size. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/05-knowledge/results/pollock_sparse_scale_primes_20261204/README.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797107590.451309 / 20
+
+- New occurrence: In Hadamard's affine-polar tensor insertion result, 20 is the Mantel maximum within each fiber. [Source result](https://github.com/eliottcassidy2000/math/commit/6cb3a9ce8ede78dc368c4f78ae14f2c9b4546adc).
+- Unrelated archive occurrence: The December divisor audit fixes the genuinely arithmetic carrier N=20r for odd prime r≠5 and evaluates σ(N)=42(r+1). [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/05-knowledge/results/aliquot_220_820_log_zeta_twelve_clock_20261209.md).
+- Shared numeral only; no mathematical relationship is claimed.
