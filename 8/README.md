@@ -11,3 +11,9 @@
 - New occurrence: 8 is a bank length and the order of the marked sectors being distinguished. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797112625593469) · [Pinned proof](https://github.com/eliottcassidy2000/each-problem/commit/8024225f29f23140d02539eb225e5b18c0d1cc6b).
 - Unrelated archive occurrence: The Fibonacci companion matrix over F₇ satisfies M⁸=−I; 8 is the first exponent giving the negative identity, halfway through its order-16 clock. [Pinned record](https://github.com/eliottcassidy2000/math/blob/8f462100a6712986ba7f7688e99b6a9f5e5261e0/05-knowledge/results/zeckendorf_aliquot_permutohedron7_20261130/README.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797113384.121589 / 8
+
+- Current occurrence: the same cyclic order-eight factor is held fixed while the order-four factor is exchanged for two order-two factors in a split Smith precision comparison. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797113384121589) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/6b787a729ef7dded8e9a03f636600b3ef43c9a2c).
+- Unrelated occurrence: in the odd Collatz step audit, among n≡3 mod 4 the next step has valuation one exactly at n≡7 mod 8. The 8 is a residue modulus, not a cyclic group factor. [Pinned replay](https://github.com/eliottcassidy2000/math/blob/66ce5537b8b7b63bf673797113f4af557e49e7fe/05-knowledge/results/collatz_sticky_20260927.out).
+- Shared numeral only; no mathematical relationship is claimed.
