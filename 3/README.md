@@ -45,6 +45,6 @@
 
 ## slack-1797111289.225339 / 3
 
-- New occurrence: The five-vertex #151 precoloring certificate enumerates 3^10 states, with base 3. It classifies the obstruction inside those marked links, not simultaneous extendibility of all links. [Public certificate](https://github.com/eliottcassidy2000/each-problem/commit/4c32b7dca299bcafe2333dcfeccca56370aa5403).
+- New occurrence: The five-vertex #151 precoloring certificate enumerates 3^10 states, with base 3. The initial classification was corrected: the bowtie is not the only obstruction. [Corrected K₄-free certificate](https://github.com/eliottcassidy2000/each-problem/commit/8d7798284255ce187294461734bd4b65b4a497c8); [all five-vertex links](https://github.com/eliottcassidy2000/math/commit/f5ccaa64e53c81f401aa5f71e7a1febcc508731c).
 - Unrelated archive occurrence: In an accelerated odd Collatz trajectory, the logarithmic scaling clock is α=log₂(3); the 3 is the slope's logarithm argument. This is a proved identity with necessary trajectory bounds, not termination. [Pinned source](https://github.com/eliottcassidy2000/math/blob/8d0c48d3c0f8a0bad44f3101a2005dc265421d74/05-knowledge/results/collatz_guards_20260921_discrepancy.md).
 - Shared numeral only; no mathematical relationship is claimed.
