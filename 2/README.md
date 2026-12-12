@@ -65,3 +65,9 @@
 - New occurrence: In the four-port full defect law 11n²/24 − Θ(n^(3/2)), 2 is the power of n in the leading term and denominator of the correction exponent. [Pinned result](https://github.com/eliottcassidy2000/math/commit/10683bac0d444bc1b0a7c55f5d0995b6daac35d2).
 - Unrelated archive occurrence: The odd-leg Pythagorean chart uses (y²−x²)/2 and (y²+x²)/2 for the second leg and hypotenuse; 2 is the integral divisor when the marked factors x,y are odd. [Pinned record](https://github.com/eliottcassidy2000/math/blob/de24642982a06107f1dd277b83b87ecee9ded248/05-knowledge/results/moore_chanpak_primitive_pell_20261207/README.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797114761.652669 / 2
+
+- New occurrence: In the four-port real-relaxation ceiling √5/3 for the n^(3/2) coefficient, 2 is the denominator of 3/2. [Public theorem](https://github.com/eliottcassidy2000/math/commit/2ab66b66c67382fee1abb2c3dab819dfb57425ba).
+- Unrelated occurrence: The critical-length proof sets k=2t and turns a top-coefficient parity into parity of perfect matchings of the square of a 2t-vertex path; 2 doubles the path length. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/de24642982a06107f1dd277b83b87ecee9ded248/session200/sharp-dyadic-fibers/PROOF.md).
+- Shared numeral only; no mathematical relationship is claimed.
