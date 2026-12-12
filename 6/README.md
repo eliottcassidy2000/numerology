@@ -41,3 +41,9 @@
 - Outside occurrence: In the author’s quasigroup associativity test, 6 is the denominator of 1/6, the middle-direction failure fraction in the attaining example. [Pinned manuscript](https://github.com/ascendnoosphere/Stuff/blob/80eba2dbf934d773e6c0e06b559bfb1aab9b7b06/Dec11/QuarterLaw.tex#L151-L223). The pentagon covering argument is elementary; the paper’s attainment example has not been independently replayed here.
 - Unrelated project-archive occurrence: An Euler-product replay gives p_distinct(6)=p_odd(6)=4; 6 is an integer partition target and does not measure associativity. [Pinned record](https://github.com/eliottcassidy2000/math/blob/558c325777b211f788cbefd1b2c4817767862805/05-knowledge/results/lrc14_euler_parity_carrier_codex_s36.out).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797111166.167229 / 6
+
+- New occurrence: A length-six triangle–edge incidence cycle would force a K₄ in the physical graph. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797111166167229) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/95c3efcbc81cbb4c01e9ab8dbe70942cd303da24/research/lagrange_erdos151_three_page_triangle_core_20261212.md).
+- Unrelated archive occurrence: The recorded Zeckendorf expansion of 95095 is 8+144+610+1597+17711+75025, with six summands and no consecutive Fibonacci indices. [Pinned record](https://github.com/eliottcassidy2000/math/blob/6071fd34e52f9cb722a069a6b2785331284ab8c1/07-reflections/summand-graph-fermat-zeckendorf.md).
+- Shared numeral only; no mathematical relationship is claimed.
