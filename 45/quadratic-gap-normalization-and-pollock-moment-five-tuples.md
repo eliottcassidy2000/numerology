@@ -1,0 +1,5 @@
+# 45: a quadratic-gap normalization and a five-tuple census
+
+- **Current use.** In the folded-tilt pointwise optimization with the Neumann second-derivative seminorm, the minimum error after r binary stages is 1/(√45 · 4^r). The proof prices each free gap by the minimum squared norm of its quadratic primitive, then forces equality of gap lengths. [Published proof](https://github.com/eliottcassidy2000/abstract-structures/commit/90fcaa67d23958cfd08674718e7adafa9e021420).
+- **Unrelated archive occurrence.** With A=244, exactly 45 sorted integer five-tuples satisfy Σu_i=0 and Σu_i²=2A. The count is a list with multiplicities of the resulting cubic moments, not a claim of 45 distinct cubic moments. None yield Σu_i³/6=−87, even though that moment pair has local witnesses. [Pinned source and finite replay](https://github.com/eliottcassidy2000/math/blob/19d7ce819733dbf4025359ac3f6ba07a45d78098/05-knowledge/results/pollock_tetra_hasse_gaps_all_cubic_regimes_20261210.md#1-real-local-and-integral-checks).
+- **Status:** numerical echo. The continuous quadratic-primitive constant does not count integral Pollock fibers.
