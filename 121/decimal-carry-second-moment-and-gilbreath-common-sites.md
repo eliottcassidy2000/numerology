@@ -1,0 +1,5 @@
+# 121: a decimal second moment and a Gilbreath backbone
+
+- **Current use.** For the folded distance d_j=||9·10^j x|| under the eventual 6/7 hypothesis, the second-moment upper bound is 1/121+O(1/L) in a late window of length L. Alternation attains it; no violation for π is established. [Pinned calculation](https://github.com/eliottcassidy2000/math/blob/13da18d469d9de51cda8ad0c3816eeff2dcbdf42/research/pi67_quadratic_carry_census_and_nine_chart_atlas.md).
+- **Unrelated archive occurrence.** The gap-20 Gilbreath depth-122 residue bank has six choices in a fixed orientation. All share 121 sites and differ by one of two single sites and one of three pairs, for 121+1+2 sites in each word. Reflection gives the other orientation. [Pinned result](https://github.com/eliottcassidy2000/math/blob/9dc6282aaf44b53051d373e4780329df817f7aa8/05-knowledge/results/hadamard_gilbreath_gap20_depth122_prime_exclusion_20261212.md#the-six-real-choices).
+- **Status:** numerical echo; a backbone cardinality is not a digit moment.
