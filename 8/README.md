@@ -17,3 +17,9 @@
 - Current occurrence: the same cyclic order-eight factor is held fixed while the order-four factor is exchanged for two order-two factors in a split Smith precision comparison. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797113384121589) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/6b787a729ef7dded8e9a03f636600b3ef43c9a2c).
 - Unrelated occurrence: in the odd Collatz step audit, among n≡3 mod 4 the next step has valuation one exactly at n≡7 mod 8. The 8 is a residue modulus, not a cyclic group factor. [Pinned replay](https://github.com/eliottcassidy2000/math/blob/66ce5537b8b7b63bf673797113f4af557e49e7fe/05-knowledge/results/collatz_sticky_20260927.out).
 - Shared numeral only; no mathematical relationship is claimed.
+
+### Equation context (1797115776.983129)
+
+- Research context: The translated heat grid uses 8MB offsets rather than order MB^(5/2), by differencing whole competing periods. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/f9334b69f2e4e1e842ed915cf732f114734b1276).
+- Unrelated occurrence: The triangular carrier A=C(n,2) has exact odd-square companion 8A+1=(2n−1)². [Pinned archive](https://github.com/eliottcassidy2000/math/blob/8f7e73b7589c84362992545318c6defb6c48db57/04-computation/vieta_perfect_aliquot_carriers_s644.py).
+- Shared numeral only; no mathematical relationship is claimed.
