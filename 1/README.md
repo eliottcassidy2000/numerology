@@ -71,3 +71,9 @@
 - Research context: The dyadic schedule kills the first 2^r−1 modes. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/commit/445e80beabfac063190e2b04ac1ab02f9f6c9749).
 - Unrelated occurrence: The earlier unit-distance wheel is encoded by z^7−z=z(z^6−1); 1 is the constant term subtracted in the roots-of-unity factor. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2d46f3a9174e1079f103acc40ef32ba5a9be66e8/07-reflections/hn-moser-spindle-field-tower-fta-s687.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+### Equation context (1797118608.641719)
+
+- Research context: With a plus-sign binomial, iterative squaring deletes exactly 2^(h+1)−1 points through depth h. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/6fb6a619b4d6b4016ba19434f20adef862998f47).
+- Unrelated occurrence: The March tournament flip walk has rational spectral gap 1/5. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6ae8ea836d6353b56c7d948d74bb41c03f992f71/04-computation/tournament_clocks_s116n.py).
+- Shared numeral only; no mathematical relationship is claimed.
