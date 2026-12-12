@@ -41,3 +41,9 @@
 - New occurrence: A Frobenius-registered four-port contraction with binary row and column has value 1 at every allowed shift; without registration 0 or 2 can occur. The numeral 1 is the fixed contraction value. [Pinned result](https://github.com/eliottcassidy2000/math/commit/8d86c0b3c06c7da9ba9b2006c519574a756c2a1e).
 - Unrelated archive occurrence: The two positive exponents in the gcd rule for p^a+1 and p^b+1 parametrically keep the offset +1; the exact formula distinguishes whether both reduced exponents are odd. [Pinned record](https://github.com/eliottcassidy2000/math/blob/1520a49dc53d71e589e2d5b755f934e42e5e716a/05-knowledge/results/prime_power_plus_one_20261029/ARITHMETIC.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797114933.839259 / 1
+
+- New occurrence: In the Paley four-cycle erasure criterion, the product of the four reference row signs must be +1 at every column for a legal ambiguity. Here 1 is the required common sign. [Pinned result](https://github.com/eliottcassidy2000/math/commit/88e05efe1afc7eb10297bc28e88240e198c3bacc).
+- Unrelated occurrence: An aliquot response to named prime multiplications satisfies (T_i−1)(T_i−p_i) f=0; 1 is the unit root of its axis recurrence. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/8c44c2ad842b29a3bb249c0d79d7509da2a15717/05-knowledge/results/prime_dilation_response_20261030/PROOFS.md).
+- Shared numeral only; no mathematical relationship is claimed.
