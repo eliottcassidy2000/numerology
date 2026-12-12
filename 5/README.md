@@ -29,3 +29,9 @@
 - New occurrence: In the four-port real-relaxation ceiling √5/3 for the n^(3/2) coefficient, 5 is the radicand in the ceiling. [Public theorem](https://github.com/eliottcassidy2000/math/commit/2ab66b66c67382fee1abb2c3dab819dfb57425ba).
 - Unrelated occurrence: On the grade-two totient ray based at 5, exterior weight-one primes must have form 2·5^j+1. The base 5 controls this fiber decomposition, not spectral alignment. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/de24642982a06107f1dd277b83b87ecee9ded248/05-knowledge/results/carmichael_grade_two_prime_rays_20261211.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+### Equation context (1797115776.983129)
+
+- Research context: The translated heat grid uses 8MB offsets rather than order MB^(5/2), by differencing whole competing periods. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/f9334b69f2e4e1e842ed915cf732f114734b1276).
+- Unrelated occurrence: The Fibonacci resonance code uses the Binet value φ=(1+√5)/2; 5 is the quadratic discriminant. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/dd478486f681e60de05868839155e71e06cb6dc1/04-computation/tropical_cluster_dynamics.py).
+- Shared numeral only; no mathematical relationship is claimed.
