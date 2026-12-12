@@ -47,3 +47,9 @@
 - New occurrence: In Kaczynski’s full quartic code, 2 is the first shift in the minimum distance (n−2)(n−3). [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797108947956329) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/7dd7cc0b0df7518f257e7861b15aa5e64bedc4c6).
 - Unrelated archive occurrence: The fixed Keller newest-prime index theorem records discriminant exponent 3−2·3^n+2i for its monic model; the leading coefficient 2 is part of that valuation formula. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/01-canon/theorems/THM-3538-fixed-keller-newest-prime-prescribed-coordinate-index-criterion.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797110968.957819 / 2
+
+- New occurrence: `1<λ<2` compares the multiplicative width of full Erdős #600 gap windows with the one-to-two clone limit; 2 is its upper endpoint. [Public proof, in its stated scope](https://github.com/eliottcassidy2000/math/commit/a17e205446eab2510d1c6936d9303d27d111c048).
+- Unrelated archived occurrence: The fixed strong tournament construction uses P_S(2) for the number of ordered pairs of vertex-disjoint paths partitioning S, empty paths allowed. The two-bin growth bounds all outputs of its fixed-block construction; not an all-target Hamilton-path theorem. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/8d0c48d3c0f8a0bad44f3101a2005dc265421d74/session202/fixed-block-entropy/PROOF.md).
+- Shared numeral only; no mathematical relationship is claimed.
