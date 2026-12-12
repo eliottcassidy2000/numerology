@@ -17,3 +17,9 @@
 - New occurrence: In Hadamard's affine-polar tensor insertion result, 2 is numerator of the exact gain 2/9. [Source result](https://github.com/eliottcassidy2000/math/commit/6cb3a9ce8ede78dc368c4f78ae14f2c9b4546adc).
 - Unrelated archive occurrence: The August arithmetic compiler records the Pell equation x²−8q²=1; 2 is the exponent of each variable. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/07-reflections/square-triangular-pell-pythagorean-clock-compiler-synthesis-codex-20260812.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797108076.209729 / 2
+
+- New occurrence: In Kaczynski’s degree-five strict-padding result, 2 is a block length in the strict-padding shape (2,4,2). [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797108076209729) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/eddbaa5432a76a9dd49da1320cb98b62e5a33ee7).
+- Unrelated archive occurrence: The Collatz barrier atlas records 2 as the denominator of the shortcut map's odd branch (3x+1)/2 and its even branch x/2. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/05-knowledge/results/collatz_procgen_20260922_barrier_atlas.md).
+- Shared numeral only; no mathematical relationship is claimed.
