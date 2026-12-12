@@ -101,3 +101,9 @@
 - Research context: In the prime-clock time prescription T·p_i^(2a_i/q), the 2 converts a modulus phase offset to the square precision clock. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/f853369b09e10a99c2d673d4662b9f862d6f852c).
 - Unrelated occurrence: The arithmetic cusp-depth slope is exactly 1−2/μ(α), with 2 coming from balancing the two lattice coordinates. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/18e8d5c9f2a8de37b8203ce94d4ce8a9f808df58/05-knowledge/results/kaczynski_roth_cusp_lattice_fixed_field_finite_elliptic_marks_20261211.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+### Equation context (1797115776.983129)
+
+- Research context: The translated heat grid uses 8MB offsets rather than order MB^(5/2), by differencing whole competing periods. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/f9334b69f2e4e1e842ed915cf732f114734b1276).
+- Unrelated occurrence: The squared-variable pullback has discriminant disc(H)=4³(t₁t₂t₃)disc(R)², with 2 the exponent on the cubic discriminant. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2829451ea8f0467787566ab164ceaaeb5826f845/01-canon/theorems/THM-2766-quadratic-cubic-pullback-even-sign-kummer-plane-and-weyl-d3-s4.md).
+- Shared numeral only; no mathematical relationship is claimed.
