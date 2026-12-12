@@ -65,3 +65,9 @@
 - Research context: Each excluded quartic case has a weighted moment difference of 1 modulo 3. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/commit/0985fbc1e5b8401293138a0a73712b54fe7c0e20).
 - Unrelated occurrence: The even-sign Kummer plane is characterized by δ₁δ₂δ₃=+1. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2829451ea8f0467787566ab164ceaaeb5826f845/01-canon/theorems/THM-2766-quadratic-cubic-pullback-even-sign-kummer-plane-and-weyl-d3-s4.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+### Equation context (1797118223.986859)
+
+- Research context: The dyadic schedule kills the first 2^r−1 modes. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/commit/445e80beabfac063190e2b04ac1ab02f9f6c9749).
+- Unrelated occurrence: The earlier unit-distance wheel is encoded by z^7−z=z(z^6−1); 1 is the constant term subtracted in the roots-of-unity factor. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2d46f3a9174e1079f103acc40ef32ba5a9be66e8/07-reflections/hn-moser-spindle-field-tower-fta-s687.md).
+- Shared numeral only; no mathematical relationship is claimed.
