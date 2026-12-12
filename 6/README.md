@@ -53,3 +53,9 @@
 - New occurrence: 6 is one generator of the divisibility bank with generators 6, 10 and 15 for the geometric Frobenius reads. [Pinned geometry](https://github.com/eliottcassidy2000/math/commit/7f4abe93318749e8f7d963a09c4240eefe5ebf52).
 - Unrelated archive occurrence: The five-input associahedron has six pentagonal facets: four from consecutive two-input blocks and two from four-input blocks. This is a finite reassociation-face count, not the six operations of a functor formalism. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/798cdc42e76064318b18437edb9b38ad820bb19f/05-knowledge/results/mac_lane_six_functions_quartet_ports_20261208.md).
 - Shared numeral only; no mathematical implication is claimed.
+
+### Equation context (1797115646.962329)
+
+- Research context: The first-shell real-field norm gives the precision separation 6^(−BD). [Pinned proof](https://github.com/eliottcassidy2000/math/commit/e1e748e90259e8b08ba28a765f30144e82681fec).
+- Unrelated occurrence: The degree-six quadratic/cubic pullback has a full group of order 4·6=24 when the Kummer rank is two and the cubic group is S3. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2829451ea8f0467787566ab164ceaaeb5826f845/01-canon/theorems/THM-2766-quadratic-cubic-pullback-even-sign-kummer-plane-and-weyl-d3-s4.md).
+- Shared numeral only; no mathematical relationship is claimed.
