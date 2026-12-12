@@ -11,3 +11,9 @@
 - New occurrence: Euler’s finite displacement formula for cubes is 6Mr², with 6 the binomial coefficient after pairing terms. [Source result](https://github.com/eliottcassidy2000/math/commit/fb6889f776bdc8e48267df9864c27a4c32bc6f5e).
 - Unrelated archive occurrence: The October ROOT atlas uses n=6 as a perfect-number control; its aliquot sum is 1+2+3=6. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/05-knowledge/results/root27_machine_bridges_20261026/atlas/README.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797107590.451309 / 6
+
+- New occurrence: In Hadamard's affine-polar tensor insertion result, 6 is the coefficient in book cap 6r. [Source result](https://github.com/eliottcassidy2000/math/commit/6cb3a9ce8ede78dc368c4f78ae14f2c9b4546adc).
+- Unrelated archive occurrence: The August Pell spinor reflection records the residue return (eₙ,mₙ)=(1,3) mod 6 in its marked lane. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/07-reflections/keller-renewal-pell57-spinor-pythagorean-plane-codex-20260816.md).
+- Shared numeral only; no mathematical relationship is claimed.
