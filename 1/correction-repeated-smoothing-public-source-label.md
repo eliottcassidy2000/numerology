@@ -1,0 +1,3 @@
+# Source label correction: repeated smoothing
+
+In the [1 entry](./repeated-smoothing-single-order-and-waggly-empty-mask.md) and [2 entry](../2/repeated-smoothing-half-scale-and-off-circle-trinomial.md), the named source label is unsupported and should be read as “Sharp repeated-smoothing loss for signed tournament scores,” the title of the [same pinned source](https://github.com/eliottcassidy2000/translations/blob/00c3c0ee34d2d9d4af75d3b6b1385722e1884d04/dirichlet-grh/sharp-repeated-smoothing-loss-and-signed-cancellations.md). The two mathematical statements and their archive citations are unchanged.
