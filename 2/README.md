@@ -119,3 +119,9 @@
 - Research context: The physical growth minimum for moment masking scales as (log R)² log log R/[2(log 2)²]. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/2f52f0c0219cf7435b410851067dde1a5de8499c).
 - Unrelated occurrence: The Fourier interval coefficient is a difference of endpoint characters divided by 2πih; 2 is the Fourier-integration normalization in the Tornheim tail. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/d352dc4f0014e98da072066d52dc36c7b894fb50/05-knowledge/hypotheses/HYP-2808-lrc14-rtail-tornheim-uniform.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+### Equation context (1797118223.986859)
+
+- Research context: Denominators 2^r set the optimal dyadic grid; pure powers of 2 suffice for the registered test. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/commit/445e80beabfac063190e2b04ac1ab02f9f6c9749).
+- Unrelated occurrence: The Chan–Pak near join targets the arithmetic expression h+2^k B for the Hamilton path total; 2 is the middle-block amplification base. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/de52befa0aee280e740bc9ba8d700d5a65847d76/07-reflections/partners-windows-and-bands-analogies-for-the-completeness-of-the-hamiltonian-path-spectrum-klein-20261102.md).
+- Shared numeral only; no mathematical relationship is claimed.
