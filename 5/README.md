@@ -17,3 +17,9 @@
 - New occurrence: In Kaczynski’s full quartic code, 5 is the threshold n≥5 in the one-arc equality classification. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797108947956329) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/7dd7cc0b0df7518f257e7861b15aa5e64bedc4c6).
 - Unrelated archive occurrence: The December aliquot 20r audit proves that its a=3 return equation requires a multiple of 5, then excludes it by the divisor-sum bound; the exclusion pertains to that specific return rail. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/05-knowledge/results/aliquot_220_820_log_zeta_twelve_clock_20261209.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797111190.055999 / 5
+
+- New occurrence: 5 is the numerator of the sharp relative old-witness gain 5/12. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797111190055999) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/fd5a9554bc4be67033cbffbdea3752d8159ab7a6).
+- Unrelated archive occurrence: The elliptic point (10,32) on y²=x³+24 has order five over F₈₉. [Pinned record](https://github.com/eliottcassidy2000/math/blob/6071fd34e52f9cb722a069a6b2785331284ab8c1/05-knowledge/results/hadamard_elliptic_89_integral_frobenius_half_chart_20261212.md).
+- Shared numeral only; no mathematical relationship is claimed.
