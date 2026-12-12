@@ -47,3 +47,15 @@
 - New occurrence: In the Paley four-cycle erasure criterion, the product of the four reference row signs must be +1 at every column for a legal ambiguity. Here 1 is the required common sign. [Pinned result](https://github.com/eliottcassidy2000/math/commit/88e05efe1afc7eb10297bc28e88240e198c3bacc).
 - Unrelated occurrence: An aliquot response to named prime multiplications satisfies (T_i−1)(T_i−p_i) f=0; 1 is the unit root of its axis recurrence. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/8c44c2ad842b29a3bb249c0d79d7509da2a15717/05-knowledge/results/prime_dilation_response_20261030/PROOFS.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+### Equation context (1797115351.833799)
+
+- Research context: The cross-only Mersenne bound has an O(1) remainder after two logarithms. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/commit/b545133f2e9d9dff2012e150b0fc85220d244c4b).
+- Unrelated occurrence: The March Fibonacci resonance calculation uses ∏ Q_k=1. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/dd478486f681e60de05868839155e71e06cb6dc1/04-computation/tropical_cluster_dynamics.py).
+- Shared numeral only; no mathematical relationship is claimed.
+
+### Equation context (1797115377.809379)
+
+- Research context: The period-R heat example has block order d=2^R+1. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/6860715749c8baf526b2d89de71b58eec89a6034).
+- Unrelated occurrence: The triangular aliquot carrier has s(91)=1+7+13=21. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/8f7e73b7589c84362992545318c6defb6c48db57/04-computation/vieta_perfect_aliquot_carriers_s644.py).
+- Shared numeral only; no mathematical relationship is claimed.
