@@ -113,3 +113,9 @@
 - Research context: The two nonedge moments are tested with the weight x₁². [Pinned proof](https://github.com/eliottcassidy2000/each-problem/commit/3fd1e0e199d2495868bdda42fb9be0858a98faff).
 - Unrelated occurrence: Witt's primitive binary necklace counts satisfy ∑_(d|n) dM(d,2)=2^n. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/56030c366ed557b628ca44438ad618a329b04992/05-knowledge/results/witt_necklace_s90at.out).
 - Shared numeral only; no mathematical relationship is claimed.
+
+### Equation context (1797116244.211879)
+
+- Research context: The physical growth minimum for moment masking scales as (log R)² log log R/[2(log 2)²]. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/2f52f0c0219cf7435b410851067dde1a5de8499c).
+- Unrelated occurrence: The Fourier interval coefficient is a difference of endpoint characters divided by 2πih; 2 is the Fourier-integration normalization in the Tornheim tail. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/d352dc4f0014e98da072066d52dc36c7b894fb50/05-knowledge/hypotheses/HYP-2808-lrc14-rtail-tornheim-uniform.md).
+- Shared numeral only; no mathematical relationship is claimed.
