@@ -11,3 +11,9 @@
 - New occurrence: Littlewood’s middle squared-radius change is −32 in (16, −32, 16); 32 is its magnitude. [Source result](https://github.com/eliottcassidy2000/math/commit/69af29673035f7b048e259db4057da1f074a8b93).
 - Unrelated archive occurrence: A Rule 30 lattice replay scans lifting questions up to ring width 32; this is a finite test bound, not a global claim. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/04-computation/rule30_all_period_amplitude_lattice_thm3804.py).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## outside-ascendnoosphere-quarter-law-20261211 / 32
+
+- Outside occurrence: In the author’s quasigroup associativity test, 32 is the denominator of 3/32, the example’s total fraction of failing triples. [Pinned manuscript](https://github.com/ascendnoosphere/Stuff/blob/80eba2dbf934d773e6c0e06b559bfb1aab9b7b06/Dec11/QuarterLaw.tex#L151-L223). The pentagon covering argument is elementary; the paper’s attainment example has not been independently replayed here.
+- Unrelated project-archive occurrence: The independent F89 elliptic example marks the point P=(10,32) of order five on y²=x³+24; 32 is its y-coordinate. [Pinned record](https://github.com/eliottcassidy2000/math/blob/558c325777b211f788cbefd1b2c4817767862805/05-knowledge/results/ramanujan_elliptic_89_full_five_torsion_25_tournament_20261212.md).
+- Shared numeral only; no mathematical relationship is claimed.
