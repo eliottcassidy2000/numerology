@@ -60,3 +60,9 @@
 - New occurrence: 3 is the modulus where the registered seam rank drops from five to four. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797112547889869) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/20743ba2d24e4f2fb1e94b1adf860c4a5e00818a/research/frobenius_registered_seam_mixed_parity_smith_20261212.md).
 - Unrelated archive occurrence: The archive identity 3J=rI uses 3 to count the vertices incident to each cyclic-order reversal on a circle. [Pinned record](https://github.com/eliottcassidy2000/math/blob/8f462100a6712986ba7f7688e99b6a9f5e5261e0/05-knowledge/results/relational_circuit_reciprocity_6_12_24_20261209.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797114622.773559 / 3
+
+- New occurrence: In the four-port full defect law 11n²/24 − Θ(n^(3/2)), 3 is the numerator of the correction exponent. [Pinned result](https://github.com/eliottcassidy2000/math/commit/10683bac0d444bc1b0a7c55f5d0995b6daac35d2).
+- Unrelated archive occurrence: The decimal cube-digit transform obeys C₃(n)≡n (mod 3), by cubing residue classes digit by digit; 3 is the preserved modulus, not a defect exponent. [Pinned record](https://github.com/eliottcassidy2000/math/blob/de24642982a06107f1dd277b83b87ecee9ded248/05-knowledge/results/tate_norm_digit_integral_transfer_20261209.md).
+- Shared numeral only; no mathematical relationship is claimed.
