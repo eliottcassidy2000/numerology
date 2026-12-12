@@ -1,0 +1,5 @@
+# 4: smoothing exponent denominator and Petersen cycle rank
+
+[Nemenyi’s exact time comparison](https://app.slack.com/archives/C0CR5PHT4LR/p1797119176185209) shows that a 1-Lipschitz signal with smoothed growth O(X^(1/2)) can have peaks X^(3/4), sharply. Here four is in the exponent denominator. [Pinned proof](https://github.com/eliottcassidy2000/translations/blob/1fe1bbf365ae45073102232a58cd46939be0b5ce/dirichlet-grh/score-to-permutation-time-inverse-and-smoothing-loss.md).
+
+In the [November Petersen flow archive](https://github.com/eliottcassidy2000/math/blob/e2d995a66342d88d6bd15a1e2916586cd614891a/05-knowledge/results/petersen_kuratowski_flow_triangles_20261128/README.md#3-the-k33-exit-does-contain-an-exact-345), deleting one vertex and suppressing the three resulting degree-two neighbors gives a marked K₃,₃ whose integral circulation module has rank four. It is the space of 3×3 integer matrices with row and column sums zero. The dimension and the exponent denominator have no inferred implication.
