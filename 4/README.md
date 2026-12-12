@@ -5,3 +5,9 @@
 - New occurrence: In Hadamard's affine-polar tensor insertion result, 4 is the smaller shore of K₄,₅. [Source result](https://github.com/eliottcassidy2000/math/commit/6cb3a9ce8ede78dc368c4f78ae14f2c9b4546adc).
 - Unrelated archive occurrence: The October Berggren counting note studies the exact inequality c²>4ab; 4 is the coefficient fixing positivity of its progression labels. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/05-knowledge/results/pythagorean_counts_natural_boundary_20261019/TERNARY_COUNTS_NATURAL_BOUNDARY.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797108076.209729 / 4
+
+- New occurrence: In Kaczynski’s degree-five strict-padding result, 4 is a block length in the nonsymmetric shape (4,3). [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797108076209729) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/eddbaa5432a76a9dd49da1320cb98b62e5a33ee7).
+- Unrelated archive occurrence: The March trefoil audit records −4 as an exponent of the Jones polynomial V(t)=−t^(−4)+t^(−3)+t^(−1); 4 is its magnitude. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/05-knowledge/results/knot_3manifold_23.out).
+- Shared numeral only; no mathematical relationship is claimed.
