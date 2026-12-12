@@ -18,3 +18,9 @@
 - New occurrence: In Kaczynski’s degree-five strict-padding result, 3 is a block length in the strict-padding shape (3,2,3). [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797108076209729) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/eddbaa5432a76a9dd49da1320cb98b62e5a33ee7).
 - Unrelated archive occurrence: An August Pell clock has M=[3,8;1,3]; the factor 3 is the diagonal entry of the linear return map. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/01-canon/theorems/THM-3742-square-triangular-pell-mod13-central-sign-projective-cycle.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797108305.255789 / 3
+
+- New occurrence: In Euler’s strict-padding witness, 3 is a block length in (2,3,3,2) and (3,4,3). [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797108305255789) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/276ece84635761ffdb1d5dc97790ad043b543c76).
+- Unrelated archive occurrence: A Keller inverse tower has geometric degree 3^n at depth n, so 3 is the base branching degree. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/01-canon/theorems/THM-3535-fixed-keller-full-wreath-and-all-level-linear-primitivity.md).
+- Shared numeral only; no mathematical relationship is claimed.
