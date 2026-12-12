@@ -12,3 +12,9 @@
 - New occurrence: In Hadamard's affine-polar tensor insertion result, 10 is the previous percentage gain, 10%. [Source result](https://github.com/eliottcassidy2000/math/commit/6cb3a9ce8ede78dc368c4f78ae14f2c9b4546adc).
 - Unrelated archive occurrence: The November independent amicable audit checked 10 certificates using Euler's deficiency equivalence; this is a finite replay count. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/05-knowledge/results/session177_odd_perfect_20261104/adjacent/INDEPENDENT_AUDIT.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797111289.225339 / 10
+
+- New occurrence: In the five-vertex #151 replay, 10 is the exponent in 3^10 link states. The initial classification was corrected: the bowtie is not the only obstruction. [Corrected K₄-free certificate](https://github.com/eliottcassidy2000/each-problem/commit/8d7798284255ce187294461734bd4b65b4a497c8); [all five-vertex links](https://github.com/eliottcassidy2000/math/commit/f5ccaa64e53c81f401aa5f71e7a1febcc508731c).
+- Unrelated archived occurrence: The May Egyptian-fraction/Lonely Runner comparison puts residue 10 in the reported best support-two half-turn pair (10,15), missing 160 cells. This is a finite coordinate ledger, not a universal Lonely Runner bound. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/07-reflections/lrc-egyptian-q-bridge-s397.md).
+- Shared numeral only; no mathematical relationship is claimed.
