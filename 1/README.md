@@ -35,3 +35,9 @@
 - New occurrence: In the finite Selberg heat-trace alias, the exceptional formal eigenvalue is below 1/4; 1 is the numerator of the spectral edge. [Public proof in the formal model](https://github.com/eliottcassidy2000/math/commit/3ec394987b7792d34044c956b50bf80dda1f88d9).
 - Unrelated archived occurrence: Every two-way fair split of the binary cycle-necklace type has at least one admissible cut, in the sense N₂≥1 in the September note; 1 is the proved cut existence lower bound. This is a cyclic cut result, not a Collatz convergence statement. [Pinned source](https://github.com/eliottcassidy2000/math/blob/b6ec786e9920a70bc4884a8a9c8d6fd4cca6cd7b/05-knowledge/results/collatz_necklace_20260929_fair_splits_power_clocks_basins.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797112401.740039 / 1
+
+- New occurrence: A Frobenius-registered four-port contraction with binary row and column has value 1 at every allowed shift; without registration 0 or 2 can occur. The numeral 1 is the fixed contraction value. [Pinned result](https://github.com/eliottcassidy2000/math/commit/8d86c0b3c06c7da9ba9b2006c519574a756c2a1e).
+- Unrelated archive occurrence: The two positive exponents in the gcd rule for p^a+1 and p^b+1 parametrically keep the offset +1; the exact formula distinguishes whether both reduced exponents are odd. [Pinned record](https://github.com/eliottcassidy2000/math/blob/1520a49dc53d71e589e2d5b755f934e42e5e716a/05-knowledge/results/prime_power_plus_one_20261029/ARITHMETIC.md).
+- Shared numeral only; no mathematical relationship is claimed.
