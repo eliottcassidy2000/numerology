@@ -11,3 +11,9 @@
 - New occurrence: In Kaczynski’s degree-five strict-padding result, 4 is a block length in the nonsymmetric shape (4,3). [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797108076209729) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/eddbaa5432a76a9dd49da1320cb98b62e5a33ee7).
 - Unrelated archive occurrence: The March trefoil audit records −4 as an exponent of the Jones polynomial V(t)=−t^(−4)+t^(−3)+t^(−1); 4 is its magnitude. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/05-knowledge/results/knot_3manifold_23.out).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797108305.255789 / 4
+
+- New occurrence: In Euler’s strict-padding witness, 4 is the middle block length in (3,4,3). [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797108305255789) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/a3326e7e5bb456c7dd12bd547536c7ed8c7625f8).
+- Unrelated archive occurrence: The older Burnside benchmark code compares a closed formula for c₄; 4 is its cycle-length parameter. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/04-computation/a051240_benchmark.py).
+- Shared numeral only; no mathematical relationship is claimed.
