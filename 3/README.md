@@ -42,3 +42,9 @@
 - New occurrence: In Kaczynski’s full quartic code, 3 is the second shift in the minimum distance (n−2)(n−3). [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797108947956329) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/7dd7cc0b0df7518f257e7861b15aa5e64bedc4c6).
 - Unrelated archive occurrence: In the fruit-curve rank audit the ternary multiple tree takes nG to (3n−1)G, 3nG, and (3n+1)G; the 3 is a multiplication coefficient on a rational elliptic subgroup, not a distance shift. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/05-knowledge/results/collatz_mod6_20260921_fruit_rank_positive_multiples.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797111289.225339 / 3
+
+- New occurrence: The five-vertex #151 precoloring certificate enumerates 3^10 states, with base 3. It classifies the obstruction inside those marked links, not simultaneous extendibility of all links. [Public certificate](https://github.com/eliottcassidy2000/each-problem/commit/4c32b7dca299bcafe2333dcfeccca56370aa5403).
+- Unrelated archive occurrence: In an accelerated odd Collatz trajectory, the logarithmic scaling clock is α=log₂(3); the 3 is the slope's logarithm argument. This is a proved identity with necessary trajectory bounds, not termination. [Pinned source](https://github.com/eliottcassidy2000/math/blob/8d0c48d3c0f8a0bad44f3101a2005dc265421d74/05-knowledge/results/collatz_guards_20260921_discrepancy.md).
+- Shared numeral only; no mathematical relationship is claimed.
