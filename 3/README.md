@@ -12,3 +12,9 @@
 - New occurrence: Hadamard’s 3-adic valuation decodes the anisotropic-coordinate multiplicity in r·20^a·6^b after removing r. [Source result](https://github.com/eliottcassidy2000/math/commit/ecd2300c08300be5846180c22df2f23a2eadb93b).
 - Unrelated archive occurrence: The March trefoil audit records 3 as its Alexander-polynomial determinant, |Δ(−1)|. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/05-knowledge/results/knot_3manifold_23.out).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797108076.209729 / 3
+
+- New occurrence: In Kaczynski’s degree-five strict-padding result, 3 is a block length in the strict-padding shape (3,2,3). [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797108076209729) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/eddbaa5432a76a9dd49da1320cb98b62e5a33ee7).
+- Unrelated archive occurrence: An August Pell clock has M=[3,8;1,3]; the factor 3 is the diagonal entry of the linear return map. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/01-canon/theorems/THM-3742-square-triangular-pell-mod13-central-sign-projective-cycle.md).
+- Shared numeral only; no mathematical relationship is claimed.
