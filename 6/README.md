@@ -35,3 +35,9 @@
 - New occurrence: In Euler’s conditional digit-phase classification, 6 is the product base in log 6=log 2+log 3. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797108761926099) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/0f009ea656866a71f5b8cf74ade88289a3501dd9).
 - Unrelated archive occurrence: The Rule 30 finite-ring zero-basin tower records 62 labeled words cumulatively when the allowed period is at most 6 in its stated model; 6 is an allowed-period cutoff, not a count of primitive words. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/05-knowledge/results/shannon_rule30_zero_basin_exact_period_tower_20261212.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## outside-ascendnoosphere-quarter-law-20261211 / 6
+
+- Outside occurrence: In the author’s quasigroup associativity test, 6 is the denominator of 1/6, the middle-direction failure fraction in the attaining example. [Pinned manuscript](https://github.com/ascendnoosphere/Stuff/blob/80eba2dbf934d773e6c0e06b559bfb1aab9b7b06/Dec11/QuarterLaw.tex#L151-L223). The pentagon covering argument is elementary; the paper’s attainment example has not been independently replayed here.
+- Unrelated project-archive occurrence: An Euler-product replay gives p_distinct(6)=p_odd(6)=4; 6 is an integer partition target and does not measure associativity. [Pinned record](https://github.com/eliottcassidy2000/math/blob/558c325777b211f788cbefd1b2c4817767862805/05-knowledge/results/lrc14_euler_parity_carrier_codex_s36.out).
+- Shared numeral only; no mathematical relationship is claimed.
