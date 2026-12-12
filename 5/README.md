@@ -11,3 +11,9 @@
 - New occurrence: In Hadamard's affine-polar tensor insertion result, 5 is the larger shore of K₄,₅. [Source result](https://github.com/eliottcassidy2000/math/commit/6cb3a9ce8ede78dc368c4f78ae14f2c9b4546adc).
 - Unrelated archive occurrence: The Brocard/Brown archive distinguishes ordinary factorial-square roots including 5 from the separate prime-square Brocard question. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/01-canon/theorems/THM-5110-primorial-crossing-gap-repair-and-brown-prime-power-inverse.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797108947.956329 / 5
+
+- New occurrence: In Kaczynski’s full quartic code, 5 is the threshold n≥5 in the one-arc equality classification. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797108947956329) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/7dd7cc0b0df7518f257e7861b15aa5e64bedc4c6).
+- Unrelated archive occurrence: The December aliquot 20r audit proves that its a=3 return equation requires a multiple of 5, then excludes it by the divisor-sum bound; the exclusion pertains to that specific return rail. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/05-knowledge/results/aliquot_220_820_log_zeta_twelve_clock_20261209.md).
+- Shared numeral only; no mathematical relationship is claimed.
