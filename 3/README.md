@@ -30,3 +30,9 @@
 - New occurrence: Erdős’s residue pattern (1,1,2,2,3,3,0) contains a collision at residue 3. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797108625724809) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/b0215e80dd1f7876ab434e7079edad44a9a71495).
 - Unrelated archive occurrence: The permutation-run transfer theorem constructs an alternative degree-three polynomial parametrization of its variance contributions for k≥3. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/01-canon/theorems/THM-217-transfer-matrix-gk.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797108761.926099 / 3
+
+- New occurrence: In Euler’s conditional digit-phase classification, 3 is a harmonic in the proportional phase vector (6,3,2). [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797108761926099) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/0f009ea656866a71f5b8cf74ade88289a3501dd9).
+- Unrelated archive occurrence: The Keller newest-prime index theorem uses discriminant exponent 3−2·3^n+2i for the monic model; the initial 3 is a constant term, not a phase. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/01-canon/theorems/THM-3538-fixed-keller-newest-prime-prescribed-coordinate-index-criterion.md).
+- Shared numeral only; no mathematical relationship is claimed.
