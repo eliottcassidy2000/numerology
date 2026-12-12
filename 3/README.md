@@ -54,3 +54,9 @@
 - New occurrence: 3 is the denominator of the one-join relative repair gain 1/3 before all joins are used. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797111190055999) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/fd5a9554bc4be67033cbffbdea3752d8159ab7a6).
 - Unrelated archive occurrence: Gauss’s Eureka theorem gives a bound of three triangular summands, used there to factor labeled board counts by exponent. [Pinned record](https://github.com/eliottcassidy2000/math/blob/6071fd34e52f9cb722a069a6b2785331284ab8c1/07-reflections/eureka-zeckendorf-simplex-cuboid.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797112547.889869 / 3
+
+- New occurrence: 3 is the modulus where the registered seam rank drops from five to four. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797112547889869) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/20743ba2d24e4f2fb1e94b1adf860c4a5e00818a/research/frobenius_registered_seam_mixed_parity_smith_20261212.md).
+- Unrelated archive occurrence: The archive identity 3J=rI uses 3 to count the vertices incident to each cyclic-order reversal on a circle. [Pinned record](https://github.com/eliottcassidy2000/math/blob/8f462100a6712986ba7f7688e99b6a9f5e5261e0/05-knowledge/results/relational_circuit_reciprocity_6_12_24_20261209.md).
+- Shared numeral only; no mathematical relationship is claimed.
