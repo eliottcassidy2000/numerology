@@ -23,3 +23,9 @@
 - New occurrence: 5 is the numerator of the sharp relative old-witness gain 5/12. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797111190055999) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/fd5a9554bc4be67033cbffbdea3752d8159ab7a6).
 - Unrelated archive occurrence: The elliptic point (10,32) on y²=x³+24 has order five over F₈₉. [Pinned record](https://github.com/eliottcassidy2000/math/blob/6071fd34e52f9cb722a069a6b2785331284ab8c1/05-knowledge/results/hadamard_elliptic_89_integral_frobenius_half_chart_20261212.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797114761.652669 / 5
+
+- New occurrence: In the four-port real-relaxation ceiling √5/3 for the n^(3/2) coefficient, 5 is the radicand in the ceiling. [Public theorem](https://github.com/eliottcassidy2000/math/commit/2ab66b66c67382fee1abb2c3dab819dfb57425ba).
+- Unrelated occurrence: On the grade-two totient ray based at 5, exterior weight-one primes must have form 2·5^j+1. The base 5 controls this fiber decomposition, not spectral alignment. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/de24642982a06107f1dd277b83b87ecee9ded248/05-knowledge/results/carmichael_grade_two_prime_rays_20261211.md).
+- Shared numeral only; no mathematical relationship is claimed.
