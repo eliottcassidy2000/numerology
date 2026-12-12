@@ -23,3 +23,9 @@
 - New occurrence: Erdős’s residue pattern (1,1,2,2,3,3,0) contains a collision at residue 1. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797108625724809) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/b0215e80dd1f7876ab434e7079edad44a9a71495).
 - Unrelated archive occurrence: The September elliptic square-class decoder sets α(O)=1, the identity class, and proves the homomorphism on its stated curve. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/05-knowledge/results/creation_elliptic_20260925.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797110968.957819 / 1
+
+- New occurrence: `1<λ<2` compares the multiplicative width of full Erdős #600 gap windows with the one-to-two clone limit; 1 is its lower endpoint. [Public proof, in its stated scope](https://github.com/eliottcassidy2000/math/commit/a17e205446eab2510d1c6936d9303d27d111c048).
+- Unrelated archived occurrence: The planar Keller-cokernel note assumes Jac(f,g)=1. That exact normalization allows the two polynomial derivations to commute and underpins its source-preserving cokernel inverse; it does not prove the Jacobian conjecture. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/8d0c48d3c0f8a0bad44f3101a2005dc265421d74/05-knowledge/results/keller_inverse_clock_20261015f.md).
+- Shared numeral only; no mathematical relationship is claimed.
