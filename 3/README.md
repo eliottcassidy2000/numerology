@@ -36,3 +36,9 @@
 - New occurrence: In Euler’s conditional digit-phase classification, 3 is a harmonic in the proportional phase vector (6,3,2). [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797108761926099) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/0f009ea656866a71f5b8cf74ade88289a3501dd9).
 - Unrelated archive occurrence: The Keller newest-prime index theorem uses discriminant exponent 3−2·3^n+2i for the monic model; the initial 3 is a constant term, not a phase. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/01-canon/theorems/THM-3538-fixed-keller-newest-prime-prescribed-coordinate-index-criterion.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797108947.956329 / 3
+
+- New occurrence: In Kaczynski’s full quartic code, 3 is the second shift in the minimum distance (n−2)(n−3). [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797108947956329) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/7dd7cc0b0df7518f257e7861b15aa5e64bedc4c6).
+- Unrelated archive occurrence: In the fruit-curve rank audit the ternary multiple tree takes nG to (3n−1)G, 3nG, and (3n+1)G; the 3 is a multiplication coefficient on a rational elliptic subgroup, not a distance shift. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/05-knowledge/results/collatz_mod6_20260921_fruit_rank_positive_multiples.md).
+- Shared numeral only; no mathematical relationship is claimed.
