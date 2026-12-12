@@ -1,0 +1,5 @@
+# 25: cyclotomic affine return and Petersen flow energy
+
+[Riemann's affine return](https://app.slack.com/archives/C0CR5PHT4LR/p1797004471830349) has 25 addresses and return ideal 25ℤ₅ if levels 0 and 2 are glued but level 1 is not. The successful 0–1 seam instead reduces the cost to 5. [Proof](https://github.com/eliottcassidy2000/math/blob/313396f0eeb10454a8bf70df508070d1d0ac09e7/05-knowledge/results/riemann_prime_power_affine_clock_partial_seam_exact_return_budget_20261211.md).
+
+In the [November Petersen integer-flow calculation](https://github.com/eliottcassidy2000/math/blob/e2d995a66342d88d6bd15a1e2916586cd614891a/05-knowledge/results/petersen_kuratowski_flow_triangles_20261128/README.md#3-the-k33-exit-does-contain-an-exact-345), a concrete zero-margin 3×3 integral flow has grid energy 16 and nine extra units of squared edge energy from the three stretched paths. Their total 25 gives the squared hypotenuse in a marked 3–4–5 test. It is neither a return ideal nor the number of vertices in the square-sum path archive.
