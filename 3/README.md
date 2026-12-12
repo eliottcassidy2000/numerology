@@ -66,3 +66,9 @@
 - New occurrence: In the four-port full defect law 11n²/24 − Θ(n^(3/2)), 3 is the numerator of the correction exponent. [Pinned result](https://github.com/eliottcassidy2000/math/commit/10683bac0d444bc1b0a7c55f5d0995b6daac35d2).
 - Unrelated archive occurrence: The decimal cube-digit transform obeys C₃(n)≡n (mod 3), by cubing residue classes digit by digit; 3 is the preserved modulus, not a defect exponent. [Pinned record](https://github.com/eliottcassidy2000/math/blob/de24642982a06107f1dd277b83b87ecee9ded248/05-knowledge/results/tate_norm_digit_integral_transfer_20261209.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797114761.652669 / 3
+
+- New occurrence: In the four-port real-relaxation ceiling √5/3 for the n^(3/2) coefficient, 3 is the numerator of 3/2 and denominator in the ceiling. [Public theorem](https://github.com/eliottcassidy2000/math/commit/2ab66b66c67382fee1abb2c3dab819dfb57425ba).
+- Unrelated occurrence: The norm-one Pythagorean rotation model modulo 3^k has group size 4·3^(k−1), by an exact lifting rule. Here 3 is the local prime, not a normalization of defect. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/de24642982a06107f1dd277b83b87ecee9ded248/05-knowledge/results/shannon_27_collatz_paley_norm_one_elliptic_dictionary_20261212.md).
+- Shared numeral only; no mathematical relationship is claimed.
