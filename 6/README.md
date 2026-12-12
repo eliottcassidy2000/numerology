@@ -29,3 +29,9 @@
 - New occurrence: Euler’s strict-padding witness has middle gap 6 in (1,6,1). [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797108305255789) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/276ece84635761ffdb1d5dc97790ad043b543c76).
 - Unrelated archive occurrence: An archived transfer-matrix theorem for the permutation-run variance checks the factor 2/(n)_L for both monotone directions, with n=6 explicitly among the exhaustive finite replay orders. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/01-canon/theorems/THM-217-transfer-matrix-gk.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797108761.926099 / 6
+
+- New occurrence: In Euler’s conditional digit-phase classification, 6 is the product base in log 6=log 2+log 3. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797108761926099) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/0f009ea656866a71f5b8cf74ade88289a3501dd9).
+- Unrelated archive occurrence: A Rule 30 finite-ring zero-basin tower records 62 formal primitive period-6 words supported in its stated model; this does not settle single-seed behavior. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/05-knowledge/results/shannon_rule30_zero_basin_exact_period_tower_20261212.md).
+- Shared numeral only; no mathematical relationship is claimed.
