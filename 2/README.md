@@ -107,3 +107,9 @@
 - Research context: The translated heat grid uses 8MB offsets rather than order MB^(5/2), by differencing whole competing periods. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/f9334b69f2e4e1e842ed915cf732f114734b1276).
 - Unrelated occurrence: The squared-variable pullback has discriminant disc(H)=4³(t₁t₂t₃)disc(R)², with 2 the exponent on the cubic discriminant. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2829451ea8f0467787566ab164ceaaeb5826f845/01-canon/theorems/THM-2766-quadratic-cubic-pullback-even-sign-kummer-plane-and-weyl-d3-s4.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+### Equation context (1797116089.682579)
+
+- Research context: The two nonedge moments are tested with the weight x₁². [Pinned proof](https://github.com/eliottcassidy2000/each-problem/commit/3fd1e0e199d2495868bdda42fb9be0858a98faff).
+- Unrelated occurrence: Witt's primitive binary necklace counts satisfy ∑_(d|n) dM(d,2)=2^n. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/56030c366ed557b628ca44438ad618a329b04992/05-knowledge/results/witt_necklace_s90at.out).
+- Shared numeral only; no mathematical relationship is claimed.
