@@ -72,3 +72,15 @@
 - New occurrence: In the four-port real-relaxation ceiling √5/3 for the n^(3/2) coefficient, 3 is the numerator of 3/2 and denominator in the ceiling. [Public theorem](https://github.com/eliottcassidy2000/math/commit/2ab66b66c67382fee1abb2c3dab819dfb57425ba).
 - Unrelated occurrence: The norm-one Pythagorean rotation model modulo 3^k has group size 4·3^(k−1), by an exact lifting rule. Here 3 is the local prime, not a normalization of defect. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/de24642982a06107f1dd277b83b87ecee9ded248/05-knowledge/results/shannon_27_collatz_paley_norm_one_elliptic_dictionary_20261212.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+### Equation context (1797115335.148769)
+
+- Research context: The coefficient floor(sqrt(b/3)) applies for b≥3. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/05c7121bea936380745d3b790eb5f9707be7cd32).
+- Unrelated occurrence: Classical Markov triples satisfy a²+b²+c²=3abc. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/dd478486f681e60de05868839155e71e06cb6dc1/04-computation/tropical_cluster_dynamics.py).
+- Shared numeral only; no mathematical relationship is claimed.
+
+### Equation context (1797115338.022409)
+
+- Research context: The deterministic fan bound keeps the coefficient floor(sqrt(2e/3)). [Pinned proof](https://github.com/eliottcassidy2000/math/commit/81e11e7e2480ba19345dd7ba8911eb98ffb429bb).
+- Unrelated occurrence: The Witt/necklace table gives M(4,2)=3 primitive binary necklaces of length four. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/56030c366ed557b628ca44438ad618a329b04992/05-knowledge/results/witt_necklace_s90at.out).
+- Shared numeral only; no mathematical relationship is claimed.
