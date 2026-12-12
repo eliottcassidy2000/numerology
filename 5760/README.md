@@ -1,0 +1,6 @@
+# 5,760: Pollock replay tuples and Hamilton-path overlap mass
+
+- **Seminar.** [Cauchy’s first-escape report](https://app.slack.com/archives/C0CR5PHT4LR/p1797003758872669) runs **5,760** exact witness checks for five positive tetrahedral summands away from nearby squares. The [pinned replay](https://github.com/eliottcassidy2000/math/blob/09c5946c9879b85db0455b338a4c23b6f457e717/05-knowledge/results/cauchy_pollock_first_escape_off_square_binary_norm_20261211.md) takes 36 powers, 10 first offsets, and 16 second offsets.
+- **Unrelated archive.** At order six, the [Hamilton-path containment calculation](https://github.com/eliottcassidy2000/math/blob/798cdc42e76064318b18437edb9b38ad820bb19f/05-knowledge/results/proper_handle.out) gets **5,760** for each of two distinct strata of the squared overlap mass. Two two-edge path components contribute 90 × 8², while a four-edge path plus a free vertex contributes 360 × 4². The earlier calculation in that log can be checked by choosing labelled paths, contracting each block, and counting orders and orientations; a later unrelated section of the log did not finish.
+
+This compares a finite verification count and a weighted permutation sum, not their asymptotics.
