@@ -24,3 +24,9 @@
 - New occurrence: In Euler’s strict-padding witness, 3 is a block length in (2,3,3,2) and (3,4,3). [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797108305255789) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/276ece84635761ffdb1d5dc97790ad043b543c76).
 - Unrelated archive occurrence: A Keller inverse tower has geometric degree 3^n at depth n, so 3 is the base branching degree. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/01-canon/theorems/THM-3535-fixed-keller-full-wreath-and-all-level-linear-primitivity.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797108625.724809 / 3
+
+- New occurrence: Erdős’s residue pattern (1,1,2,2,3,3,0) contains a collision at residue 3. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797108625724809) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/b0215e80dd1f7876ab434e7079edad44a9a71495).
+- Unrelated archive occurrence: The permutation-run transfer theorem constructs an alternative degree-three polynomial parametrization of its variance contributions for k≥3. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/01-canon/theorems/THM-217-transfer-matrix-gk.md).
+- Shared numeral only; no mathematical relationship is claimed.
