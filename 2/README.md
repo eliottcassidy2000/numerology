@@ -59,3 +59,9 @@
 - New occurrence: A Frobenius-registered four-port contraction with binary row and column has value 1 at every allowed shift; without registration 0 or 2 can occur. The numeral 2 is an unregistered possible contraction value. [Pinned result](https://github.com/eliottcassidy2000/math/commit/8d86c0b3c06c7da9ba9b2006c519574a756c2a1e).
 - Unrelated archive occurrence: In the recovered Lucas carrier identity the coefficient 2 appears in (p−q)F_k(p,q)=q^(k+1)−(2q−p)p^k. This is an exact symbolic identity in its stated k=3,4,5 packet, not an unproved identification of the arithmetic carriers. [Pinned record](https://github.com/eliottcassidy2000/math/blob/1520a49dc53d71e589e2d5b755f934e42e5e716a/05-knowledge/results/session127_gsma_norm_collapse_20261031/lucas47/README.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797114622.773559 / 2
+
+- New occurrence: In the four-port full defect law 11n²/24 − Θ(n^(3/2)), 2 is the power of n in the leading term and denominator of the correction exponent. [Pinned result](https://github.com/eliottcassidy2000/math/commit/10683bac0d444bc1b0a7c55f5d0995b6daac35d2).
+- Unrelated archive occurrence: The odd-leg Pythagorean chart uses (y²−x²)/2 and (y²+x²)/2 for the second leg and hypotenuse; 2 is the integral divisor when the marked factors x,y are odd. [Pinned record](https://github.com/eliottcassidy2000/math/blob/de24642982a06107f1dd277b83b87ecee9ded248/05-knowledge/results/moore_chanpak_primitive_pell_20261207/README.md).
+- Shared numeral only; no mathematical relationship is claimed.
