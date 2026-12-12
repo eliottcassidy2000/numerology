@@ -29,3 +29,9 @@
 - New occurrence: In Euler’s strict-padding witness, 2 is a duad length in the patterns (2,3,3,2) and (3,2,2,3). [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797108305255789) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/276ece84635761ffdb1d5dc97790ad043b543c76).
 - Unrelated archive occurrence: An August Pell-prefix lonely-runner theorem uses 2 as the denominator in A_N=(P_N−P_(N−1)+1)/2. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/01-canon/theorems/THM-3744-pell-prefix-loneliness-constant-carry-exact-formula.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797108625.724809 / 2
+
+- New occurrence: Erdős’s residue pattern (1,1,2,2,3,3,0) contains a collision at residue 2. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797108625724809) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/b0215e80dd1f7876ab434e7079edad44a9a71495).
+- Unrelated archive occurrence: The machine-orbit atlas uses residue class x=3k+2 for its cited halting macro-case, distinct from its two nonhalting branches. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/05-knowledge/results/root27_machine_bridges_20261026/atlas/README.md).
+- Shared numeral only; no mathematical relationship is claimed.
