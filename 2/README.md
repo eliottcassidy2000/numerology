@@ -131,3 +131,9 @@
 - Research context: With a plus-sign binomial, iterative squaring deletes exactly 2^(h+1)−1 points through depth h. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/6fb6a619b4d6b4016ba19434f20adef862998f47).
 - Unrelated occurrence: The July Lonely Runner three-scale demonstration uses the exact outer scale V₁=2·10^9 in its integral band-lift replay. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/90b87e55c59828a3cc8735fe110d2cca205377f2/01-canon/theorems/THM-694-multiscale-witness-composition.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+### Equation context (1797119213.675609)
+
+- Research context: The principal channel's interpolation surplus between prime knots is t(1−t) gap²/2. [Pinned proof](https://github.com/eliottcassidy2000/translations/commit/0d083344adb4031113cd867396eb130023cfc936).
+- Unrelated occurrence: In the June distance-graph comparison, the circular connection kernel uses J₀(2π|ξ|). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b90753aff689c5dd1924eaf06eb0f4de9f7c0438/07-reflections/distance-graph-unification-s683.md).
+- Shared numeral only; no mathematical relationship is claimed.
