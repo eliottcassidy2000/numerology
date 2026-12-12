@@ -29,3 +29,9 @@
 - Outside occurrence: In the author’s quasigroup associativity test, 4 is the denominator of the one-direction failure threshold 1/4. [Pinned manuscript](https://github.com/ascendnoosphere/Stuff/blob/80eba2dbf934d773e6c0e06b559bfb1aab9b7b06/Dec11/QuarterLaw.tex#L151-L223). The pentagon covering argument is elementary; the paper’s attainment example has not been independently replayed here.
 - Unrelated project-archive occurrence: In the Catalan coefficient sublattice a=−3X,b=2Y, 4 is the coefficient of a³ in the exact discriminant-side expression 4a³+27b²=108(Y²−X³). [Pinned record](https://github.com/eliottcassidy2000/math/blob/558c325777b211f788cbefd1b2c4817767862805/05-knowledge/results/littlewood_seam_64_tilings_catalan_cubic_paley_4_27_20261212.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797111686.491799 / 4
+
+- New occurrence: In the finite Selberg heat-trace alias, the exceptional formal eigenvalue is below 1/4; 4 is the denominator of the spectral edge. [Public proof in the formal model](https://github.com/eliottcassidy2000/math/commit/3ec394987b7792d34044c956b50bf80dda1f88d9).
+- Unrelated archived occurrence: In the August z234 direct-Farkas boundary, exact certificates closed 377 of 381 projected rows, leaving 4 duplicate-two-high rows open. The four-row count survived the independent audit even though the historical solver-dependent replay digest is not canonical. No projected-cap decrement is proved. [Pinned source](https://github.com/eliottcassidy2000/math/blob/b6ec786e9920a70bc4884a8a9c8d6fd4cca6cd7b/01-canon/theorems/THM-3078-z234-direct-farkas-normalization-and-four-two-high-boundary.md).
+- Shared numeral only; no mathematical relationship is claimed.
