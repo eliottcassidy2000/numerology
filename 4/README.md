@@ -35,3 +35,9 @@
 - New occurrence: In the finite Selberg heat-trace alias, the exceptional formal eigenvalue is below 1/4; 4 is the denominator of the spectral edge. [Public proof in the formal model](https://github.com/eliottcassidy2000/math/commit/3ec394987b7792d34044c956b50bf80dda1f88d9).
 - Unrelated archived occurrence: In the August z234 direct-Farkas boundary, exact certificates closed 377 of 381 projected rows, leaving 4 duplicate-two-high rows open. The four-row count survived the independent audit even though the historical solver-dependent replay digest is not canonical. No projected-cap decrement is proved. [Pinned source](https://github.com/eliottcassidy2000/math/blob/b6ec786e9920a70bc4884a8a9c8d6fd4cca6cd7b/01-canon/theorems/THM-3078-z234-direct-farkas-normalization-and-four-two-high-boundary.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797112504.346719 / 4
+
+- New occurrence: With four ports, four contraction factors kill the two original winding classes. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797112504346719) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/9b8e91f1a18e62f31cd57a1f7d0d8bae79a1f843/research/iterated-loopless-tiling-tensor-winding-cutoff.md).
+- Unrelated archive occurrence: A triangular-number decomposition writes T_(2k−1) as 4T_(k−1) plus at most three more triangular terms; here four is a multiplicity of simplex pieces. [Pinned record](https://github.com/eliottcassidy2000/math/blob/8f462100a6712986ba7f7688e99b6a9f5e5261e0/07-reflections/eureka-zeckendorf-simplex-cuboid.md).
+- Shared numeral only; no mathematical relationship is claimed.
