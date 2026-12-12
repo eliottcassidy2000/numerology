@@ -71,3 +71,27 @@
 - New occurrence: In the four-port real-relaxation ceiling √5/3 for the n^(3/2) coefficient, 2 is the denominator of 3/2. [Public theorem](https://github.com/eliottcassidy2000/math/commit/2ab66b66c67382fee1abb2c3dab819dfb57425ba).
 - Unrelated occurrence: The critical-length proof sets k=2t and turns a top-coefficient parity into parity of perfect matchings of the square of a 2t-vertex path; 2 doubles the path length. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/de24642982a06107f1dd277b83b87ecee9ded248/session200/sharp-dyadic-fibers/PROOF.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+### Equation context (1797115335.148769)
+
+- Research context: A wrong reading contributes 2 in the mixed budget b=2e+z. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/05c7121bea936380745d3b790eb5f9707be7cd32).
+- Unrelated occurrence: The hyperbolic triangle angle sum satisfies 1/2+1/3+1/7=41/42. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/11b2d8e8b0507f4986ed5ba9d8c67d5a047d2c67/05-knowledge/results/two_three_seven_s116j.out).
+- Shared numeral only; no mathematical relationship is claimed.
+
+### Equation context (1797115338.022409)
+
+- Research context: The deterministic bound has leading coefficient floor(sqrt(2e/3)). [Pinned proof](https://github.com/eliottcassidy2000/math/commit/81e11e7e2480ba19345dd7ba8911eb98ffb429bb).
+- Unrelated occurrence: The Lemoine companion of a prime pair is O=p+2q. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/8f7e73b7589c84362992545318c6defb6c48db57/04-computation/vieta_perfect_aliquot_carriers_s644.py).
+- Shared numeral only; no mathematical relationship is claimed.
+
+### Equation context (1797115351.833799)
+
+- Research context: Both logarithms in the sharp cross-only Mersenne bound use base 2. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/commit/b545133f2e9d9dff2012e150b0fc85220d244c4b).
+- Unrelated occurrence: The pair-sum sieve's Farey determinant is (2n−1)−2n=−1. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/aaa5157574284d59f14437b152ae50434b2ba36e/01-canon/theorems/THM-401-pair-sum-sieve-modulus-is-2n-minus-1.md).
+- Shared numeral only; no mathematical relationship is claimed.
+
+### Equation context (1797115377.809379)
+
+- Research context: The critical heat period uses a block of order 2^R+1. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/6860715749c8baf526b2d89de71b58eec89a6034).
+- Unrelated occurrence: The Fibonacci embedding uses the golden-ratio value (1+sqrt(5))/2. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/dd478486f681e60de05868839155e71e06cb6dc1/04-computation/tropical_cluster_dynamics.py).
+- Shared numeral only; no mathematical relationship is claimed.
