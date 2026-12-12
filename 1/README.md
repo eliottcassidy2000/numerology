@@ -29,3 +29,9 @@
 - New occurrence: `1<λ<2` compares the multiplicative width of full Erdős #600 gap windows with the one-to-two clone limit; 1 is its lower endpoint. [Public proof, in its stated scope](https://github.com/eliottcassidy2000/math/commit/a17e205446eab2510d1c6936d9303d27d111c048).
 - Unrelated archived occurrence: The planar Keller-cokernel note assumes Jac(f,g)=1. That exact normalization allows the two polynomial derivations to commute and underpins its source-preserving cokernel inverse; it does not prove the Jacobian conjecture. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/8d0c48d3c0f8a0bad44f3101a2005dc265421d74/05-knowledge/results/keller_inverse_clock_20261015f.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797111686.491799 / 1
+
+- New occurrence: In the finite Selberg heat-trace alias, the exceptional formal eigenvalue is below 1/4; 1 is the numerator of the spectral edge. [Public proof in the formal model](https://github.com/eliottcassidy2000/math/commit/3ec394987b7792d34044c956b50bf80dda1f88d9).
+- Unrelated archived occurrence: Every two-way fair split of the binary cycle-necklace type has at least one admissible cut, in the sense N₂≥1 in the September note; 1 is the proved cut existence lower bound. This is a cyclic cut result, not a Collatz convergence statement. [Pinned source](https://github.com/eliottcassidy2000/math/blob/b6ec786e9920a70bc4884a8a9c8d6fd4cca6cd7b/05-knowledge/results/collatz_necklace_20260929_fair_splits_power_clocks_basins.md).
+- Shared numeral only; no mathematical relationship is claimed.
