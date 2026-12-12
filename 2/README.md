@@ -11,3 +11,9 @@
 - New occurrence: Euler’s minimum cubed-power error is 6Mr², with 2 the exponent of displacement. [Source result](https://github.com/eliottcassidy2000/math/commit/fb6889f776bdc8e48267df9864c27a4c32bc6f5e).
 - Unrelated archive occurrence: The March permutation-run theorem obtains expected survival 2/(n)_L for a contiguous block, from exactly two directions of a monotone run. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/01-canon/theorems/THM-217-transfer-matrix-gk.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797107590.451309 / 2
+
+- New occurrence: In Hadamard's affine-polar tensor insertion result, 2 is numerator of the exact gain 2/9. [Source result](https://github.com/eliottcassidy2000/math/commit/6cb3a9ce8ede78dc368c4f78ae14f2c9b4546adc).
+- Unrelated archive occurrence: The August arithmetic compiler records the Pell equation x²−8q²=1; 2 is the exponent of each variable. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/07-reflections/square-triangular-pell-pythagorean-clock-compiler-synthesis-codex-20260812.md).
+- Shared numeral only; no mathematical relationship is claimed.
