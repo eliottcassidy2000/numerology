@@ -53,3 +53,9 @@
 - New occurrence: `1<λ<2` compares the multiplicative width of full Erdős #600 gap windows with the one-to-two clone limit; 2 is its upper endpoint. [Public proof, in its stated scope](https://github.com/eliottcassidy2000/math/commit/a17e205446eab2510d1c6936d9303d27d111c048).
 - Unrelated archived occurrence: The fixed strong tournament construction uses P_S(2) for the number of ordered pairs of vertex-disjoint paths partitioning S, empty paths allowed. The two-bin growth bounds all outputs of its fixed-block construction; not an all-target Hamilton-path theorem. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/8d0c48d3c0f8a0bad44f3101a2005dc265421d74/session202/fixed-block-entropy/PROOF.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797112401.740039 / 2
+
+- New occurrence: A Frobenius-registered four-port contraction with binary row and column has value 1 at every allowed shift; without registration 0 or 2 can occur. The numeral 2 is an unregistered possible contraction value. [Pinned result](https://github.com/eliottcassidy2000/math/commit/8d86c0b3c06c7da9ba9b2006c519574a756c2a1e).
+- Unrelated archive occurrence: In the recovered Lucas carrier identity the coefficient 2 appears in (p−q)F_k(p,q)=q^(k+1)−(2q−p)p^k. This is an exact symbolic identity in its stated k=3,4,5 packet, not an unproved identification of the arithmetic carriers. [Pinned record](https://github.com/eliottcassidy2000/math/blob/1520a49dc53d71e589e2d5b755f934e42e5e716a/05-knowledge/results/session127_gsma_norm_collapse_20261031/lucas47/README.md).
+- Shared numeral only; no mathematical relationship is claimed.
