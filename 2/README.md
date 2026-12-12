@@ -35,3 +35,9 @@
 - New occurrence: Erdős’s residue pattern (1,1,2,2,3,3,0) contains a collision at residue 2. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797108625724809) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/b0215e80dd1f7876ab434e7079edad44a9a71495).
 - Unrelated archive occurrence: The machine-orbit atlas uses residue class x=3k+2 for its cited halting macro-case, distinct from its two nonhalting branches. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/05-knowledge/results/root27_machine_bridges_20261026/atlas/README.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797108761.926099 / 2
+
+- New occurrence: In Euler’s conditional digit-phase classification, 2 is a base in the independent phase triple (2,3,6). [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797108761926099) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/0f009ea656866a71f5b8cf74ade88289a3501dd9).
+- Unrelated archive occurrence: The older toral recurrence investigation isolates order 2 exactly at (M,N)=(1,1), where the three-term descent closes. [Pinned record](https://github.com/eliottcassidy2000/math/blob/2a6eccb5ecdc230c904212ef444ba4383667461f/01-canon/theorems/THM-1670-toral-recurrence-order-is-D-and-the-descent-is-order-2-only.md).
+- Shared numeral only; no mathematical relationship is claimed.
