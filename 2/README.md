@@ -95,3 +95,9 @@
 - Research context: The critical heat period uses a block of order 2^R+1. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/6860715749c8baf526b2d89de71b58eec89a6034).
 - Unrelated occurrence: The Fibonacci embedding uses the golden-ratio value (1+sqrt(5))/2. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/dd478486f681e60de05868839155e71e06cb6dc1/04-computation/tropical_cluster_dynamics.py).
 - Shared numeral only; no mathematical relationship is claimed.
+
+### Equation context (1797115675.963129)
+
+- Research context: In the prime-clock time prescription T·p_i^(2a_i/q), the 2 converts a modulus phase offset to the square precision clock. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/f853369b09e10a99c2d673d4662b9f862d6f852c).
+- Unrelated occurrence: The arithmetic cusp-depth slope is exactly 1−2/μ(α), with 2 coming from balancing the two lattice coordinates. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/18e8d5c9f2a8de37b8203ce94d4ce8a9f808df58/05-knowledge/results/kaczynski_roth_cusp_lattice_fixed_field_finite_elliptic_marks_20261211.md).
+- Shared numeral only; no mathematical relationship is claimed.
