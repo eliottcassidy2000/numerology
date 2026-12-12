@@ -47,3 +47,9 @@
 - New occurrence: A length-six triangle–edge incidence cycle would force a K₄ in the physical graph. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797111166167229) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/95c3efcbc81cbb4c01e9ab8dbe70942cd303da24/research/lagrange_erdos151_three_page_triangle_core_20261212.md).
 - Unrelated archive occurrence: The recorded Zeckendorf expansion of 95095 is 8+144+610+1597+17711+75025, with six summands and no consecutive Fibonacci indices. [Pinned record](https://github.com/eliottcassidy2000/math/blob/6071fd34e52f9cb722a069a6b2785331284ab8c1/07-reflections/summand-graph-fermat-zeckendorf.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797111949.879859 / 6
+
+- New occurrence: 6 is one generator of the divisibility bank with generators 6, 10 and 15 for the geometric Frobenius reads. [Pinned geometry](https://github.com/eliottcassidy2000/math/commit/7f4abe93318749e8f7d963a09c4240eefe5ebf52).
+- Unrelated archive occurrence: The five-input associahedron has six pentagonal facets: four from consecutive two-input blocks and two from four-input blocks. This is a finite reassociation-face count, not the six operations of a functor formalism. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/798cdc42e76064318b18437edb9b38ad820bb19f/05-knowledge/results/mac_lane_six_functions_quartet_ports_20261208.md).
+- Shared numeral only; no mathematical implication is claimed.
