@@ -33,5 +33,5 @@
 ## slack-1797108761.926099 / 6
 
 - New occurrence: In Euler’s conditional digit-phase classification, 6 is the product base in log 6=log 2+log 3. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797108761926099) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/0f009ea656866a71f5b8cf74ade88289a3501dd9).
-- Unrelated archive occurrence: A Rule 30 finite-ring zero-basin tower records 62 formal primitive period-6 words supported in its stated model; this does not settle single-seed behavior. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/05-knowledge/results/shannon_rule30_zero_basin_exact_period_tower_20261212.md).
+- Unrelated archive occurrence: The Rule 30 finite-ring zero-basin tower records 62 labeled words cumulatively when the allowed period is at most 6 in its stated model; 6 is an allowed-period cutoff, not a count of primitive words. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/05-knowledge/results/shannon_rule30_zero_basin_exact_period_tower_20261212.md).
 - Shared numeral only; no mathematical relationship is claimed.
