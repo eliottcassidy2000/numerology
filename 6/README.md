@@ -17,3 +17,9 @@
 - New occurrence: In Hadamard's affine-polar tensor insertion result, 6 is the coefficient in book cap 6r. [Source result](https://github.com/eliottcassidy2000/math/commit/6cb3a9ce8ede78dc368c4f78ae14f2c9b4546adc).
 - Unrelated archive occurrence: The August Pell spinor reflection records the residue return (eₙ,mₙ)=(1,3) mod 6 in its marked lane. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/07-reflections/keller-renewal-pell57-spinor-pythagorean-plane-codex-20260816.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797107961.352789 / 6
+
+- New occurrence: In Lagrange’s tag-triangle scheduling theorem, 6 is the coefficient of r in the adaptive book cap. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797107961352789) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/cc3ddb2706033b4aac8b43a0469df1ec3621c98c).
+- Unrelated archive occurrence: The October graph/Pythagorean synthesis obtains the degenerate length triple (0,6,6) from a balanced cut; it does not assert a nondegenerate triangle. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/05-knowledge/results/graph_pythagorean_20261018_synthesis.md).
+- Shared numeral only; no mathematical relationship is claimed.
