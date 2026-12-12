@@ -23,3 +23,9 @@
 - New occurrence: In Lagrange’s tag-triangle scheduling theorem, 6 is the coefficient of r in the adaptive book cap. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797107961352789) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/cc3ddb2706033b4aac8b43a0469df1ec3621c98c).
 - Unrelated archive occurrence: The October graph/Pythagorean synthesis obtains the degenerate length triple (0,6,6) from a balanced cut; it does not assert a nondegenerate triangle. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/05-knowledge/results/graph_pythagorean_20261018_synthesis.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797108305.255789 / 6
+
+- New occurrence: Euler’s strict-padding witness has middle gap 6 in (1,6,1). [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797108305255789) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/276ece84635761ffdb1d5dc97790ad043b543c76).
+- Unrelated archive occurrence: An archived transfer-matrix theorem for the permutation-run variance checks the factor 2/(n)_L for both monotone directions, with n=6 explicitly among the exhaustive finite replay orders. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/01-canon/theorems/THM-217-transfer-matrix-gk.md).
+- Shared numeral only; no mathematical relationship is claimed.
