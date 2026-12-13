@@ -1,0 +1,4 @@
+# 21 · a repaired book graph and a Fibonacci cycle
+
+- [The three-tip prism augmentation](https://github.com/eliottcassidy2000/each-problem/commit/3aa65f029711bcd1b279aacd72df2d0b020ddb1a) starts at 15 edges and adds 6, giving 21 edges in a cap-two host. A [separate sharp check](https://github.com/eliottcassidy2000/math/commit/49a54e5eb7d72c3f6b41a9380b0fb39716581b5b) rules out a seventh internal insertion.
+- [Archived odd Fibonacci tower](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/ternary_euler_moore_curry_20261209/README.md#2-an-odd-fibonacci-tower-but-no-further-three-sheet-fibonacci-cutoff): F₈=21 is the vertex count of the odd cycle in the 7-sheet cover of C₃. Here 21 specifies a carrier and the associated shift, not the edge budget of a prism repair. The number alone gives no map between the transitions.
