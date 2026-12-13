@@ -239,3 +239,19 @@ The negative-Pell local test describes units representable as a sum of two 3-adi
 [Unrelated archival occurrence](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/05-knowledge/results/cauchy_carmichael_exponent_box_peeling_20261210.md): In the least-singleton totient reduction, the 2-adic exponent b satisfies b=2: any larger one would transfer a lower-grade companion.
 
 <!-- provenance: slack-equation:1797192472.282369#2 -->
+
+## 1797193109.228169 / 2
+
+**Shared numeral only.** [Current equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797193109228169): Gauss’s two-column Rule 30 readout uses the exact count 4e+2 in the stated fault regime.
+
+[Unrelated archival occurrence](https://github.com/eliottcassidy2000/math/blob/26c5791858b61f5fee115d855613a1e734d09930/05-knowledge/results/hadamard_erdos25_first_passage_forest_semigroup_20261212.md): The first-passage Laplace construction gives first moment two in the two-root forest case.
+
+<!-- provenance: slack-equation:1797193109.228169#2 -->
+
+## 1797193154.220869 / 2
+
+**Shared numeral only.** [Current equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797193154220869): Euler’s multicolumn Rule 30 readout uses the exact count 4e+2 in the stated fault regime.
+
+[Unrelated archival occurrence](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/05-knowledge/results/root_change_carmichael_chamber_20261107/CARMICHAEL_MAP.md): The November totient audit distinguishes the open singleton question from Ford’s established realization of every multiplicity k≥2.
+
+<!-- provenance: slack-equation:1797193154.220869#2 -->
