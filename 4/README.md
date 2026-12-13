@@ -93,3 +93,9 @@ The endpoint-Prony branch inequality gives a sharp factor 1/4 for the larger of 
 The Rule 30 transverse-jet audit proves a reconstruction barrier on a physical strip of depth four. It is a spacetime depth, not the second price. [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/2a8fcbd9d75eca4a1c1be108161625983c079918/01-canon/theorems/THM-3476-rule30-depth-four-transverse-jet-barrier-and-slack-pascal-atlas.md).
 
 <!-- provenance: slack-equation:1797198104.982079#4 -->
+
+## Marked Gilbreath reset / independent archive
+
+- [Current exact setup](https://github.com/eliottcassidy2000/math/blob/85e0eda73fe1d28e59ac64f439b60200f9cea716/research/fermat_gilbreath_marked_k4_even_block_restart_20261213.md): The cap-free restart example (1,1,5) gives wall height 4 at depth two.
+- [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/f5ae51392ffee679d407304ddf2339e3ca6b5a98/05-knowledge/results/chess_material_symplectic_flag_chess960_20261204/README.md): The exact quadrant count for material-flag Chess960 starts has four possible queen choices on the selected plane.
+- Shared integer only; no dynamical transfer is claimed.
