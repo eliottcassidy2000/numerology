@@ -23,3 +23,11 @@
 - Research context: The translated heat grid uses 8MB offsets rather than order MB^(5/2), by differencing whole competing periods. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/f9334b69f2e4e1e842ed915cf732f114734b1276).
 - Unrelated occurrence: The triangular carrier A=C(n,2) has exact odd-square companion 8A+1=(2n−1)². [Pinned archive](https://github.com/eliottcassidy2000/math/blob/8f7e73b7589c84362992545318c6defb6c48db57/04-computation/vieta_perfect_aliquot_carriers_s644.py).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## A203069 collar calculation and a separate archive occurrence
+
+**Shared numeral only.** Multiplying the separate survival probabilities would give 8/27, not 2/9. [Pinned calculation](https://github.com/eliottcassidy2000/math/commit/11fd04679fc033bc7e33b3aaeacece487f5850dc).
+
+At dyadic interval-evaluator level 8, the exact cover has 87 intervals. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/307948d7db7b85df55b7bcab4c662756f84ee45c/05-knowledge/results/lrc_mu_evaluator_emitter_boxeph_S17.out).
+
+<!-- provenance: slack-equation:1797141745.059849#8 -->
