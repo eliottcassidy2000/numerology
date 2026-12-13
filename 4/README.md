@@ -85,3 +85,11 @@ The endpoint-Prony branch inequality gives a sharp factor 1/4 for the larger of 
 - [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797193937902969): The hidden-lap example has four cut vertices.
 - [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/01-canon/theorems/THM-1360-figurate-stagger-atlas-pisot-ladder-proth-mersenne-relational.md): The figurate stagger atlas records the independent plastic recurrence x⁴=x³+1 at stagger s=3.
 - Shared numeral only.
+
+## 1797198104.982079 / 4
+
+**Shared numeral only.** 4 is the second old path price in the worked geometric resonance. [Current equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797198104982079) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/9455a1399d6d1fdcbb532d51d796da3405ecebe3).
+
+The Rule 30 transverse-jet audit proves a reconstruction barrier on a physical strip of depth four. It is a spacetime depth, not the second price. [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/2a8fcbd9d75eca4a1c1be108161625983c079918/01-canon/theorems/THM-3476-rule30-depth-four-transverse-jet-barrier-and-slack-pascal-atlas.md).
+
+<!-- provenance: slack-equation:1797198104.982079#4 -->
