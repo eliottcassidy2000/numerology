@@ -49,3 +49,9 @@
 - [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797193937902969): Modulus 5 distinguishes the two signed magnitudes in the four-cut window example without a direct bit read.
 - [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/07-reflections/the-vandermonde-truncation-law-polygonal-vs-polyhedral-opus-S317.md): At index i=5 the polygonal/simplex discrepancy begins 10,35,81,155,265; the Vandermonde expansion derives it from three binomial coefficients.
 - Shared numeral only.
+
+## 1797194402.936949 / 5
+
+- [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797194402936949): The optimal long-window mixed-modulus construction applies for every tape length n≥5.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/commit/7d1df36ee074bec28b4536219f0c82687ab1791a): The Pollock–Chan–Pak overlap ledger gives five tetrahedral indices per side of its matched counts.
+- Shared numeral only.
