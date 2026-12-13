@@ -96,6 +96,6 @@ The separate March Egyptian-fraction reduction writes 3/N as 1/b+1/c. [Pinned Ma
 
 **Shared numeral only.** The near-bipartite reduction applies to width 2k+1 and resolves arbitrary mixed seams at sufficiently large widths. [Pinned reduction](https://github.com/eliottcassidy2000/math/commit/57789216dc92f92e0e78541cbc45ebcb6261d353)
 
-The unrelated July two-slot moment theorem gives an evaluation functional in the geometric case, corresponding to threshold 1. [Pinned July archive](https://github.com/eliottcassidy2000/math/blob/867d5ece7a20dc68a15722d2c77bda5fdbc9bf1c/01-canon/theorems/THM-3022-two-slot-moment-dichotomy-for-weight-sequences.md)
+The unrelated July two-slot moment theorem evaluates the Fibonacci-weight example f=s(1−s); the derived moment law is L_w(f^m)=(−1)^m w_0. [Pinned July archive](https://github.com/eliottcassidy2000/math/blob/867d5ece7a20dc68a15722d2c77bda5fdbc9bf1c/01-canon/theorems/THM-3022-two-slot-moment-dichotomy-for-weight-sequences.md)
 
 <!-- provenance: slack-equation:1797142517.715569#1 -->
