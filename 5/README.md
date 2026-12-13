@@ -55,3 +55,11 @@
 - [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797194402936949): The optimal long-window mixed-modulus construction applies for every tape length n≥5.
 - [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/commit/7d1df36ee074bec28b4536219f0c82687ab1791a): The Pollock–Chan–Pak overlap ledger gives five tetrahedral indices per side of its matched counts.
 - Shared numeral only.
+
+## 1797197589.680099 / 5
+
+**Shared numeral only.** 5 is the more expensive color price in the worked triangle. [Equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797197589680099) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/850ad2c50bb1824c56f311b9a71069b94d218c46).
+
+The October genus-five branched-curve audit finds five elliptic quotient factors in the character decomposition. [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/7237a27337a0062c2c670a74bf1c57c340023e48/05-knowledge/results/six_seven_gale_cube_20261025/GENUS_FIVE_ELLIPTIC_FACTORS.md).
+
+<!-- provenance: slack-equation:1797197589.680099#5 -->
