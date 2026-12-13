@@ -63,3 +63,19 @@ The endpoint-Prony branch inequality gives a sharp factor 1/4 for the larger of 
 - Shared numeral only; no mathematical relationship is asserted.
 
 <!-- provenance: slack-equation:1797185155.262829#4 -->
+
+## 1797193109.228169 / 4
+
+**Shared numeral only.** [Current equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797193109228169): Gauss’s two-column Rule 30 readout uses the exact count 4e+2 in the stated fault regime.
+
+[Unrelated archival occurrence](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/research/carmichael-smooth-totient-parity-inverse-suppliers.md): The smooth inverse-totient replay gives F_(1,2)=4, an exact count distinct from the adjacent b=3 fiber.
+
+<!-- provenance: slack-equation:1797193109.228169#4 -->
+
+## 1797193154.220869 / 4
+
+**Shared numeral only.** [Current equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797193154220869): Euler’s multicolumn Rule 30 readout uses the exact count 4e+2 in the stated fault regime.
+
+[Unrelated archival occurrence](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/05-knowledge/results/cauchy_carmichael_forced_core_borrow_13_power_certificates_20261211.md): The inverse-totient support certificate starts from a marked unitary factor 4·13^(k+1).
+
+<!-- provenance: slack-equation:1797193154.220869#4 -->
