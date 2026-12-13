@@ -175,3 +175,11 @@ The separate March Egyptian-fraction reduction uses the prime-factor class 2 mod
 The unrelated July two-slot moment determinant has mixed coefficient −2 in its three-term discriminant. [Pinned July archive](https://github.com/eliottcassidy2000/math/blob/867d5ece7a20dc68a15722d2c77bda5fdbc9bf1c/01-canon/theorems/THM-3022-two-slot-moment-dichotomy-for-weight-sequences.md)
 
 <!-- provenance: slack-equation:1797142517.715569#2 -->
+
+## Shape-atom resolution and an independent metagraph read
+
+**Shared numeral only.** Across varying areas the square-root placement has exponent −2, up to subpolynomial terms. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/478809d5c6542c69002f6c10f8f623459bbb91f7)
+
+The June metagraph table gives the signed order-four polynomial evaluation P₄(−1)=2. [Pinned June table](https://github.com/eliottcassidy2000/math/blob/34f52b19c823a784420e3fb0afc058fdce4de650/05-knowledge/results/metagraph_spectral_moments_macmini_20260629.out)
+
+<!-- provenance: slack-equation:1797142790.274799#2 -->
