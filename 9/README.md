@@ -47,3 +47,11 @@ The negative-Pell sieve reads the normalized unit modulo 9. [Pinned unrelated ar
 In the modular bridge, the Sylow set factorization uses C₃² of order 9. That factor is not a cyclic 9-clock and the group has exponent 6. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/05-knowledge/results/modular_789_bridge_20261116/README.md).
 
 <!-- provenance: slack-equation:1797200756.568519#9 -->
+
+## 1797205140.040239 / 9
+
+**Shared numeral only.** The two-zero cooling clock is (t−4)D+M₄ for even fold counts through D=14H, and (t−3)D+min(2D,6H) for odd counts through D=9H. [Current proof](https://github.com/eliottcassidy2000/abstract-structures/commit/34a04e764754b2c27e7530aedbad86b5f1e5521f) · [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797205140040239).
+
+Each exterior row in the fixed Moore completion sees exactly nine matched pairs. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/05-knowledge/results/riemann_moore_completion_trade_at_least_fifty_20261212.md).
+
+<!-- provenance: slack-equation:1797205140.040239#9 -->
