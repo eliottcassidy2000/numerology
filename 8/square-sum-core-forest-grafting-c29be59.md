@@ -1,0 +1,3 @@
+# 8: the older forest compiler exponent and a phase polynomial degree
+
+The [seeded grafting comparison](https://github.com/eliottcassidy2000/abstract-structures/blob/c29be59bf9b29b720e957b29d6b67fbf41ccc690/abstract-concepts/square-sum-core-forest-grafting-and-rank-windows.md) improves on the original O(n^8) square-sum labeling cap. In a separate [zero-boundary sign audit](https://github.com/eliottcassidy2000/math/blob/fd3c33c9a478c055e3c6a2ebf2d05cb274dee851/05-knowledge/results/continuing6_20260906_zero_boundary_audit.md), the polynomial T=sQ(−s), obtained from the phase response packet, has degree eight by exact coefficient recovery. This numerical match gives no implication.
