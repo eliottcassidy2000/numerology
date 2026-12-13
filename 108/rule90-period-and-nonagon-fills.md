@@ -1,0 +1,4 @@
+# 108 · autonomous time words and triangle fills
+
+- [The one-cell recurrence result](https://github.com/eliottcassidy2000/math/blob/565d44f8fb5a03d697d35d2851ffb13ba788492a/research/rule90-one-cell-readout-minimal-polynomials-and-mixed-periods.md) uses temporal period 108=4·27 and gives 1,747,620 as the smallest ring where one cell can display every binary word of period dividing 108 by choosing the seed. This is not a full-state recovery budget.
+- [The archived hard nonagon](https://github.com/eliottcassidy2000/math/blob/0d97a60adb241be1d6608295604bb7594def86b4/05-knowledge/results/heraclitus_gilbreath_hard_nonagon_minimum_fill_exchange_20261212.md) has exactly 108 minimum triangle fillings, and the archive separately classifies the exchange threshold. That count is not a period or a spectral mode.
