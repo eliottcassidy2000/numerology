@@ -69,3 +69,9 @@ The October genus-five branched-curve audit finds five elliptic quotient factors
 - [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797197899229249): One of the exact slopes for the width-six binary-wall corridor.
 - [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/01-canon/theorems/THM-1360-figurate-stagger-atlas-pisot-ladder-proth-mersenne-relational.md): The order-five tournament chart has a 64-element chord space (six free bits).
 - Shared numeral only.
+
+## Marked Gilbreath reset / independent archive
+
+- [Current exact setup](https://github.com/eliottcassidy2000/math/blob/85e0eda73fe1d28e59ac64f439b60200f9cea716/research/fermat_gilbreath_marked_k4_even_block_restart_20261213.md): 5 is the exceptional final entry in the worked odd base (1,1,5).
+- [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/b06b8ede5ec8bdcf8f8147871a726508aa580343/05-knowledge/results/zenodo_square_20260925.md): The marked square-edge path fits in Q_(c²−5); 5 is its bound offset.
+- Shared integer only; no dynamical transfer is claimed.
