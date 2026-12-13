@@ -1,0 +1,6 @@
+# 12: an attained insertion floor and a finite Hadamard certificate bank
+
+- **Erdős's split-coordinate profile.** On the specified skipped-prime tape after integer dilation by k≥12, the number of binary-producing splits among 25k−9 candidate odd-label insertions is between 12 and 100; both bounds are attained. The lower value **12** is a count of repairs in this exact dilated family, not a density of prime occurrences. [Public proof](https://github.com/eliottcassidy2000/math/blob/10cf732743be00ed70bdd835cb719865e7710335/research/gilbreath_split_coordinate_repair_density_erdos_20261213.md).
+- **Unrelated August archive.** A single signword and a fixed schedule reconstruct **12** explicit Hadamard matrices of distinct orders (668 through 1964 in the specified list). The exact certificate verifies that all pairs of distinct rows have Hamming distance half the corresponding order. It proves existence at those twelve orders only. [Pinned certificate](https://github.com/eliottcassidy2000/math/blob/5c5fb2b302606e10aeea7caa877c321e83f7bb7e/01-canon/theorems/THM-3394-twelve-formerly-missing-hadamard-orders-through-2000.md).
+
+One number is a minimum count under a discrete dilation, the other the size of a finite bank of constructions. No transfer is claimed.
