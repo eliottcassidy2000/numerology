@@ -19,3 +19,11 @@
 The July Lonely Runner parity analysis gives spacing seven in the Fourier-zero set at fourteen speeds. [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/51a8de535a727c2d43820eba219a653f77ff2e51/01-canon/theorems/THM-1200-two-sevens-parity-extension.md)
 
 <!-- provenance: slack-equation:1797178445.087259#7 -->
+
+## Two-rotation prime cofactors and a seven-sector measure
+
+**Shared numeral only.** The upper lane counts 7p directed Hamilton paths under an order-seven rotation moving at least two orbits. [Pinned certificate](https://github.com/eliottcassidy2000/math/commit/0ab314f07a462c2c8aa9494850bb7e990c338c2c)
+
+The unrelated June Lonely Runner computation measures phase configurations hitting all seven equal intervals [j/7,(j+1)/7). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/21e277a9787c4610e9c75451785da44c0b7c22e4/04-computation/lrc14_sector_ap_extremal_codex.py)
+
+<!-- provenance: slack-equation:1797181602.459929#7 -->
