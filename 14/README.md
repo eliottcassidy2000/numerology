@@ -21,3 +21,11 @@ The arithmetic readout at the fixed Collatz graft instead needs exactly 14 short
 - [Reset occurrence](https://github.com/eliottcassidy2000/math/blob/89a0edcbe365bd7f833ad7fc3ba55d0075d8a9da/research/ramanujan_gilbreath_third_prime_reset_span_and_artin_terminal_wheel_20261213.md): The third admissible span at dyadic caps 32 and up is 2Q+14.
 - [Independent older occurrence](https://github.com/eliottcassidy2000/math/blob/b06b8ede5ec8bdcf8f8147871a726508aa580343/05-knowledge/results/zenodo_square_20260925.md): The primitive 3–4–5 geometry gives 14=2(3+4) in a different square-edge clock.
 - Shared integer only; not a transfer of the theorem.
+
+## 1797205140.040239 / 14
+
+**Shared numeral only.** The two-zero cooling clock is (t−4)D+M₄ for even fold counts through D=14H, and (t−3)D+min(2D,6H) for odd counts through D=9H. [Current proof](https://github.com/eliottcassidy2000/abstract-structures/commit/34a04e764754b2c27e7530aedbad86b5f1e5521f) · [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797205140040239).
+
+The marked QR_127 example has 14 vertices and every arc lies on an odd number of Hamiltonian paths. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/05-knowledge/results/procgen_petersen_20261001_petersen_heawood_paley.md).
+
+<!-- provenance: slack-equation:1797205140.040239#14 -->
