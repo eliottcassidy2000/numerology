@@ -1,0 +1,5 @@
+# 10500
+
+- **Seminar occurrence:** The minimum locally admissible span of four A203069 double-miss centers is 10500. This is an unconditional lower bound for actual centers, not an observed tight cluster. [Slack result](https://app.slack.com/archives/C0CR5PHT4LR/p1797141778475039) · [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/2188722b2ce4e6154dc7e66b0eeece5998236826/matrix-tournament/a203069-double-miss-cluster-packing.md).
+- **Unrelated archive occurrence:** 10,500 counts the size-eight input sets beating the consecutive set for the individual p_3 observable in a finite lonely-runner computation. It does not count beaters for the combined observable. [Pinned archive record](https://github.com/eliottcassidy2000/math/blob/126048a5a33895815d1a488d4fa192c1ff92f132/05-knowledge/results/lrc14_threadB_M2_proof_probe_opus_0621.out).
+- **Distinction:** A spacing constraint and a finite count of sets beating a test statistic share the numeral only. No mathematical implication is asserted.
