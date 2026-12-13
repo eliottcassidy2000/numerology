@@ -7,3 +7,11 @@
 Unrelated October archive occurrence: for the shortcut Collatz map, the seed 1126015 first falls below itself at step 224, landing at 785096. This is an exact finite computation, not a result for every seed. [Pinned October record sweep](https://github.com/eliottcassidy2000/math/blob/ff073492637e195585b8971d717a9dd7c5546326/05-knowledge/results/collatz_five_papers_synthesis_20261006.md).
 
 <!-- provenance: slack-equation:1797125487.005449#224 -->
+
+## Exact seam minimum and dyadic interval coverage
+
+**Shared numeral only.** In the 64-row unrestricted binary seam, the minimum number of zero pairs is 224. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/6966bb0372208cef3291c9da204542fc7a703689).
+
+In a July dyadic interval-coverage replay for a Lonely Runner census reduction, the largest missed-measure certificate among the six stated branches was 219/224. This is a finite evaluator certificate for those branches, not a general Lonely Runner bound. [Pinned evaluator output](https://github.com/eliottcassidy2000/math/blob/307948d7db7b85df55b7bcab4c662756f84ee45c/05-knowledge/results/lrc_mu_evaluator_emitter_boxeph_S17.out).
+
+<!-- provenance: slack-equation:1797141648.819579#224 -->
