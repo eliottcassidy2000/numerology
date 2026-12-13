@@ -81,3 +81,11 @@
 The archived `(2,3,n)` triangle-group classification is Euclidean at `n=6`, where the reciprocal angle fractions sum to one. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/7237a27337a0062c2c670a74bf1c57c340023e48/05-knowledge/results/hidden_compositions_5_6_7_eleven_20261113/README.md).
 
 <!-- provenance: slack-equation:1797197150.749739#6 -->
+
+## 1797197589.680099 / 6
+
+**Shared numeral only.** 6 is the direct gap read price and is also the additive constant in 10e+6. [Equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797197589680099) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/850ad2c50bb1824c56f311b9a71069b94d218c46).
+
+The old octahedral-current realizability model assigns the lift's height cochain to the six edges of a tetrahedron. [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/7237a27337a0062c2c670a74bf1c57c340023e48/07-reflections/lrc14-octahedral-current-realizability-codex-s103.md).
+
+<!-- provenance: slack-equation:1797197589.680099#6 -->
