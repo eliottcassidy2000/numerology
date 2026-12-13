@@ -34,3 +34,9 @@ At dyadic interval-evaluator level 11 there are 523 cover intervals. [Pinned arc
 The unrelated March transfer-matrix discriminant is 4x(x²−11x−1), with coefficient −11 in the quadratic factor. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/723863c754c324ae8011df893f3f98e806d28fe7/01-canon/theorems/THM-224-golden-exceptional-points.md)
 
 <!-- provenance: slack-equation:1797181310.478869#11 -->
+
+## slack-1797193456.884049 / 11
+
+- Current occurrence: 11 is the number of vacancies in the lower-weight mod-17 corners and the denominator in the factor ratio 12/11. [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1797193456884049) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/78cb18e433224be102f71174b466f75b79b1eee0).
+- Unrelated archive occurrence: The June danger-circulant archive uses 11 as the number of runners for the explicit speed set {2,6,8,9,10,11,13,14,17,19} with the reported exact gap 3/31; this is not an all-speed optimality claim. Here 11 counts runners, not vacancies. [Pinned record](https://github.com/eliottcassidy2000/math/blob/7237a27337a0062c2c670a74bf1c57c340023e48/agents/kind-pasteur/inbox/MSG-1146-from-klein-2026-06-30-klein-2026-06-30-s36-the-cove.md).
+- Shared numeral only; no structural identification is claimed.
