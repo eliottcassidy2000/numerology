@@ -269,3 +269,11 @@ The negative-Pell local test describes units representable as a sum of two 3-adi
 The September elliptic shell audit uses the doubling point `2P` to rule out coincidence of torsion translates when `P` is nontorsion. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/7237a27337a0062c2c670a74bf1c57c340023e48/05-knowledge/results/prime_shells_20260921_elliptic.md).
 
 <!-- provenance: slack-equation:1797197150.749739#2 -->
+
+## 1797197589.680099 / 2
+
+**Shared numeral only.** 2 is the price of the cheaper color in the worked mixed triangle. [Equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797197589680099) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/850ad2c50bb1824c56f311b9a71069b94d218c46).
+
+In the December five-spoke finite incidence construction, two distinct translates of the six-element difference set meet in exactly two points. [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/7237a27337a0062c2c670a74bf1c57c340023e48/05-knowledge/results/tournament_fifteen_boundary_20261205/README.md).
+
+<!-- provenance: slack-equation:1797197589.680099#2 -->
