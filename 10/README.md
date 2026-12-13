@@ -18,3 +18,11 @@
 - New occurrence: In the five-vertex #151 replay, 10 is the exponent in 3^10 link states. The initial classification was corrected: the bowtie is not the only obstruction. [Corrected K₄-free certificate](https://github.com/eliottcassidy2000/each-problem/commit/8d7798284255ce187294461734bd4b65b4a497c8); [all five-vertex links](https://github.com/eliottcassidy2000/math/commit/f5ccaa64e53c81f401aa5f71e7a1febcc508731c).
 - Unrelated archived occurrence: The May Egyptian-fraction/Lonely Runner comparison puts residue 10 in the reported best support-two half-turn pair (10,15), missing 160 cells. This is a finite coordinate ledger, not a universal Lonely Runner bound. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/07-reflections/lrc-egyptian-q-bridge-s397.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## 1797197589.680099 / 10
+
+**Shared numeral only.** 10 is the slope in the exact cost 10e+6 for e lies. [Equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797197589680099) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/850ad2c50bb1824c56f311b9a71069b94d218c46).
+
+The archived genus-two planar-Jacobian exclusion uses a contracted core graph having ten parallel R–C edges. [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/7237a27337a0062c2c670a74bf1c57c340023e48/01-canon/theorems/THM-4220-weight-ten-zeta-zero-genus-two-planar-jacobian-exclusion.md).
+
+<!-- provenance: slack-equation:1797197589.680099#10 -->
