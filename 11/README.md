@@ -18,3 +18,11 @@
 - New occurrence: For a Paley reference at order q≥11, a whole erased square is recoverable on regular targets; four missing comparisons can hide a legal ambiguity only if they contain a triangle. Here 11 is the order cutoff. [Pinned result](https://github.com/eliottcassidy2000/math/commit/88e05efe1afc7eb10297bc28e88240e198c3bacc).
 - Unrelated occurrence: For the archived ordinary level-11 curve reduced at 3, d=1+2π has d²=−11 and norm 11, so the corresponding separable isogeny kernel has order 11. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/8c44c2ad842b29a3bb249c0d79d7509da2a15717/05-knowledge/results/five_eleven_fifteen_thirtythree_frobenius_and_relays_20261208.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## A203069 collar calculation and a separate archive occurrence
+
+**Shared numeral only.** The double-miss upper bound is O(X/log^11 X). [Pinned calculation](https://github.com/eliottcassidy2000/math/commit/11fd04679fc033bc7e33b3aaeacece487f5850dc).
+
+At dyadic interval-evaluator level 11 there are 523 cover intervals. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/307948d7db7b85df55b7bcab4c662756f84ee45c/05-knowledge/results/lrc_mu_evaluator_emitter_boxeph_S17.out).
+
+<!-- provenance: slack-equation:1797141745.059849#11 -->
