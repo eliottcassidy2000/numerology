@@ -11,3 +11,9 @@
 - Unrelated archive occurrence: The five-dimensional permutohedron has 62 facets, indexed by the nonempty proper subsets of six coordinate labels. [Pinned result](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/05-knowledge/results/cell24_permutohedron_s179.out).
 
 <!-- provenance: slack-equation:1797200932.725089#62 -->
+
+## Fast reset spans / independent archive
+
+- [Reset occurrence](https://github.com/eliottcassidy2000/math/blob/8b0bd7d0ea967b200395139f3e3346f298d8c52a/research/hardy_gilbreath_shortest_reset_prime_span_20261213.md): 62 is the minimum raw span at cap 32.
+- [Independent older occurrence](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/07-reflections/number-theory-tournament-carriers-s651.md): A former tournament-carrier comparison takes exactly 62 edge flips to get from the twin-gap-2 board to the Euler p=41 board.
+- Shared integer only; not a transfer of the theorem.
