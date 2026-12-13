@@ -1,0 +1,3 @@
+# 2: two zero marks and finite elliptic K3 torsion
+
+The [singular square-contact unit budget](https://github.com/eliottcassidy2000/abstract-structures/blob/0e406fb10ebcc63e8f278f9db44dfe4d601e1ba8/concepts/square-sum-endpoints/singular-square-contact-lift-budget.md) has h−2r+1 feasible valuation branches in the equal-depth, zero-mark case. The 2 counts both marked factors. In the unrelated [three-cusp elliptic K3 calculation](https://github.com/eliottcassidy2000/math/blob/35c5dbac883f6ea24a96500bf2b1f5abb51774b8/01-canon/theorems/THM-3874-three-cusp-quadratic-k3-affine-class-group.md), the Mordell–Weil group has order 2. This is a torsion computation, not a statement about the seam lift count. Coincidence only.
