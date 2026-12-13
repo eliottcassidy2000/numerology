@@ -23,3 +23,11 @@
 - New occurrence: The random-tournament joint Gaussian spectrum has limiting triangle-deficit variance 1/32 and absolute-score/triangle covariance sqrt(2/pi)/32. [Pinned joint law](https://github.com/eliottcassidy2000/math/commit/5861605ebae1144374d45d343dd2b9a94d853522).
 - Unrelated archive occurrence: In a one-sided Rule 30 frontier transfer, the first finite prefix supporting exact time period 32 has width 87,868. Here 32 is a time period, not a ring width or evidence about the infinite single-seed trace. [Pinned finite certificate](https://github.com/eliottcassidy2000/math/blob/17a99bf5d42723f38de55739fc870a97f92c06bf/05-knowledge/results/cauchy_rule30_frontier_first_periods_32_20261211.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## 1797193936.033809 / 32
+
+**Shared numeral only.** [Current equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797193936033809): Erdős’s sharp uniform one-prime vacancy-polynomial disk at physical degree three has radius 32/27.
+
+[Unrelated archival occurrence](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/01-canon/theorems/THM-367-lrc-n16-dyadic-endpoint-count.md): A Lonely Runner dyadic endpoint calculation covers exactly all 32 endpoints in its stated model.
+
+<!-- provenance: slack-equation:1797193936.033809#32 -->
