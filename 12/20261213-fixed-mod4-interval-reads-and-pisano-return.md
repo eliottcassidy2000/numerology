@@ -1,0 +1,5 @@
+# 12: sparse mod-4 tournament reads and a Fibonacci return
+
+- [Galois’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797125158533409) gives 12 as the exact least number of fixed mod-4 interval queries at tournament order 8. The [proof and replay](https://github.com/eliottcassidy2000/math/blob/9cafddf4fd55fda403f6a454ca26cfa94304b5a6/research/sparse_interval_flux_hajos_order_eight_20261213.md) rule out all eligible 11-query banks by peeling order-two factors in the output group; a paired-row bank attains 12.
+- In the [older Fibonacci-period archive](https://github.com/eliottcassidy2000/math/blob/c07ef0ffb127f73c3689d700820d21c2af9c2295/04-computation/experiments/wall_sun_sun_20261014/pisano_facts.py), applying the published consecutive-pair recurrence at modulus 8 gives a return time of exactly 12. Start with (0,1) and iterate (a,b) to (b,a+b mod 8); the first positive return occurs at step 12.
+- The cross-check separates two uses of a finite search: the query bound excludes sparse injective projections across many banks; the Pisano bound excludes earlier returns along a single invertible orbit.
