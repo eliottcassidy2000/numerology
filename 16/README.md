@@ -19,3 +19,11 @@
 - The shared count is not a structural identification.
 
 <!-- provenance: slack-equation:1797200734.761789#16 -->
+
+## 1797200756.568519 / 16
+
+**Shared numeral only.** In the width-nine raw wall-read model, the two- and three-contact rate is written as n/8 + O(1), and the four-contact lower bound as 2(n−16)/9. The four-contact rate was subsequently sharpened to full reads. [Original bound](https://github.com/eliottcassidy2000/math/blob/d813088267dd7011ade25dd1084348092227c4ed/research/gilbreath_sparse_contact_two_three_probe_density_20261213.md) · [Refinement](https://github.com/eliottcassidy2000/math/blob/1b6a5f1b7d6ab5b6073a0c0444e1cdb3987c3293/research/gilbreath_sparse_contact_full_raw_read_threshold_20261213.md) · [Equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797200756568519).
+
+The positive-genus collapsed-valuation certificate has rational-chart Jacobian −F·F_z/16. The 16 there normalizes a derivative, not a time shift. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/05-knowledge/results/jc2_positive_genus_collapsed_valuation_thm3916.out).
+
+<!-- provenance: slack-equation:1797200756.568519#16 -->
