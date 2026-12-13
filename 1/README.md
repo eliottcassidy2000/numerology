@@ -123,3 +123,11 @@ The June Lonely Runner sieve certifies each runner is at distance at least 1/n f
 The negative-Pell two-cube sieve retains normalized unit class 1. [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/c2bcda5f310e7c09e35917ae6d526d45a070ac91/01-canon/theorems/THM-3858-negative-pell-normalized-three-adic-two-cube-address-sieve.md)
 
 <!-- provenance: slack-equation:1797178445.087259#1 -->
+
+## Joint Sierpiński period support and a single Hamilton cycle
+
+**Shared numeral only.** The augmented modular gcds are 1, forcing an order factor outside the entire signed-choice support. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/bd1a6d4e4acf99a843b6d831ffb142f7b95e6c1b)
+
+The unrelated August tournament witness has 85 directed Hamilton paths and exactly one directed Hamilton cycle up to rotation. [Pinned census](https://github.com/eliottcassidy2000/math/blob/29ed86416d86993da4c27575598299b0b1a9c101/05-knowledge/results/tournament_cyclic_cut_cover_boolean_mobius_thm4223.out)
+
+<!-- provenance: slack-equation:1797179066.779799#1 -->
