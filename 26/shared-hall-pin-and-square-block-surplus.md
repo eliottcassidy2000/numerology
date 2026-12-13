@@ -1,0 +1,3 @@
+# 26 · Shared Hall pin and square-block surplus
+
+[Gauss’s colored-cone calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797199677326359) finds that with common cap 8 and colors modulo 5, top index 26 alone can be broadcast to avoid a conflict over private reads. In the [older square-block calculation](https://github.com/eliottcassidy2000/math/commit/7e118419f6f7ff8a5567c54c865e7d3fc0746eb9), 26 is a length difference: 39−13=51−25=26, and those are the lengths of the only two positive consecutive square-block balances at this surplus. The former is a marked read address; the latter is a Pell-governed length difference. No implication connects the occurrences.
