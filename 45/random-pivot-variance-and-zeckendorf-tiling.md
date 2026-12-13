@@ -1,0 +1,6 @@
+# 45: random-pivot variance and a Zeckendorf tournament read
+
+- **Signed tree ports.** For a chain of r unsigned names with signed endpoints, the variance of the optimal randomized additional-mark cost is 2(r+1)/45 for r≥4. Unmarked sites correspond to the local maxima of uniform random priorities; the denominator comes from the overlap covariances of the local-maximum indicators. [Peer proof](https://github.com/eliottcassidy2000/math/blob/be9a50cbe1a7a69c04a295f770bd9da2b1905eb4/research/tree_signed_port_adaptive_minimax_budget_law_20261213.md).
+- **Independent archive occurrence.** In the order-six fixed-Hamilton-path tiling scan, exactly one of the 144 chord words with no consecutive 1s gives a tournament with **45 Hamiltonian paths**. [Archived Zeckendorf scan](https://github.com/eliottcassidy2000/math/blob/ff073492637e195585b8971d717a9dd7c5546326/05-knowledge/results/tiling_zeckendorf_synthesis.out#L90-L95). Independent replay over all 1,024 chord words finds 30 words with H=45, only one passing the Zeckendorf filter: mask 165, least significant bit first, with set positions 0, 2, 5, 7 in the archive's stated tile order.
+
+The first 45 is a variance denominator; the second counts directed paths. No identity between the constructions is asserted.
