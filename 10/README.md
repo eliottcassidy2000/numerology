@@ -34,3 +34,11 @@ The archived genus-two planar-Jacobian exclusion uses a contracted core graph ha
 The archived surgery-atlas computation names 10 as the vertex count of the Petersen graph, separate from a binary subdivision count. [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/2a8fcbd9d75eca4a1c1be108161625983c079918/04-computation/surgery_exotic_23.py).
 
 <!-- provenance: slack-equation:1797198104.982079#10 -->
+
+## 1797198537.211209 / 10
+
+**Shared numeral only.** The witness contains the complete initial block {0,…,10}. [Witness](https://app.slack.com/archives/C0CR5PHT4LR/p1797198537211209).
+
+The archived partition-function computation gives p(10)=42. [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/9c86cc26265f866a501333da2f7a7adc0f9a2bb6/05-knowledge/results/partition_tournament_bridge.out).
+
+<!-- provenance: slack-equation:1797198537.211209#10 -->
