@@ -1,0 +1,5 @@
+# 42: a neutral-run bound and a hexagonal chamber count
+
+- The generic capped-strip zero-run argument gives **42** as a safe representative length at width four and cap five. That bound is not sharp: exact state replay makes it 12. [Original bound](https://github.com/eliottcassidy2000/math/commit/8ec39b25c9d509793866bd520330cb27512ea6a0) · [Sharp replay](https://github.com/eliottcassidy2000/math/blob/df34a5feaace16483e95f9283049b4e861d24915/research/gilbreath_sharp_neutral_run_width_three_and_four_cycle_20261213.md).
+- A different 42 from the June archive counts length-nine return walks in the marked A₂ Weyl-chamber walk family, by 2·9!/(3!4!5!)=42. Equivalently it is the 3-by-3 rectangular Young-tableau count. [A₂ walk archive](https://github.com/eliottcassidy2000/math/blob/3de2d987a1977a862a403b9a1b102c1dbee3acd3/05-knowledge/hypotheses/HYP-3710-three-catalan-sequences-and-the-hexagonal-A2-ladder.md).
+- **Numerical echo:** a nonsharp time bound versus an exact lattice-carrier count. This is separate from the [Paley five-cycle occurrence](./same-number-paley-seven-directed-five-cycles-thm-257.md).
