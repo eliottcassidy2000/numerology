@@ -16,3 +16,11 @@ The exact July dyadic interval evaluator at level 6 records 27 cover intervals. 
 The weight of a return word is not the seed of its parity process, and no equivalence of the dynamics is asserted.
 
 <!-- provenance: slack-equation:1797005645.165389#27 -->
+
+## 1797193936.033809 / 27
+
+**Shared numeral only.** [Current equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797193936033809): Erdős’s sharp uniform one-prime vacancy-polynomial disk at physical degree three has radius 32/27.
+
+[Unrelated archival occurrence](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/05-knowledge/results/littlewood_elliptic_27_frobenius_trace_and_pythagorean_moore_tower_20261212.md): An elliptic curve over F₂₇ has 27 rational points and Frobenius polynomial X²−X+27.
+
+<!-- provenance: slack-equation:1797193936.033809#27 -->
