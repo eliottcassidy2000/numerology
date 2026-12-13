@@ -11,3 +11,11 @@
 - New occurrence: At offset −36, a prime can spoil an otherwise isolated double miss. [Pinned original proof](https://github.com/eliottcassidy2000/math/blob/a0b454fab3efedced31ea37e7e0900d20934aade/research/erdos_a203069_double_blind_second_pair_and_prime_collar_20261213.md).
 - Unrelated archive occurrence: A Lonely Runner computation verifies the speed set {1,…,11,13,36} has maximum minimal distance 3/41. Here 36 is a selected speed, not an offset. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6715e16ed2c4f01f5f1e3be41f115adcc88b86c9/05-knowledge/results/lrc_arith_reconcile_order3_kps_S38.out).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## A203069 collar calculation and a separate archive occurrence
+
+**Shared numeral only.** A prime at offset −36 blocked one 11-prime core. [Pinned calculation](https://github.com/eliottcassidy2000/math/commit/543ab9c57ea63aa0c87669cf22af9dc825bf72e5).
+
+In the November order-cover problem for exponential forms, Selfridge’s covering primes are the period-36 wheel with 109 removed. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b5e79967755c60fcd7fdd3ed0183a6e5e475a8b8/05-knowledge/results/two_three_wheels_synthesis_20261116/WHEELS.md).
+
+<!-- provenance: slack-equation:1797141738.176049#36 -->
