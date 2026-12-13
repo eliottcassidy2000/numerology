@@ -108,3 +108,9 @@
 - [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797193937902969): The hidden-lap four-cut family needs an extra bit modulo 3; modulo 5, the two magnitudes are distinguishable.
 - [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/07-reflections/the-vandermonde-truncation-law-polygonal-vs-polyhedral-opus-S317.md): The independent polygonal-versus-simplex atlas identifies three initially coincident columns: ones, naturals, triangular numbers.
 - Shared numeral only.
+
+## 1797198017.731039 / 3
+
+- [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797198017731039): The old price 3 in the unequal Lucas path example.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/01-canon/theorems/THM-1360-figurate-stagger-atlas-pisot-ladder-proth-mersenne-relational.md): The independent figurate stagger atlas gives x⁴=x³+1 at shear three.
+- Shared numeral only.
