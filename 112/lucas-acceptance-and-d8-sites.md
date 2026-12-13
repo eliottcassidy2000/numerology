@@ -1,0 +1,5 @@
+# 112 · accepted coin words and D8 root sites
+
+- [Adaptive one-swap construction](https://github.com/eliottcassidy2000/math/commit/7ac376e08e3142e6c5c00a704add2242834fc1da): in a seven-slot band XORing four slots, 112 of 128 fair-coin words can be accepted in a weight-preserving comparison. It counts words accepted by an unconstrained rejection rule, not a deadline.
+- [Older 15–112–113 atlas](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/triple_15_112_113_20261201/README.md): 112 is the number of nonzero sites in the seven-shell Gaussian-network chart; the atlas separately identifies them with the D8 roots inside a marked E8 chart. The root count is 4·binom(8,2), not a coin-word count.
+- These are unrelated exact occurrences. See [spare-mark shell rates](https://github.com/eliottcassidy2000/math/blob/ce273bb741f393a34de07cfe353c78bb44333e23/research/ramanujan_lucas_fair_rejection_spare_marks_krawtchouk_20261213.md) for the different one-spare XOR computation.
