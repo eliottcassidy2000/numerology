@@ -223,3 +223,19 @@ The negative-Pell local test describes units representable as a sum of two 3-adi
 - Shared numeral only; no mathematical relationship is asserted.
 
 <!-- provenance: slack-equation:1797185155.262829#2 -->
+
+## 1797192447.624329 / 2
+
+**Shared numeral only.** [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797192447624329): Euclid’s diagonal address (i−j)/2 uses denominator 2.
+
+[Unrelated archival occurrence](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/05-knowledge/results/carmichael_grade_two_prime_rays_20261211.md): The grade-two 13-ray inverse-totient formula has a baseline coefficient of 2, and the note proves arbitrarily long intervals of exact multiplicity two.
+
+<!-- provenance: slack-equation:1797192447.624329#2 -->
+
+## 1797192472.282369 / 2
+
+**Shared numeral only.** [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797192472282369): Euler’s mixed difference seam has the factor 2 in front of the smaller extreme gap.
+
+[Unrelated archival occurrence](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/05-knowledge/results/cauchy_carmichael_exponent_box_peeling_20261210.md): In the least-singleton totient reduction, the 2-adic exponent b satisfies b=2: any larger one would transfer a lower-grade companion.
+
+<!-- provenance: slack-equation:1797192472.282369#2 -->
