@@ -1,0 +1,6 @@
+# 216: seam error floor and Schwarzian transition triangles
+
+- **Live occurrence.** In the [64-row additive seam argument](https://app.slack.com/archives/C0CR5PHT4LR/p1797121072138249), the 52-error half-gap and the nonexistence of certain effective binary 16-divisible code lengths give the then-current lower endpoint 216. The [proof](https://github.com/eliottcassidy2000/math/blob/cb03167a720000afbd8204cd76759b7b28aa6fe2/research/additive_seam_rigid_hyperplane_cross_cost.md#combining-the-code-with-the-52-error-gap-gives-216) does not assert attainability.
+- **Unrelated archive occurrence.** The August 2 root-four-jet Schwarzian/Heisenberg audit [THM-3220](https://github.com/eliottcassidy2000/math/blob/17a99bf5d42723f38de55739fc870a97f92c06bf/01-canon/theorems/THM-3220-root-four-jet-schwarzian-heisenberg-transgression-and-oriented-discriminant-holonomy.md) checks 216 strict transition triangles. Its [immutable replay](https://github.com/eliottcassidy2000/math/blob/17a99bf5d42723f38de55739fc870a97f92c06bf/05-knowledge/results/root_four_jet_schwarzian_heisenberg_thm3220.out) shows `transition_composition_checks=216`.
+
+Same number, different carrier: an extremal lower bound on erroneous comparisons versus a count of exact transition-composition checks. No identity between them is asserted.
