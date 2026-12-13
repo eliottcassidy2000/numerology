@@ -65,3 +65,9 @@ The negative-Pell two-cube sieve retains normalized unit class 8. [Pinned unrela
 - [Wall occurrence](https://github.com/eliottcassidy2000/math/blob/741ffd1cedee66b37fb06597d64047110ddb6daf/research/ramanujan_gilbreath_disjoint_hulls_cut_colors_and_wedge_phase_20261213.md): Depth 8 is the second marked orange wall witness at column 24.
 - Independent older occurrence: [The October knight-tour ledger](https://github.com/eliottcassidy2000/math/blob/b5b09a744ed4a02ee4768b15fcf8f325923ffc1a/04-computation/experiments/chessboard_weave_20261006_knight_rings.py) has board side 8 and ring degree totals 56, 40, 24, 8 from outermost to innermost.
 - Shared numeral only; no implication between the systems.
+
+## Raw wall-probe density / independent square geometry
+
+- [Current setup](https://github.com/eliottcassidy2000/math/blob/d813088267dd7011ade25dd1084348092227c4ed/research/gilbreath_sparse_contact_two_three_probe_density_20261213.md): Eight is the divisor in the optimal two/three-contact raw budget n/8+O(1). This records the stated occurrence, not a claim that its older lower bound is sharp.
+- [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/b5b09a744ed4a02ee4768b15fcf8f325923ffc1a/05-knowledge/results/square_sum_paths_20261014.out): 8 is the first label in the archived 15-vertex square-sum Hamilton path.
+- Shared integer only.
