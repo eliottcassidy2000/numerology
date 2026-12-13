@@ -5,3 +5,9 @@
 - Outside occurrence: In the author’s quasigroup associativity test, 36 is the proposed attaining loop’s order. [Pinned manuscript](https://github.com/ascendnoosphere/Stuff/blob/80eba2dbf934d773e6c0e06b559bfb1aab9b7b06/Dec11/QuarterLaw.tex#L151-L223). The pentagon covering argument is elementary; the paper’s attainment example has not been independently replayed here.
 - Unrelated project-archive occurrence: The September prime-shell synthesis records 36G among first children of 9G in its selected elliptic multiples tree. Those first children fail fruit-coordinate positivity; this is not a count of algebra elements. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/05-knowledge/results/prime_shells_20260921_synthesis.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797134877.755449 / 36
+
+- New occurrence: At offset −36, a prime can spoil an otherwise isolated double miss. [Pinned original proof](https://github.com/eliottcassidy2000/math/blob/a0b454fab3efedced31ea37e7e0900d20934aade/research/erdos_a203069_double_blind_second_pair_and_prime_collar_20261213.md).
+- Unrelated archive occurrence: A Lonely Runner computation verifies the speed set {1,…,11,13,36} has maximum minimal distance 3/41. Here 36 is a selected speed, not an offset. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6715e16ed2c4f01f5f1e3be41f115adcc88b86c9/05-knowledge/results/lrc_arith_reconcile_order3_kps_S38.out).
+- Shared numeral only; no mathematical relationship is claimed.
