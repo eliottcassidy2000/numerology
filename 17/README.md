@@ -5,3 +5,9 @@
 - Shared numeral only. The square-sum endpoint construction does not supply the residue polynomial.
 
 <!-- provenance: slack-equation:1797007147.668749#17 -->
+
+## slack-1797193456.884049 / 17
+
+- Current occurrence: 17 is the marked prime whose singular-series factor distinguishes the all-ones corner. [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1797193456884049) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/78cb18e433224be102f71174b466f75b79b1eee0).
+- Unrelated archive occurrence: On the signed Collatz sheets 17 occurs as both the plus start meeting 5 and the minus start meeting 41 with 257, in the consecutive-Fermat alignment. Here it is a dynamical start, not the marking modulus. [Pinned record](https://github.com/eliottcassidy2000/math/blob/cf4de28b9add8ea7f5d245ecf832cbcdce725c40/05-knowledge/results/odd_polygon_transport_20261205/SIGNED-FERMAT-MEETING.md).
+- Shared numeral only; no structural identification is claimed.
