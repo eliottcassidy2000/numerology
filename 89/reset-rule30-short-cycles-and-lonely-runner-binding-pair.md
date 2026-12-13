@@ -1,0 +1,5 @@
+# 89: Rule 120 short cycles and a Lonely Runner modulus
+
+- The [right-anchored Rule 120 proof](https://github.com/eliottcassidy2000/math/blob/64de62881c760d2a1a15f423be2c5f8d584c1d87/research/rule30_comoving_hole_clocks_fibonacci_55_34_20261213.md) counts 55 two-cycles and 34 four-cycles at width 12. Their sum is 89 by the Fibonacci recurrence. This automaton is Rule 30 with a complement reset of the physical bits after every tick, not ordinary Rule 30.
+- The unrelated [June Lonely Runner study](https://github.com/eliottcassidy2000/math/blob/d9239399e06d6455919f802291ffbb79b034abca/05-knowledge/hypotheses/HYP-3551-where-7over89-comes-from-and-14over183-supersedes-it.md) gets 89=5+84 from a binding pair of speeds at time 37/89. It is a denominator, not a cycle count.
+- The [November tournament census](https://github.com/eliottcassidy2000/math/commit/1df3d50e930d83c0a98c07cac76f44a6d9ff48fb) counts 89 order-10 classes with exactly three Hamiltonian cycles and no outdegree-one vertex. Its general Fibonacci law remains a conjecture in that source. These carriers have not been identified.
