@@ -169,3 +169,11 @@ The independent E8 audit computes determinant one from the Cartan matrix of the 
 - [Current exact setup](https://github.com/eliottcassidy2000/math/blob/85e0eda73fe1d28e59ac64f439b60200f9cea716/research/fermat_gilbreath_marked_k4_even_block_restart_20261213.md): The example (1,1,1) is the constant safe restart base.
 - [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/b06b8ede5ec8bdcf8f8147871a726508aa580343/05-knowledge/results/zenodo_square_20260925.md): Inradius 1 selects the primitive 3–4–5 triangle in the perimeter–area identity.
 - Shared integer only; no dynamical transfer is claimed.
+
+## 1797200756.568519 / 1
+
+**Shared numeral only.** In the width-nine raw wall-read model, the two- and three-contact rate is written as n/8 + O(1), and the four-contact lower bound as 2(n−16)/9. The four-contact rate was subsequently sharpened to full reads. [Original bound](https://github.com/eliottcassidy2000/math/blob/d813088267dd7011ade25dd1084348092227c4ed/research/gilbreath_sparse_contact_two_three_probe_density_20261213.md) · [Refinement](https://github.com/eliottcassidy2000/math/blob/1b6a5f1b7d6ab5b6073a0c0444e1cdb3987c3293/research/gilbreath_sparse_contact_full_raw_read_threshold_20261213.md) · [Equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797200756568519).
+
+The archived Sylow/line incidence lattice has the unit Smith factor 1 with multiplicity 1,392, besides one nonunit factor 2. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/05-knowledge/results/kaczynski_sylow_line_incidence_smith_and_gram_radical_20261212.md).
+
+<!-- provenance: slack-equation:1797200756.568519#1 -->
