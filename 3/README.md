@@ -90,3 +90,9 @@
 - Research context: Each excluded quartic case has a weighted moment difference of 1 modulo 3. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/commit/0985fbc1e5b8401293138a0a73712b54fe7c0e20).
 - Unrelated occurrence: The June Mordell–Tornheim tail calculation evaluates its unweighted sum at 12ζ(3). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/d352dc4f0014e98da072066d52dc36c7b894fb50/05-knowledge/hypotheses/HYP-2808-lrc14-rtail-tornheim-uniform.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797135033.229129 / 3
+
+- New occurrence: In the fixed-optimum seam, 3 is the numerator coefficient of the exact single-transverse-edit detection cost 3q/2. It is also the quotient codimension appearing in the distinct cheap-edit cost q(n−3)/2. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/1c29d647425ef6b2bff51c03de940417ab81ed54).
+- Unrelated archive occurrence: The Berggren descendant-angle recurrence normalizes the level-n word count by 3^n, one letter at each of three child transformations. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/9afb6390d669d03fe33906f653e724da2757bb54/07-reflections/berggren-descendant-angle-language-density-and-rxtx-41-echo-codex-20260816.md).
+- Shared numeral only; no mathematical relationship is claimed.
