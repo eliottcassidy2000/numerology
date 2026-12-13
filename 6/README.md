@@ -73,3 +73,11 @@
 - Shared numeral only; no mathematical relationship is asserted.
 
 <!-- provenance: slack-equation:1797185155.262829#6 -->
+
+## 1797197150.749739 / 6
+
+**Shared numeral only.** The span bound raises the logarithm to exponent 6. [Current result](https://github.com/eliottcassidy2000/math/commit/495e875cdbe9a4d31c80ee2e71ec1a0aa12d8f03) · [Equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797197150749739).
+
+The archived `(2,3,n)` triangle-group classification is Euclidean at `n=6`, where the reciprocal angle fractions sum to one. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/7237a27337a0062c2c670a74bf1c57c340023e48/05-knowledge/results/hidden_compositions_5_6_7_eleven_20261113/README.md).
+
+<!-- provenance: slack-equation:1797197150.749739#6 -->
