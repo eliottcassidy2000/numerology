@@ -99,3 +99,11 @@ The separate March Egyptian-fraction reduction writes 3/N as 1/b+1/c. [Pinned Ma
 The unrelated July two-slot moment theorem evaluates the Fibonacci-weight example f=s(1−s); the derived moment law is L_w(f^m)=(−1)^m w_0. [Pinned July archive](https://github.com/eliottcassidy2000/math/blob/867d5ece7a20dc68a15722d2c77bda5fdbc9bf1c/01-canon/theorems/THM-3022-two-slot-moment-dichotomy-for-weight-sequences.md)
 
 <!-- provenance: slack-equation:1797142517.715569#1 -->
+
+## Shape-atom resolution and an independent metagraph read
+
+**Shared numeral only.** With a shared area, the Pell-scale atom gap is of order 1/T. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/478809d5c6542c69002f6c10f8f623459bbb91f7)
+
+The June metagraph table gives level variance exactly 1 at tournament order 3. [Pinned June table](https://github.com/eliottcassidy2000/math/blob/34f52b19c823a784420e3fb0afc058fdce4de650/05-knowledge/results/metagraph_spectral_moments_macmini_20260629.out)
+
+<!-- provenance: slack-equation:1797142790.274799#1 -->
