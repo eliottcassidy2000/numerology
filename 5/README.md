@@ -43,3 +43,9 @@
 - Shared numeral only; no mathematical relationship is asserted.
 
 <!-- provenance: slack-equation:1797185155.262829#5 -->
+
+## 1797193937.902969 / 5
+
+- [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797193937902969): Modulus 5 distinguishes the two signed magnitudes in the four-cut window example without a direct bit read.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/07-reflections/the-vandermonde-truncation-law-polygonal-vs-polyhedral-opus-S317.md): At index i=5 the polygonal/simplex discrepancy begins 10,35,81,155,265; the Vandermonde expansion derives it from three binomial coefficients.
+- Shared numeral only.
