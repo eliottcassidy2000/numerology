@@ -59,3 +59,9 @@
 - Research context: The first-shell real-field norm gives the precision separation 6^(−BD). [Pinned proof](https://github.com/eliottcassidy2000/math/commit/e1e748e90259e8b08ba28a765f30144e82681fec).
 - Unrelated occurrence: The degree-six quadratic/cubic pullback has a full group of order 4·6=24 when the Kummer rank is two and the cubic group is S3. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2829451ea8f0467787566ab164ceaaeb5826f845/01-canon/theorems/THM-2766-quadratic-cubic-pullback-even-sign-kummer-plane-and-weyl-d3-s4.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797134259.581999 / 6
+
+- New occurrence: At a synchronized frontier in A203069, a lone blocker at p can make the greedy process skip the sum p+6. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/847a7d68f4891368e42f3d7f8a8a7eea814aca96/05-knowledge/results/ramanujan_a203069_prime_query_blind_spot_20261213.md).
+- Unrelated archive occurrence: The Newton-ratio fixed-point recurrence h_(k+1)=h_k/h_(k−1) has every orbit returning after six steps, by the explicit cycle a,b,b/a,1/a,1/b,a/b. This is a multiplicative recurrence, not a prime-query gap. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/fa8f16ad97c1330943d7ced979dd711a6871a39c/01-canon/theorems/THM-3023-newton-ratio-transform-dynamics.md).
+- Shared numeral only; no mathematical implication is claimed.
