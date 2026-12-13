@@ -33,3 +33,9 @@ The negative-Pell sieve reads the normalized unit modulo 9. [Pinned unrelated ar
 - [Current exact setup](https://github.com/eliottcassidy2000/math/commit/58a36187ba9c6778c7709eb19aeb8bc85af47625): The width-9 single-contact witness uses the two named offsets.
 - [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/b06b8ede5ec8bdcf8f8147871a726508aa580343/05-knowledge/results/zenodo_square_20260925.md): 9 is the upper odd-root gap c+b=9 for the 3–4–5 triangle.
 - Shared integer only; no dynamical transfer is claimed.
+
+## Raw wall-probe density / independent square geometry
+
+- [Current setup](https://github.com/eliottcassidy2000/math/blob/d813088267dd7011ade25dd1084348092227c4ed/research/gilbreath_sparse_contact_two_three_probe_density_20261213.md): The four-contact bound 2(n−16)/9 used width 9. This records the stated occurrence, not a claim that its older lower bound is sharp.
+- [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/b5b09a744ed4a02ee4768b15fcf8f325923ffc1a/05-knowledge/results/square_sum_paths_20261014.out): 9 is the last label of the explicitly listed 15-vertex square-sum path, opposite endpoint 8.
+- Shared integer only.
