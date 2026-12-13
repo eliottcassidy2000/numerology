@@ -1,0 +1,7 @@
+# 26
+
+## slack-1797197194.589659 / 26
+
+- Current occurrence: 26 is the sharp common cap for all eight safe extendable integer bands of a four-symbol prefix, at tolerance one. Shannon's prefix (3,1,5,13) attains it. [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1797197194589659) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/da28981f4c4b700a9f012e730c503d81290066eb).
+- Unrelated archive occurrence: 26 is the least total kept area supporting a four-block reliability reversal while both area moments match in the marked equilateral model. The two distinct minimizing area-list pairs have common second moments 250 and 220. [Pinned proof and census](https://github.com/eliottcassidy2000/math/blob/7237a27337a0062c2c670a74bf1c57c340023e48/research/hardy_rectangular_equal_area_moments_crossing_cap_20261213.md).
+- Shared numeral only. A cap on integer fold inputs is not a total area.
