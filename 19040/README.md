@@ -1,0 +1,6 @@
+# 19040: triangle-carrier checks and an exact safe-interval denominator
+
+- In [Riemann's physical triangle-carrier result](https://maithindustries.slack.com/archives/C0CR5PHT4LR/p1797005735536039), the [finite replay](https://github.com/eliottcassidy2000/math/blob/dc0fac1a0ab1ed090f8ba6deeadac03a4b1bd3b8/05-knowledge/results/riemann_triangle_carrier_physical_degree_five_apx_hard_20261211.md) performs 19,040 triangle checks over 558 non-isolated labeled graphs of maximum degree three through order five. The reduction at physical degree five is proved separately.
+- In an unrelated [older Lonely Runner session](https://github.com/eliottcassidy2000/math/blob/2a4b11b61dba05c06cafcca571c9f536b30a6555/05-knowledge/results/lrc14_lonely_profile_persistence_barcode_codex_s179.out), 19,040 is the reduced denominator of the safe component of length 61/19040 between 407/1120 and 349/952. It uses the first thirteen positive speeds formed from sums of distinct powers of four, at the threshold 1/14. Direct rational checks find equality at both endpoints, strict safety at the midpoint, and no threshold crossing in between.
+
+One value counts discrete verification objects; the other measures a continuous interval via its rational denominator. No mathematical identification is claimed.
