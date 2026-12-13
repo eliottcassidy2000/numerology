@@ -39,3 +39,11 @@ At level 12 the exact dyadic interval evaluator gives 955 cover intervals. [Pinn
 - Current occurrence: 12 is the number of vacancies in the all-ones mod-17 corner and numerator in the factor ratio 12/11. [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1797193456884049) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/78cb18e433224be102f71174b466f75b79b1eee0).
 - Unrelated archive occurrence: The October cat-map archive counts 12 census entries of projective order 15 (five M entries, six SU(2) entries and one D entry). The 12 is a finite census count, not a ratio numerator. [Pinned record](https://github.com/eliottcassidy2000/math/blob/cf4de28b9add8ea7f5d245ecf832cbcdce725c40/05-knowledge/results/signature_axis_cat_map_rr_mrb_20261022.md).
 - Shared numeral only; no structural identification is claimed.
+
+## 1797197150.749739 / 12
+
+**Shared numeral only.** The one controlled local bonus has numerator 12 in `12/11`. [Current result](https://github.com/eliottcassidy2000/math/commit/495e875cdbe9a4d31c80ee2e71ec1a0aa12d8f03) · [Equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797197150749739).
+
+Three orthogonal golden rectangles supply the 12 vertices of the standard icosahedron coordinate construction. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/7237a27337a0062c2c670a74bf1c57c340023e48/05-knowledge/results/collatz_coincidence_atlas_20260927.md).
+
+<!-- provenance: slack-equation:1797197150.749739#12 -->
