@@ -315,3 +315,11 @@ In the moving-P2 cubic normalization, the reduced ramification divisor E₂ is t
 In the archived ordered-offset lift, a square occurs exactly when a nonzero difference of offsets appears twice among the six ordered differences. Here two is a repeated-difference threshold, not a fold count. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/05-knowledge/results/petersen_3_5_15_flat_and_spc_20261208/README.md).
 
 <!-- provenance: slack-equation:1797204658.869539#2 -->
+
+## 1797205140.040239 / 2
+
+**Shared numeral only.** The two-zero cooling clock is (t−4)D+M₄ for even fold counts through D=14H, and (t−3)D+min(2D,6H) for odd counts through D=9H. [Current proof](https://github.com/eliottcassidy2000/abstract-structures/commit/34a04e764754b2c27e7530aedbad86b5f1e5521f) · [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797205140040239).
+
+For an elliptic-lattice point R in 2L, the construction has exactly two rational halves, differing by the rational two-torsion point U. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/05-knowledge/results/creation_elliptic_20260925.md).
+
+<!-- provenance: slack-equation:1797205140.040239#2 -->
