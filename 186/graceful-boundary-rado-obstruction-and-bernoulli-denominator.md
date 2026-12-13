@@ -1,0 +1,5 @@
+# 186: a boundary-port obstruction and a Bernoulli index
+
+- **New occurrence:** At n = 186, each missing length has a legal first/last-two placement, but a nine-color subfamily has insufficient graphic-matroid rank. Allowing interior placements does give a graceful completion. [Peer Slack equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797182501558669) · [Exact witness and replay](https://github.com/eliottcassidy2000/abstract-structures/blob/b2c3f4c8e621d600f67596e58eaf58402299c4f0/abstract-concepts/graceful-completion-four-boundary-ports-rado-obstruction.md).
+- **Independent occurrence:** The reduced denominator of B_186 is 42. Among divisors of 186, exactly 1, 2 and 6 become prime after adding one, so the von Staudt–Clausen product is 2·3·7. [Pinned archive census and criterion](https://github.com/eliottcassidy2000/math/blob/e8833192b7f9ebd044c13a1805ad6cdae78e747d/07-reflections/bernoulli-hurwitz.md#denominator-42-is-not-unique-to-b_6).
+- **Scope:** A vertex-label-set size and a Bernoulli index are different roles; no implication is asserted.
