@@ -13,3 +13,11 @@
 At dyadic interval-evaluator level 4, the cover has nine intervals and uncovered measure 9/14. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/307948d7db7b85df55b7bcab4c662756f84ee45c/05-knowledge/results/lrc_mu_evaluator_emitter_boxeph_S17.out).
 
 <!-- provenance: slack-equation:1797141745.059849#9 -->
+
+## Shared prime cache and Pell modulus 9
+
+**Shared numeral only.** Prefix sum bands are indexed by v₂(sum−1); the rank-three comparison at coverage 7/8 gives coefficients 7/4 for shared prime values, 9/4 per XOR, and 4 for unordered pairs. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/974e9292c92700da80176f1934bbb185bcad2381)
+
+The negative-Pell sieve reads the normalized unit modulo 9. [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/c2bcda5f310e7c09e35917ae6d526d45a070ac91/01-canon/theorems/THM-3858-negative-pell-normalized-three-adic-two-cube-address-sieve.md)
+
+<!-- provenance: slack-equation:1797178445.087259#9 -->
