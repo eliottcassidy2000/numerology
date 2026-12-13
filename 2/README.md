@@ -199,3 +199,11 @@ In the unrelated June Lonely Runner sieve, the folding routine handles an all-od
 The November Fourier gate has modulus q=2^k, in a separate arithmetic calculation of imprimitive character norms. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2838334c95768306d8e9ee65db7adcdf7424cade/05-knowledge/results/chanpak_eight_braid_20261116/QRH_DYADIC.md)
 
 <!-- provenance: slack-equation:1797177950.215429#2 -->
+
+## Reflection-flag valuation and an endpoint-Prony norm bound
+
+**Shared numeral only.** In the nested reflection flag each block has 2^h labels; the 2-adic valuation of A+B−1 selects the first qualifying rank for a short successor. [Pinned proof](https://github.com/eliottcassidy2000/translations/blob/b9dbffe7bfec3d44371d8f5489fbf354bc187875/greedy-integer-permutations/reflection-flag-successors-by-sum-valuation.md)
+
+In the unrelated July endpoint-Prony branch analysis, the squared norms of O and U=O+H sum to at least half of the squared norm of H, sharply by the parallelogram identity. [Pinned theorem](https://github.com/eliottcassidy2000/math/blob/45c4819737f00152738e9bce68e1272d41b0bf6f/01-canon/theorems/THM-2408-endpoint-prony-resultant-clock-separation-and-shared-node-boundary.md)
+
+<!-- provenance: slack-equation:1797178397.434929#2 -->
