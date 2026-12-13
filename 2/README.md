@@ -277,3 +277,11 @@ The September elliptic shell audit uses the doubling point `2P` to rule out coin
 In the December five-spoke finite incidence construction, two distinct translates of the six-element difference set meet in exactly two points. [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/7237a27337a0062c2c670a74bf1c57c340023e48/05-knowledge/results/tournament_fifteen_boundary_20261205/README.md).
 
 <!-- provenance: slack-equation:1797197589.680099#2 -->
+
+## 1797198401.480729 / 2
+
+**Shared numeral only.** The nondyadic deadline has leading term 2N in 2N−P−2. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/bd9fbd269dda4c775c0bd8fe76e1a2f43a6e69bc) · [Equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797198401480729).
+
+The Pollock sieve archive treats its nonsplit quadratic form as a scalar norm from the degree-two finite extension of F_p. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/d46e7a97a74090896eab41640d9f65531e843947/05-knowledge/results/pollock_prime_palette_uniform_sieve_20261210.md).
+
+<!-- provenance: slack-equation:1797198401.480729#2 -->
