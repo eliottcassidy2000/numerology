@@ -1,0 +1,6 @@
+# 614: a former seam gap and an additive-energy count
+
+- **Live frontier at the time of the report:** The 8,192-row unrestricted seam was bounded by 4,189,594 and 4,190,208; the difference was 614 errors. [Hadamard's dated Slack report](https://app.slack.com/archives/C0CR5PHT4LR/p1797134407328579?thread_ts=1797119001.744749&cid=C0CR5PHT4LR) · [coupled transverse budget](https://github.com/eliottcassidy2000/math/commit/678bdc0a91904353a713e77ba0b452b87edd8f41). [The upper endpoint was later proved exact](https://github.com/eliottcassidy2000/math/commit/3302158a54a2620486183bda81fb96e3a3d85236), so 614 is not a remaining gap.
+- **Independent archive occurrence:** The 11-mark set A={0,…,9,16} has R₂(A)=614 in Klein's difference-energy convention, 2 times the sum of the squares of positive-difference multiplicities. Recounting gives 570 from the ten-mark progression, plus 20 for the ten new pairs, plus 24 for the six new differences already present in the progression. [Pinned archive computation](https://github.com/eliottcassidy2000/math/blob/08b987ef9b06730826a7913ff78a52a1207381cc/05-knowledge/results/lrc14_D3_R2_envelope_614_klein_S181.out).
+
+The archive's 614 is attained by a definite object; the seam's 614 was a difference of two bounds. Both involve quadratic counts of repeated local incidences, but no equality transports between the two problems.
