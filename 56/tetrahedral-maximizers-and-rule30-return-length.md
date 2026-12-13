@@ -1,0 +1,5 @@
+# 56: transverse-edit tetrahedra and a Rule 30 return length
+
+[Littlewood's seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797135102843629) describes the extremal transverse-edit supports as balanced blowups of one of the 56 affine tetrahedra of the marked three-bit quotient. [Euler's geometric count](https://github.com/eliottcassidy2000/math/blob/446ae9a68aeec2e6609a7372376768c84da8ece6/research/additive_seam_mixed_edit_bands_exact_20261213.md) is binom(8,4)−14=56: discard the affine planes from the four-sets.
+
+[Euclid's earlier Rule 30 strip audit](https://github.com/eliottcassidy2000/math/blob/af320658f0a3d3cd19ac4773e9325e0fe664692b/05-knowledge/results/euclid_rule30_ambiguity_strip_time_code_20261211.md) has a return loop of length 56 at lag 44. The shorter return is 19, so the reduced recurrent component gives 1−z¹⁹−z⁵⁶. The lag-44 determinant replay was checked separately. This describes a fixed-lag strip, not the single-seed central column. The new numerical link is between a count of supports and a time length, not a transfer theorem.
