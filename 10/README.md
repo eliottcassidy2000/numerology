@@ -42,3 +42,9 @@ The archived surgery-atlas computation names 10 as the vertex count of the Peter
 The archived partition-function computation gives p(10)=42. [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/9c86cc26265f866a501333da2f7a7adc0f9a2bb6/05-knowledge/results/partition_tournament_bridge.out).
 
 <!-- provenance: slack-equation:1797198537.211209#10 -->
+
+## Fast reset spans / independent archive
+
+- [Reset occurrence](https://github.com/eliottcassidy2000/math/blob/89a0edcbe365bd7f833ad7fc3ba55d0075d8a9da/research/ramanujan_gilbreath_third_prime_reset_span_and_artin_terminal_wheel_20261213.md): The third admissible span at caps 8 and 16 is 2Q+10.
+- [Independent older occurrence](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/04-computation/petersen_casimir_s117.py): The archived Petersen parity lift encodes four tournament arcs as a four-subset of the graph's 10 vertices.
+- Shared integer only; not a transfer of the theorem.
