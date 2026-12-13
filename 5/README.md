@@ -63,3 +63,9 @@
 The October genus-five branched-curve audit finds five elliptic quotient factors in the character decomposition. [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/7237a27337a0062c2c670a74bf1c57c340023e48/05-knowledge/results/six_seven_gale_cube_20261025/GENUS_FIVE_ELLIPTIC_FACTORS.md).
 
 <!-- provenance: slack-equation:1797197589.680099#5 -->
+
+## 1797197899.229249 / 5
+
+- [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797197899229249): One of the exact slopes for the width-six binary-wall corridor.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/01-canon/theorems/THM-1360-figurate-stagger-atlas-pisot-ladder-proth-mersenne-relational.md): The order-five tournament chart has a 64-element chord space (six free bits).
+- Shared numeral only.
