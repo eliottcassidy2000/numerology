@@ -5,3 +5,9 @@
 **Unrelated archive occurrence.** The fair-input same-foot Rule 30 flag process requires at least 42 hidden states if it admits a finite nonnegative hidden Markov representation. [Pinned math archive](https://github.com/eliottcassidy2000/math/blob/9e0ff33129f0f70371f6b4195fe1309d1b68f3a5/05-knowledge/results/heraclitus_rule30_same_foot_twelfth_phase_42_hidden_states_20261211.md).
 
 **Scope.** Shared number only, not equivalent constructions.
+
+## General neutral-run bound and a Catalan entry
+- Current occurrence: the generic capped-strip compression bound gives 42 neutral ticks at cap 5 and width 4; this was a sufficient bound before exact evaluation, not a necessary budget. [Generic proof](https://github.com/eliottcassidy2000/math/commit/8ec39b25c9d509793866bd520330cb27512ea6a0) · [Sharp value 12](https://github.com/eliottcassidy2000/math/commit/833fa152317efb07ce17a93719b889581cc4745b).
+- Unrelated archive occurrence: the pure-binary-tree column at five internal nodes has the Catalan value 42 (independent of the neutral clock). [Pinned Catalan triangle](https://github.com/eliottcassidy2000/math/blob/cb82d5b0d7f4793e218dbde0e6d20fca6238660a/05-knowledge/results/catalan_triangle_23.out).
+
+<!-- provenance: slack-equation:1797201384.186529#42 -->
