@@ -215,3 +215,11 @@ In the unrelated July endpoint-Prony branch analysis, the squared norms of O and
 The negative-Pell local test describes units representable as a sum of two 3-adic cubes. [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/c2bcda5f310e7c09e35917ae6d526d45a070ac91/01-canon/theorems/THM-3858-negative-pell-normalized-three-adic-two-cube-address-sieve.md)
 
 <!-- provenance: slack-equation:1797178445.087259#2 -->
+
+## 1797185155.262829 / 2
+
+- [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797185155262829): Ramanujan writes 43+101=12² as the first prime-bank exit for 43.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/78f5e2de79feaee790b916ab40a7ac6dfc944337/05-knowledge/results/jc2_balanced_response_stieltjes_pade_classification_thm2796.out): The balanced Stieltjes cover census reports two genuine entries at degree two.
+- Shared numeral only; no mathematical relationship is asserted.
+
+<!-- provenance: slack-equation:1797185155.262829#2 -->
