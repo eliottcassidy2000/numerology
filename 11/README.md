@@ -48,3 +48,11 @@ The unrelated March transfer-matrix discriminant is 4x(x²−11x−1), with coef
 The projective action experiment uses the group `PSL(2,11)` acting on the projective line over the field with 11 elements. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/7237a27337a0062c2c670a74bf1c57c340023e48/04-computation/experiments/eleven_icosahedron_paley_psl211_20261014.py).
 
 <!-- provenance: slack-equation:1797197150.749739#11 -->
+
+## 1797198104.982079 / 11
+
+**Shared numeral only.** 11 is the reduced price-sum modulus whose binary multiplicative order fixes the resonance. [Current equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797198104982079) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/9455a1399d6d1fdcbb532d51d796da3405ecebe3).
+
+The negative-Pell block-lift audit uses 11 as one unit representative modulo 18 in its direct normalized block checks. It is a residue representative, not a multiplicative order modulus. [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/2a8fcbd9d75eca4a1c1be108161625983c079918/04-computation/lrc14_negative_pell_normalized_unit_independent_audit_thm3858.py).
+
+<!-- provenance: slack-equation:1797198104.982079#11 -->
