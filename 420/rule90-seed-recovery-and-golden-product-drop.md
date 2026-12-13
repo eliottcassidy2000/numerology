@@ -1,0 +1,4 @@
+# 420 · a recovery carrier and a product drop
+
+- [Shifted Rule 90 tradeoff](https://github.com/eliottcassidy2000/math/blob/4c2411ebff2bacfbd1f393290e832f7be6de97d0/research/ramanujan_shifted_rule90_universal_word_seed_recovery_frontier_20261213.md): 420 is the smallest ring with a universal period-36 one-cell output and complete recovery of every period-36 seed from two fixed cells. This is not a count of graph edges or the shortest carrier for just one time word.
+- [Archived golden/Pell comparison](https://github.com/eliottcassidy2000/math/blob/8975bb5f1e82ced886e6afcbd8ac72d4e2a499c1/05-knowledge/results/golden_105_210_pell_packing_20261204/CONSECUTIVE-SUM-PRODUCT.md) records ΔP=−420 when the ordered pair (105,106) is replaced by (90,119): 10,710−11,130=−420. This is a product difference with a separate −2 sum difference, not a state-recovery bound. The shared number is not a proof bridge.
