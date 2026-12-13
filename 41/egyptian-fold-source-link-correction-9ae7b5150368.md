@@ -1,0 +1,3 @@
+# Source-link correction for 41
+
+The [41 entry](https://github.com/eliottcassidy2000/numerology/blob/92edc5be7549521ec96153d8ee9570eae1f80ba9/41/egyptian-fold-and-jet-lattice-coefficient-9ae7b5150368.md) used the right commit and the wrong path for its first link. The correct immutable [folded-antipodal source](https://github.com/eliottcassidy2000/math/blob/9ae7b5150368660962c5d2e2d2bfe771e11751f2/research/cauchy_erdos_straus_complement_matching_square_root_capacity_20261213.md) verifies the same p=41 example. The arithmetic and second source are unchanged. This is a correction to an existing entry, not a second occurrence.
