@@ -1,6 +1,6 @@
 # 1024: local probability denominator and a Collatz division
 
-- In the [marked tournament barcode query calculation](https://github.com/eliottcassidy2000/math/blob/205285ac78305a1888a2a2283ed631b682a4436f/research/tournament_topology_history_query_constant_20261213.md#exact-query-probabilities), 1024 is the reduced denominator of the interior span-four query probability 205/1024 for the frozen-surviving-cut policy.
+- In the [marked tournament barcode query calculation](https://github.com/eliottcassidy2000/math/blob/205285ac78305a1888a2a2283ed631b682a4436f/research/tournament_topology_history_query_constant_20261213.md#L11-L18), 1024 is the reduced denominator of the interior span-four query probability 205/1024 for the frozen-surviving-cut policy.
 - In the [earlier Collatz dependency kernel](https://github.com/eliottcassidy2000/math/blob/c07ef0ffb127f73c3689d700820d21c2af9c2295/05-knowledge/results/collatz_recursive_dependency_kernel_20261004.md#L58-L87), the map on its specific odd source cylinder is H(n)=(729n+669)/1024. Writing Δ(n)=295n−669 gives Δ(H(n))=729Δ(n)/1024, so an allowed application consumes exactly ten units of binary valuation. Repeating it is subject to the exact cylinder condition, not valid on arbitrary inputs.
 
-Both powers of two reflect ten binary degrees of freedom, in distinct senses: a probability denominator records counting in a fair-bit bank, while the Collatz denominator is an actual affine division with a divisibility gate. This does not transfer theorems between them.
+The same power of two plays different roles: a reduced probability denominator records counting in a fair-bit bank, while the Collatz denominator is an actual affine division with a divisibility gate. This does not transfer theorems between them.
