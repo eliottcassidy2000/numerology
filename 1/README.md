@@ -163,3 +163,9 @@ The unrelated binary quadratic form audit records class number one for discrimin
 The independent E8 audit computes determinant one from the Cartan matrix of the explicitly realized simple roots. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/d46e7a97a74090896eab41640d9f65531e843947/05-knowledge/results/s92_prime_powers_quaternions_bases_20261111/audit/proof-5135/a3_e8.py).
 
 <!-- provenance: slack-equation:1797198401.480729#1 -->
+
+## Marked Gilbreath reset / independent archive
+
+- [Current exact setup](https://github.com/eliottcassidy2000/math/blob/85e0eda73fe1d28e59ac64f439b60200f9cea716/research/fermat_gilbreath_marked_k4_even_block_restart_20261213.md): The example (1,1,1) is the constant safe restart base.
+- [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/b06b8ede5ec8bdcf8f8147871a726508aa580343/05-knowledge/results/zenodo_square_20260925.md): Inradius 1 selects the primitive 3–4–5 triangle in the perimeter–area identity.
+- Shared integer only; no dynamical transfer is claimed.
