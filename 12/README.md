@@ -17,3 +17,11 @@
 - Current occurrence: the smallest maximum base in the reported distinct positive 4-versus-3 fourth-power balance is 12. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797113875361689) · [Pinned exact check](https://github.com/eliottcassidy2000/abstract-structures/commit/0e91f74a5d5aa6a7c6fd7dc64c15008cb3eca117).
 - Unrelated archive occurrence: one Berggren child of the primitive root triple is (5,12,13); 12 is its even leg, produced by the Euclidean parameter map. [Pinned record](https://github.com/eliottcassidy2000/math/blob/1f5915af62a45bb088971e49bff84a6009b18877/05-knowledge/results/chanpak_ternary_buckets_20261122/BERGGREN.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## A203069 collar calculation and a separate archive occurrence
+
+**Shared numeral only.** Sieve upper bound for cores rejected by a prime collar is O(X/log^12 X). [Pinned calculation](https://github.com/eliottcassidy2000/math/commit/543ab9c57ea63aa0c87669cf22af9dc825bf72e5).
+
+At level 12 the exact dyadic interval evaluator gives 955 cover intervals. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/307948d7db7b85df55b7bcab4c662756f84ee45c/05-knowledge/results/lrc_mu_evaluator_emitter_boxeph_S17.out).
+
+<!-- provenance: slack-equation:1797141738.176049#12 -->
