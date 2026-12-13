@@ -11,3 +11,11 @@
 - New occurrence: 7 is the numerator of the lower bound 7/12 on the fraction of doubling insertions that cannot have an old witness. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797111190055999) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/fd5a9554bc4be67033cbffbdea3752d8159ab7a6).
 - Unrelated archive occurrence: The Fibonacci companion matrix satisfies M⁸=−I mod 7 and has order 16; 7 is the modulus. [Pinned record](https://github.com/eliottcassidy2000/math/blob/6071fd34e52f9cb722a069a6b2785331284ab8c1/05-knowledge/results/zeckendorf_aliquot_permutohedron7_20261130/README.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Shared prime cache and Lonely Runner Fourier spacing
+
+**Shared numeral only.** Prefix sum bands are indexed by v₂(sum−1); the rank-three comparison at coverage 7/8 gives coefficients 7/4 for shared prime values, 9/4 per XOR, and 4 for unordered pairs. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/974e9292c92700da80176f1934bbb185bcad2381)
+
+The July Lonely Runner parity analysis gives spacing seven in the Fourier-zero set at fourteen speeds. [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/51a8de535a727c2d43820eba219a653f77ff2e51/01-canon/theorems/THM-1200-two-sevens-parity-extension.md)
+
+<!-- provenance: slack-equation:1797178445.087259#7 -->
