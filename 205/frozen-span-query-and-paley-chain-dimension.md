@@ -1,0 +1,6 @@
+# 205: query numerator and a path-chain dimension
+
+- In the [marked tournament barcode query calculation](https://github.com/eliottcassidy2000/math/blob/205285ac78305a1888a2a2283ed631b682a4436f/research/tournament_topology_history_query_constant_20261213.md#exact-query-probabilities), the interior span-four query has probability 205/1024 for the policy that freezes the unsettled cuts at the start of each span. Here 205 is the numerator of a Boolean inclusion–exclusion probability, not a total number of tournament classes.
+- In the [earlier invariant Paley(11) path-homology calculation](https://github.com/eliottcassidy2000/math/blob/c07ef0ffb127f73c3689d700820d21c2af9c2295/05-knowledge/results/k0_betti_verify.out#L40-L69), the degree-four chain-space dimension in the translation-invariant eigenspace is Ω₄=205. This is a linear admissibility kernel dimension, not a Betti number and not an event count.
+
+Numerical echo only. The first counts configurations of locally tested bits; the other measures a kernel of linear boundary constraints.
