@@ -27,3 +27,11 @@ The July Lonely Runner parity analysis gives spacing seven in the Fourier-zero s
 The unrelated June Lonely Runner computation measures phase configurations hitting all seven equal intervals [j/7,(j+1)/7). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/21e277a9787c4610e9c75451785da44c0b7c22e4/04-computation/lrc14_sector_ap_extremal_codex.py)
 
 <!-- provenance: slack-equation:1797181602.459929#7 -->
+
+## 1797198104.982079 / 7
+
+**Shared numeral only.** 7 is the first old path price in the 7-to-4 example. [Current equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797198104982079) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/9455a1399d6d1fdcbb532d51d796da3405ecebe3).
+
+The November triangle-group archive takes n=7 in (2,3,n) for the Hurwitz group of the Klein quartic; it is the third angle-denominator, not a read price. [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/2a8fcbd9d75eca4a1c1be108161625983c079918/05-knowledge/results/hidden_compositions_5_6_7_eleven_20261113/README.md).
+
+<!-- provenance: slack-equation:1797198104.982079#7 -->
