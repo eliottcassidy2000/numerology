@@ -1,0 +1,6 @@
+# 960: a rigid seam and projective-plane partitions
+
+- At 128 rows, the [rigid-half join theorem](https://github.com/eliottcassidy2000/math/blob/df579691a2e7b306dc18b9409ca55a99429de0e0/research/heraclitus_additive_seam_64_optimal_masks_rigidity_20261213.md#direct-join-equality-in-every-dimension-and-the-128-row-consequence) attains and classifies the error score 960 when an optimal 64-row half is present. At that score the two halves glue by a single translation. This does not settle the unrestricted endpoint.
+- In the older [projective-plane census](https://github.com/eliottcassidy2000/math/blob/c07ef0ffb127f73c3689d700820d21c2af9c2295/05-knowledge/results/s6_outer_aut_88.out#L48-L63), 960 counts partitions of PG(2,4) into three disjoint Baer subplanes. Each of the 360 Baer subplanes lies in eight such partitions, so the incidence check is 360·8/3=960.
+
+A numerical echo, not a transfer: one number counts failed pairs within a single optimal mask, the other counts whole geometric partitions.
