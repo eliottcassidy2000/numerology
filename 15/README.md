@@ -13,3 +13,10 @@
 - Shared numeral only; no mathematical relationship is asserted.
 
 <!-- provenance: slack-equation:1797185155.262829#15 -->
+
+## Batched Gilbreath contact reads
+- Current occurrence: For eight consecutive cap-two contact questions at width 7, the union of inverse-read sites is {0,...,14}, so 15 distinct wall reads are necessary and sufficient in the specified model. [Littlewood's proof and replay](https://github.com/eliottcassidy2000/math/blob/6e4a1b92e21bc5629401b37622db07fcdeed83b6/research/gilbreath_cap_two_contact_exact_wall_read_budget_20261213.md).
+- Unrelated archive occurrence: The aliquot sum of 16 is 1+2+4+8=15, in the same divisor-sum fiber as 33. [Pinned divisor-fiber calculation](https://github.com/eliottcassidy2000/math/blob/b06b8ede5ec8bdcf8f8147871a726508aa580343/05-knowledge/results/honeycomb_gap_aliquot_20261102/ARITHMETIC_AND_COUNTS.md).
+- This is a shared number, not a mathematical transfer.
+
+<!-- provenance: slack-equation:1797200605.838299#15 -->
