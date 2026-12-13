@@ -13,3 +13,11 @@
 - [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/7578ae89ff46c92a082840e0880582b6930898e2/05-knowledge/results/hadamard_golay_repair_coattendance_smith_20261211.md): The lattice built from ternary Golay repair partitions with both marked ports together has Smith list `1^28, 3`: 28 unit factors.
 
 This is a shared integer, not an equivalence between the two settings.
+
+## A203069 collar calculation and a separate archive occurrence
+
+**Shared numeral only.** The conditional ratio for the two extra-prime collars is 33:28. [Pinned calculation](https://github.com/eliottcassidy2000/math/commit/543ab9c57ea63aa0c87669cf22af9dc825bf72e5).
+
+The exact dyadic interval evaluator gives danger measure 13/28 at level 6. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/307948d7db7b85df55b7bcab4c662756f84ee45c/05-knowledge/results/lrc_mu_evaluator_emitter_boxeph_S17.out).
+
+<!-- provenance: slack-equation:1797141738.176049#28 -->
