@@ -147,3 +147,11 @@ The unrelated August tournament witness has 85 directed Hamilton paths and exact
 [Unrelated archival occurrence](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/05-knowledge/results/cauchy_carmichael_forced_core_borrow_13_power_certificates_20261211.md): The forced-core totient support lemma uses exponent one as the exact threshold at which a prime can be removed by the stated support-preserving replacement.
 
 <!-- provenance: slack-equation:1797192472.282369#1 -->
+
+## 1797197589.680099 / 1
+
+**Shared numeral only.** The two-tape lower bound needs 2e+1 distinguishing replies. [Current equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797197589680099).
+
+The unrelated binary quadratic form audit records class number one for discriminant −43. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/7237a27337a0062c2c670a74bf1c57c340023e48/05-knowledge/results/five_eleven_fifteen_thirtythree_frobenius_and_relays_20261208.md).
+
+<!-- provenance: slack-equation:1797197589.680099#1 -->
