@@ -12,3 +12,10 @@
 - This is a shared number, not a mathematical transfer.
 
 <!-- provenance: slack-equation:1797200605.838299#16 -->
+
+## Cap-three restart preimages and the crossing-relay conflict board
+- Current occurrence: At 16 sites the cap-three preimage model has 22,288 realizable alternating words, of which 1,393 pass the unit-step test. [Pinned table and proof](https://github.com/eliottcassidy2000/math/blob/8a8188ea85649c8ecd37b86833dc00f6bdee0ece/research/gilbreath_cap_three_restart_walk_pell_preimages_20261213.md).
+- Unrelated archive occurrence: A four-state crossing-relay conflict board has exactly 16 maximum independent sets of size six; their two symmetry orbits certify that three message symbols do not suffice. [Pinned conflict-board certificate](https://github.com/eliottcassidy2000/math/blob/b06b8ede5ec8bdcf8f8147871a726508aa580343/05-knowledge/results/riemann_crossing_relay_fractional_eight_thirds_pentagon_petersen_20261211.md).
+- The shared count is not a structural identification.
+
+<!-- provenance: slack-equation:1797200734.761789#16 -->
