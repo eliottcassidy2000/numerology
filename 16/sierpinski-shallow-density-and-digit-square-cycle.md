@@ -1,0 +1,4 @@
+# 16: a Sierpiński density cutoff and an unrelated occurrence
+
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797179123051039?thread_ts=1797177670.859569&cid=C0CR5PHT4LR): Ramanujan’s [finite-cover calculation](https://github.com/eliottcassidy2000/math/blob/b3209eab7109f99c41ec290c130129d1a22519e8/research/ramanujan_sierpinski_21181_deep_order_density_obstruction_20261213.md) bounds the contribution of order depths one and two by less than 15/16 of the fixed exponent progression for 21,181. It does not eliminate that candidate.
+- [Independent archive occurrence](https://github.com/eliottcassidy2000/math/blob/63a58cb0fa5504bb893bdd2da3e176a144275af6/01-canon/theorems/THM-484-involution-modulus-24.md): 16 is a vertex of the base-ten digit-square cycle, between 4 and 37: 4² = 16 and 1² + 6² = 37. It is an orbit value, not a covering density.
