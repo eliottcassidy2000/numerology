@@ -1,0 +1,6 @@
+# 62: a prime reset span and a tournament context count
+
+- **Prime-gap reset.** At cap 32 the shortest-time halving packet has minimum raw gap span 2·32−2=62. The descending consecutive-prime packet starting at 148091 attains it. Here 62 measures an integer distance, not the number of packets. [Verified reset result](https://github.com/eliottcassidy2000/math/blob/8b0bd7d0ea967b200395139f3e3346f298d8c52a/research/hardy_gilbreath_shortest_reset_prime_span_20261213.md).
+- **Archived tournament observer.** In the six-vertex marked C₃[TT₂,TT₂,TT₂] experiment, a new vertex can be beaten by any nonempty proper subset of old vertices. The bank has 2⁶−2=62 cuts, and each yields a strongly connected child. Two suitably chosen contexts identify the three hidden pair orientations; one cannot. [Pinned observer experiment](https://github.com/eliottcassidy2000/math/blob/b5b09a744ed4a02ee4768b15fcf8f325923ffc1a/05-knowledge/results/return6325_completion_20261103/OBSERVER_COMPLETION.md#oc2-eight-actual-pair-orientation-states).
+
+The numerical coincidence is the expression 2⁶−2. One counts the length of a number-theoretic interval, the other subsets in a graph experiment. No identification of the two carriers is asserted.
