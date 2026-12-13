@@ -71,3 +71,11 @@ The negative-Pell two-cube sieve retains normalized unit class 8. [Pinned unrela
 - [Current setup](https://github.com/eliottcassidy2000/math/blob/d813088267dd7011ade25dd1084348092227c4ed/research/gilbreath_sparse_contact_two_three_probe_density_20261213.md): Eight is the divisor in the optimal two/three-contact raw budget n/8+O(1). This records the stated occurrence, not a claim that its older lower bound is sharp.
 - [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/b5b09a744ed4a02ee4768b15fcf8f325923ffc1a/05-knowledge/results/square_sum_paths_20261014.out): 8 is the first label in the archived 15-vertex square-sum Hamilton path.
 - Shared integer only.
+
+## 1797200756.568519 / 8
+
+**Shared numeral only.** In the width-nine raw wall-read model, the two- and three-contact rate is written as n/8 + O(1), and the four-contact lower bound as 2(n−16)/9. The four-contact rate was subsequently sharpened to full reads. [Original bound](https://github.com/eliottcassidy2000/math/blob/d813088267dd7011ade25dd1084348092227c4ed/research/gilbreath_sparse_contact_two_three_probe_density_20261213.md) · [Refinement](https://github.com/eliottcassidy2000/math/blob/1b6a5f1b7d6ab5b6073a0c0444e1cdb3987c3293/research/gilbreath_sparse_contact_full_raw_read_threshold_20261213.md) · [Equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797200756568519).
+
+The octahedron has eight triangular faces; this is the face count of a Platonic solid, not a probe count. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/05-knowledge/results/the_number_8_s90l.out).
+
+<!-- provenance: slack-equation:1797200756.568519#8 -->
