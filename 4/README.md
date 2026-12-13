@@ -99,3 +99,11 @@ The Rule 30 transverse-jet audit proves a reconstruction barrier on a physical s
 - [Current exact setup](https://github.com/eliottcassidy2000/math/blob/85e0eda73fe1d28e59ac64f439b60200f9cea716/research/fermat_gilbreath_marked_k4_even_block_restart_20261213.md): The cap-free restart example (1,1,5) gives wall height 4 at depth two.
 - [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/f5ae51392ffee679d407304ddf2339e3ca6b5a98/05-knowledge/results/chess_material_symplectic_flag_chess960_20261204/README.md): The exact quadrant count for material-flag Chess960 starts has four possible queen choices on the selected plane.
 - Shared integer only; no dynamical transfer is claimed.
+
+## 1797204226.860439 / 4
+
+**Shared numeral only.** In the marked prime-subsequence example the terminal shelf {1,3} merges to 1 and its common section later goes from 0 to 4. [Current trace](https://github.com/eliottcassidy2000/abstract-structures/blob/2f2da3974109449eb024d38551b942d04a7e492a/abstract-concepts/gilbreath-prime-subsequence-merge-without-binary-apex.md) · [Equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797204226860439).
+
+A nontrivial rational central-sign sector for the quaternion factor has dimension at least four, a representation-theoretic lower bound. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/05-knowledge/results/absolute_shtuka_quaternion_products_full_displacement_20261210.md).
+
+<!-- provenance: slack-equation:1797204226.860439#4 -->
