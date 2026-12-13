@@ -1,0 +1,6 @@
+# 25409: a query numerator and a Hecke prime
+
+- The [fixed span-four cut-history result](https://github.com/eliottcassidy2000/math/blob/1da6752beac34979c91093c11df811e970c3cf4a/research/tournament_cut_history_span_four_optimal_fixed_order_20261213.md#L1-L7) obtains the sharp asymptotic read rate 25409/262144 per spine vertex in the specified fixed-order policy class. The integer is the numerator of an exact rate.
+- In the older [PARI audit table](https://github.com/eliottcassidy2000/math/blob/c07ef0ffb127f73c3689d700820d21c2af9c2295/04-computation/experiments/audit_C_20261014/audit_gp_bp.txt#L2799-L2801), 25409 is the prime *index* of the coefficient 44674 in the reported eigenform basis. The [audit script](https://github.com/eliottcassidy2000/math/blob/c07ef0ffb127f73c3689d700820d21c2af9c2295/04-computation/experiments/audit_C_20261014/audit_gp_checks.gp#L1-L20) specifies weight 3, level 32, and character (−4/·), and explains the columns. This is not an elliptic-curve trace of size 44674.
+
+Exact numerical echo, not a connection between query complexity and Hecke coefficients.
