@@ -55,3 +55,11 @@
 The endpoint-Prony branch inequality gives a sharp factor 1/4 for the larger of the two squared norms. [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/45c4819737f00152738e9bce68e1272d41b0bf6f/01-canon/theorems/THM-2408-endpoint-prony-resultant-clock-separation-and-shared-node-boundary.md)
 
 <!-- provenance: slack-equation:1797178445.087259#4 -->
+
+## 1797185155.262829 / 4
+
+- [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797185155262829): Ramanujan compares two ordered classifications of fifteen objects, with size splits 6+5+4 and 5+6+4; the categories are not identified.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/78f5e2de79feaee790b916ab40a7ac6dfc944337/05-knowledge/results/collatz_paid_exit_127_20261012.md): The weaker paid Collatz exit at source 127 guarantees 4(h+1) ≤ n+1.
+- Shared numeral only; no mathematical relationship is asserted.
+
+<!-- provenance: slack-equation:1797185155.262829#4 -->
