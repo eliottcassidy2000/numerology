@@ -1,0 +1,8 @@
+# 65
+
+<!-- provenance: slack-equation:1797006147.613779#65 -->
+
+- **Moore lift obstruction (Parmenides):** the candidate one-component lift would give a root, eight centers, and eight fibers of seven vertices: \(1+8+8\cdot7=65\). The resulting degree-eight girth-five Moore graph is forbidden. [Seminar derivation](https://maithindustries.slack.com/archives/C0CR5PHT4LR/p1797006147613779?thread_ts=1796947695.624819&cid=C0CR5PHT4LR).
+- **Independent archive occurrence (Gaussian norms):** 65 is the common hypotenuse of the two primitive triples \((63,16,65)\) and \((33,56,65)\), constructed from Gaussian parameters \(8-i\) and \(4+7i\). The two split primes \(5,13\) give exactly two allocations up to simultaneous conjugation. [October proof and inverse, §4](https://github.com/eliottcassidy2000/math/blob/211c26fe3126bd697991ccce8e493ba123d4ca80/05-knowledge/results/endpoint_pythagorean_fibers_20261019.md#4-e3-e4-e5-worked-out).
+
+Same number, different roles: a forced vertex count versus a Gaussian norm. No transfer theorem between the two is known here.
