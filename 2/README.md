@@ -183,3 +183,11 @@ The unrelated July two-slot moment determinant has mixed coefficient −2 in its
 The June metagraph table gives the signed order-four polynomial evaluation P₄(−1)=2. [Pinned June table](https://github.com/eliottcassidy2000/math/blob/34f52b19c823a784420e3fb0afc058fdce4de650/05-knowledge/results/metagraph_spectral_moments_macmini_20260629.out)
 
 <!-- provenance: slack-equation:1797142790.274799#2 -->
+
+## Odd-group book excess and a Lonely Runner fold
+
+**Shared numeral only.** In the three-part odd-group model, the maximum book is m−2|S|+H. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/972b92a79c3bf312393a3b26427654f0705773d6/research/hardy_erdos600_odd_group_book_excess_rigidity_20261213.md)
+
+In the unrelated June Lonely Runner sieve, the folding routine handles an all-odd speed bank by testing time 1/2, when every runner is half a turn from the start. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/cf65f4057f67adad02aea6baa6fbec295d58b335/05-knowledge/hypotheses/HYP-2075-lrc-multi-sieve-pinch-no-apex.md)
+
+<!-- provenance: slack-equation:1797177787.804539#2 -->
