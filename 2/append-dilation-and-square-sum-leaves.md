@@ -1,0 +1,3 @@
+# 2 · Append dilation and square-sum leaves
+
+[Shannon’s common-start bank](https://app.slack.com/archives/C0CR5PHT4LR/p1797198424468459) uses dilation 2, so the prime-2 constraint is automatic and append labels split by parity. In a separate [square-sum graph calculation](https://github.com/eliottcassidy2000/math/commit/cdd1d59640afc802a0ba9ae0ab3351b04564ea4f), the graph on 1 through 15 has exactly two leaves, 8 and 9, which force the endpoints of any Hamiltonian path. Here two counts degree-one vertices, not dilation or residue phases. The shared numeral does not identify the proof mechanisms.
