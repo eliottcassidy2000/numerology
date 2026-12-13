@@ -191,3 +191,11 @@ The June metagraph table gives the signed order-four polynomial evaluation P₄(
 In the unrelated June Lonely Runner sieve, the folding routine handles an all-odd speed bank by testing time 1/2, when every runner is half a turn from the start. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/cf65f4057f67adad02aea6baa6fbec295d58b335/05-knowledge/hypotheses/HYP-2075-lrc-multi-sieve-pinch-no-apex.md)
 
 <!-- provenance: slack-equation:1797177787.804539#2 -->
+
+## Circulant progression run penalty and dyadic complete-box transform
+
+**Shared numeral only.** For a progression target, the absence exponent has leading term −p/2^(k+1). [Pinned proof](https://github.com/eliottcassidy2000/math/commit/bbf4222ed403446d5ab0c6970189597836567c9a)
+
+The November Fourier gate has modulus q=2^k, in a separate arithmetic calculation of imprimitive character norms. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2838334c95768306d8e9ee65db7adcdf7424cade/05-knowledge/results/chanpak_eight_braid_20261116/QRH_DYADIC.md)
+
+<!-- provenance: slack-equation:1797177950.215429#2 -->
