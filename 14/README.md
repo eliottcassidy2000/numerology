@@ -15,3 +15,9 @@ Independently, in a July 2026 Lonely Runner carrier result, the exponent 14 is i
 **Same number, different roles.** The two bare moved orbits each have seven vertices, so the Chan–Pak census uses 14-vertex cores. The five prime cofactors in the finite census have 2, 1, 2, 2, 1 ordinary isomorphism classes respectively. [Slack report](https://app.slack.com/archives/C0CR5PHT4LR/p1797181520790899?thread_ts=1797177670.859569&cid=C0CR5PHT4LR), [pinned certificate](https://github.com/eliottcassidy2000/math/blob/f839694d32f3eaca0422ec0fc06a8f0cdc2aecef/research/chanpak_two_seven_orbit_classes_first_distinguishing_prime_20261213.md).
 
 The arithmetic readout at the fixed Collatz graft instead needs exactly 14 shortcut steps: the full phase table leaves an obstruction at every shorter length, and at 14 the regular table lifts every 3-adic unit / 23-adic residue target. This counts steps in a declared readout, not vertices or general Collatz trajectories. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/2fb00f496c6ef7b59333462a6ddcd5303b709d3b/05-knowledge/results/hardy_collatz_graft_sharp_fourteen_20261210.md).
+
+## Fast reset spans / independent archive
+
+- [Reset occurrence](https://github.com/eliottcassidy2000/math/blob/89a0edcbe365bd7f833ad7fc3ba55d0075d8a9da/research/ramanujan_gilbreath_third_prime_reset_span_and_artin_terminal_wheel_20261213.md): The third admissible span at dyadic caps 32 and up is 2Q+14.
+- [Independent older occurrence](https://github.com/eliottcassidy2000/math/blob/b06b8ede5ec8bdcf8f8147871a726508aa580343/05-knowledge/results/zenodo_square_20260925.md): The primitive 3–4–5 geometry gives 14=2(3+4) in a different square-edge clock.
+- Shared integer only; not a transfer of the theorem.
