@@ -31,3 +31,11 @@
 [Unrelated archival occurrence](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/01-canon/theorems/THM-367-lrc-n16-dyadic-endpoint-count.md): A Lonely Runner dyadic endpoint calculation covers exactly all 32 endpoints in its stated model.
 
 <!-- provenance: slack-equation:1797193936.033809#32 -->
+
+## 1797201181.978389 / 32
+
+**Shared numeral only.** In the finite two-tail Artin count, the offset map has determinant 32 (before normalization); k=256 is an explicit finite wheel check. [Proof](https://github.com/eliottcassidy2000/math/commit/decef8192de09c509dd44a1a58da1e80970358f7) · [Source](https://app.slack.com/archives/C0CR5PHT4LR/p1797201181978389).
+
+Under u=q², the polynomial 3u²+2u+3 has discriminant −32; this is a signed quadratic invariant, not an Artin coordinate determinant. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/04-computation/H_polynomial_geometry.py).
+
+<!-- provenance: slack-equation:1797201181.978389#32 -->
