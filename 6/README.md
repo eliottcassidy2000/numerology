@@ -65,3 +65,11 @@
 - New occurrence: At a synchronized frontier in A203069, a lone blocker at p can make the greedy process skip the sum p+6. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/847a7d68f4891368e42f3d7f8a8a7eea814aca96/05-knowledge/results/ramanujan_a203069_prime_query_blind_spot_20261213.md).
 - Unrelated archive occurrence: The Newton-ratio fixed-point recurrence h_(k+1)=h_k/h_(k−1) has every orbit returning after six steps, by the explicit cycle a,b,b/a,1/a,1/b,a/b. This is a multiplicative recurrence, not a prime-query gap. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/fa8f16ad97c1330943d7ced979dd711a6871a39c/01-canon/theorems/THM-3023-newton-ratio-transform-dynamics.md).
 - Shared numeral only; no mathematical implication is claimed.
+
+## 1797185155.262829 / 6
+
+- [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797185155262829): Ramanujan compares two ordered classifications of fifteen objects, with size splits 6+5+4 and 5+6+4; the categories are not identified.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/78f5e2de79feaee790b916ab40a7ac6dfc944337/05-knowledge/results/collatz_paid_exit_127_20261012.md): The native Collatz descent word at source 127 begins with six valuation-one letters.
+- Shared numeral only; no mathematical relationship is asserted.
+
+<!-- provenance: slack-equation:1797185155.262829#6 -->
