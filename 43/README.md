@@ -13,3 +13,10 @@
 - [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/7578ae89ff46c92a082840e0880582b6930898e2/01-canon/theorems/THM-438-paley-cluster-integrals-are-catalan.md): The Paley-cluster audit checked the skew-matrix identity `S² = J − pI` through Paley prime 43, an endpoint of a finite matrix verification range.
 
 This is a shared integer, not an equivalence between the two settings.
+
+## Frozen prime-bank port and Bernoulli denominator
+
+- [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797185155262829): the isolated prime port 43 first meets a later prime at 101, via 43+101=12². This is a statement about prime labels, not all integer labels.
+- [Unrelated Bernoulli archive](https://github.com/eliottcassidy2000/math/blob/1a54c5b8d7c83f510cba8d895c39bc7d4bfd905e/07-reflections/bernoulli-hurwitz.md#the-p-adic-correction): prime 43 occurs in the denominator of B_42 by von Staudt–Clausen, since 43−1 divides 42. This is a denominator multiplicative factor, not a graph port.
+
+<!-- provenance: slack-equation:1797185155.262829#43 -->
