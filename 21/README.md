@@ -21,3 +21,9 @@
 The arithmetic order-21 board supports the full two-bit isogeny square, unlike the comparison tournament board. [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/9c86cc26265f866a501333da2f7a7adc0f9a2bb6/05-knowledge/results/ten_odd_isogeny_levels_20261201/README.md).
 
 <!-- provenance: slack-equation:1797198537.211209#21 -->
+
+## Disjoint Gilbreath wall / October archive
+
+- [Wall occurrence](https://github.com/eliottcassidy2000/math/blob/741ffd1cedee66b37fb06597d64047110ddb6daf/research/ramanujan_gilbreath_disjoint_hulls_cut_colors_and_wedge_phase_20261213.md): Column 21 is the first marked orange apex and starts the forced hull.
+- Independent older occurrence: [At square-sum birth 21](https://github.com/eliottcassidy2000/math/blob/b5b09a744ed4a02ee4768b15fcf8f325923ffc1a/05-knowledge/results/square_sum_ports_20261023/README.md), the two ports are 4 and 15 and there is no Hamilton path.
+- Shared numeral only; no implication between the systems.
