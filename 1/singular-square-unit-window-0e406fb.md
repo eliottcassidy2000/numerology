@@ -1,0 +1,3 @@
+# 1: inclusive valuation range and a Jacobi-pivot shift
+
+The [singular square-contact unit-window criterion](https://github.com/eliottcassidy2000/abstract-structures/blob/0e406fb10ebcc63e8f278f9db44dfe4d601e1ba8/concepts/square-sum-endpoints/singular-square-contact-lift-budget.md) counts h−2r+1 feasible valuations when both factors are marked zero mod p^r and h≥2r. The +1 makes the integer interval inclusive. In the unrelated [Stieltjes paper for tournament wrappers](https://github.com/eliottcassidy2000/math/blob/35c5dbac883f6ea24a96500bf2b1f5abb51774b8/session197/path-polynomials/STIELTJES_VACUA.md), the odd-family LDL pivot has the lower bound ell_n≥(n+1)^2; here +1 comes from the shifted index in a positive-definiteness induction. Coincidence only.
