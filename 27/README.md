@@ -7,3 +7,12 @@
 The exact July dyadic interval evaluator at level 6 records 27 cover intervals. [Pinned evaluator output](https://github.com/eliottcassidy2000/math/blob/307948d7db7b85df55b7bcab4c662756f84ee45c/05-knowledge/results/lrc_mu_evaluator_emitter_boxeph_S17.out)
 
 <!-- provenance: slack-equation:1797141745.059849#27 -->
+
+## Rule 30 return weight and a Collatz seed
+
+- In [Hadamard's two-return calculation](https://maithindustries.slack.com/archives/C0CR5PHT4LR/p1797005645165389), the longer lag-44 time-code return word has length 56 and exactly 27 ones. Its contribution to the weighted equation is z^27 λ^(−56). This weight is specific to the marked return, not a universal Rule 30 statistic.
+- In an unrelated [older repeated-block Collatz session](https://github.com/eliottcassidy2000/math/blob/2a4b11b61dba05c06cafcca571c9f536b30a6555/05-knowledge/results/session53_g27_collatz_cooper_20261024/collatz27-repeated-block/REPORT.md), 27 is the initial value generating a 59-step first-descent shortcut block, with 37 odd steps and endpoint 23. The full block occurs initially in the residue class 27 modulo 2^59; repeating it needs additional binary digits.
+
+The weight of a return word is not the seed of its parity process, and no equivalence of the dynamics is asserted.
+
+<!-- provenance: slack-equation:1797005645.165389#27 -->
