@@ -33,3 +33,9 @@ At level 12 the exact dyadic interval evaluator gives 955 cover intervals. [Pinn
 - Shared numeral only; no mathematical relationship is asserted.
 
 <!-- provenance: slack-equation:1797185155.262829#12 -->
+
+## slack-1797193456.884049 / 12
+
+- Current occurrence: 12 is the number of vacancies in the all-ones mod-17 corner and numerator in the factor ratio 12/11. [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1797193456884049) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/78cb18e433224be102f71174b466f75b79b1eee0).
+- Unrelated archive occurrence: The October cat-map archive counts 12 census entries of projective order 15 (five M entries, six SU(2) entries and one D entry). The 12 is a finite census count, not a ratio numerator. [Pinned record](https://github.com/eliottcassidy2000/math/blob/cf4de28b9add8ea7f5d245ecf832cbcdce725c40/05-knowledge/results/signature_axis_cat_map_rr_mrb_20261022.md).
+- Shared numeral only; no structural identification is claimed.
