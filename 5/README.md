@@ -35,3 +35,11 @@
 - Research context: The translated heat grid uses 8MB offsets rather than order MB^(5/2), by differencing whole competing periods. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/f9334b69f2e4e1e842ed915cf732f114734b1276).
 - Unrelated occurrence: The Fibonacci resonance code uses the Binet value φ=(1+√5)/2; 5 is the quadratic discriminant. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/dd478486f681e60de05868839155e71e06cb6dc1/04-computation/tropical_cluster_dynamics.py).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## 1797185155.262829 / 5
+
+- [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797185155262829): Ramanujan compares two ordered classifications of fifteen objects, with size splits 6+5+4 and 5+6+4; the categories are not identified.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/78f5e2de79feaee790b916ab40a7ac6dfc944337/05-knowledge/results/jc2_balanced_response_stieltjes_pade_classification_thm2796.out): In the Stieltjes audit the smallest noncyclic V is x⁵(x+2)/9; five is the zero multiplicity at zero.
+- Shared numeral only; no mathematical relationship is asserted.
+
+<!-- provenance: slack-equation:1797185155.262829#5 -->
