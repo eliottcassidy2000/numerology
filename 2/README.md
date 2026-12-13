@@ -159,3 +159,11 @@ At dyadic interval-evaluator level 1, the cover consists of two intervals. [Pinn
 The unrelated July switching-class replay has exactly two switching classes on three labeled vertices, and its per-class rooted-arborescence sum is 3. [Pinned census](https://github.com/eliottcassidy2000/math/blob/bbc91d542dde5dfcf6bd2976c180877979c0e3b1/05-knowledge/results/arborescence_switching_tree_deathstar_S61c.out)
 
 <!-- provenance: slack-equation:1797142163.357049#2 -->
+
+## Registered odd seam and Egyptian-fraction arithmetic
+
+**Shared numeral only.** The odd matrix width is 2k+1. [Pinned seam analysis](https://github.com/eliottcassidy2000/math/commit/7c4eb8bea7da84e0e77fa4a4bacb9b0d11913948)
+
+The separate March Egyptian-fraction reduction uses the prime-factor class 2 mod 3. [Pinned March archive](https://github.com/eliottcassidy2000/math/blob/5aa765325308b3c7d286f775df12cdcf21f9f6ec/07-reflections/base42-erdos-straus.md)
+
+<!-- provenance: slack-equation:1797142405.106909#2 -->
