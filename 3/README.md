@@ -130,3 +130,9 @@ The Coxeter/tribonacci computation uses degree three in x³−x²−x−1 to def
 The audited Fibonacci–Berggren transplant has a period-three content law on its marked Pell inputs. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/8831b1a40bea324b69888af4d3b53fa91e48670c/01-canon/theorems/THM-3339-fibonacci-three-ray-berggren-transplant-and-moving-owner-obstruction.md).
 
 <!-- provenance: slack-equation:1797197890.640889#3 -->
+
+## Marked Gilbreath reset / independent archive
+
+- [Current exact setup](https://github.com/eliottcassidy2000/abstract-structures/blob/37d2053dff357de76e1c29bc5491c8eb5ec07354/abstract-concepts/gilbreath-four-vertex-all-width-contact-inverse.md): The specified contact at width r=3 requires four individual wall flags.
+- [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/b06b8ede5ec8bdcf8f8147871a726508aa580343/05-knowledge/results/zenodo_square_20260925.md): The rigid equation 2c=2a+b selects a primitive triangle whose odd leg is 3.
+- Shared integer only; no dynamical transfer is claimed.
