@@ -1,0 +1,6 @@
+# 729: a quartet modulus and a taxicab summand
+
+- **Seminar occurrence.** In a shortest saturated topology walk on 3k vertices, the literal flip lift has weight ∏(9ij−1) over the binary merges. At fixed k, its residue modulo 729 determines the number of leaf quartets that split 2+2 at their least common ancestor, modulo 9, and vice versa. The quadratic term in the product has coefficient 81, so the modulus 81·9 retains exactly this extra 3-adic digit block. [Seminar post](https://app.slack.com/archives/C0CR5PHT4LR/p1797125074750509) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/da3556c1ea21d97461f7b065279504e548428bad/05-knowledge/results/tangent-topology-lifts-quartet-congruence-and-first-collision.md).
+- **Independent archive occurrence.** The March archive records 1729 = 12³+1³ = 10³+9³. Here 729=9³ is the smaller summand in the second representation; it is not a modulus, nor derived from the tree. [Pinned archive, Part 1](https://github.com/eliottcassidy2000/math/blob/c07ef0ffb127f73c3689d700820d21c2af9c2295/05-knowledge/results/bridge_1728_1729_s122.out#L8-L16).
+
+Both numerals are 3⁶, but the two occurrences do different jobs. This entry records the recurrence of the number, not an equivalence.
