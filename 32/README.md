@@ -17,3 +17,9 @@
 - Outside occurrence: In the author’s quasigroup associativity test, 32 is the denominator of 3/32, the example’s total fraction of failing triples. [Pinned manuscript](https://github.com/ascendnoosphere/Stuff/blob/80eba2dbf934d773e6c0e06b559bfb1aab9b7b06/Dec11/QuarterLaw.tex#L151-L223). The pentagon covering argument is elementary; the paper’s attainment example has not been independently replayed here.
 - Unrelated project-archive occurrence: The independent F89 elliptic example marks the point P=(10,32) of order five on y²=x³+24; 32 is its y-coordinate. [Pinned record](https://github.com/eliottcassidy2000/math/blob/558c325777b211f788cbefd1b2c4817767862805/05-knowledge/results/ramanujan_elliptic_89_full_five_torsion_25_tournament_20261212.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797125234.466999 / 32
+
+- New occurrence: The random-tournament joint Gaussian spectrum has limiting triangle-deficit variance 1/32 and absolute-score/triangle covariance sqrt(2/pi)/32. [Pinned joint law](https://github.com/eliottcassidy2000/math/commit/5861605ebae1144374d45d343dd2b9a94d853522).
+- Unrelated archive occurrence: In a one-sided Rule 30 frontier transfer, the first finite prefix supporting exact time period 32 has width 87,868. Here 32 is a time period, not a ring width or evidence about the infinite single-seed trace. [Pinned finite certificate](https://github.com/eliottcassidy2000/math/blob/17a99bf5d42723f38de55739fc870a97f92c06bf/05-knowledge/results/cauchy_rule30_frontier_first_periods_32_20261211.md).
+- Shared numeral only; no mathematical relationship is claimed.
