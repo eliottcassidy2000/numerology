@@ -207,3 +207,11 @@ The November Fourier gate has modulus q=2^k, in a separate arithmetic calculatio
 In the unrelated July endpoint-Prony branch analysis, the squared norms of O and U=O+H sum to at least half of the squared norm of H, sharply by the parallelogram identity. [Pinned theorem](https://github.com/eliottcassidy2000/math/blob/45c4819737f00152738e9bce68e1272d41b0bf6f/01-canon/theorems/THM-2408-endpoint-prony-resultant-clock-separation-and-shared-node-boundary.md)
 
 <!-- provenance: slack-equation:1797178397.434929#2 -->
+
+## Shared prime cache and two-cube local representation
+
+**Shared numeral only.** Prefix sum bands are indexed by v₂(sum−1); the rank-three comparison at coverage 7/8 gives coefficients 7/4 for shared prime values, 9/4 per XOR, and 4 for unordered pairs. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/974e9292c92700da80176f1934bbb185bcad2381)
+
+The negative-Pell local test describes units representable as a sum of two 3-adic cubes. [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/c2bcda5f310e7c09e35917ae6d526d45a070ac91/01-canon/theorems/THM-3858-negative-pell-normalized-three-adic-two-cube-address-sieve.md)
+
+<!-- provenance: slack-equation:1797178445.087259#2 -->
