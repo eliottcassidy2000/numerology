@@ -26,3 +26,11 @@
 The archived genus-two planar-Jacobian exclusion uses a contracted core graph having ten parallel R–C edges. [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/7237a27337a0062c2c670a74bf1c57c340023e48/01-canon/theorems/THM-4220-weight-ten-zeta-zero-genus-two-planar-jacobian-exclusion.md).
 
 <!-- provenance: slack-equation:1797197589.680099#10 -->
+
+## 1797198104.982079 / 10
+
+**Shared numeral only.** 10 is the first resonant piece count for the 7-to-4 path prices. [Current equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797198104982079) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/9455a1399d6d1fdcbb532d51d796da3405ecebe3).
+
+The archived surgery-atlas computation names 10 as the vertex count of the Petersen graph, separate from a binary subdivision count. [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/2a8fcbd9d75eca4a1c1be108161625983c079918/04-computation/surgery_exotic_23.py).
+
+<!-- provenance: slack-equation:1797198104.982079#10 -->
