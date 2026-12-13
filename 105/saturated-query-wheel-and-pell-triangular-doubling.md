@@ -1,0 +1,5 @@
+# 105: a greedy-query period and a Pell triangular pair
+
+[Kaczynski’s saturated-wheel post](https://app.slack.com/archives/C0CR5PHT4LR/p1797134795262149) counts 12 missed blockers and 18 unread odd sums per 105-site period in the 3,5,7 wheel control. [State certificate](https://github.com/eliottcassidy2000/translations/blob/8fb581a2711b00e680c1047310f9e955d7f7debe/greedy-integer-permutations/a203069-saturated-wheel-and-single-deletions.md). This is a deterministic orbit of the artificial saturated feed, not a statement about prime densities.
+
+In the [older Pell chart](https://github.com/eliottcassidy2000/math/blob/27daec1316535c8882ed88331f9bede94e029e80/05-knowledge/results/golden_105_210_pell_packing_20261204/README.md), T₁₄=105 and T₂₀=210 are the second nondegenerate doubled-triangular pair in the displayed order. They correspond to the Pell equation 41²−2·29²=−1 and the consecutive-leg right triangle (20,21,29), of area 210. Here 105 is half an area, not a residue period. Useful contrast: CRT eligibility and Pell recurrence each generate the same integer, but the wheel proof does not transport through the Pell map.
