@@ -27,3 +27,9 @@ The negative-Pell sieve reads the normalized unit modulo 9. [Pinned unrelated ar
 - [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797194663018749): Width 9 is one of two exceptions to the optimal bank with two parity reads and near-full circular windows.
 - [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/07-reflections/the-vandermonde-truncation-law-polygonal-vs-polyhedral-opus-S317.md): The polygonal skip-sum sequence first differs from the Fibonacci skip-sum at its ninth term (counting from the initial term), from Vandermonde truncation.
 - Shared numeral only.
+
+## Marked Gilbreath reset / independent archive
+
+- [Current exact setup](https://github.com/eliottcassidy2000/math/commit/58a36187ba9c6778c7709eb19aeb8bc85af47625): The width-9 single-contact witness uses the two named offsets.
+- [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/b06b8ede5ec8bdcf8f8147871a726508aa580343/05-knowledge/results/zenodo_square_20260925.md): 9 is the upper odd-root gap c+b=9 for the 3–4–5 triangle.
+- Shared integer only; no dynamical transfer is claimed.
