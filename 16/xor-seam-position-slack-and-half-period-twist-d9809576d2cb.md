@@ -1,0 +1,6 @@
+# 16: positional seam slack and a half-period twist
+
+- [Perfect XOR seam reach](https://github.com/eliottcassidy2000/math/blob/d9809576d2cb3624184602b77f817bd2a3e3ec4f/research/littlewood_a203069_perfect_seam_bandwidth_20261213.md): the constructed normalized positional bandwidth is at most 1/K+16/q. The 16 accounts for two endpoint displacements of at most eight in the order restricted to labels 1 through q. It is an additive allowance in the unnormalized reach, not a claim of optimal slack.
+- [Unrelated half-period congruence](https://github.com/eliottcassidy2000/math/blob/8056a055ae45bec532fabe09203c682fc206be88/01-canon/theorems/THM-4685-half-period-twins-from-dixon-and-reflection-and-the-cm-harmonic-law-at-the-self-dual-points.md): for n=(p−1)/2 and prime p≥5, a mod-p² binomial sum in (i-b) has twist (−1)^n 16^n multiplying the truncated cubic central-binomial sum. Here 16 is a base in a Fermat-quotient congruence, not a displacement.
+
+Coincidence only; neither statement implies the other.
