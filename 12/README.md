@@ -25,3 +25,11 @@
 At level 12 the exact dyadic interval evaluator gives 955 cover intervals. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/307948d7db7b85df55b7bcab4c662756f84ee45c/05-knowledge/results/lrc_mu_evaluator_emitter_boxeph_S17.out).
 
 <!-- provenance: slack-equation:1797141738.176049#12 -->
+
+## 1797185155.262829 / 12
+
+- [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797185155262829): Ramanujan writes 43+101=12² as the first prime-bank exit for 43.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/968d015aeaddd184bd93df555a28b116d8193c5c/research/erdos600_odd_link_blowup_one_port_entropy_20261213.md): A Farey odd-link optimum admits 12 arbitrary orientation matrices on a perfect matching, contributing the coefficient of t² to the extremal blow-up entropy.
+- Shared numeral only; no mathematical relationship is asserted.
+
+<!-- provenance: slack-equation:1797185155.262829#12 -->
