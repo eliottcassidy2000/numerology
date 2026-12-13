@@ -1,0 +1,5 @@
+# 2: scan order versus Pollock unit edits
+
+- **Current appearance:** there are two scan directions on the four-cell absolute-difference test. Hiding magnitudes can erase their order dependence; the exact difference, when nonzero, has a factor 2. [Scan-order proof](https://github.com/eliottcassidy2000/abstract-structures/commit/d8c290f98c47bffd84e06b1daae6dbb08d4ec628)
+- **Unrelated archive appearance:** the early December Pollock construction gives two independent Pell moves on common tetrahedral and octahedral indices. One increments the tetrahedral total and fixes the octahedral total. The other increments the octahedral total and fixes the tetrahedral total. [Pell moves](https://github.com/eliottcassidy2000/math/blob/9cb530b7d52f95d6d5566e5160b51da28810e79a/05-knowledge/results/chanpak_mahler_backward_port_20261205/248-2578-2579.md#3-two-pell-unit-moves-found-at-25782579)
+- **Status:** numerical echo with a contrast. The independently supported Pell edits commute; arbitrary folded scans do not.
