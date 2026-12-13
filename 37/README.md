@@ -6,3 +6,9 @@
 - **Independent November elliptic tournament.** Among the stated forced-residue receiver searches, the smallest maximum endpoint error occurs in a tournament of order \(15+18+4=37\), two transitive clusters plus four singleton digit sites. The archive counts 25,397,029,550,818 Hamilton cycles in that explicit receiver. This is a finite optimum among the studied receivers, not a complete elliptic-curve classification. [Pinned proof and census](https://github.com/eliottcassidy2000/math/blob/309142182b0fc0f4689399749da4dd0e450faaf7/05-knowledge/results/chanpak_strong_receiver_collatz_20261129/ELLIPTIC.md).
 
 Same number, different roles: arithmetic tests around a boundary versus vertices of a marked tournament.
+
+## A sufficient cooling budget, and the first irregular prime
+- Current occurrence: Hardy's four-column, cap-five transport certifies cooling after \(3\cdot9+10=37\) boundary ones. This is the sufficient bound in that particular proof; a subsequent paper gives 16 as the optimum. [Hardy's bound](https://github.com/eliottcassidy2000/math/blob/e5e732db07d57a93bf7cbc533ef6d8a76995f12a/research/hardy_gilbreath_binary_driver_cooling_submask_transport_20261213.md) · [Sharper bound](https://github.com/eliottcassidy2000/math/commit/48e7ab57c2d4e3fdaa0a418400bc4c0e658b0ca4).
+- Unrelated archive occurrence: 37 is the first irregular prime, dividing the numerator of the Bernoulli number \(B_{32}\). [Pinned irregular-pair census](https://github.com/eliottcassidy2000/math/blob/cfff527de6eba9ac8655775c65463faac64cf103/05-knowledge/results/prime_shells_20260921_primes.md).
+
+<!-- provenance: slack-equation:1797201046.996939#37 -->
