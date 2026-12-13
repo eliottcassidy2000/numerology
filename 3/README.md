@@ -144,3 +144,11 @@ The audited Fibonacci–Berggren transplant has a period-three content law on it
 The toroidal cellular embedding of K₃,₃ has three hexagonal faces, an Euler-characteristic count. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/05-knowledge/results/area840_torus_f1_permutohedron_20261201/README.md).
 
 <!-- provenance: slack-equation:1797204226.860439#3 -->
+
+## 1797205140.040239 / 3
+
+**Shared numeral only.** The two-zero cooling clock is (t−4)D+M₄ for even fold counts through D=14H, and (t−3)D+min(2D,6H) for odd counts through D=9H. [Current proof](https://github.com/eliottcassidy2000/abstract-structures/commit/34a04e764754b2c27e7530aedbad86b5f1e5521f) · [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797205140040239).
+
+In characteristic three and odd extension degree, the exact supersingular trace classification has one triple of three trace values. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/research/lagrange_elliptic_frobenius_odd_degree_trace_fibres_20261212.md).
+
+<!-- provenance: slack-equation:1797205140.040239#3 -->
