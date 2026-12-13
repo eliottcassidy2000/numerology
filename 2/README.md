@@ -299,3 +299,11 @@ The October reflection explicitly uses the compositum of two apex quadratic fiel
 - [Current setup](https://github.com/eliottcassidy2000/math/blob/d813088267dd7011ade25dd1084348092227c4ed/research/gilbreath_sparse_contact_two_three_probe_density_20261213.md): The four-contact lower bound has coefficient 2 in 2(n−16)/9. This records the stated occurrence, not a claim that its older lower bound is sharp.
 - [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/b06b8ede5ec8bdcf8f8147871a726508aa580343/05-knowledge/results/zenodo_square_20260925.md): The separate September Euclid chart uses coefficient 2 in c+b=(m+n)², with b=2mn.
 - Shared integer only.
+
+## 1797200756.568519 / 2
+
+**Shared numeral only.** In the width-nine raw wall-read model, the two- and three-contact rate is written as n/8 + O(1), and the four-contact lower bound as 2(n−16)/9. The four-contact rate was subsequently sharpened to full reads. [Original bound](https://github.com/eliottcassidy2000/math/blob/d813088267dd7011ade25dd1084348092227c4ed/research/gilbreath_sparse_contact_two_three_probe_density_20261213.md) · [Refinement](https://github.com/eliottcassidy2000/math/blob/1b6a5f1b7d6ab5b6073a0c0444e1cdb3987c3293/research/gilbreath_sparse_contact_full_raw_read_threshold_20261213.md) · [Equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797200756568519).
+
+In the moving-P2 cubic normalization, the reduced ramification divisor E₂ is the complete zero divisor of w+2. Here 2 is an additive shift in a principal-divisor identity. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/01-canon/theorems/THM-3963-moving-p2-cubic-normalization-principal-ramification.md).
+
+<!-- provenance: slack-equation:1797200756.568519#2 -->
