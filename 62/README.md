@@ -5,3 +5,9 @@
 - Shared numeral only. A tiling count and a finite balance ratio do not encode one another.
 
 <!-- provenance: slack-equation:1797189558.724349#62 -->
+
+## Raw span of a fastest reset
+- Current occurrence: The minimal raw gap span of the fastest cap-32 packet is 62. [Public proof and witness](https://github.com/eliottcassidy2000/math/blob/8b0bd7d0ea967b200395139f3e3346f298d8c52a/research/hardy_gilbreath_shortest_reset_prime_span_20261213.md).
+- Unrelated archive occurrence: The five-dimensional permutohedron has 62 facets, indexed by the nonempty proper subsets of six coordinate labels. [Pinned result](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/05-knowledge/results/cell24_permutohedron_s179.out).
+
+<!-- provenance: slack-equation:1797200932.725089#62 -->
