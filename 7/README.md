@@ -35,3 +35,9 @@ The unrelated June Lonely Runner computation measures phase configurations hitti
 The November triangle-group archive takes n=7 in (2,3,n) for the Hurwitz group of the Klein quartic; it is the third angle-denominator, not a read price. [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/2a8fcbd9d75eca4a1c1be108161625983c079918/05-knowledge/results/hidden_compositions_5_6_7_eleven_20261113/README.md).
 
 <!-- provenance: slack-equation:1797198104.982079#7 -->
+
+## Disjoint Gilbreath wall / October archive
+
+- [Wall occurrence](https://github.com/eliottcassidy2000/math/blob/741ffd1cedee66b37fb06597d64047110ddb6daf/research/ramanujan_gilbreath_disjoint_hulls_cut_colors_and_wedge_phase_20261213.md): Depth 7 is the first marked orange wall witness at column 21.
+- Independent older occurrence: [The October 15-site square-sum path](https://github.com/eliottcassidy2000/math/blob/b5b09a744ed4a02ee4768b15fcf8f325923ffc1a/05-knowledge/results/square_sum_paths_20261014.out) uses 7 between 2 and 9, with sums 9 and 16.
+- Shared numeral only; no implication between the systems.
