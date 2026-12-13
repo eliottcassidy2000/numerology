@@ -1,0 +1,5 @@
+# 7: all the available zero reads and a Jacobian weight threshold
+
+- **Current guard:** the [weighted Pascal fold](https://github.com/eliottcassidy2000/math/commit/0dd9bf658031e980f61d355836d07be76bdd2e16) needs exactly seven marks at period eight through band three to tolerate two wrong zeros. The [erasure signature](https://github.com/eliottcassidy2000/math/blob/9ba9c2cdf48a66d288f1a8a22aa496ec94a93980/research/pascal_fault_ceilings_residue_twin_erasure_signatures_20261213.md) explains why each individual site is indispensable.
+- **Unrelated archive:** [THM-4045](https://github.com/eliottcassidy2000/math/blob/f03959e4f9d261ed0b6905fc9ea4dd59a871eb85/01-canon/theorems/THM-4045-live-two-three-max-seven-hidden-elliptic-tail-no-go.md) excludes maximum fourth-row weight seven on the specified live reduced 2:3 planar Jacobian seam. It uses a forced hidden elliptic tail on that seam, not a guard budget. The global Jacobian conjecture is not settled there.
+- **Status:** common integer, different carrier and mechanism.
