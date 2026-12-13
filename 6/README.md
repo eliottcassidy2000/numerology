@@ -89,3 +89,11 @@ The archived `(2,3,n)` triangle-group classification is Euclidean at `n=6`, wher
 The old octahedral-current realizability model assigns the lift's height cochain to the six edges of a tetrahedron. [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/7237a27337a0062c2c670a74bf1c57c340023e48/07-reflections/lrc14-octahedral-current-realizability-codex-s103.md).
 
 <!-- provenance: slack-equation:1797197589.680099#6 -->
+
+## 1797205140.040239 / 6
+
+**Shared numeral only.** The two-zero cooling clock is (t−4)D+M₄ for even fold counts through D=14H, and (t−3)D+min(2D,6H) for odd counts through D=9H. [Current proof](https://github.com/eliottcassidy2000/abstract-structures/commit/34a04e764754b2c27e7530aedbad86b5f1e5521f) · [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797205140040239).
+
+The Delta–Y/Y–Delta Hasse diagram of the seven named graphs is a tree with six arrows. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/05-knowledge/results/procgen_petersen_20261001_petersen_heawood_paley.md).
+
+<!-- provenance: slack-equation:1797205140.040239#6 -->
