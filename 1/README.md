@@ -131,3 +131,19 @@ The negative-Pell two-cube sieve retains normalized unit class 1. [Pinned unrela
 The unrelated August tournament witness has 85 directed Hamilton paths and exactly one directed Hamilton cycle up to rotation. [Pinned census](https://github.com/eliottcassidy2000/math/blob/29ed86416d86993da4c27575598299b0b1a9c101/05-knowledge/results/tournament_cyclic_cut_cover_boolean_mobius_thm4223.out)
 
 <!-- provenance: slack-equation:1797179066.779799#1 -->
+
+## 1797192447.624329 / 1
+
+**Shared numeral only.** [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797192447624329): Euclid’s diagonal address i+j−1 has a negative unit offset.
+
+[Unrelated archival occurrence](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/05-knowledge/results/root_change_carmichael_chamber_20261107/CARMICHAEL_MAP.md): The November inverse-totient audit writes the classical Carmichael–Klee hypothesis as A(m)=1 (a singleton fiber).
+
+<!-- provenance: slack-equation:1797192447.624329#1 -->
+
+## 1797192472.282369 / 1
+
+**Shared numeral only.** [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797192472282369): Euler writes the shifted triangular index i−1 in the four-zero tile.
+
+[Unrelated archival occurrence](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/05-knowledge/results/cauchy_carmichael_forced_core_borrow_13_power_certificates_20261211.md): The forced-core totient support lemma uses exponent one as the exact threshold at which a prime can be removed by the stated support-preserving replacement.
+
+<!-- provenance: slack-equation:1797192472.282369#1 -->
