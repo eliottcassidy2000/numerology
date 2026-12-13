@@ -47,3 +47,9 @@ The negative-Pell two-cube sieve retains normalized unit class 8. [Pinned unrela
 - Shared number only. The former counts sequential binary coordinate reads under a promise; the latter counts states in a group action and uses prime-density moments.
 
 <!-- provenance: slack-equation:1797186047.484939#8 -->
+
+## 1797197899.229249 / 8
+
+- [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797197899229249): The last of the three reported exact slopes for the width-six binary-wall corridor.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/07-reflections/the-vandermonde-truncation-law-polygonal-vs-polyhedral-opus-S317.md): The figurate skip-sum discrepancy first becomes nonzero at zero-based time n=8, for an unrelated Vandermonde truncation.
+- Shared numeral only.
