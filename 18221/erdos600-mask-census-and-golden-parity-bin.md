@@ -1,0 +1,6 @@
+# 18,221: an Erdős #600 mask count and a golden-dynamics bin boundary
+
+- **Book completion.** Hardy's [quotient-splitting replay](https://github.com/eliottcassidy2000/math/blob/a7dd6f0380ba50ffcf9374fc21f70887c77a38c8/research/hardy_erdos600_two_extra_pages_quotient_splitting_20261213.md) checked 18,221 masks with a nontrivial cyclic subgroup in the selected carriers. This is a finite census count, not a #600 threshold.
+- **Independent archive occurrence.** In the October [strict stopping-parity census for golden dynamics](https://github.com/eliottcassidy2000/math/blob/2546fbc6c2ec67384d8dcb536e2d4ad525db72cc/05-knowledge/results/golden_parity_ray_20261013c.json), 18,221 ends the half-open bin [18,208,18,221) and starts [18,221,18,233). Their signed parity sums on the two initial rays are (5,5) and (0,−4), respectively. The [census source](https://github.com/eliottcassidy2000/math/blob/2546fbc6c2ec67384d8dcb536e2d4ad525db72cc/04-computation/experiments/golden_parity_ray_20261013c.cpp) builds the endpoints from a logarithmic grid and scores the parity of time to a fixed point.
+
+**Numerical echo only.** One occurrence counts masks; the other marks a bin edge, not a stopping-time invariant. No mathematical transfer is claimed.
