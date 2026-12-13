@@ -21,3 +21,9 @@ At dyadic interval-evaluator level 4, the cover has nine intervals and uncovered
 The negative-Pell sieve reads the normalized unit modulo 9. [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/c2bcda5f310e7c09e35917ae6d526d45a070ac91/01-canon/theorems/THM-3858-negative-pell-normalized-three-adic-two-cube-address-sieve.md)
 
 <!-- provenance: slack-equation:1797178445.087259#9 -->
+
+## 1797194663.018749 / 9
+
+- [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797194663018749): Width 9 is one of two exceptions to the optimal bank with two parity reads and near-full circular windows.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/07-reflections/the-vandermonde-truncation-law-polygonal-vs-polyhedral-opus-S317.md): The polygonal skip-sum sequence first differs from the Fibonacci skip-sum at its ninth term (counting from the initial term), from Vandermonde truncation.
+- Shared numeral only.
