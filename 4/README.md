@@ -79,3 +79,9 @@ The endpoint-Prony branch inequality gives a sharp factor 1/4 for the larger of 
 [Unrelated archival occurrence](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/05-knowledge/results/cauchy_carmichael_forced_core_borrow_13_power_certificates_20261211.md): The inverse-totient support certificate starts from a marked unitary factor 4·13^(k+1).
 
 <!-- provenance: slack-equation:1797193154.220869#4 -->
+
+## 1797193937.902969 / 4
+
+- [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797193937902969): The hidden-lap example has four cut vertices.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/01-canon/theorems/THM-1360-figurate-stagger-atlas-pisot-ladder-proth-mersenne-relational.md): Degree-four Fourier truncation is not used here: instead, the figurate stagger atlas records the independent plastic recurrence x⁴=x³+1 at stagger s=3.
+- Shared numeral only.
