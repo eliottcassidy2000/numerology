@@ -1,0 +1,6 @@
+# 256: a cut-history fiber and a Laurent leading-coefficient denominator
+
+- **Tournament occurrence.** At order seven, the largest fiber of the two-endpoint cut-birth history has 256 physical complement lines. The count is for lines in the Hamilton-spine tile cube, not isomorphism classes. The [exact cut-history inverse and census](https://github.com/eliottcassidy2000/math/blob/df66ca2fed80fd29ab0ebe8464ab9104ebcacfd7/research/tournament_topology_colored_geodesics_and_cut_history_inverse_20261213.md) checks that the grouped counts match the interval scan.
+- **Independent archive occurrence.** In the [conditional quadratic-ring cube descent, THM-2360, equations (15)–(18)](https://github.com/eliottcassidy2000/math/blob/0a9b80060c9cd96ba99ba1e48e2896a0927b3113/01-canon/theorems/THM-2360-degree-eighteen-quadratic-ring-cube-descent.md), the two Laurent endpoint coefficients are `(7b+c)/32` and `(7b−c)/32`. Their product is `−a³/256`, because `c²=4a³+49b²`. The nonzero endpoint product certifies that clearing the Laurent powers gives the stated degree without cancellation, under the archive's hypotheses.
+
+The first occurrence counts compatible boards. The second is an arithmetic scale factor after cancellation. No structural identification is claimed.
