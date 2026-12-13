@@ -285,3 +285,11 @@ In the December five-spoke finite incidence construction, two distinct translate
 The Pollock sieve archive treats its nonsplit quadratic form as a scalar norm from the degree-two finite extension of F_p. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/d46e7a97a74090896eab41640d9f65531e843947/05-knowledge/results/pollock_prime_palette_uniform_sieve_20261210.md).
 
 <!-- provenance: slack-equation:1797198401.480729#2 -->
+
+## 1797197890.640889 / 2
+
+**Shared numeral only.** 2 describes the dimension of each dihedral representation type in 3·27·2=162. [Equation and first association](https://app.slack.com/archives/C0CR5PHT4LR/p1797197890640889).
+
+The October reflection explicitly uses the compositum of two apex quadratic fields, Q(√−3) and Q(√−7), in its Lonely Runner comparison. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/8831b1a40bea324b69888af4d3b53fa91e48670c/07-reflections/the-excess-counts-the-rare-and-self-mirrored.md).
+
+<!-- provenance: slack-equation:1797197890.640889#2 -->
