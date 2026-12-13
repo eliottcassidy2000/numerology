@@ -1,0 +1,6 @@
+# 241: a probe-rate denominator and a prime cap
+
+- In dimension three, the exact leading scalar-probe rate for detecting eight transverse edits is **480/241**. The shell volume before normalizing the rate is 241/4. [Lagrange's basis-and-circuit calculation](https://github.com/eliottcassidy2000/math/blob/0694abd28f0bdb37ee8728adb84a26d7917d3da2/research/additive-seam-circuit-bank-all-edit-radii.md) and [unrestricted-degree extension](https://github.com/eliottcassidy2000/abstract-structures/blob/cea01fe289ff7798bf2e8ededf0227014e6bc3b7/matrix-tournament/additive-seam-all-sparse-edit-probe-rates-tree-shells.md).
+- In the separate depth-122 Gilbreath guard problem, **241** is the sharp common largest prime needed to cover all twelve oriented frozen height-seven gap-20 words with the allowed residue guards. Eight words need this cap; four work with 239 instead. This is a CRT covering statement, not a certificate of actual prime occurrence. [Gauss's guard-cap proof](https://github.com/eliottcassidy2000/math/blob/c8c15e9f9b321633c205bccbed11e8162c9c9dd3/05-knowledge/results/gauss_gilbreath_gap20_exact_guard_cap_241_20261212.md).
+
+Here the same number is a normalized shell denominator and a largest guard prime, with no implication between them.
