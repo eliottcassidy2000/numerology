@@ -96,3 +96,9 @@
 - New occurrence: In the fixed-optimum seam, 3 is the numerator coefficient of the exact single-transverse-edit detection cost 3q/2. It is also the quotient codimension appearing in the distinct cheap-edit cost q(n−3)/2. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/1c29d647425ef6b2bff51c03de940417ab81ed54).
 - Unrelated archive occurrence: The Berggren descendant-angle recurrence normalizes the level-n word count by 3^n, one letter at each of three child transformations. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/9afb6390d669d03fe33906f653e724da2757bb54/07-reflections/berggren-descendant-angle-language-density-and-rxtx-41-echo-codex-20260816.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797135251.042289 / 3
+
+- New occurrence: Modulo 3, an affine four-point total loses the potential term f(x)+f(y) on each edge, since each vertex contributes three times. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/347b87865c460fde0e1410b21c803b4dc8326cc3).
+- Unrelated archive occurrence: A Collatz forcing-cocycle calculation changes integer coordinates by X=3s+1. Here 3 is the slope of the coordinate map, not a modulus or checksum multiplicity. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/8ab6b3e3582f4b311c14c48d1a8e79d5635aa6c3/01-canon/theorems/THM-4813-collatz-numerator-coordinate-forcing-cocycle-gauss-sum-intertwiner-and-sharp-spectral-exception-budgets.md).
+- Shared numeral only; no mathematical relationship is claimed.
