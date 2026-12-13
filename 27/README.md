@@ -24,3 +24,11 @@ The weight of a return word is not the seed of its parity process, and no equiva
 [Unrelated archival occurrence](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/05-knowledge/results/littlewood_elliptic_27_frobenius_trace_and_pythagorean_moore_tower_20261212.md): An elliptic curve over F₂₇ has 27 rational points and Frobenius polynomial X²−X+27.
 
 <!-- provenance: slack-equation:1797193936.033809#27 -->
+
+## 1797197890.640889 / 27
+
+**Shared numeral only.** 27 is the multiplicity factor in 3·27·2=162. [Equation and first association](https://app.slack.com/archives/C0CR5PHT4LR/p1797197890640889).
+
+The archived exact quartic discriminant check extracts a factor −27·2¹⁴ in its normalized family. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/8831b1a40bea324b69888af4d3b53fa91e48670c/04-computation/jc2_quintic_parameter_rational_collapsed_cubic_thm3917.py).
+
+<!-- provenance: slack-equation:1797197890.640889#27 -->
