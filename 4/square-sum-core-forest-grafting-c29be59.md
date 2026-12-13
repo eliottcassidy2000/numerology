@@ -1,0 +1,3 @@
+# 4: forest compiler exponent and a Berggren norm coefficient
+
+The [seeded square-sum compiler](https://github.com/eliottcassidy2000/abstract-structures/blob/c29be59bf9b29b720e957b29d6b67fbf41ccc690/abstract-concepts/square-sum-core-forest-grafting-and-rank-windows.md) gives a cap of exponent 4+o(1) in forest order without a fixed core. The unrelated [Berggren U-spine calculation](https://github.com/eliottcassidy2000/math/blob/fd3c33c9a478c055e3c6a2ebf2d05cb274dee851/01-canon/theorems/THM-3370-berggren-two-cube-biquadratic-norm-collision.md) has the exact identity Q_r=4r(r+1)+3. The first 4 concerns growth of a labeling bound; the second is an exact quadratic coefficient. Coincidence only.
