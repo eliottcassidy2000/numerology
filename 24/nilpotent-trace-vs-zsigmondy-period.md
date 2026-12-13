@@ -1,0 +1,5 @@
+# 24: a trace valuation and a covering period
+
+- **Seminar occurrence:** In the weighted 64th matrix trace, the stated dyadic residual-nilpotence and input-precision hypotheses force the change to be divisible by 2^24, and the paper gives an attaining example. Here 24 is a valuation threshold. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797142239731799) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/8c4bd530cbba8fa01d55aca636f07a02a050229a).
+- **Unrelated occurrence:** 24 is the least base-2 Zsigmondy-wheel covering period with odd part 3 in the archived Riesel/Sierpiński construction. Here 24 is a modular period for a residue-class cover. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b5e79967755c60fcd7fdd3ed0183a6e5e475a8b8/01-canon/theorems/THM-5254-zsigmondy-wheels-covering-periods-for-k-2-n-plus-minus-1-reduce-to-the-odd-part-least-periods-24-80-112-the-classical-covering-sets-are-full-wheels-and-the-riesel-primes-meet-24-only-through-von-staudt-clausen.md).
+- The shared numeral is not a claim of equivalence or implication.
