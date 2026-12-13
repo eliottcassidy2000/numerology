@@ -40,3 +40,11 @@ The unrelated March transfer-matrix discriminant is 4x(x²−11x−1), with coef
 - Current occurrence: 11 is the number of vacancies in the lower-weight mod-17 corners and the denominator in the factor ratio 12/11. [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1797193456884049) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/78cb18e433224be102f71174b466f75b79b1eee0).
 - Unrelated archive occurrence: The June danger-circulant archive uses 11 as the number of runners for the explicit speed set {2,6,8,9,10,11,13,14,17,19} with the reported exact gap 3/31; this is not an all-speed optimality claim. Here 11 counts runners, not vacancies. [Pinned record](https://github.com/eliottcassidy2000/math/blob/7237a27337a0062c2c670a74bf1c57c340023e48/agents/kind-pasteur/inbox/MSG-1146-from-klein-2026-06-30-klein-2026-06-30-s36-the-cove.md).
 - Shared numeral only; no structural identification is claimed.
+
+## 1797197150.749739 / 11
+
+**Shared numeral only.** The one controlled local bonus has denominator 11 in `12/11`. [Current result](https://github.com/eliottcassidy2000/math/commit/495e875cdbe9a4d31c80ee2e71ec1a0aa12d8f03) · [Equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797197150749739).
+
+The projective action experiment uses the group `PSL(2,11)` acting on the projective line over the field with 11 elements. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/7237a27337a0062c2c670a74bf1c57c340023e48/04-computation/experiments/eleven_icosahedron_paley_psl211_20261014.py).
+
+<!-- provenance: slack-equation:1797197150.749739#11 -->
