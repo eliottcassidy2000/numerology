@@ -39,3 +39,11 @@ The negative-Pell sieve reads the normalized unit modulo 9. [Pinned unrelated ar
 - [Current setup](https://github.com/eliottcassidy2000/math/blob/d813088267dd7011ade25dd1084348092227c4ed/research/gilbreath_sparse_contact_two_three_probe_density_20261213.md): The four-contact bound 2(n−16)/9 used width 9. This records the stated occurrence, not a claim that its older lower bound is sharp.
 - [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/b5b09a744ed4a02ee4768b15fcf8f325923ffc1a/05-knowledge/results/square_sum_paths_20261014.out): 9 is the last label of the explicitly listed 15-vertex square-sum path, opposite endpoint 8.
 - Shared integer only.
+
+## 1797200756.568519 / 9
+
+**Shared numeral only.** In the width-nine raw wall-read model, the two- and three-contact rate is written as n/8 + O(1), and the four-contact lower bound as 2(n−16)/9. The four-contact rate was subsequently sharpened to full reads. [Original bound](https://github.com/eliottcassidy2000/math/blob/d813088267dd7011ade25dd1084348092227c4ed/research/gilbreath_sparse_contact_two_three_probe_density_20261213.md) · [Refinement](https://github.com/eliottcassidy2000/math/blob/1b6a5f1b7d6ab5b6073a0c0444e1cdb3987c3293/research/gilbreath_sparse_contact_full_raw_read_threshold_20261213.md) · [Equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797200756568519).
+
+In the modular bridge, the Sylow set factorization uses C₃² of order 9. That factor is not a cyclic 9-clock and the group has exponent 6. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/05-knowledge/results/modular_789_bridge_20261116/README.md).
+
+<!-- provenance: slack-equation:1797200756.568519#9 -->
