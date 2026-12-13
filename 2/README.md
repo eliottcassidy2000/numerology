@@ -307,3 +307,11 @@ The October reflection explicitly uses the compositum of two apex quadratic fiel
 In the moving-P2 cubic normalization, the reduced ramification divisor E₂ is the complete zero divisor of w+2. Here 2 is an additive shift in a principal-divisor identity. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/01-canon/theorems/THM-3963-moving-p2-cubic-normalization-principal-ramification.md).
 
 <!-- provenance: slack-equation:1797200756.568519#2 -->
+
+## 1797204658.869539 / 2
+
+**Shared numeral only.** The exact interval cooling saturation is L=(2^t−2)H: at equality the dyadic fold sequence is forced. [Rigidity proof](https://github.com/eliottcassidy2000/abstract-structures/commit/d59b0622185dfbd2ff5eb064ec8fa42aca7b2168) · [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797204658869539).
+
+In the archived ordered-offset lift, a square occurs exactly when a nonzero difference of offsets appears twice among the six ordered differences. Here two is a repeated-difference threshold, not a fold count. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/05-knowledge/results/petersen_3_5_15_flat_and_spc_20261208/README.md).
+
+<!-- provenance: slack-equation:1797204658.869539#2 -->
