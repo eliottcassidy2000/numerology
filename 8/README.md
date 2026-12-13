@@ -39,3 +39,11 @@ At dyadic interval-evaluator level 8, the exact cover has 87 intervals. [Pinned 
 The negative-Pell two-cube sieve retains normalized unit class 8. [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/c2bcda5f310e7c09e35917ae6d526d45a070ac91/01-canon/theorems/THM-3858-negative-pell-normalized-three-adic-two-cube-address-sieve.md)
 
 <!-- provenance: slack-equation:1797178445.087259#8 -->
+
+## Eight adaptive bits and eight Frobenius states
+
+- In the named 144-cover Selfridge XOR family, Littlewood reports that the worst-case adaptive coordinate cost is exactly eight, before Rule 90 or after any known round (seven binary answers cannot distinguish 144 candidates). [Seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797186047484939) · [Decoder and replay](https://github.com/eliottcassidy2000/math/commit/665cc1629b24985edf2d4b06e858978416b6f72d).
+- In the quintic Frobenius observer audit, the minimum size of a finite S₅-set distinguishing the five transitive quintic groups through the second raw fixed-point moment is eight: six pentagon packets and two discriminant signs. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/709bc16642a69d8d04cf8daeea9a60d3808b5344/research/quintic-frobenius-fixed-point-moment-budget-26-8-6-5.md).
+- Shared number only. The former counts sequential binary coordinate reads under a promise; the latter counts states in a group action and uses prime-density moments.
+
+<!-- provenance: slack-equation:1797186047.484939#8 -->
