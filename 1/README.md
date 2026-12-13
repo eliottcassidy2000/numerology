@@ -83,3 +83,11 @@
 - Research context: The principal channel's interpolation surplus between prime knots is t(1−t) gap²/2. [Pinned proof](https://github.com/eliottcassidy2000/translations/commit/0d083344adb4031113cd867396eb130023cfc936).
 - Unrelated occurrence: In the earlier Lonely Runner band lift, the strict integer constraint gives 14r≥q+1, and the unit margin survives introduction of the next scale. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/90b87e55c59828a3cc8735fe110d2cca205377f2/01-canon/theorems/THM-694-multiscale-witness-composition.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Registered odd seam and Egyptian-fraction arithmetic
+
+**Shared numeral only.** The all-panels unit pairing condition is φ(n)−1 ≥ k. [Pinned seam analysis](https://github.com/eliottcassidy2000/math/commit/7c4eb8bea7da84e0e77fa4a4bacb9b0d11913948)
+
+The separate March Egyptian-fraction reduction writes 3/N as 1/b+1/c. [Pinned March archive](https://github.com/eliottcassidy2000/math/blob/5aa765325308b3c7d286f775df12cdcf21f9f6ec/07-reflections/base42-erdos-straus.md)
+
+<!-- provenance: slack-equation:1797142405.106909#1 -->
