@@ -59,3 +59,9 @@ The negative-Pell two-cube sieve retains normalized unit class 8. [Pinned unrela
 - [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797198017731039): The old price 8 in the unequal Lucas path comparison.
 - [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/05-knowledge/results/chanpak_packets_octahedral_20261203/GOLAY.md): The extended Golay code has weight-eight words; an octad has sixteen complementary sites.
 - Shared numeral only.
+
+## Disjoint Gilbreath wall / October archive
+
+- [Wall occurrence](https://github.com/eliottcassidy2000/math/blob/741ffd1cedee66b37fb06597d64047110ddb6daf/research/ramanujan_gilbreath_disjoint_hulls_cut_colors_and_wedge_phase_20261213.md): Depth 8 is the second marked orange wall witness at column 24.
+- Independent older occurrence: [The October knight-tour ledger](https://github.com/eliottcassidy2000/math/blob/b5b09a744ed4a02ee4768b15fcf8f325923ffc1a/04-computation/experiments/chessboard_weave_20261006_knight_rings.py) has board side 8 and ring degree totals 56, 40, 24, 8 from outermost to innermost.
+- Shared numeral only; no implication between the systems.
