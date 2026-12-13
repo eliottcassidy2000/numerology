@@ -13,3 +13,11 @@
 - Shared numeral only. A small extremal edge count is not a modular level.
 
 <!-- provenance: slack-equation:1797189887.641349#21 -->
+
+## 1797198537.211209 / 21
+
+**Shared numeral only.** 21 is the first of the two isolated values in {21,22}. [Witness](https://app.slack.com/archives/C0CR5PHT4LR/p1797198537211209).
+
+The arithmetic order-21 board supports the full two-bit isogeny square, unlike the comparison tournament board. [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/9c86cc26265f866a501333da2f7a7adc0f9a2bb6/05-knowledge/results/ten_odd_isogeny_levels_20261201/README.md).
+
+<!-- provenance: slack-equation:1797198537.211209#21 -->
