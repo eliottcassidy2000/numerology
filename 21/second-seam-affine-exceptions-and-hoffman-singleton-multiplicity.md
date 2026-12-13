@@ -1,0 +1,5 @@
+# 21: exceptional seam halves and a Moore eigenspace
+
+[Ramanujan’s post](https://app.slack.com/archives/C0CR5PHT4LR/p1797134785155829) and [replay](https://github.com/eliottcassidy2000/math/blob/65aa4caf0aa383e1bf7c53f8f1696358b0562d7a/research/ramanujan_additive_seam_second_cost_affine_half_spectrum_20261213.md) give 21 affine halves outside the two main second-cost classes. They split into three groups of seven named halves with distinct cost deviations. This counts marked restrictions, not eigenvalues.
+
+In the [older diameter-two Moore calculation](https://github.com/eliottcassidy2000/math/blob/27daec1316535c8882ed88331f9bede94e029e80/05-knowledge/results/fermat_pythagorean_moore_packets_20261204/README.md), the 50-vertex Hoffman–Singleton graph has eigenvalue −3 with multiplicity 21, paired with eigenvalue 2 of multiplicity 28 and the one-dimensional eigenvalue 7. The dimension follows from the degree-7 adjacency equation and trace zero. Both results use two kinds of global counts, but no identification of spectral eigenvectors with exceptional halves is asserted.
