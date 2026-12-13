@@ -1,0 +1,4 @@
+# 73 · modular guard, automaton factor, and a simplex count
+
+- [The marked automaton and Selfridge comparison](https://github.com/eliottcassidy2000/math/commit/379481238f6570bcc3e13961725a77e6cf0f42d4) has 511=7·73 as the Rule 90 period on the 27-clock. The same 73 guards n≡3 mod 9 in the 78,557 cover; these reads concern different operators.
+- An unrelated counting occurrence in the [archived five-rank computation](https://github.com/eliottcassidy2000/math/blob/4bc940cf989e677dad6a0f71942af9b70dc98052/05-knowledge/results/simplex_tournament_mod18_20261205/STAIRCASE-FOREST-FIVE-RANKS.md#3-the-unsigned-arithmetic-and-an-exact-nearby-theorem): exactly 73 rank-six simplex values, including zero, are at most 250,000,000. This counts integer values below a cutoff and does not provide a guard or an automaton eigenvalue.
