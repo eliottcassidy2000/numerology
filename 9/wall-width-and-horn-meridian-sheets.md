@@ -1,0 +1,5 @@
+# 9: sparse wall width and minimal holonomy degree
+
+- **Gilbreath strip.** Width 9 has dyadic period 16 and an eight-position impulse mask. One contact can be detected by two reads; with two or three possible contacts, the sharp leading raw read budget is n/8. [Sparse contact theorem](https://github.com/eliottcassidy2000/math/blob/d813088267dd7011ade25dd1084348092227c4ed/research/gilbreath_sparse_contact_two_three_probe_density_20261213.md).
+- **Different archive occurrence.** For the 420th power of the root meridian in the Alexander horned exterior, the minimum permutation detection degree is **9**. The exponents of A₇ and A₈ are both 420; at degree 9 an element of order 9 prevents that power from being universally invisible. [Exact alternating-sheet archive](https://github.com/eliottcassidy2000/math/blob/d813088267dd7011ade25dd1084348092227c4ed/research/alexander_horned_exterior_alternating_detection_degrees_20261213.md).
+- **Numerical echo.** Here 9 is respectively a strip width and a minimum sheet count. The marked detection problems can be compared, but a dyadic launch cancellation is not permutation holonomy.
