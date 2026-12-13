@@ -1,0 +1,5 @@
+# 79: an anchored prefix endpoint and a finite-field Petersen parameter
+
+- Omitting 19,47,53,71 from the primes 3 through **79** creates a first nonbinary apex despite all shelves merging. Three single reinsertions make the last height 0 without changing its parity. [Marked omission and reinsertion replay](https://github.com/eliottcassidy2000/math/blob/057f8d52c82e505d666ba606ad0f78297f2cf9b7/research/gilbreath_one_omission_binary_tail_scan_20261213.md).
+- An independent October finite-field unit-distance census has a zero Petersen count at q=73 and a positive count at q=**79** (768 under the archive's counting convention). In that finite test the count is positive at every prime q from 79 through 397. [Exact Petersen census](https://github.com/eliottcassidy2000/math/blob/9516c6e30898019a4c6dce04bedf16c2af1b6ece/04-computation/experiments/petersen_law_20261018/petersen_count_400.out).
+- **Numerical echo only:** one number ends a selected prime list, while the other specifies the field in a finite unit-distance graph.
