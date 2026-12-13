@@ -114,3 +114,11 @@
 - [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797198017731039): The old price 3 in the unequal Lucas path example.
 - [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/01-canon/theorems/THM-1360-figurate-stagger-atlas-pisot-ladder-proth-mersenne-relational.md): The independent figurate stagger atlas gives x⁴=x³+1 at shear three.
 - Shared numeral only.
+
+## 1797198401.480729 / 3
+
+**Shared numeral only.** The worked sharp seed starts with heights (2,3,0,…). [Pinned proof](https://github.com/eliottcassidy2000/math/commit/bd9fbd269dda4c775c0bd8fe76e1a2f43a6e69bc) · [Equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797198401480729).
+
+The Coxeter/tribonacci computation uses degree three in x³−x²−x−1 to define the positive tribonacci root. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/d46e7a97a74090896eab41640d9f65531e843947/04-computation/coxeter_three_infinity_s131.py).
+
+<!-- provenance: slack-equation:1797198401.480729#3 -->
