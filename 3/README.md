@@ -102,3 +102,9 @@
 - New occurrence: Modulo 3, an affine four-point total loses the potential term f(x)+f(y) on each edge, since each vertex contributes three times. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/347b87865c460fde0e1410b21c803b4dc8326cc3).
 - Unrelated archive occurrence: A Collatz forcing-cocycle calculation changes integer coordinates by X=3s+1. Here 3 is the slope of the coordinate map, not a modulus or checksum multiplicity. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/8ab6b3e3582f4b311c14c48d1a8e79d5635aa6c3/01-canon/theorems/THM-4813-collatz-numerator-coordinate-forcing-cocycle-gauss-sum-intertwiner-and-sharp-spectral-exception-budgets.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## 1797193937.902969 / 3
+
+- [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797193937902969): The hidden-lap four-cut family needs an extra bit modulo 3; modulo 5, the two magnitudes are distinguishable.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/07-reflections/the-vandermonde-truncation-law-polygonal-vs-polyhedral-opus-S317.md): The independent polygonal-versus-simplex atlas identifies three initially coincident columns: ones, naturals, triangular numbers.
+- Shared numeral only.
