@@ -5,3 +5,11 @@
 - New occurrence: In Hadamard's affine-polar tensor insertion result, 9 is denominator of the gain 2/9. [Source result](https://github.com/eliottcassidy2000/math/commit/6cb3a9ce8ede78dc368c4f78ae14f2c9b4546adc).
 - Unrelated archive occurrence: The September elliptic prime-shell synthesis marks H=9G for its positivity test; the child maps fail to preserve positivity in that construction. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/05-knowledge/results/prime_shells_20260921_synthesis.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## A203069 collar calculation and a separate archive occurrence
+
+**Shared numeral only.** Neither collar is certified in 2/9 of the surviving residue classes at cutoff 13. [Pinned calculation](https://github.com/eliottcassidy2000/math/commit/11fd04679fc033bc7e33b3aaeacece487f5850dc).
+
+At dyadic interval-evaluator level 4, the cover has nine intervals and uncovered measure 9/14. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/307948d7db7b85df55b7bcab4c662756f84ee45c/05-knowledge/results/lrc_mu_evaluator_emitter_boxeph_S17.out).
+
+<!-- provenance: slack-equation:1797141745.059849#9 -->
