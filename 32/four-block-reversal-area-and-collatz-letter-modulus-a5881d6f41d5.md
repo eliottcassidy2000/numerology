@@ -1,0 +1,6 @@
+# 32: a masked-product reversal area and a Collatz letter modulus
+
+- **Precision curve.** The [public rectangular four-block census](https://github.com/eliottcassidy2000/math/blob/a5881d6f41d5dbe7ff2f9e8d9c268be44dc0f3cb/research/gauss_rectangular_four_block_two_reversals_minimal_20261213.md) uses the exact cutoff `S <= 32` for retained area in the integer area-list replay. It reports first retained area 32 for two strict precision-curve reversals at equal cut ranks: the lists (2,2,14,14) and (1,5,8,18) each sum to 32, realizable by four single rows. This is a result within the four-paired-block model and its stated census.
+- **Unrelated archive occurrence.** [THM-4601, proof (iii)](https://github.com/eliottcassidy2000/math/blob/096df1601dbeb58f09e5453c0204d38eb822a64b/01-canon/theorems/THM-4601-two-anchor-reduction-of-the-residual-first-reset-two-branch.md#proofs) uses the exact first congruence x ≡ 1 (mod 32) in the successive 32, 64, 128 checks for the prescribed letters on the K → K−3 deletion-child branch. This is a local 2-adic modulus, not a statement about all Collatz trajectories.
+
+Numerical coincidence only. No mechanism connects the extremal retained area to the 2-adic modulus.
