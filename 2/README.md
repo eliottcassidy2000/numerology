@@ -137,3 +137,9 @@
 - Research context: The principal channel's interpolation surplus between prime knots is t(1−t) gap²/2. [Pinned proof](https://github.com/eliottcassidy2000/translations/commit/0d083344adb4031113cd867396eb130023cfc936).
 - Unrelated occurrence: In the June distance-graph comparison, the circular connection kernel uses J₀(2π|ξ|). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b90753aff689c5dd1924eaf06eb0f4de9f7c0438/07-reflections/distance-graph-unification-s683.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797135143.021049 / 2
+
+- New occurrence: The uniform direct-probe coefficient d(d+1)/(2d+1) applies in every quotient dimension d≥2. Here 2 is both the coefficient in the denominator and the first covered dimension. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/df870df4fa7fda1f4a0b7f907e9c31be1f248926).
+- Unrelated archive occurrence: The Lucas/summand-graph note uses the alternate decomposition 6=2+4 in its analysis of why summand pairs reach the node 6. The numeral 2 is a summand, not a query parameter. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e992a76d60dac6308eecc55ff4983922f50751b4/07-reflections/lucas-summand-graph-zeckendorf-geometry.md).
+- Shared numeral only; no mathematical relationship is claimed.
