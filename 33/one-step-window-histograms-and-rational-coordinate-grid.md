@@ -1,0 +1,4 @@
+# 33: window histograms and rational coordinates
+
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797182296847169): at tournament order six, the labeled suffixes give 33 distinct next-window histograms; an exact hidden-state model for all observed words still needs 64 states. [Pinned calculation](https://github.com/eliottcassidy2000/math/blob/b431cf32181346f5f8f6f6f3eda2de45017cc6d2/research/tournament_tiling_end_overlap_fibonacci_memory_20261213.md#4-even-a-hidden-state-model-cannot-compress-order-five-or-six).
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/e8833192b7f9ebd044c13a1805ad6cdae78e747d/05-knowledge/results/jacobian_elliptic_bridge_20261016c.md): the finite Jacobian–elliptic replay uses the 33 distinct rational coordinates n/d with −7≤n≤7 and 1≤d≤3, after reducing duplicates. This is an input-grid cardinality, not a count of observation types or a claim about global Jacobian invertibility.
