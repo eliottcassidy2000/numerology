@@ -1,0 +1,7 @@
+# 17
+
+- Nemenyi’s one-apex Hamilton read includes 17 as the marked switch-count shift in the residue (H-H_0 = w(w-17)/8) modulo every odd modulus in the specified equally spaced construction. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797007147668749) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/e23e6870ce57d2d03a96cd7c63033bc42645af8f/05-knowledge/results/hamilton_one_apex_all_odd_moduli_quadratic_switch_weight_20261211.md).
+- In October's square-sum archive, 17 is a new endpoint in the graph on the first 17 positive integers, attached to 8 by the square sum 25. The earlier 15-chain has ends 8 and 9; 17 and 16 extend those ends. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/211ab1a1c1d1cbc2ab1515142c6c22de5836fdeb/05-knowledge/results/monster_levels_square_sum_7_21_20261022.md).
+- Shared numeral only. The square-sum endpoint construction does not supply the residue polynomial.
+
+<!-- provenance: slack-equation:1797007147.668749#17 -->
