@@ -1,0 +1,6 @@
+# 92: adaptive certificate length and a Paley feedback count
+
+- **Live occurrence.** For the 83-hit cooling certificate with fixed binary input model and adaptive linear readout, the shortest distance-three encoding uses 90 initial replies; two targeted audits give the sharp worst-case total 92 against two bad replies. [Peer proof](https://github.com/eliottcassidy2000/math/blob/1bc4d7f7dd38af8580cbe95711af60429f8c38ed/research/shannon_gilbreath_adaptive_two_three_lies_exact_20261213.md) · [Hardy independent proof](https://github.com/eliottcassidy2000/math/blob/3e53aea147a1a813a5379088583740999257655a/research/hardy_gilbreath_adaptive_cooling_up_to_six_lies_20261213.md).
+- **Unrelated October occurrence.** The minimum number of backward arcs in a linear order of the Paley tournament on 23 vertices is 92. The pinned exact subset recursion appends each possible last vertex; replaying its 2^23 subsets independently gives 92. [Pinned archive commit](https://github.com/eliottcassidy2000/math/commit/604ec71e1bc4bde6b842d9dd53e3ae4cfea823cb) · [Recurrence implementation](https://github.com/eliottcassidy2000/math/blob/604ec71e1bc4bde6b842d9dd53e3ae4cfea823cb/04-computation/experiments/paley_exception_budgets_20261027.cpp).
+
+One is an error-resilient read count and the other an orientation-edit count. No transfer is claimed.
