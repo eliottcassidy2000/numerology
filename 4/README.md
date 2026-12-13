@@ -47,3 +47,11 @@
 - New occurrence: Signed triangle fluxes measured modulo 4 on consecutive subpaths recover all free chord bits of a marked tournament. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/5c16844e8dfbd541e0af2b78175ab8fa3c3aef77).
 - Unrelated archive occurrence: The August four-bit Fourier-cone theorem represents an unbiased pairwise-independent four-sign law by its four cubic Walsh moments and a quartic moment. This is an exact local probability and orthogonal-array classification, not a Hadamard completion result. [Pinned record](https://github.com/eliottcassidy2000/math/blob/c07ef0ffb127f73c3689d700820d21c2af9c2295/01-canon/theorems/THM-3396-four-bit-pairwise-independent-fourier-cone.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Shared prime cache and sharp Prony branch factor
+
+**Shared numeral only.** Prefix sum bands are indexed by v₂(sum−1); the rank-three comparison at coverage 7/8 gives coefficients 7/4 for shared prime values, 9/4 per XOR, and 4 for unordered pairs. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/974e9292c92700da80176f1934bbb185bcad2381)
+
+The endpoint-Prony branch inequality gives a sharp factor 1/4 for the larger of the two squared norms. [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/45c4819737f00152738e9bce68e1272d41b0bf6f/01-canon/theorems/THM-2408-endpoint-prony-resultant-clock-separation-and-shared-node-boundary.md)
+
+<!-- provenance: slack-equation:1797178445.087259#4 -->
