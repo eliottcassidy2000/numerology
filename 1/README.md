@@ -155,3 +155,11 @@ The unrelated August tournament witness has 85 directed Hamilton paths and exact
 The unrelated binary quadratic form audit records class number one for discriminant −43. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/7237a27337a0062c2c670a74bf1c57c340023e48/05-knowledge/results/five_eleven_fifteen_thirtythree_frobenius_and_relays_20261208.md).
 
 <!-- provenance: slack-equation:1797197589.680099#1 -->
+
+## 1797198401.480729 / 1
+
+**Shared numeral only.** The sharp dyadic retirement formula is N−1. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/bd9fbd269dda4c775c0bd8fe76e1a2f43a6e69bc) · [Equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797198401480729).
+
+The independent E8 audit computes determinant one from the Cartan matrix of the explicitly realized simple roots. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/d46e7a97a74090896eab41640d9f65531e843947/05-knowledge/results/s92_prime_powers_quaternions_bases_20261111/audit/proof-5135/a3_e8.py).
+
+<!-- provenance: slack-equation:1797198401.480729#1 -->
