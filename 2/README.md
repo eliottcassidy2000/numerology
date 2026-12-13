@@ -297,7 +297,7 @@ The October reflection explicitly uses the compositum of two apex quadratic fiel
 ## Raw wall-probe density / independent square geometry
 
 - [Current setup](https://github.com/eliottcassidy2000/math/blob/d813088267dd7011ade25dd1084348092227c4ed/research/gilbreath_sparse_contact_two_three_probe_density_20261213.md): The four-contact lower bound has coefficient 2 in 2(n−16)/9. This records the stated occurrence, not a claim that its older lower bound is sharp.
-- [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/b06b8ede5ec8bdcf8f8147871a726508aa580343/05-knowledge/results/zenodo_square_20260925.md): The separate September Euclid chart uses coefficient 2 in c+b=(m+n)², with b=2mn.
+- [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/b06b8ede5ec8bdcf8f8147871a726508aa580343/05-knowledge/results/zenodo_square_20260925.md): The separate September Euclid chart has coefficient 2 in b=2mn, the even leg of a primitive Pythagorean triple.
 - Shared integer only.
 
 ## 1797200756.568519 / 2
