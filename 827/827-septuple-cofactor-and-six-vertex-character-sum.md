@@ -1,0 +1,6 @@
+# 827: a prime cofactor and a character-sum magnitude
+
+- **Chan–Pak / Riemann, 2026-12-13.** Two tournaments have respectively 827 and 5789 = 7·827 directed Hamiltonian paths. The second uses the seven-site carousel in a marked four-site host. The counts are verified by endpoint subset DP, and the 7 in the second count is also a free action on its ordered paths. [Slack equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797180972166189) · [pinned proof](https://github.com/eliottcassidy2000/math/blob/4b3bcaa17e84cc15e94138c93e502764e95f1891/research/chan-pak-sevenfold-counts-refine-eight-board-orbit.md).
+- **Independent occurrence in the older archive: magnitude of a finite-field sum.** The Paley six-vertex core calculation reports U/(q(q−1)) = −827 at q=73 for K6−P6. This is a **signed normalized quadratic-character sum on injective assignments of a six-vertex pattern**, with 827 recorded as its magnitude, not a path count. [Pinned output](https://github.com/eliottcassidy2000/math/blob/f16281faad9c430dd66f9fc121fedc9c39c9dfd8/05-knowledge/results/paley_six_vertex_cores_20261014.out).
+
+The shared magnitude supplies no proof in either direction.
