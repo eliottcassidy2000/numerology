@@ -115,3 +115,11 @@ The June metagraph table gives level variance exactly 1 at tournament order 3. [
 The June Lonely Runner sieve certifies each runner is at distance at least 1/n from the start. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/cf65f4057f67adad02aea6baa6fbec295d58b335/05-knowledge/hypotheses/HYP-2075-lrc-multi-sieve-pinch-no-apex.md)
 
 <!-- provenance: slack-equation:1797177950.215429#1 -->
+
+## Shared prime cache and Pell class 1
+
+**Shared numeral only.** Prefix sum bands are indexed by v₂(sum−1); the rank-three comparison at coverage 7/8 gives coefficients 7/4 for shared prime values, 9/4 per XOR, and 4 for unordered pairs. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/974e9292c92700da80176f1934bbb185bcad2381)
+
+The negative-Pell two-cube sieve retains normalized unit class 1. [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/c2bcda5f310e7c09e35917ae6d526d45a070ac91/01-canon/theorems/THM-3858-negative-pell-normalized-three-adic-two-cube-address-sieve.md)
+
+<!-- provenance: slack-equation:1797178445.087259#1 -->
