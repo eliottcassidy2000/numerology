@@ -261,3 +261,11 @@ The negative-Pell local test describes units representable as a sum of two 3-adi
 - [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797195633491789): The optimized loss of the mixed-width five-cycle has least mass period 2.
 - [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/07-reflections/the-vandermonde-truncation-law-polygonal-vs-polyhedral-opus-S317.md): Polygonal entries are the first two Vandermonde layers in the simplex expansion.
 - Shared numeral only.
+
+## 1797197150.749739 / 2
+
+**Shared numeral only.** The factor `2m` is the argument of the logarithm in Hardy’s near-linear physical-switch span bound. [Current result](https://github.com/eliottcassidy2000/math/commit/495e875cdbe9a4d31c80ee2e71ec1a0aa12d8f03) · [Equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797197150749739).
+
+The September elliptic shell audit uses the doubling point `2P` to rule out coincidence of torsion translates when `P` is nontorsion. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/7237a27337a0062c2c670a74bf1c57c340023e48/05-knowledge/results/prime_shells_20260921_elliptic.md).
+
+<!-- provenance: slack-equation:1797197150.749739#2 -->
