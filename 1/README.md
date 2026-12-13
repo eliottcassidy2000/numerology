@@ -177,3 +177,11 @@ The independent E8 audit computes determinant one from the Cartan matrix of the 
 The archived Sylow/line incidence lattice has the unit Smith factor 1 with multiplicity 1,392, besides one nonunit factor 2. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/05-knowledge/results/kaczynski_sylow_line_incidence_smith_and_gram_radical_20261212.md).
 
 <!-- provenance: slack-equation:1797200756.568519#1 -->
+
+## 1797204226.860439 / 1
+
+**Shared numeral only.** In the marked prime-subsequence example the terminal shelf {1,3} merges to 1 and its common section later goes from 0 to 4. [Current trace](https://github.com/eliottcassidy2000/abstract-structures/blob/2f2da3974109449eb024d38551b942d04a7e492a/abstract-concepts/gilbreath-prime-subsequence-merge-without-binary-apex.md) · [Equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797204226860439).
+
+The simplex-gluing operator I−(ij) has rank one: it is the transposition-root projector up to normalization. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/05-knowledge/results/kaczynski_positive_block_gluing_simplex_p_option_rank_20261211.md).
+
+<!-- provenance: slack-equation:1797204226.860439#1 -->
