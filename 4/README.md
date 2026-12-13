@@ -107,3 +107,11 @@ The Rule 30 transverse-jet audit proves a reconstruction barrier on a physical s
 A nontrivial rational central-sign sector for the quaternion factor has dimension at least four, a representation-theoretic lower bound. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/05-knowledge/results/absolute_shtuka_quaternion_products_full_displacement_20261210.md).
 
 <!-- provenance: slack-equation:1797204226.860439#4 -->
+
+## 1797205140.040239 / 4
+
+**Shared numeral only.** The two-zero cooling clock is (t−4)D+M₄ for even fold counts through D=14H, and (t−3)D+min(2D,6H) for odd counts through D=9H. [Current proof](https://github.com/eliottcassidy2000/abstract-structures/commit/34a04e764754b2c27e7530aedbad86b5f1e5521f) · [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797205140040239).
+
+Four binary norm-sign probes are necessary for the 16 promised tables, even adaptively. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/05-knowledge/results/session112_counting_interfaces_20261030/norms/NORM_SIGNS.md).
+
+<!-- provenance: slack-equation:1797205140.040239#4 -->
