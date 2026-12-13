@@ -151,3 +151,11 @@
 At dyadic interval-evaluator level 1, the cover consists of two intervals. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/307948d7db7b85df55b7bcab4c662756f84ee45c/05-knowledge/results/lrc_mu_evaluator_emitter_boxeph_S17.out).
 
 <!-- provenance: slack-equation:1797141745.059849#2 -->
+
+## Primitive bouquet coefficient and a switching census
+
+**Shared numeral only.** For a bouquet of t even cycles the absolute primitive return coefficient is 2^t(t−1)!. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/f0f8b277baedc98ff54d1e15f645574f70fcc07d)
+
+The unrelated July switching-class replay has exactly two switching classes on three labeled vertices, and its per-class rooted-arborescence sum is 3. [Pinned census](https://github.com/eliottcassidy2000/math/blob/bbc91d542dde5dfcf6bd2976c180877979c0e3b1/05-knowledge/results/arborescence_switching_tree_deathstar_S61c.out)
+
+<!-- provenance: slack-equation:1797142163.357049#2 -->
