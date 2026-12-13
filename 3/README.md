@@ -122,3 +122,11 @@
 The Coxeter/tribonacci computation uses degree three in x³−x²−x−1 to define the positive tribonacci root. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/d46e7a97a74090896eab41640d9f65531e843947/04-computation/coxeter_three_infinity_s131.py).
 
 <!-- provenance: slack-equation:1797198401.480729#3 -->
+
+## 1797197890.640889 / 3
+
+**Shared numeral only.** 3 counts representation types in 3·27·2=162. [Equation and first association](https://app.slack.com/archives/C0CR5PHT4LR/p1797197890640889).
+
+The audited Fibonacci–Berggren transplant has a period-three content law on its marked Pell inputs. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/8831b1a40bea324b69888af4d3b53fa91e48670c/01-canon/theorems/THM-3339-fibonacci-three-ray-berggren-transplant-and-moving-owner-obstruction.md).
+
+<!-- provenance: slack-equation:1797197890.640889#3 -->
