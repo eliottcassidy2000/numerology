@@ -136,3 +136,11 @@ The audited Fibonacci–Berggren transplant has a period-three content law on it
 - [Current exact setup](https://github.com/eliottcassidy2000/abstract-structures/blob/37d2053dff357de76e1c29bc5491c8eb5ec07354/abstract-concepts/gilbreath-four-vertex-all-width-contact-inverse.md): The specified contact at width r=3 requires four individual wall flags.
 - [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/b06b8ede5ec8bdcf8f8147871a726508aa580343/05-knowledge/results/zenodo_square_20260925.md): The rigid equation 2c=2a+b selects a primitive triangle whose odd leg is 3.
 - Shared integer only; no dynamical transfer is claimed.
+
+## 1797204226.860439 / 3
+
+**Shared numeral only.** In the marked prime-subsequence example the terminal shelf {1,3} merges to 1 and its common section later goes from 0 to 4. [Current trace](https://github.com/eliottcassidy2000/abstract-structures/blob/2f2da3974109449eb024d38551b942d04a7e492a/abstract-concepts/gilbreath-prime-subsequence-merge-without-binary-apex.md) · [Equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797204226860439).
+
+The toroidal cellular embedding of K₃,₃ has three hexagonal faces, an Euler-characteristic count. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/05-knowledge/results/area840_torus_f1_permutohedron_20261201/README.md).
+
+<!-- provenance: slack-equation:1797204226.860439#3 -->
