@@ -1,0 +1,6 @@
+# 19 · prime support, a dyadic fringe end, and a graceful obstruction
+
+- [First-25 archive](https://github.com/eliottcassidy2000/math/blob/78f5e2de79feaee790b916ab40a7ac6dfc944337/05-knowledge/results/first25_prime_pi_840_clock_20261204/README.md): 19 is prime rank 8, in the Baby Monster addition beyond Fi22. It is inert for −163.
+- [Paley comparison](https://github.com/eliottcassidy2000/math/blob/78f5e2de79feaee790b916ab40a7ac6dfc944337/01-canon/theorems/THM-135-paley-not-h-max-p19.md): 19 is the first admissible prime where the archived cyclic interval beats Paley in Hamilton-path count. [Odd-pole model](https://github.com/eliottcassidy2000/math/blob/d12080e157ce58a74a3521579ff6958fd99ec9d9/research/ramanujan_odd_pole_dyadic_fringe_petersen_ternary_transport_20261213.md): 19=3+16 ends the initial prime run before 35. No implication between these two thresholds.
+- [Hardy’s graceful palette proof](https://github.com/eliottcassidy2000/math/commit/66780def4582dfc52720696f87bf0e7814668778): n=19 is the first order with an attainable full palette that cannot attain it using only two square sums. The compulsory longest edge closes a five-cycle. This is unrelated to being the eighth prime or to an odd covering width.
+- Companion entries: [3](../3/first25-fi22-and-ternary-port.md), [101](../101/README.md).
