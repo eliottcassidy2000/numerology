@@ -167,3 +167,11 @@ The unrelated July switching-class replay has exactly two switching classes on t
 The separate March Egyptian-fraction reduction uses the prime-factor class 2 mod 3. [Pinned March archive](https://github.com/eliottcassidy2000/math/blob/5aa765325308b3c7d286f775df12cdcf21f9f6ec/07-reflections/base42-erdos-straus.md)
 
 <!-- provenance: slack-equation:1797142405.106909#2 -->
+
+## Odd-seam decomposition and a moment determinant
+
+**Shared numeral only.** The near-bipartite reduction applies to width 2k+1 and resolves arbitrary mixed seams at sufficiently large widths. [Pinned reduction](https://github.com/eliottcassidy2000/math/commit/57789216dc92f92e0e78541cbc45ebcb6261d353)
+
+The unrelated July two-slot moment determinant has mixed coefficient −2 in its three-term discriminant. [Pinned July archive](https://github.com/eliottcassidy2000/math/blob/867d5ece7a20dc68a15722d2c77bda5fdbc9bf1c/01-canon/theorems/THM-3022-two-slot-moment-dichotomy-for-weight-sequences.md)
+
+<!-- provenance: slack-equation:1797142517.715569#2 -->
