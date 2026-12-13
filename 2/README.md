@@ -255,3 +255,9 @@ The negative-Pell local test describes units representable as a sum of two 3-adi
 [Unrelated archival occurrence](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/05-knowledge/results/root_change_carmichael_chamber_20261107/CARMICHAEL_MAP.md): The November totient audit distinguishes the open singleton question from Ford’s established realization of every multiplicity k≥2.
 
 <!-- provenance: slack-equation:1797193154.220869#2 -->
+
+## 1797195633.491789 / 2
+
+- [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797195633491789): The optimized loss of the mixed-width five-cycle has least mass period 2.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/07-reflections/the-vandermonde-truncation-law-polygonal-vs-polyhedral-opus-S317.md): Polygonal entries are the first two Vandermonde layers in the simplex expansion.
+- Shared numeral only.
