@@ -11,3 +11,9 @@
 - New occurrence: 23 is the primary prime of the discriminant group whose marked polynomials differ. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797112625593469) · [Pinned proof](https://github.com/eliottcassidy2000/each-problem/commit/8024225f29f23140d02539eb225e5b18c0d1cc6b).
 - Unrelated archive occurrence: In the LRC14 q=23 squarefree chart, both diagonal data points have analytic mass M=2/23, while their recorded routes differ. [Pinned record](https://github.com/eliottcassidy2000/math/blob/8f462100a6712986ba7f7688e99b6a9f5e5261e0/07-reflections/lrc14-q23-drop-add-haar-square-codex-s201.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Disjoint Gilbreath wall / October archive
+
+- [Wall occurrence](https://github.com/eliottcassidy2000/math/blob/741ffd1cedee66b37fb06597d64047110ddb6daf/research/ramanujan_gilbreath_disjoint_hulls_cut_colors_and_wedge_phase_20261213.md): The unique shortest knight route staying in the chamber uses (23,6).
+- Independent older occurrence: [Square-sum birth 23](https://github.com/eliottcassidy2000/math/blob/b5b09a744ed4a02ee4768b15fcf8f325923ffc1a/05-knowledge/results/square_sum_ports_20261023/README.md) has ports 2 and 13 and produces a Hamilton-path onset.
+- Shared numeral only; no implication between the systems.
