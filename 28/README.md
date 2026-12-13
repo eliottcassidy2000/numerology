@@ -21,3 +21,10 @@ This is a shared integer, not an equivalence between the two settings.
 The exact dyadic interval evaluator gives danger measure 13/28 at level 6. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/307948d7db7b85df55b7bcab4c662756f84ee45c/05-knowledge/results/lrc_mu_evaluator_emitter_boxeph_S17.out).
 
 <!-- provenance: slack-equation:1797141738.176049#28 -->
+
+
+## slack-1797192670.032099 / 28
+
+- New occurrence: Hadamard's cap-10 wheel witness has 28 normalized gaps per 210-displacement lap, and its exact recurrent difference orbit has time period 28. This is a wheel tape, not a prime block. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797192670032099) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/1df59d1ede85253720f5d3ebd3f20743ed3c4f0e).
+- Unrelated archive occurrence: A May composite-denominator Lonely Runner search uses 28 as the grid refinement multiplier in 35,672 = 28·lcm(14,98,182). It is a fixed sampling resolution for an exploratory search, not a period or a disproof. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b40225d4d19e4a1d1e6fa0037f564089e2140181/04-computation/lonely_runner_14_composite_denominator_disproof_s380.py).
+- Shared numeral only; no mathematical equivalence is claimed.
