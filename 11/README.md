@@ -26,3 +26,11 @@
 At dyadic interval-evaluator level 11 there are 523 cover intervals. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/307948d7db7b85df55b7bcab4c662756f84ee45c/05-knowledge/results/lrc_mu_evaluator_emitter_boxeph_S17.out).
 
 <!-- provenance: slack-equation:1797141745.059849#11 -->
+
+## Seven-rotation cutoff and a cubic discriminant
+
+**Shared numeral only.** The stated rotational cutoff concerns the prime interval 11 ≤ p ≤ 765625 at height 7p. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/ee1bee7f251c31b3a71fa7a061aed876c4866524)
+
+The unrelated March transfer-matrix discriminant is 4x(x²−11x−1), with coefficient −11 in the quadratic factor. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/723863c754c324ae8011df893f3f98e806d28fe7/01-canon/theorems/THM-224-golden-exceptional-points.md)
+
+<!-- provenance: slack-equation:1797181310.478869#11 -->
