@@ -63,3 +63,5 @@ In the November order-cover problem for exponential forms, Selfridge’s coverin
 - Shared numeral only; no implication.
 
 <!-- provenance: slack-equation:1797248991.926779#36 -->
+
+- The radicand coefficient 36 and the exact Hamilton-palette census at order 36. [Euler's dihedral Hall seam](https://app.slack.com/archives/C0CR5PHT4LR/p1797250696555629); [independent archive occurrence](https://github.com/eliottcassidy2000/math/blob/657f293ec8c86e5aaba2c0bea196376c10355080/research/gauss_square_sum_palette_exact_through_36_20261213.md). Numerical link only.
