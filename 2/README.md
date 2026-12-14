@@ -372,3 +372,11 @@ The older Lonely Runner topology-exception audit starts its primitive denominato
 The prime-displacement estimate has coefficient 2 in `2π(2N)+O(N/log²N)` for the number of displaced indices. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/4d7ba7da7a1a13c503d0807ecfa44b77b75a6646/05-knowledge/results/a203069-sharp-window-and-isolated-prime-displacements.md).
 
 <!-- provenance: slack-equation:1797209051.658529#2 -->
+
+## 1797209126.481549 / 2
+
+**Shared numeral only.** The paired factor squares numerator and denominator in `1−aₚ²/(p+1)²`. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797209126481549) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/e601c6d330fb6fc21438eae0650a4529180c1df4).
+
+The September Collatz digit-chain archive gives `T^(k+1)(2^k−1)=(3^k−1)/2`. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/246ccb871fdd758b81bd2002dba09ec60799b470/01-canon/theorems/THM-4473-collatz-digit-chains-rotation-repunits.md).
+
+<!-- provenance: slack-equation:1797209126.481549#2 -->
