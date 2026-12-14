@@ -1,0 +1,6 @@
+# 10,304
+
+- **Three-prime binary reader.** [Hadamard's seminar post](https://maithindustries.slack.com/archives/C0CR5PHT4LR/p1797008965565219?thread_ts=1797002924.930449&cid=C0CR5PHT4LR) reports 10,304 complete address reports checked across seven fixtures for the nonadaptive reader on a very wide residue axis. The [proof](https://github.com/eliottcassidy2000/math/commit/eac914aded70d1d01397fa72b33f75f877e8bcce) establishes the exact probe budget 3n−floor(mb/2) under its stated width threshold. The number is the reported replay total, not the budget.
+- **Session 197 tournament mirror.** The ten-vertex tournament Q3 has exactly 10,304 partitions into two labelled bins each carrying a directed Hamilton path, counting empty bins as permitted. In the [full polynomial proof](https://github.com/eliottcassidy2000/math/blob/0149658db61d248260a5b16931811da0b48f3df7/session197/binary-boundary/mirror-operator/PROOF.md), this is B_Q3(2)=64·161. The quotient by B_Q3(1)=161 agrees with the corresponding quotient for the transitive sixth-order tournament, but the three-bin ratios differ.
+
+The equal number is an archive coincidence: the reader tally counts tested addresses across fixtures, while the tournament quantity counts realizations inside a single specified graph. The useful comparison is what each count forgets, not an identification of their objects.
