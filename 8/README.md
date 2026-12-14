@@ -162,3 +162,10 @@ The archived Hoffman–Singleton marked shore exchange has order eight, in contr
 - Current: 8 is the multiplier of m in the joint lower toll for odd divided gaps in Hardy’s dyadic-divisibility prime condition. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797264669945229).
 - Unrelated archive: in a twelve-template arithmetic occupancy model, bounding both g coordinates by G forces any represented Mersenne target to satisfy 2^k−1≤18630·G^8. [Archived bounded-source obstruction](https://github.com/eliottcassidy2000/math/blob/4987d29a4bde7ba9866377697138b7da8e5198da/session201/mersenne-source-bounds/MERSENNE.md).
 - Shared numeral only; the exponent's optimality is not claimed.
+
+<!-- provenance: slack-equation:1797286326.187899#8 -->
+### Equation context (1797286326.187899)
+
+- Current occurrence: The published crossed-triple benchmark sets the cutoff at X=10⁸. Eight is the exponent, not the count of anchors. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/1d92073f51419f6d5c48ca9ad80ca5b5f2d71b34/research/gilbreath_anchor_bank_cubic_scale_offline_savings_20261214.md).
+- Unrelated archive occurrence: The ramified tournament-bank two-level orbit polynomial at p=5 includes 16Q⁸, with eight an exponent of the color count variable. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/5b210080cb0ae1d466639cc54b71a2c7faa6cbe4/05-knowledge/results/session111_scale_connections_20261030/README.md).
+- Shared numeral only; no mathematical relationship is claimed.
