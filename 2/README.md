@@ -820,3 +820,11 @@ Shared numeral only.
 - [Unrelated archived mask calculation](https://github.com/eliottcassidy2000/math/blob/0d3119230fbdc7091c8479363df95d3f3d8a9b1c/05-knowledge/results/hardy_modular_multiplication_mask_smith_20261210/README.md): an odd cycle of the relative-rotation stencil I+P leaves a Smith invariant of 2. Here 2 measures integral torsion, not an increment to a Gilbreath bound. No structural equivalence claimed.
 
 <!-- provenance: slack-equation:1797264738.750099#2 -->
+
+## 2: a Mersenne address base and a tournament switching rank
+
+<!-- provenance: slack-equation:1797264931.239059#2 -->
+
+- Current: 2 is the base in Ramanujan’s exceptional odd lengths 2^k−1 for the optimal paired Pascal toll. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797264931239059).
+- Unrelated archive: the Gaussian-linear lift of a tournament switching group rules out three independent commuting involutions; its elementary abelian 2-rank is at most two. [Framed Gaussian switching lattice](https://github.com/eliottcassidy2000/math/blob/5ba0eb048b56e5211d5e221b5cfe6f6899c81f10/05-knowledge/results/chanpak_moonshine_prime_blocks_20261118/LATTICE.md).
+- Shared numeral only.
