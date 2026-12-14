@@ -28,6 +28,6 @@
 
 ## 31: Frobenius size or edit ledger and independent archive entry
 
-- [Seminar occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797261240541629): 31 is the prime extension degree in the blind Frobenius count.
+- [Seminar occurrence](https://github.com/eliottcassidy2000/math/blob/77e900f403e3bf1d4619cfa79729372e942ebe41/research/projective_basis_blind_prime_degree_two_state_support_count_20261214.md): 31 is the prime extension degree in the blind Frobenius count.
 - [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/8da4bfcda0cf4f871e6fcc66c6bbf76872f348ac/04-computation/_lrc_k14_parts/k14_1_9_31.txt): 31 is the third speed in the (1,9,31) branch of the finite Lonely Runner census; this output records no survivors for that branch.
 - Shared numeral only.
