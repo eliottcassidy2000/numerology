@@ -13,3 +13,11 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797222799.130599#89 -->
+
+## First nonordinary Pell modulus
+
+<!-- provenance: slack-equation:1797243228.244299#89 -->
+
+- 89 is one of the Fibonacci factors in 4895=55·89, the first nonordinary short Type II collision modulus at numerator 4. [Proof](https://github.com/eliottcassidy2000/math/commit/3bf62e1968ce4f848fa9d06c36160ef23e03fe5d).
+- The Golay centroid partition has exactly 89 nonzero syndromes in each cell. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/b382507481fe42dcf3821a1622db971ef7217573/05-knowledge/results/heraclitus_golay23_centroid_89_and_collatz_ghost_primes_20261212.md).
+- Shared numeral only.
