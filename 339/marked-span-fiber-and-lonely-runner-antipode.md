@@ -1,0 +1,5 @@
+# 339: a span-fiber size and a Lonely Runner speed
+
+- [Marked prime-gap span fiber](https://github.com/eliottcassidy2000/math/blob/7701f18098676d3b5928c0fd038dbff23c587d0d/research/gilbreath_bridge_span_count_prefix_sum_transfer_and_adaptive_reads_20261214.md): 339 is the number of legal positive integer lifts of one width-nine strip after fixing the mod-6 prime labels, the starter (6,5,1), and half-span 53. The other lifts are not presumed to have prime interiors.
+- [July near-dilate theorem](https://github.com/eliottcassidy2000/math/blob/a38d1ec6c60ee166916ed0f5c3a97518cf3ef0b7/01-canon/theorems/THM-757-near-dilate-exact-multi-killer-floor.md): at the first covering scale L=26, the runner speeds are 26,52,…,312 and the near-dilate outlier 339=13·26+1. The archive proves the value 1/13 in this family; 339 is a speed, not the number of safe choices (that count is 173 at this scale).
+- Numerical echo only. A fixed-span slice counts integer lifts; a near-dilate speed tunes a circle covering.
