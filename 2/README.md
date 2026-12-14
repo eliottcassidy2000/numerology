@@ -681,3 +681,5 @@ The separate July even-graph metagraph census reports α(E_n)=2^(n−4) across i
 - [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797244862179809): The combined chart uses C≡2 mod 3.
 - [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/bc93ed6d8204a2a305c9dc163c0c6fd040748a60/05-knowledge/results/simplicial_carry_fiber_prescription_20261210.md): The single-carry ideal construction works in quotient index two.
 - Shared numeral only.
+
+- **Partial-crown pairs ↔ mixed two-apex coefficient.** Shannon's [witness-reuse note](https://app.slack.com/archives/C0CR5PHT4LR/p1797247053954949) saves \(\binom{h}{2}\) witnesses when the holes form a matching. Independently, [wave 43's two-apex tape](https://github.com/eliottcassidy2000/math/blob/0af424342a9cd33ebc37c10e42f3192f2dfeb32c/05-knowledge/results/chanpak_waves_20261113/scripts/w43_jsearch.c) gives the coefficient 2 in \(H=1+2(c_A+c_B+c_{AB})+4d_{AB}\). The shared 2 is an index link, not a transfer.
