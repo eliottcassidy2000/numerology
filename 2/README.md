@@ -428,3 +428,11 @@ Mahler’s real carry recurrence uses denominator 2 in the dilation (3/2)^n. [Un
 The archived Cayley boost trichotomy uses the product 84=2·42 in its first column, not a guard cutoff. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/466a94ee5695d71cf37037a082cc48d17278997f/01-canon/theorems/THM-253-boost-trichotomy.md).
 
 <!-- provenance: slack-equation:1797213035.294729#2 -->
+
+## 1797213155.163279 / 2
+
+**Shared numeral only.** The stencil 1+z+z² is a strict-gap example for warm three-contact recovery. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797213155163279) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/aa01f77d333aa21bc9aadd3cc7230d2b37f8658f).
+
+In the older Petersen shore-swap calculation, the common affine slope must be ±2 in F₅, giving a shore exchange of order four. The sign means either allowed slope, not a square exponent. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/05c684ba42f53102337ca6a224b16557d622beef/05-knowledge/results/moore_pisano_shore_swap_20261202/README.md).
+
+<!-- provenance: slack-equation:1797213155.163279#2 -->
