@@ -1,0 +1,3 @@
+# 4540: a fixed-collar gap threshold and a tournament prefilter count
+
+The [phase-specific three-block Lucas replay](https://github.com/eliottcassidy2000/math/commit/bb515ce60626bf77d45dba41cf3230fa565bb214) forces a full prime gap of at least 4540 in the specified length phase and newest-32 collar. Independently, the [path-relative κ-holonomy census](https://github.com/eliottcassidy2000/math/blob/fd3f351dcff08143ee8d17fec582916720044ce3/05-knowledge/results/path_relative_kappa_holonomy_codex_S15.out) records 4540 seven-vertex cases passing its score prefilter. That row separately records zero involutive realizers. This is a shared integer, not a proof link.
