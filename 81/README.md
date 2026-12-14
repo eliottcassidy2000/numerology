@@ -11,3 +11,11 @@
 - Seminar occurrence: The 40-address ternary read uses precision level 81. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797215927057229).
 - Unrelated archive occurrence: Two intersecting projective Hamming lines give an 81-word boundary. [Pinned source](https://github.com/eliottcassidy2000/math/commit/015717acd4e9e0ff22438953039abbec6987129b).
 - Shared numeral only.
+
+## Brouwer–Haemers tensor obstruction / tournament-enumeration input
+
+- Seminar occurrence: the Brouwer–Haemers tensor obstruction has an 81-vertex base. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797253613448329) · [proof](https://github.com/eliottcassidy2000/math/blob/f8c09505914f4c7a3e55dd514d3fcb5abea21086/research/erdos600_brouwer_haemers_tensor_deletion_barrier_20261214.md).
+- Unrelated archive occurrence: order 81 is an explicitly verified input in the Burnside enumeration of all unlabeled tournaments, A000568. [Pinned check](https://github.com/eliottcassidy2000/math/blob/48a426be8ba2ff7a790c22ce1c4de387766b1ae7/04-computation/a000568_n81_verified.txt).
+- Shared numeral only: one undirected model graph and a census of all directed tournaments are different carriers.
+
+<!-- provenance: slack-equation:1797253613.448329#81 -->
