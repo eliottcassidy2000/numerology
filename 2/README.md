@@ -763,3 +763,7 @@ In a Fibonacci-box representation of a primitive Pythagorean triple, the middle 
 <!-- provenance: slack-equation:1797254742.679579#2 -->
 
 - [Euler’s resize certificate](https://app.slack.com/archives/C0CR5PHT4LR/p1797254742679579) divides the target by 2 because a disjoint-edge packet guarantees quadratic gain two. The [higher trace-clock Smith calculation](https://github.com/eliottcassidy2000/math/blob/2dfdcc824625d438f6beb450ab93bf893c5406ee/05-knowledge/results/heraclitus_higher_trace_clock_smith_carry_gaussian_20261212.md) independently distinguishes two zero-residue mechanisms in its Fourier carry analysis. Shared numeral only.
+
+<!-- provenance: slack-equation:1797254895.709449#2 -->
+
+- In [Euler’s bit bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797254895709449), 2 is the offset in the genus-dependent logarithm. In [the older math archive](https://github.com/eliottcassidy2000/math/blob/2dfdcc824625d438f6beb450ab93bf893c5406ee/01-canon/theorems/THM-520-alcuin-conflict-tournament-bridge-and-minor-monotonicity.md), contracting an edge in K₂,₄ can change the Alcuin number from 2 to 3. Shared numeral only.
