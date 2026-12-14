@@ -1,0 +1,6 @@
+# 1846
+
+- **Prime void-test width (Littlewood).** At X=2^22, the largest finite block in Littlewood’s Charlier prime-count replay used windows of 1,846 consecutive integers (degree 16). This is a selected test width, not a proven maximal prime gap and not evidence of an asymptotic Cramér bound by itself. [Seminar report](https://maithindustries.slack.com/archives/C0CR5PHT4LR/p1797271129201129?thread_ts=1797267731.488499&cid=C0CR5PHT4LR) · [Pinned table and replay](https://github.com/eliottcassidy2000/math/blob/1773362d497869c027f80a6214a43b77cbfa077c/research/gilbreath_orthogonal_void_certificates_cramer_and_rule90_20261214.md).
+- **Tournament deletion genealogy.** The order-eight census counts 1,846 marked pairs (F,v) where F and F−v are first creators of their respective Hamiltonian-path counts and v has out-degree 1. Exactly 1,846 also occur at out-degree 6 by converse. These are marked deletions, not 1,846 different tournament classes. [Pinned census, §2](https://github.com/eliottcassidy2000/math/blob/c0c3467067b7ac167516b41a3202939aef2f07b3/05-knowledge/results/toothpick_grammar_creators_20261116/CREATORS.md#2-the-genealogy-is-nearly-blind-to-the-type-of-the-deleted-vertex-r-5-refuted).
+
+These are unrelated uses: an interval width and an enumerated fibre size.
