@@ -657,3 +657,11 @@ The separate July even-graph metagraph census reports α(E_n)=2^(n−4) across i
 - [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797243918656369): The marked centers are C=2s².
 - [Unrelated mathematical archive](https://github.com/eliottcassidy2000/math/blob/0bcb2f86b1a45735cfa7990d9c7039b6ea33e0d4/05-knowledge/results/hadamard_peel_restart_laplace_probe_muntz_boundary_20261212.md): The dyadic probe list starts at 2 and its reciprocal-summability permits a genuine undetected restart failure.
 - Shared numeral only.
+
+## 2: balanced-conflict height and independent arithmetic
+
+<!-- provenance: slack-equation:1797244292.763309#2 -->
+
+- [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797244292763309): The affine obstruction is controlled by whether 2C is square.
+- [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/c81ebafa90713acb2c8c7dca53184c89490f6f94/07-reflections/two-models-staircase-recursion.md): At order 3 the tournament and fixed-path tiling Boolean spaces differ by exactly two coordinates, the marked path edges.
+- Shared numeral only.
