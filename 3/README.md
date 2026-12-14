@@ -177,3 +177,11 @@ The older light-cone note proves `det[Φ(u),Φ(v),Φ(u+v)]=−4Δ³`; three is t
 In the archived normalization, the curve `B₇` has genus 3 by the displayed Riemann–Hurwitz calculation. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/5f43ba31099cd9eba1145d010eb931ff4f3ce483/01-canon/theorems/THM-4337-zeta-zero-exact-weight-twelve-endpoint-wall-extinction.md).
 
 <!-- provenance: slack-equation:1797208684.653299#3 -->
+
+## 1797209051.658529 / 3
+
+**Shared numeral only.** The higher interleaved site is `3B/2`. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797209051658529) · [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/commit/cb7d6a1e4b73db036923cfc3d5a936e79e538fa7).
+
+The archived 3-adic Collatz trunk divides by 3 in the exact isometry `T(i)=(4^i−1)/3`. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/c6b38b11261ad186080cc1a23f6ff8f9fb8ed37d/05-knowledge/results/collatz_procgen_20260923_trunk_rh.md).
+
+<!-- provenance: slack-equation:1797209051.658529#3 -->
