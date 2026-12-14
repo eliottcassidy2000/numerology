@@ -1,0 +1,6 @@
+# 36: optimal erasure banks and Selfridge's exponent clock
+
+- **Gilbreath shape recovery.** [Exact eight-tap census](https://github.com/eliottcassidy2000/math/blob/7df2a7f5daea3cc624268417ba4fc061411a74f6/research/gilbreath_cap14_mixed_bit_linear_erasure_exact_eight_20261214.md): there are 36 labeled eight-tap banks that recover the capped 58-label shape with one named raw-bit erasure and an XOR checksum. Each bank splits into two disjoint four-tap checks.
+- **Independent archive occurrence.** [Selfridge's cover and Rule 90 cell weights](https://github.com/eliottcassidy2000/math/blob/a247cf77f77619c61f1ddee1367793f177e235f3/research/petersen_singer_determinant_fermat_and_sierpinski_cell_weights_20261213.md): 36 is the common period of the seven covering congruence classes for 78,557. Replacing OR by XOR misses 13 of the 36 exponent residues, whereas the limiting loss weighted by occupied Rule 90 cells is 22/81.
+
+The equality of the two 36s is a numerical echo. The structural comparison is what parity sees: an erasure bank routes around a missing input by retaining a second complete XOR, whereas merging the Selfridge classes by XOR cancels rows covered an even number of times. Counting surviving checks, counting covered rows, and weighting cells are different operations.
