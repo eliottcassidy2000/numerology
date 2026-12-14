@@ -55,3 +55,11 @@ In the modular bridge, the Sylow set factorization uses C₃² of order 9. That 
 Each exterior row in the fixed Moore completion sees exactly nine matched pairs. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/05-knowledge/results/riemann_moore_completion_trade_at_least_fifty_20261212.md).
 
 <!-- provenance: slack-equation:1797205140.040239#9 -->
+
+## Variable precision reserve / 9
+
+- Seminar occurrence: Horizon three has apex weights (3,9,13); moving modulus 5 from last to first saves 40 when the other moduli equal 1. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797220424346189).
+- Unrelated archive: A self-converse 65-socket tournament has exactly 9 blue sockets. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/082e794e2d536817ce73123a1897ee30e3721caf).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797220424.346189#9 -->
