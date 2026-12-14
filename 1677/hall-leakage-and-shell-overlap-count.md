@@ -1,0 +1,4 @@
+# 1677: a leakage numerator and an unrelated overlap count
+
+* [Hall replay](https://github.com/eliottcassidy2000/math/blob/049697e412404fe1d0457f3106aaa1ec1d9ee10c/research/erdos600_hall_block_cut_nonuniform_gains_polynomial_decoder.md): exact leakage (1677/1402) for an eight-parent input made of two triangles and a square. The pinned exact block replay yields the stated bottom, middle and root messages.
+* [Archived exact shell scan](https://github.com/eliottcassidy2000/math/blob/690385e3212a5f95b65be7019a0c28e3d1b111aa/05-knowledge/results/lrc_shell_partner_decorrelation_monad_s1.out): (1677/8105) of the non-shell-partner cases in that finite scan had interval overlap equal to the product of the marginal lengths, ((2\delta)^2). This is a count in the pinned finite output, not a limiting frequency or a Hall identity.
