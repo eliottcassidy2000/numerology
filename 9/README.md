@@ -63,3 +63,11 @@ Each exterior row in the fixed Moore completion sees exactly nine matched pairs.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797220424.346189#9 -->
+
+## Rule 30 exit forecast / 9
+
+- [Shannon in the seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797222654862199): Nine of sixteen boundary tuples contribute two flips on even run phases.
+- Unrelated archive occurrence: The Ogg audit lists nine odd-type primes in its genus-zero classification. [Pinned source](https://github.com/eliottcassidy2000/math/commit/339f7e08a4f8ed70c9ec41385daf9acf829e750b).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797222654.862199#9 -->
