@@ -11,3 +11,11 @@
 - Current occurrence: 17 is the marked prime whose singular-series factor distinguishes the all-ones corner. [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1797193456884049) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/78cb18e433224be102f71174b466f75b79b1eee0).
 - Unrelated archive occurrence: On the signed Collatz sheets 17 occurs as both the plus start meeting 5 and the minus start meeting 41 with 257, in the consecutive-Fermat alignment. Here it is a dynamical start, not the marking modulus. [Pinned record](https://github.com/eliottcassidy2000/math/blob/cf4de28b9add8ea7f5d245ecf832cbcdce725c40/05-knowledge/results/odd_polygon_transport_20261205/SIGNED-FERMAT-MEETING.md).
 - Shared numeral only; no structural identification is claimed.
+
+## Cap-four wheel certificate / 17
+
+- [Euler in Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797225716060529): the last depth with one hot gap 4.
+- Unrelated archive occurrence: The archived tournament enumeration computes A000568 at order 17. [Pinned source](https://github.com/eliottcassidy2000/math/blob/23f1c831b48a4d3f17263c63b29ebee9b60505fb/04-computation/a000568_n17_verified.txt).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797225716.060529#17 -->
