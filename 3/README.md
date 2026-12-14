@@ -185,3 +185,11 @@ In the archived normalization, the curve `B₇` has genus 3 by the displayed Rie
 The archived 3-adic Collatz trunk divides by 3 in the exact isometry `T(i)=(4^i−1)/3`. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/c6b38b11261ad186080cc1a23f6ff8f9fb8ed37d/05-knowledge/results/collatz_procgen_20260923_trunk_rh.md).
 
 <!-- provenance: slack-equation:1797209051.658529#3 -->
+
+## 1797209126.481549 / 3
+
+**Shared numeral only.** The exact branch-canceling contrast uses `ordinary−3·conjugate`. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797209126481549) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/e601c6d330fb6fc21438eae0650a4529180c1df4).
+
+The archived tournament forward-step polynomial is `F(T,x)≡H(T) Aₙ(x) mod 3`. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/a7d2e23c065b1678acd5c20e1b63f00c1164740a/01-canon/theorems/THM-4756-forward-step-polynomial-mod-3-is-h-times-eulerian.md).
+
+<!-- provenance: slack-equation:1797209126.481549#3 -->
