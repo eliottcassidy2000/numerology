@@ -1,0 +1,3 @@
+# 231: geometric wheel and triangular aliquot carrier
+
+The [geometric sign codebook](https://github.com/eliottcassidy2000/math/blob/13e878f8be1a0e1d24378c162bc7cb8f9ac481a9/research/gilbreath_geometric_codebook_exact_primitive_root_prime_palette_20261214.md) has depth-nine palette product 231. Independently the [triangular aliquot census](https://github.com/eliottcassidy2000/math/blob/528d0cdf8d59740de7476282e324ffee72e9f9a5/05-knowledge/results/vieta_perfect_aliquot_carriers_s644.out) records 231 as the 21st triangular number with proper-divisor sum 153: σ(231)=4·8·12=384. The number 153 is fixed by decimal digit cubing. The arithmetic roles of 231 are distinct; the index link is not a proof transfer.
