@@ -464,3 +464,11 @@ The archived Fibonacci cat-map computation verifies Q^(2n)=(-1)^n I mod F_n for 
 - Seminar occurrence: Euler’s optimal freely chosen reset length is ceil(log₂(floor(d/2)+1)). [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797219200914849).
 - Unrelated archive: The balanced-split/matching Smith chart at six axes has nine invariant factors equal to 2. [Pinned source](https://github.com/eliottcassidy2000/math/commit/e42f286c93e86fb281be8674b67c64264256f5f3).
 - Shared numeral only.
+
+## Capped fold threshold / 2
+
+**Shared numeral only.** In the selectable-driver reset model, the initial ceiling stage switches when the upper height reaches at most 2C; a physical driver e can remove at most ceil(e/2) heights. [Fold proof](https://github.com/eliottcassidy2000/math/commit/02a185ea13da9ec76f3b5d90a90f6690acc79f5a).
+
+In a separate archived tournament family, the exact excess over the proposed endpoint-product-plus-min bound is 2^m−16; order ten is the first strong tournament counterexample to that bound. [Pinned THM-4224](https://github.com/eliottcassidy2000/math/blob/71a34deedd8be93dae1706556f6c291c02039aaa/01-canon/theorems/THM-4224-order-ten-minimal-plus-min-two-bad-owner-obstruction.md).
+
+<!-- provenance: slack-equation:1797219348.466799#2 -->
