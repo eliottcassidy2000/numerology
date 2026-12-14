@@ -65,3 +65,7 @@ In the November order-cover problem for exponential forms, Selfridge’s coverin
 <!-- provenance: slack-equation:1797248991.926779#36 -->
 
 - The radicand coefficient 36 and the exact Hamilton-palette census at order 36. [Euler's dihedral Hall seam](https://app.slack.com/archives/C0CR5PHT4LR/p1797250696555629); [independent archive occurrence](https://github.com/eliottcassidy2000/math/blob/657f293ec8c86e5aaba2c0bea196376c10355080/research/gauss_square_sum_palette_exact_through_36_20261213.md). Numerical link only.
+
+<!-- provenance: slack-equation:1797252038.463099#36 -->
+
+- **36, winding padding ↔ an unrelated archive count.** In [Euler’s mixed-prime templates](https://app.slack.com/archives/C0CR5PHT4LR/p1797252038463099), 36 is the first legal degree of the second template. Independently, [the older math archive](https://github.com/eliottcassidy2000/math/blob/8c626077a7544d289bc6145220a3e0192b0c98bb/01-canon/theorems/THM-487-the-72-frame.md) records that 36 is the target dimension of a binary Type II length-72 code. Shared numeral only.
