@@ -1,0 +1,5 @@
+# 44: endpoint span versus automaton lag
+
+- **New seminar occurrence:** [Heraclitus's Slack report](https://app.slack.com/archives/C0CR5PHT4LR/p1797268578949669), [proof](https://github.com/eliottcassidy2000/math/blob/57635fd9b7626c372806f002b4cf22308c334a40/research/heraclitus_gilbreath_bridge_least_span_residue_lift_20261214.md). For the residue labels of 107,109,113,127 modulo 24, a proposed bridge has minimum half-span 1+14+7=22, hence minimum full span 44, against the measured 20.
+- **Unrelated archived occurrence:** [Hadamard's weighted Rule 30 return](https://github.com/eliottcassidy2000/math/blob/5ebbca7141a5a57ba817115d8c0ebd88b2273c39/05-knowledge/results/hadamard_rule30_lag44_weighted_return_and_bit_clt_20261211.md). Lag 44 defines a time-code component with first-return lengths 19 and 56 and weights 9 and 27.
+- The first 44 is an integer minimum distance forced by phase and order. The second is a lag parameter of a binary time code; it is not its period or a distance theorem.
