@@ -474,3 +474,10 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 <!-- provenance: slack-equation:1797272360.798889#1 -->
 
 **Shared numeral only.** The exact antiderivative distance to a 2D-periodic template occurs at depth D−1. [Pinned temporal transport](https://github.com/eliottcassidy2000/math/blob/3d3b0bd685c3241cae7317efe34fb4140edfe471/research/heraclitus_gilbreath_phase_time_antiderivative_hamming_transport_20261214.md). An unrelated March signed Hamilton-path calculation uses n−1 as the number of steps along a Hamiltonian path before summing over permutations. [Pinned coefficient argument](https://github.com/eliottcassidy2000/math/blob/a0d13501ecd348fdfbfeee9677f49de44e20860a/03-artifacts/drafts/signed-hp-permanent-skeleton.md).
+
+<!-- provenance: slack-equation:1797282803.730129#1 -->
+### Equation context (1797282803.730129)
+
+- Current occurrence: The common-phase rounding bound B−1 subtracts one from the total positive row charge. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/8ca9b621b006b7368d2f73657ae838953fc07723/cards/marked-ray-escape/gilbreath-shared-rounding-multi-margin-loss.md).
+- Unrelated archive occurrence: The saved Mahler construction identifies y₁=1 as the parameter whose inverse carry word begins 1011 and is unsafe in that model. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e85391cdd2337901d73ebfabb95a368f02430b3a/01-canon/theorems/THM-4082-mahler-renormalized-linear-chart-and-exact-bit-defect.md).
+- Shared numeral only; no mathematical relationship is claimed.
