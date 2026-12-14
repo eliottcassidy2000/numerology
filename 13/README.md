@@ -56,3 +56,9 @@ The July interval census certifies six two-chain partitions of 13 by their cover
 - Shared numeral only; no implication.
 
 <!-- provenance: slack-equation:1797245515.037619#13 -->
+
+## Prime-gap factor cache and a hypothetical Moore orbit / 13
+
+- Seminar occurrence: the prime wheel ends at 13 in Heraclitus's density-1/9 example for addresses {1,3}. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797286150918449).
+- Unrelated archive occurrence: in the conditional order-13 Moore spectrum, an internally cyclic orbit is an induced 13-cycle; another lifted cycle using any vertex in that orbit collides with it. [Pinned Moore analysis](https://github.com/eliottcassidy2000/math/blob/d08bc52667611d0a1b7806b07142f2aacdc87247/05-knowledge/results/moore_fixed_order_spectra_20261124/E61-APEX-MIDPOINT-AND-CYCLE-PACKING.md).
+- Shared numeral only. This does not assert existence of the hypothetical Moore graph or symmetry.
