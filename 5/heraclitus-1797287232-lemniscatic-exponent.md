@@ -1,0 +1,3 @@
+# 5: clock norm and lemniscatic series exponent
+
+**Coincidence, not implication.** [Hadamard's elementary-clock result](https://app.slack.com/archives/C0CR5PHT4LR/p1797287232718799) uses 5 as the numerator of its second nonshift binary real norm, 5/2. Independently [THM-3012](https://github.com/eliottcassidy2000/math/blob/6c961d44af1968f492fb5b8588f3eda152457e08/01-canon/theorems/THM-3012-central-binomial-quarter-series-and-the-spherical-euclidean-wall.md) uses 5 in the same position of the exponent in π^(5/2) in its exact lemniscatic reduction of the central-binomial quarter-series S(4). A Walsh norm tier and an exponent in an elliptic series identity arise by different mechanisms.
