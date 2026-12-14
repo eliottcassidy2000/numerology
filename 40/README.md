@@ -24,3 +24,11 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797234665.889219#40 -->
+
+## Six-edge unmarked-center graph bound
+
+- Seminar occurrence: 40 is the order n in Hardy’s degree-nine six-free-edge result, under its unmarked-center hypothesis. [Public proof](https://github.com/eliottcassidy2000/math/commit/14fa701cbb8a5adb8fda2fbb781bf325d235b41e).
+- Unrelated archive occurrence: the October Collatz parity-energy census reports its finite range up to 2^40, with 40 an exponent rather than a graph order. [Pinned source](https://github.com/eliottcassidy2000/math/blob/e62673a9f7b21847f8240b95d0b78e84446e0349/05-knowledge/results/collatz_census_2p40_preregistration_20261015.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797235227.131329#40 -->
