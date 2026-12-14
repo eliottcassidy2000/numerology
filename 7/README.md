@@ -142,3 +142,7 @@ The October Campedelli-face computation uses the norm-seven Eisenstein quotient 
 <!-- provenance: slack-equation:1797257595.921919#7 -->
 
 **Shared numeral only.** In the [seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797257595921919), 7 is the additive term in the binary-written horizon 10³⁰+7. Separately, [the older ranking-excess theorem](https://github.com/eliottcassidy2000/math/blob/309af1b454e9cb2814a33fdecd14cace29f54901/01-canon/theorems/THM-4666-class-numbers-are-ranking-excesses-of-kronecker-tournaments-and-local-optimality-of-the-natural-paley-order-excludes-a-real-zero.md) records 7 as a Paley tournament prime with h(−7)=1.
+
+<!-- provenance: slack-equation:1797260150.181329#7 -->
+
+**Shared numeral only.** In [the sparse seminar bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797260150181329), 7 is the value m=7 at which the polynomial union bound first beats the ambient projective-group exponent in that argument. In the unrelated [July two-scale Lonely Runner proof](https://github.com/eliottcassidy2000/math/blob/ee642d8839c67b9cc827932a6ed1869f925f2049/01-canon/theorems/THM-692-seven-torsion-dichotomy-complete-dead-zone-theorem.md), 7 is the denominator of the tested rational point a/7; residue surjectivity forces at least one of its two adjacent slivers to be clear.
