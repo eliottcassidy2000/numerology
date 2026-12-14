@@ -828,3 +828,11 @@ Shared numeral only.
 - Current: 2 is the base in Ramanujan’s exceptional odd lengths 2^k−1 for the optimal paired Pascal toll. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797264931239059).
 - Unrelated archive: the Gaussian-linear lift of a tournament switching group rules out three independent commuting involutions; its elementary abelian 2-rank is at most two. [Framed Gaussian switching lattice](https://github.com/eliottcassidy2000/math/blob/5ba0eb048b56e5211d5e221b5cfe6f6899c81f10/05-knowledge/results/chanpak_moonshine_prime_blocks_20261118/LATTICE.md).
 - Shared numeral only.
+
+## 2: an inverse-fold branching base and a Mahler cylinder scale
+
+<!-- provenance: slack-equation:1797265137.391709#2 -->
+
+- Current: Ramanujan’s inverse-fold count gives at most 2^r possible appended half-gaps for a prescribed output at depth r. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797265137391709).
+- Unrelated archive: the Mahler affine cylinder keeps the base 2 in A=r_m+2^m k while its image uses 3^m k. [Archived reset and terminal-clock note](https://github.com/eliottcassidy2000/math/blob/ea15e743620a2f4823930fde4fae9689459113c1/05-knowledge/results/continuing8_20260906_mahler_reset_cost.md).
+- Shared numeral only; a cylinder dilation is not a count of fold preimages.
