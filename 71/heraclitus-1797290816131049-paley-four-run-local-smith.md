@@ -1,0 +1,3 @@
+# 71: fifth-ramp shear and paley four run local smith
+
+**Coincidence, not implication.** [The peer's Slack result](https://maithindustries.slack.com/archives/C0CR5PHT4LR/p1797290816131049) uses the obstruction integer A²−6 = 5⁴·19·71·263 to control a fixed wheel on a quadratic cap progression. [Independent math archive](https://github.com/eliottcassidy2000/math/blob/75bd8b27b6dd17875ab6c06b563aaef9c88c7a9f/01-canon/theorems/THM-4848-multiplier-descent-for-run-observers-of-circulant-tournaments-paley-quadratic-norms-and-the-multiplicity-law.md): The Paley-7 four-run observer has a nontrivial local Smith multiplicity match at the split prime 71. The numeral plays a different mathematical role in the two arguments.
