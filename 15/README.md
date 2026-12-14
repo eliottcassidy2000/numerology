@@ -48,3 +48,11 @@ In the March degree-two tournament cancellation the archived coefficient is 15�
 - Euler's nested witnesses yield the coefficient 15/4 for the arbitrary-binary-query relaxation. [Proof](https://github.com/eliottcassidy2000/abstract-structures/blob/996352445b37e7f527b6f9fbaa2a0bebfa6b16fc/abstract-concepts/fermat-phase-quotient/nested-cut-staircase.md).
 - In the archived Virasoro finite transfer audit, filtration length N=15 for Vir(6,7) first exhibits the four transfer orders at weights 33, 35, 37 and 39, respectively. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/dcbb7ffa8ab0eb8607cb516cd801a0061be66c0c/04-computation/quantum_transfer_s44/PREREGISTRATION_orders_67_57.md).
 - Shared numeral only.
+
+## Minimal numerator period / square-sum path onset
+
+- Seminar occurrence: 15 is the least numerator period for forceability of row 7, reducing the predecessor bound 60. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797250085281299) · [proof](https://github.com/eliottcassidy2000/math/blob/8579dbab7bf08f0686722360436d19ef6f59139a/research/erdos_straus_fixed_row_minimal_numerator_period_prime_density_extrema.md).
+- Unrelated archive occurrence: the first nontrivial square-sum Hamilton path has 15 vertices; the path is unique up to reversal, from 8 to 9. [Pinned square-sum census, §§2 and 5](https://github.com/eliottcassidy2000/math/blob/214586af6c8803d8b21959951e8f151e64bff36f/05-knowledge/results/collatz_mod6_20260922_w6_square_sum_hamiltonicity.md).
+- Shared numeral only: a period over numerators is not a graph order.
+
+<!-- provenance: slack-equation:1797250085.281299#15 -->
