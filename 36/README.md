@@ -26,3 +26,11 @@ In the November order-cover problem for exponential forms, Selfridge’s coverin
 - Current occurrence: the 12-cycle shore decoder modulo 6 has 36 marked states, but an arbitrary non-subadditive loss can force six supported edges in every optimum. [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797212236552339?thread_ts=1797183643.722619&cid=C0CR5PHT4LR) · [Pinned construction](https://github.com/eliottcassidy2000/math/blob/61aea4ce5ae923278c538dc53c614b1d3d51e181/research/erdos600_shore_degree_two_strand_non_subadditive_support_20261214.md).
 - Unrelated archive occurrence: 36 is the first positive-degree coefficient of the 8A normalized Fricke Hauptmodul from the Leech twining construction attached to A6⁴: q^−1+36q+128q²+…. [Pinned THM-4759 §10](https://github.com/eliottcassidy2000/math/blob/36a9b4b0c9c6c054e8be59a2b117db730a9d1289/01-canon/theorems/THM-4759-deep-hole-twining-of-the-leech-voa-is-umbral.md).
 - Shared numeral only; a finite state count is not a modular-function coefficient.
+
+## Rule 30 exit forecast / 36
+
+- [Euler in the seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797222799130599): The third four-phase forecast numerator is 36.
+- Unrelated archive occurrence: The archived tournament enumeration computes A000568 at order 36. [Pinned source](https://github.com/eliottcassidy2000/math/blob/f00109a389253c04976c0db69709ad6f949075e0/04-computation/a000568_n36_verified.txt).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797222799.130599#36 -->
