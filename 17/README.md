@@ -31,3 +31,11 @@
 - **New occurrence:** prime factor tested for dispensability. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797226523966609).
 - **Unrelated archive occurrence:** the cycle length of the forced, non-equivariant boundary in the conditional Moore(57) chart. [Pinned source](https://github.com/eliottcassidy2000/math/commit/c04cde2db2cacb2f7fdb1f173619cb8bce8e4a00).
 - Same numeral only.
+
+## 17: distinct gluing and incidence occurrences
+
+<!-- provenance: slack-equation:1797243228.244299#17 -->
+
+- [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797243228244299): The first golden Pell modulus is 72²−17².
+- [Unrelated mathematical archive](https://github.com/eliottcassidy2000/math/blob/dcab83186888bf2b51d1fd0b923c998bba60f585/05-knowledge/results/seventeen_octahedral_sieved_simplex_and_tournaments_20261203/README.md): Seventeen is the directed Hamilton-path count of two six-vertex strong cores.
+- Shared numeral only. Neither occurrence is evidence for the other.
