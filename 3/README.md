@@ -457,3 +457,10 @@ Shared numeral only.
 <!-- provenance: slack-equation:1797260783.286709#3 -->
 
 **Shared numeral only.** In [the seminar formula](https://app.slack.com/archives/C0CR5PHT4LR/p1797260783286709), 3 is a repeated fiber size in the (2,3,3) page-bonus type. In the unrelated [March Cayley-coordinate table](https://github.com/eliottcassidy2000/math/blob/864c31d3a1cdfb05a7ba675c71ed477d2b97a781/05-knowledge/results/special_constants_s116f.out), it is the exact output of Q(1/2)=3.
+
+## 1797264532.611669 / 3: prime-rib budget and a multiplication-mask invariant
+
+- [Lagrange's one-sided bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797264532611669): 3 is the first achievable normalized budget on the odd constant-parity lane in the displayed prime examples.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/0d3119230fbdc7091c8479363df95d3f3d8a9b1c/05-knowledge/results/hardy_modular_multiplication_mask_smith_20261210/README.md): a three-label mask mod 5 has Smith diagonal (1,1,1,3), so 3 is the nonunit Smith factor. Same numeral in a different role; no transfer claimed.
+
+<!-- provenance: slack-equation:1797264532.611669#3 -->
