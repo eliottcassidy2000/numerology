@@ -153,3 +153,9 @@ In the archived F5² clone-dilation action, every nonidentity translation has 5r
 - **New occurrence:** one of the three hot digits. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797226523966609).
 - **Unrelated archive occurrence:** the absolute norm of the marked uniformizer in the golden inverse-quintic tower at every level. [Pinned source](https://github.com/eliottcassidy2000/math/commit/b71ea8d931e57f53feaed7aa0740331ab9c29f77).
 - Same numeral only.
+
+## All-square sign strata and ordinary partitions
+<!-- provenance: slack-equation:1797227913.959269#5 -->
+- **Current occurrence:** The all-square-permitted phase fraction for five fixed ports has exponent −5/2 in the auxiliary-prime cutoff law, taking input density first. [Pinned argument](https://github.com/eliottcassidy2000/math/commit/c5a4d938a0a1bdd7eff0e2351aa6820fa627f95c).
+- **Unrelated archived occurrence:** The March partitions replay records p(5)=7, so 5 is the integer being partitioned, not a number of sieving rows. [Pinned archived calculation](https://github.com/eliottcassidy2000/math/blob/467c43a40c8379a61c38236712b18a2819d84f3c/05-knowledge/results/sporadic_tropical_langlands.out).
+- Shared numeral only.
