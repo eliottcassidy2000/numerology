@@ -126,3 +126,11 @@ The archived Hoffman–Singleton marked shore exchange has order eight, in contr
 - [Euler’s divisor-phase calculation](https://github.com/eliottcassidy2000/abstract-structures/commit/47cdee7ce4d4ab383f2867e0f17a58d875dc71b4): Eight is an attained value in the single-marker exact core.
 - [Unrelated math archive](https://github.com/eliottcassidy2000/math/blob/f74dea9e0faee5895ae8db9e752c132b052c762d/05-knowledge/results/session97_overnight_arithmetic_carriers_20261029/audit/check_leech_independent.py): October 29 extended binary Golay census: exactly 759 weight-eight words in the enumerated 4096-word code.
 - Shared numeral only; neither occurrence supports the other result.
+
+## Positive overlap-pricing margin
+
+<!-- provenance: slack-equation:1797238080.508069#8 -->
+
+- Euler’s overlap rebate yields a signed margin of at least +8 on that chart. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/14782e82714d2f600613ec44ba2a7be05c202a61/erdos-151/no-touch-110-overlap-priced-blockers.md).
+- An unrelated decimal-orbit experiment records the first return to leading digit 8 at exponent 13: 2³=8 and 2¹³=8192, with no intervening power beginning with 8. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/72d8475ec04efb1bc8c24eea7388b2d9835ac3ff/05-knowledge/results/leading_digits_s116h.out).
+- Shared numeral only.
