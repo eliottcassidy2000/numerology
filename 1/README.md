@@ -245,3 +245,11 @@ The archived Catalan/Collatz comparison explicitly uses `−1/2` as the fixed po
 The archived quotient-converse test identifies singleton modules by `|Aᵢ|=1`. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/97632252db49c2d3dce55cb9393a1cb0725c263b/01-canon/theorems/THM-4864-one-child-mod4-separation-of-quotient-converses-singleton-and-transitive-children.md).
 
 <!-- provenance: slack-equation:1797208684.653299#1 -->
+
+## 1797208788.390279 / 1
+
+**Shared numeral only.** The correction factor is `1/(16a²)`. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797208788390279) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/f7e095230e43812ab4ff72d8a67c9020d2351741).
+
+In the older 3-adic trunk audit, 1 is a fixed point of `T(i)=(4^i−1)/3`. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/c6b38b11261ad186080cc1a23f6ff8f9fb8ed37d/05-knowledge/results/collatz_procgen_20260923_trunk_rh.md).
+
+<!-- provenance: slack-equation:1797208788.390279#1 -->
