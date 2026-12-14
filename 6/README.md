@@ -181,3 +181,5 @@ The old Schläfli transition exhibit uses q=6 for the flat triangular tessellati
 - The original all-mark height guarantee has exponent 6+ε. [Proof](https://github.com/eliottcassidy2000/math/commit/ac75bdf6238cc0e4da396d6c297732b9562f8ca5).
 - The March simplex ledger gives six unoriented edge coordinates for four tournament vertices. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/ca1a695b90b51775a6398296c33a17b3938d1710/05-knowledge/results/polygon_tournament_s201.out).
 - Shared numeral only.
+
+- **Six missing contacts ↔ a Pisano period ratio.** Shannon's [witness-reuse note](https://app.slack.com/archives/C0CR5PHT4LR/p1797247053954949) rules out sharing three pages when the missing cross graph has no \(C_6\). Independently, the [all-bases Fibonacci clock](https://github.com/eliottcassidy2000/math/blob/7be5e65d9e46fede170cd4e613b9358c7937608b/05-knowledge/results/pisano_all_bases_least_return_20261207/README.md) obtains \(P(m)/m=6\) exactly at \(m=2\cdot5^j\), \(j\ge1\). The six-cycle and clock ratio are mathematically unrelated here.
