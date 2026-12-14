@@ -20,3 +20,10 @@ Same number, different roles: a forced vertex count versus a Gaussian norm. No t
 - **New occurrence:** 65 is the total free-edge allowance in the no-touch degree-nine safe-set theorem. [Proof](https://github.com/eliottcassidy2000/math/commit/048303f08e35f476c750deaa2ce518b6ace97285).
 - **Unrelated older occurrence:** Cullen’s C₄=65 is a squareclass in the field of threefold square-sum neighbors; the twist E₆₅ has rational rank two. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/0084832562ebdce0062094cf7500c8222f9994aa/05-knowledge/results/cullen_woodall_rank_three_20261130/SQUARES.md#exact-ranks-and-controls).
 - Shared numeral only: a graph budget versus an elliptic twist parameter.
+
+## 1797264932.686829 / 65: right-band deadline audit
+
+- [Parmenides's prime census](https://app.slack.com/archives/C0CR5PHT4LR/p1797264932686829): 65 is the number of most recent origins screened per prefix.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/a56b4584abf06d28cf1f9f8fe1723b1ab1a31705/04-computation/a000568_n65_verified.txt): 65 is the order of the archived exact unlabeled tournament count a(65). Shared numeral only.
+
+<!-- provenance: slack-equation:1797264932.686829#65 -->
