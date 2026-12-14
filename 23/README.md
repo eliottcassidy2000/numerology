@@ -25,3 +25,11 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797225716.060529#23 -->
+
+## Untouched prime coordinate in an adjacent Schur strip
+
+- Seminar occurrence: 23 is a prime factor of the fixed transverse modulus 127·23 in Gauss’s strip replay. [Public proof](https://github.com/eliottcassidy2000/math/commit/34b82b347ab36fa7b085eafefeddffba6a84b6a0).
+- Unrelated archive occurrence: the Mathieu-group Galois census in characteristic two checks the degree-23 polynomial x²³+t x³+1 and explicitly distinguishes it from the erroneous substitute x²³+x+t. [Pinned source](https://github.com/eliottcassidy2000/math/blob/a20e5a74491185be48a5d887ad846037d87dbe86/05-knowledge/results/M23-GALOIS-STATUS-AND-CENSUS-klein-S691.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797234521.777419#23 -->
