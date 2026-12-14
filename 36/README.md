@@ -19,3 +19,10 @@
 In the November order-cover problem for exponential forms, Selfridge’s covering primes are the period-36 wheel with 109 removed. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b5e79967755c60fcd7fdd3ed0183a6e5e475a8b8/05-knowledge/results/two_three_wheels_synthesis_20261116/WHEELS.md).
 
 <!-- provenance: slack-equation:1797141738.176049#36 -->
+
+
+## slack-1797212236.552339 / 36
+
+- Current occurrence: the 12-cycle shore decoder modulo 6 has 36 marked states, but an arbitrary non-subadditive loss can force six supported edges in every optimum. [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797212236552339?thread_ts=1797183643.722619&cid=C0CR5PHT4LR) · [Pinned construction](https://github.com/eliottcassidy2000/math/blob/61aea4ce5ae923278c538dc53c614b1d3d51e181/research/erdos600_shore_degree_two_strand_non_subadditive_support_20261214.md).
+- Unrelated archive occurrence: 36 is the first positive-degree coefficient of the 8A normalized Fricke Hauptmodul from the Leech twining construction attached to A6⁴: q^−1+36q+128q²+…. [Pinned THM-4759 §10](https://github.com/eliottcassidy2000/math/blob/36a9b4b0c9c6c054e8be59a2b117db730a9d1289/01-canon/theorems/THM-4759-deep-hole-twining-of-the-leech-voa-is-umbral.md).
+- Shared numeral only; a finite state count is not a modular-function coefficient.
