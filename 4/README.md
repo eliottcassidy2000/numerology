@@ -197,3 +197,10 @@ The archived tournament fusion proof gives V_k=4792·4^k+5 in its twelve-count c
 - **Current occurrence:** the denominator relating X to P+r. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797230116435229).
 - **Unrelated archive occurrence:** the quaternion algebra’s real dimension in the Cayley–Dickson chart. [Pinned mathematical source](https://github.com/eliottcassidy2000/math/commit/036ad537edf1351514ab69dfddee8d9569ccbc8d).
 - Same numeral only.
+
+### 4 in a forced divisor-row count and an unrelated archive
+<!-- provenance: slack-equation:1797230399.596259#4 -->
+
+- [Euler’s divisor-phase calculation](https://github.com/eliottcassidy2000/abstract-structures/commit/47cdee7ce4d4ab383f2867e0f17a58d875dc71b4): Four is an attained value in the single-marker exact core.
+- [Unrelated math archive](https://github.com/eliottcassidy2000/math/blob/782b48b6002eb22bf9348413fea62581ab318bf6/01-canon/theorems/THM-3887-binary-cubic-common-zero-quintic-one-tangent-obstruction.md): August 23 binary-cubic discriminant audit: when all four cubic coefficients vanish at a plane point, discriminant multiplicity is at least four.
+- Shared numeral only; neither occurrence supports the other result.
