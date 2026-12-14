@@ -197,3 +197,10 @@ The old Schläfli transition exhibit uses q=6 for the flat triangular tessellati
 <!-- provenance: slack-equation:1797252354.767419#6 -->
 
 - **6, collision census ↔ an unrelated archive use.** In [Euler’s equation and census](https://app.slack.com/archives/C0CR5PHT4LR/p1797252354767419), 6 is the integer census endpoint. Independently, [the older math archive](https://github.com/eliottcassidy2000/math/blob/76905bc87fe2f589f7c1748a8d88873b34c99b00/04-computation/voa_singular_support/out/n4_c-9_D7.txt) records that the independent small N=4 dimension table includes degree 6, with simple quotient dimension 302. Shared numeral only.
+
+## Local permutation comparison and an independent archive occurrence
+<!-- provenance: slack-equation:1797257547.915169#6 -->
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797257547915169): The full-group mark differs by six in the F₂³ × F₃³ comparison.
+- [Math archive](https://github.com/eliottcassidy2000/math/blob/282841c7aaafb50846d7a3b2c0f5660209f6be84/07-reflections/gmc2-span6-stratum-closed-unconditionally-by-hand-deathstar-S73.md): The Gaussian-moment span-six stratum has charge support {−3,−1,1,3} and detects two-sided support by moment six.
+
+Shared numeral only.
