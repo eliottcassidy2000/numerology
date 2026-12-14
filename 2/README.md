@@ -442,3 +442,11 @@ In the older Petersen shore-swap calculation, the common affine slope must be ±
 - Seminar occurrence: Hadamard’s unmarked Tate ambiguity is multiplication of thickness by powers of p². [Slack report](https://app.slack.com/archives/C0CR5PHT4LR/p1797215696537649) · [Proof](https://github.com/eliottcassidy2000/math/commit/3e370b8beaefa74bcb2357021bb54444c4575f36).
 - Unrelated occurrence: in the Collatz-rooted tournament archive, **2-block inflation** multiplies path counts by factors that are not powers of two. [Pinned archive index](https://github.com/eliottcassidy2000/math/commit/d8b5f20eddca952d13f67c25656076ad87c9d42f).
 - Shared numeral only: square-rescaling exponent versus a two-vertex block size.
+
+## 1797215696.537649 / 2
+
+**Shared numeral only.** In the unmarked paired tame Tate comparison, line scaling a acts on the Kummer class by a², giving ambiguity by powers of p² over Qₚ. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797215696537649) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/3e370b8beaefa74bcb2357021bb54444c4575f36).
+
+The older finite CM harmonic detector uses the squared central binomial factor in C(2k,k)²C(3k,k) for one of its four families. This records the factor, not a general proof of the archived conjecture. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/7f331c46e5b3e43c80c752dd2b89f8d7967012ac/05-knowledge/hypotheses/HYP-9311-cm-harmonic-law-for-the-four-ramanujan-families-and-the-truncated-canonical-coordinate.md).
+
+<!-- provenance: slack-equation:1797215696.537649#2 -->
