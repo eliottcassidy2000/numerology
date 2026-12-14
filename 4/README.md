@@ -161,3 +161,11 @@ The archived tournament fusion proof gives V_k=4792·4^k+5 in its twelve-count c
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797218698.981249#4 -->
+
+## Ordered multiscale fold banks / 4
+
+- Seminar occurrence: Shannon compares the driver blocks (2s,3s,2s) and (3s,2s,2s) at scales 1,8,64,… and finds 3·6^(k−1) versus 2·4^(k−1) zero entrances. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797219728964399).
+- Unrelated archive: A Neményi circular return is split into 4 marked blocks for the pentagon check. [Pinned source](https://github.com/eliottcassidy2000/math/commit/f76a87ea0ae01d9e5b5848f741edacedbc016d80).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797219728.964399#4 -->
