@@ -199,3 +199,11 @@ In the archived F5² clone-dilation action, every nonidentity translation has 5r
 - Shared numeral only; no implication.
 
 <!-- provenance: slack-equation:1797243000.525369#5 -->
+
+## 5: distinct gluing and incidence occurrences
+
+<!-- provenance: slack-equation:1797242856.806729#5 -->
+
+- [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797242856806729): Five is the numerator of the sharp ratio 5/4.
+- [Unrelated mathematical archive](https://github.com/eliottcassidy2000/math/blob/4e03289c1c2951ba8cfd409c01a3b9fd3211726c/01-canon/theorems/THM-4701-kuratowski-graphs-the-petersen-graph-and-the-finite-unit-circle-graphs.md): Five is the size of the norm-one residue pentagon whose two-sum layer in Clebsch is Petersen.
+- Shared numeral only. Neither occurrence is evidence for the other.
