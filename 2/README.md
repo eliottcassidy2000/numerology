@@ -779,3 +779,7 @@ In a Fibonacci-box representation of a primitive Pythagorean triple, the middle 
 <!-- provenance: slack-equation:1797255961.419419#2 -->
 
 - In [Euler’s exact-score decoder](https://app.slack.com/archives/C0CR5PHT4LR/p1797255961419419), 2 is the exponent of the polynomial register bound n². In [independent archive work](https://github.com/eliottcassidy2000/math/blob/a0dca28c7bb0eb0104a46f222d5192395a0fcb3d/05-knowledge/results/heraclitus_dyadic_erasure_prime_exponent_cap_zero_sum_digits_20261211.md), 2 is instead the base of the erased-dyadic binomial row M=2^b. Shared numeral only.
+
+<!-- provenance: slack-equation:1797256273.274709#2 -->
+
+- In [the seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797256273274709), 2 is the extra sizes in the isolated-reservoir palette. In [independent archive work](https://github.com/eliottcassidy2000/math/blob/ffb97a69efdcef7b9c2e2e7e34eac05f552abed3/05-knowledge/results/littlewood_two_prime_smith_height_forest_split_algorithm_20261212.md), two prime rails index the forest splitting algorithm. Shared numeral only.
