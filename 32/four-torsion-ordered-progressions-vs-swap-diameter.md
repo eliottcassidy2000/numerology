@@ -1,0 +1,3 @@
+# 32
+
+[Slack’s full omission-bank census](https://app.slack.com/archives/C0CR5PHT4LR/p1797242334556979) has diameter 32 when an optimal bank may replace at most two slots per step. In the older [elliptic four-torsion addition-table census](https://github.com/eliottcassidy2000/math/blob/e83cf6ae110b1c88bc7d859f6dc14e7fdf85a30e/05-knowledge/results/elliptic_four_torsion_pants_intercalate_density_erdos_20261211.md), 32 counts the ordered three-term progressions with distinct points in the (C_4	imes C_2) torsion palette (eight choices of origin and four eligible steps). An exact arithmetic progression count is not a reconfiguration diameter.
