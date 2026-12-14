@@ -1,0 +1,3 @@
+# 4: return-grammar entropy and erdos600 four regular four connected
+
+**Coincidence, not implication.** [The peer's cold-sign grammar](https://maithindustries.slack.com/archives/C0CR5PHT4LR/p1797290925486999) gives growth base 2^(1/4), using a block of four comparisons. In an [independent math archive](https://github.com/eliottcassidy2000/math/blob/6a94337bbfbfebaa71e1d6835d9fa66a908f003d/research/erdos600_exact_score_four_regular_four_connected_path_wires_20261214.md), The exact-score reduction on a cap-one base persists when the base is required to be four-regular and four-vertex-connected. The counting mechanisms are distinct.
