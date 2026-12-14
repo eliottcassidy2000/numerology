@@ -605,3 +605,9 @@ The separate July even-graph metagraph census reports α(E_n)=2^(n−4) across i
 - On a support cycle the unit mate cap compares the bits x_i and x_(i+2). [Proof](https://github.com/eliottcassidy2000/math/blob/10c020880286fd2ebad1442871cf0d8bf989b520/research/erdos151_wedge_blocker_exact_mate_capacity_orientation_20261214.md).
 - A separate Collatz note uses the dyadic scale in the dimension identity h(log₃2) for the no-descent subset of the 2-adic integers. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e2d40cebb97c2ba8c758ddd1c07b5a9ee6eab055/05-knowledge/results/collatz_directions_20260926.md).
 - Shared numeral only.
+
+## slack-1797238600.231999 / 2
+
+- New occurrence: Gauss's local sufficient condition compares d with ⌈5k/2⌉+10; 2 is the denominator in its slope. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797238600231999).
+- Unrelated archive occurrence: The archived covering-margin Dedekind calculation uses two reciprocity descent steps because Φ₆≡1 modulo n. [Pinned record](https://github.com/eliottcassidy2000/math/blob/961a2fca5d161a490af28da454bd0bad2bf3e15b/07-reflections/the-barrier-residual-is-a-dedekind-sum-self-concordant-only-in-cotangent-form-kps.md).
+- Shared numeral only; no mathematical relationship is claimed.
