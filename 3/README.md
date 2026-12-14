@@ -325,3 +325,11 @@ In the historical prime square-sum graph, two primes that are both 1 mod 3 canno
 - [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797243918656369): The two partner slopes are 3 in the marked offset formulas.
 - [Unrelated mathematical archive](https://github.com/eliottcassidy2000/math/blob/f0fe30f4505a5396a9fb69574d231dd6897c82e9/05-knowledge/results/riemann_voltage_p5_hemicosahedron_and_pair_repair_20261210.md): The rank-pair repair cost with line signs forced constant by direction is exactly 3 in the hemi-icosahedron calculation.
 - Shared numeral only.
+
+## 3: balanced-conflict height and independent arithmetic
+
+<!-- provenance: slack-equation:1797244322.435549#3 -->
+
+- [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797244322435549): The first secondary lower term has exponent 3/2.
+- [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/c81ebafa90713acb2c8c7dca53184c89490f6f94/07-reflections/two-models-staircase-recursion.md): The order-4 fixed-path tiling space has exactly three free chord bits.
+- Shared numeral only.
