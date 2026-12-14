@@ -71,3 +71,11 @@ Each exterior row in the fixed Moore completion sees exactly nine matched pairs.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797222654.862199#9 -->
+
+## Two-free-edge neighborhood bound
+
+- Seminar occurrence: 9 is the maximum degree in the exact n=40, d=9 neighborhood-bound example. [Public proof](https://github.com/eliottcassidy2000/math/commit/a511ca198716e137223b9290c311b2ac201cff05).
+- Unrelated archive occurrence: In the archived Jacobian-conjecture finite census, the maximum Euclid-proxy chain length is 9, attained uniquely by the degree pair (178,288) in that stated census. [Pinned source](https://github.com/eliottcassidy2000/math/blob/1a7eb34b5d40acc06d005e46d91da8d8b71afe7a/05-knowledge/results/jc2_golden_corner_census_and_metallic_stratification.out).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797234665.889219#9 -->
