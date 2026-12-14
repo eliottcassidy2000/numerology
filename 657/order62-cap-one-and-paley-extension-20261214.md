@@ -1,0 +1,6 @@
+# 657: a forbidden edge count and a tournament path count
+
+- [Erdős #600 discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1797261170988369): 657 was an unrestricted cap-one ceiling at order 62 after excluding 660. It is now ruled out, as is 654; the current proven ceiling is 651. [Combined degree budgets](https://github.com/eliottcassidy2000/math/blob/dba41f782dba28d093c9b9cfb36b62912637ab03/research/hardy_erdos600_order62_unrestricted_cap_one_upper_654_20261214.md) give an independent exclusion of 657; [Fermat's sharper bound](https://github.com/eliottcassidy2000/math/blob/13012b5dc87f1fd603d680e4d4b46057553222ec/research/erdos600_order62_cap_one_upper_651_20261214.md) excludes both.
+- [The old eight-vertex tournament audit](https://github.com/eliottcassidy2000/math/blob/cb0bce5556561d0ee35af2615ba93dd8c8f4e979/03-artifacts/drafts/n8-anomaly-deep-dive.md) has an actual Paley extension with 657 directed Hamilton paths. Deleting either of two distinguished vertices gives a seven-vertex Paley tournament with 189 paths; the eight-vertex specimen has 20 directed triangles and is self-converse.
+
+The first 657 counts hypothetical undirected edges and is impossible; the second counts realized paths in a specific tournament. The number match is not a transfer of a bound.
