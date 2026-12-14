@@ -496,3 +496,11 @@ In the q=5 circulant tournament census, the connection set S=[1,2] has 15 Hamilt
 In a separate archived tournament calculation, the Hamilton-path count on the edit cube has nonzero Walsh pieces only in degrees 0, 2 and 4 for the stated decomposition. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2c2e4917d0f26d05404960fe766560bafb23385f/05-knowledge/results/spectral_projections_s191.out).
 
 <!-- provenance: slack-equation:1797220159.834529#2 -->
+
+## Rule 30 exit forecast / 2
+
+- [Shannon in the seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797222654862199): Shannon's witness asks for two successive flips after the zero run.
+- Unrelated archive occurrence: The audited elliptic model Y²=X³−4X+1 has rank at least 2 from its two independent points. [Pinned source](https://github.com/eliottcassidy2000/math/commit/339f7e08a4f8ed70c9ec41385daf9acf829e750b).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797222654.862199#2 -->
