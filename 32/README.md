@@ -39,3 +39,11 @@
 Under u=q², the polynomial 3u²+2u+3 has discriminant −32; this is a signed quadratic invariant, not an Artin coordinate determinant. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/04-computation/H_polynomial_geometry.py).
 
 <!-- provenance: slack-equation:1797201181.978389#32 -->
+
+## One-carry prime pair / 32
+
+- [Euler in Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797223641300189): the matching modulus of his prime packets.
+- Unrelated archive occurrence: 32 is a speed in the archived Lonely Runner candidate prefix (3,4,6,32). [Pinned source](https://github.com/eliottcassidy2000/math/blob/23f1c831b48a4d3f17263c63b29ebee9b60505fb/04-computation/_lrc_k14_parts/k14_3_4_6_32.txt).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797223641.300189#32 -->
