@@ -110,3 +110,11 @@ The July Lonely Runner archive gives an AP-core relation lattice of rank 11, dis
 <!-- provenance: slack-equation:1797252354.767419#11 -->
 
 - **11, collision census ↔ an unrelated archive use.** In [Euler’s equation and census](https://app.slack.com/archives/C0CR5PHT4LR/p1797252354767419), 11 is the numerator of the first fractional normalized cost 11/2. Independently, [the older math archive](https://github.com/eliottcassidy2000/math/blob/76905bc87fe2f589f7c1748a8d88873b34c99b00/04-computation/voa_singular_support/out/n4_c-9_D7.txt) records that 11 is the numerator of the weight 11/2 in the small N=4 graded computation. Shared numeral only.
+
+## Mixed-prime prefix cost / archival occurrence
+
+<!-- provenance: slack-equation:1797252489.218149#11 -->
+
+**Shared numeral only.** The mixed-prime normalized defect has numerator 11 in 11H/2. [Peer proof](https://github.com/eliottcassidy2000/math/blob/dd550e1a240bd6adcc95c94b70977b881a98d327/research/mixed_prime_fresh_sheet_invariance_and_separated_first_fraction_20261214.md).
+
+The determinant-gap stability project certifies the sharp coefficient at vertex order 11 by a separate triangle reserve. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/fc2d85f9a81c4bf9a2b22eecc8b2fc562922c1ad/05-knowledge/results/eleven_wedge_honeycomb_20261102/PROOF.md).
