@@ -472,3 +472,11 @@ Shared numeral only.
 - New occurrence: Shannon's ordered gate construction has depth (3cdot 2^r-2); 3 is the prefactor in the single-source depth formula. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797279141091199) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/00adc4548fe96a58fd670df7d9658187898d9b64/research/gilbreath_all_order_pure_gate_carries_20261214.md).
 - Unrelated archive occurrence: The October Collatz–Farey dictionary includes the angle (3/7) at the airplane root in its periodic external-angle list. Here 3 is the numerator of that angle. [Pinned record](https://github.com/eliottcassidy2000/math/blob/cf47d8595837f9cac21c6f95ce05f09ea11e3d80/01-canon/theorems/THM-4714-collatz-parity-numbers-are-mandelbrot-external-angles-and-minkowski-farey-addresses.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Slack equation 1797279741.353239 / 3
+
+<!-- provenance: slack-equation:1797279741.353239#3 -->
+
+- New occurrence: In Erdős’s Pascal profile dictionary the first full dyadic width-M window fits at depth 3M−3. The numeral 3 appears twice in the affine threshold. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797279741353239) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/c213eb56925a2367d80d071adaf2fa3066357210/research/gilbreath_wall_profiles_pascal_language_exact_dictionary_and_dyadic_horizon_20261214.md).
+- Unrelated archive occurrence: The numerator-four Type II prefix classification counts attainable terminal row indices through K as (8/3+o(1))K/log K. The 3 is the denominator of the density constant, not a claim of a first hit at all input primes. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/319d400bf4be8706c3430c9909439661bbc04080/research/erdos_straus_full_prefix_complete_m4_and_density_20261214.md).
+- Shared numeral only; no mathematical relationship is claimed.
