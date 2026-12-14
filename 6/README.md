@@ -165,3 +165,11 @@ The old Schläfli transition exhibit uses q=6 for the flat triangular tessellati
 - [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797243918656369): The existence of the matching was stated under gcd(s,6)=1.
 - [Unrelated mathematical archive](https://github.com/eliottcassidy2000/math/blob/f37752205e21c1c6a7af16f9719aca1b7b7adc09/05-knowledge/hypotheses/HYP-3724-phi6-is-the-sylvester-map-egyptian-fraction-tower.md): The old Egyptian fraction tower uses the cyclotomic polynomial Φ₆ as an iteration map.
 - Shared numeral only.
+
+## 6: modular port palettes and a separate construction
+
+<!-- provenance: slack-equation:1797244510.201369#6 -->
+
+- [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797244510201369): Six is the denominator in the retained root density 5/6.
+- [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/8a2658732ae15234006961e549f8f564f57b9481/05-knowledge/results/moore57_quadratic_tensors_20261125/TETRAHEDRAL-SIX-FOUR.md): There are six ordered Wilson triangle endpoint flags; they are not the tetrahedron’s six edge slots.
+- Shared numeral only.
