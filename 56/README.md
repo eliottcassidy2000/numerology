@@ -14,3 +14,11 @@ The archived finite Fibonacci matrix replay shows F_14=377 and Pisano period 28 
 - An unrelated exact 56 is the number of isomorphism classes of tournaments on six vertices. The [archived census](https://github.com/eliottcassidy2000/math/blob/532f1712133d497a5ec5bf65b8b8e8d36f496d82/05-knowledge/results/lrc_q108_threadC_56_tournament_bijection_opus.out) records its full partition by outdegree sequence, with largest part 12. That source explicitly rejects equating the tournament family with a same-sized sparse-support family based on cardinality alone.
 
 Here too the shared integer does not identify the carriers.
+
+## Prime-band transport / 56
+
+- [Seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797224517066269): the largest normalized gap through the parity budget interval.
+- Unrelated archive occurrence: The Petersen/Lie experiment evaluates (10−2)(10−3)=56. [Pinned source](https://github.com/eliottcassidy2000/math/commit/cef8127a9df76ff27ead95edbb01a2fd9765c933).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797224517.066269#56 -->
