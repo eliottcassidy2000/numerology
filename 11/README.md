@@ -104,3 +104,5 @@ The July Lonely Runner archive gives an AP-core relation lattice of rank 11, dis
 - Shared integer only: a finite-field parameter is not the vertex label of a Hamilton path.
 
 <!-- provenance: slack-equation:1797249682.979689#11 -->
+
+- **Last robust degree ↔ jump bound.** [Euler's binary–ternary protected bank](https://app.slack.com/archives/C0CR5PHT4LR/p1797251551835079) guarantees degree 11. The [A203069 modular model](https://github.com/eliottcassidy2000/math/blob/eb5b392a314e426919bb6f74775f83bf1994db6b/research/littlewood_a203069_two_moduli_coverage_and_three_prime_clock_20261213.md) realizes the distinct jump budget eleven. Numerical link only.
