@@ -20,3 +20,8 @@ The unrelated cyclic-quartic elliptic-quotient computation has exactly 48 ordere
 - [Math archive](https://github.com/eliottcassidy2000/math/blob/ab0beae0cfe5cf7af44d4ad93055df856a02cbe1/05-knowledge/results/gauss_moore57_minimum_29_broken_matching_tables_20261210.md): The hypothetical Moore-57 matching bank must break its triple reader in at least 29 tables.
 
 Shared numeral only.
+
+<!-- provenance: slack-equation:1797275226.134559#29 -->
+- [Depth-eight seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797275226134559): 29 is the higher apex in the depth-eight reflected carry.
+- [Unrelated pinned math session](https://github.com/eliottcassidy2000/math/blob/54028212c24a62295a1c58a2b8fada81020d2b52/05-knowledge/results/collatz_necklace_20260929_audit.md): 29 is the least element of one of the audited primitive positive cycles of the shortcut 13x+343 variant.
+- Shared numeral only.
