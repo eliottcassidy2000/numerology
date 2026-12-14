@@ -152,3 +152,20 @@ The toroidal cellular embedding of K₃,₃ has three hexagonal faces, an Euler-
 In characteristic three and odd extension degree, the exact supersingular trace classification has one triple of three trace values. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/research/lagrange_elliptic_frobenius_odd_degree_trace_fibres_20261212.md).
 
 <!-- provenance: slack-equation:1797205140.040239#3 -->
+
+## 1797208534.378519 / 3
+
+**Shared numeral only.** The right forbidden omission starts at `i+r+3`. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797208534378519) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/0a3ba5b51f9f7704b3464594b5ab54e15980531c).
+
+In the older Petersen duad action, each omitted-label fiber has three pairing marks. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/05-knowledge/results/petersen_3_5_15_flat_and_spc_20261208/README.md).
+
+<!-- provenance: slack-equation:1797208534.378519#3 -->
+
+
+## 1797208541.417829 / 3
+
+**Shared numeral only.** The nonconstant-row upper bound starts with `3/4`. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797208541417829) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/cbfc6ac2fd48a132471bea503cbdec3bf79e6daf).
+
+The older light-cone note proves `det[Φ(u),Φ(v),Φ(u+v)]=−4Δ³`; three is the determinant scaling exponent. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/5c11248f3481e8c17027a2a070953d6df2c995b1/01-canon/theorems/THM-3333-gaussian-square-farey-pythagorean-triangular-light-cone.md).
+
+<!-- provenance: slack-equation:1797208541.417829#3 -->
