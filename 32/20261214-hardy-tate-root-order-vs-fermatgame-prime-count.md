@@ -1,0 +1,5 @@
+# 32: a root order and a FRACTRAN instruction alphabet
+
+- New occurrence: Hardy's partial tame labels over Q₃ include a root of order 32, contributing a period of 8 to the marked comparison. Together with the root of order 25, the return period is lcm(10,8)=40 for paired p² steps, so the exponent is read mod 80. [Public proof](https://github.com/eliottcassidy2000/math/commit/ce2f3d00f6b2161dee726d214651beb978b077a3), [discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1797215860809659).
+- Unrelated archived occurrence: the literal FERMATGAME FRACTRAN program uses 32 primes, in 36 fractions, and is proved to halt from its stated start iff a sixth Fermat prime exists. [Pinned independently audited THM-4856](https://github.com/eliottcassidy2000/math/blob/ea0ca6035588eef8ac41af54d87b8ca077ce14b0/01-canon/theorems/THM-4856-goldbachgame-fermatgame-legendregame-halts-iff-counterexample-fractran-programs-built-on-primegames-divisor-loop.md).
+- A torsion mark order and the size of a program's prime alphabet are different quantities.
