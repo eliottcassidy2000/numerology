@@ -38,3 +38,9 @@ The archived exact quartic discriminant check extracts a factor −27·2¹⁴ in
 - Seminar occurrence: Level 27 is the comparison level in the ternary adaptive interval transition. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797215927057229).
 - Unrelated archive occurrence: Fixing 27 complete branch stars in the hypothetical degree-57 Moore comparison leaves loss degrees 28 and 29. [Pinned source](https://github.com/eliottcassidy2000/math/commit/8d2cd2e6a387729eea8c53118ca3b2c1669c5f98).
 - Shared numeral only.
+
+## Euler: two-hot-gap certificate
+
+- **New occurrence:** binary target depth. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797226523966609).
+- **Unrelated archive occurrence:** the vertex order shared by three inequivalent Paley, Heisenberg, and lexicographic carriers. [Pinned source](https://github.com/eliottcassidy2000/math/commit/aa8b0582b92b36dcdd64798574f460b33c34a583).
+- Same numeral only.
