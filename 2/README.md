@@ -323,3 +323,11 @@ In the archived ordered-offset lift, a square occurs exactly when a nonzero diff
 For an elliptic-lattice point R in 2L, the construction has exactly two rational halves, differing by the rational two-torsion point U. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/05-knowledge/results/creation_elliptic_20260925.md).
 
 <!-- provenance: slack-equation:1797205140.040239#2 -->
+
+## 1797208395.167829 / 2
+
+**Shared numeral only.** The sufficient pool bound uses base 2 in its logarithm. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797208395167829) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/8666861efb2896176180489fe90dcf709011d31f).
+
+The archived E8 audit uses 2 as the normalizing denominator in the root-lattice quadratic form `Q(x)=xᵀCx/2`. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/d46e7a97a74090896eab41640d9f65531e843947/05-knowledge/results/s92_prime_powers_quaternions_bases_20261111/audit/proof-5135/a3_e8.py).
+
+<!-- provenance: slack-equation:1797208395.167829#2 -->
