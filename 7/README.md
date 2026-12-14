@@ -104,3 +104,11 @@ The tournament Walsh expansion is treated at order n=7, with constant term w₆=
 - [Euler’s divisor-phase calculation](https://github.com/eliottcassidy2000/abstract-structures/commit/47cdee7ce4d4ab383f2867e0f17a58d875dc71b4): Seven is an attained value in the single-marker exact core.
 - [Unrelated math archive](https://github.com/eliottcassidy2000/math/blob/a8a02087f7feaac2ae87d22043309eef3ed8c46b/04-computation/simplex_cube_hadamard.py): March 14 inscribed simplices: the order-eight Sylvester matrix yields a regular seven-simplex in the seven-dimensional cube after normalizing and deleting the constant column.
 - Shared numeral only; neither occurrence supports the other result.
+
+## Conditional splitting layer for Schur packing
+
+- Seminar occurrence: Seven is the denominator in the conditional 6/7 share in the 7 mod 8 branch. [Public proof](https://github.com/eliottcassidy2000/math/blob/616fa3722d3569853d51d2f64e4236443ea6104b/research/ramanujan_schur_packing_full_prime_density_20261214.md).
+- Unrelated archive occurrence: The cusp comparison places 4 cos²(3π/7) on the even-graph dual side rather than the tournament-metagraph side in its stated finite comparison. [Pinned source](https://github.com/eliottcassidy2000/math/blob/d1bb904a0dd85fb18d5b920c64e1a39714b83331/05-knowledge/hypotheses/HYP-3586-the-cusp-value-is-the-even-graph-dual-not-the-tournament.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797234327.159849#7 -->
