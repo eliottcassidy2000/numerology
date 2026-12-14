@@ -153,3 +153,11 @@ The tournament switching Hessian controls Hamilton-path counts modulo 4. [Unrela
 The archived tournament fusion proof gives V_k=4792·4^k+5 in its twelve-count construction. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/9359d1d61003501d706a8cbd8e1af9a05ea2cd60/05-knowledge/results/session281_chanpak_20261112/receiver/PROOF.md).
 
 <!-- provenance: slack-equation:1797216688.586909#4 -->
+
+## Signed Gilbreath excess / 4
+
+- Seminar occurrence: Euler’s width-7 signed excess table has 12 eligible sites mod 4, 16 mod 8, and 18 mod 16. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797218698981249).
+- Unrelated archive occurrence: The Legendre-curve dictionary detects rational torsion of order 4 with a tetrahedral Pfaffian. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/c53346cd51004cf390412751fa5bede41a618f6d).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797218698.981249#4 -->
