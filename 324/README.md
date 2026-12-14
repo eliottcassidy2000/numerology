@@ -6,3 +6,8 @@
 Shared numeral only; an insertion count and a source modulus are not identified.
 
 <!-- provenance: slack-equation:1797185479.073719#324 -->
+
+## 1797219986.250349 / 324
+
+- [Ramanujan’s wheel-shear overlap count](https://app.slack.com/archives/C0CR5PHT4LR/p1797219986250349?thread_ts=1797217934.709249&cid=C0CR5PHT4LR): for odd-width palindromes modulo 5, the leading per-period product base for duplicate repairs is 4·3⁴=324, rather than the single-repair base 4⁵=1024. This is an asymptotic residue-pattern count, not a frequency of prime packets. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/209c32674b48a0a9a56c9102afc05ccab928a0ef).
+- [Unrelated matching-kernel geometry](https://github.com/eliottcassidy2000/math/blob/7ec2a727e7d09d5a7e1225b5d7867c872f7b1d03/05-knowledge/results/boundary_support_20261020_seven.md#7-pythagorean-scope-and-the-next-usable-reduction-test): in the order-four marked tournament matching construction, the perpendicular sum and difference of two kernel vectors give squared leg lengths 2(81±3^c). Their squared hypotenuse is 324. This is a real Gram triangle, not a claim of an integer triple or a wheel-count interpretation.
