@@ -512,3 +512,11 @@ In a separate archived tournament calculation, the Hamilton-path count on the ed
 An unrelated March tournament metagraph spectral fit of the normalized weighted adjacency against plain adjacency recorded R²=0.975590, but had max residual 0.7559 and was not a proportionality. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/772130c742801f6e1e7a2ec2edd9a3216f9a9ea0/05-knowledge/results/aw_precision_s20ew.out).
 
 <!-- provenance: slack-equation:1797223100.953129#2 -->
+
+## Squarefree test at 2 for dyadic phase spectra
+
+**Shared numeral only.** At the two exceptional divided-bit biases the polynomial is squarefree mod 2; the dyadic forecast retains period 32 but has scalar rank 31. [Proof](https://github.com/eliottcassidy2000/math/commit/ae5e2faba454556dd34ac9b3ce749ccdaaa1d5e8).
+
+A separate tournament-tiling computation works on the binary Hamming scheme H(m,2) with m=binom(n−1,2), using Krawtchouk eigenspaces for its distance matrices. [Pinned March archive](https://github.com/eliottcassidy2000/math/blob/c3b3f223d5de633b17d619d9ef150e0a21766cc9/04-computation/krawtchouk_s305.py).
+
+<!-- provenance: slack-equation:1797223250.866859#2 -->
