@@ -215,3 +215,11 @@ In the archived F5² clone-dilation action, every nonidentity translation has 5r
 - [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797244510201369): Five is the numerator in the retained root density 5/6.
 - [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/8ee13e71f68aed5d2cf78c50dd4e42897061bfed/05-knowledge/results/fermat_bott_doubling_gaussian_petersen_spin_20261209.md): The Clifford doubling atlas records five three-edge Petersen fibers.
 - Shared numeral only.
+
+## Parallel-row gauge error and a binary-form class count
+
+<!-- provenance: slack-equation:1797249317.845819#5 -->
+
+- [Current result](https://github.com/eliottcassidy2000/math/blob/d0a0b51655fb35ee6fdd359138c08faddad96d28/research/erdos600_hall_gauge_error_compact_flow_dual_20261214.md): 5 is the denominator in the physical error 3s/5 with s copies of each of two parallel rows.
+- [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/18d96e72375bb1b249810c621070e6789ee4c95a/07-reflections/class-number-is-arithmetic-entropy-hidden-binary-forms-and-why-7-is-rigid-boxeph-S217.md): 5 is the class number at discriminant −47 in the reduced binary-form enumeration.
+- Shared numeral only.
