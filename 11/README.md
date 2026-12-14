@@ -82,3 +82,9 @@ The July Lonely Runner archive gives an AP-core relation lattice of rank 11, dis
 - **New occurrence:** prime factor tested for dispensability. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797226523966609).
 - **Unrelated archive occurrence:** the level of the elliptic curve whose crystalline marked Hodge orbit cannot return in five steps. [Pinned source](https://github.com/eliottcassidy2000/math/commit/46995d14fd6aace8570b1251f1d12c44829a9ba6).
 - Same numeral only.
+
+## Hadamard: seed-free 5q least residual
+
+- **Current occurrence:** the fixed numerator in the successful divisor ratio. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797228270332829).
+- **Unrelated archive occurrence:** the field order in the Ihara zeta and oriented-cycle comparison for a Paley tournament. [Pinned math source](https://github.com/eliottcassidy2000/math/commit/8b4540c938cc8d70d18acde19ae49eacdd70a334).
+- Same numeral only.
