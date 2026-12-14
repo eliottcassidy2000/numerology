@@ -13,3 +13,10 @@
 - [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797243228244299): The first golden modulus is 72²−17².
 - [Unrelated mathematical archive](https://github.com/eliottcassidy2000/math/blob/5d3b4b3eec7526b91bd388751d04ba8fd1aa755a/05-knowledge/results/moore57_triple_reader_72_replacements_sparse_cancellation_20261210.md): The eight-symbol triple-reader template needs at least 72 matching replacements.
 - Shared numeral only. Neither occurrence is evidence for the other.
+
+## Primitive-grid replay and ternary tournament clock / 72
+- Seminar occurrence: the two-coordinate cone-grid audit checks every primitive column through matrix modulus 72. [Pinned proof and replay](https://github.com/eliottcassidy2000/math/blob/26b7d70aaa8d50a895d1cc400a07688155d7802a/research/square_sum_marked_conflict_two_coordinate_sieve_log_lift_20261214.md).
+- Unrelated archive occurrence: 72 is the least positive amplitude of the root-fixed self-converse transitive-cloning tournament family H_m=A·3^m+1. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/cb7d7113a75fafe2ff9a79bd165daf46f4bc5864/session197/positive-clock/PROOF.md).
+- Shared numeral only; no implication.
+
+<!-- provenance: square-sum-cone-grid-replay#72 -->
