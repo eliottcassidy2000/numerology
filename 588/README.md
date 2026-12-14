@@ -11,3 +11,11 @@
 - [Consecutive-speed LRC replay](https://github.com/eliottcassidy2000/math/blob/0785d0df926e48eb5ba9181efbb15dbc1da63642/05-knowledge/results/lrc14_k5_sanity.out): the pure-consecutive mean at k=11 is μ₁₁=127/588, where 588 is a reduced denominator, not an edge count.
 
 These are independent occurrences. Neither transports a proof to the other's setting.
+
+## Order-58 packet gain / seven-vertex cycle overlap census
+
+- Seminar occurrence: the 58-vertex cap-two packet witness has 588 edges. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797253707563709) · [proof](https://github.com/eliottcassidy2000/math/blob/b60c9982d15c056a148f2b9e68d5deb2aaa609cb/research/erdos600_same_order_gain_through_fifty_eight_equality_carriers_20261214.md).
+- Unrelated archive occurrence: 588 is the number of 3–5 overlap pairs in the named seven-vertex cycle census; every 3–5 pair overlaps. [Pinned output](https://github.com/eliottcassidy2000/math/blob/6e35f01c25ae479630aaf86f34e8658a24e150e4/05-knowledge/results/cycle_overlap_n7.out).
+- Shared numeral only: a count of conflicting cycle pairs is not a count of graph edges.
+
+<!-- provenance: slack-equation:1797253707.563709#588 -->
