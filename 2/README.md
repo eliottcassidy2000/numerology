@@ -396,3 +396,11 @@ The March tournament archive has degree-two component w₂=12t₃−30 at order 
 The older signed Lonely Runner pair-clock work gives the matching cap floor(N/2). [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/4c3cdead213e3918fa6a1f78e2433374b4407104/01-canon/theorems/THM-414-signed-lrc-additive-face-matching-cap-and-cyclotomic-realization.md).
 
 <!-- provenance: slack-equation:1797212330.254089#2 -->
+
+## 1797212373.595819 / 2
+
+**Shared numeral only.** The sharp likelihood moment test ranges over 1<r<2 and charges p^(−(2−r)) at collision primes. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797212373595819) · [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/commit/b35ae10c7d58b19b002ebc5eb1f15c46af1a69be).
+
+The older induced tournament enlargement bound is H_old≤2Δ, sharply 2Δ−3 in its specified range. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/7ace65c422a514a925ece5c6e5041522c1f351d9/05-knowledge/results/chanpak_f1_physical_carry_20261114/README.md).
+
+<!-- provenance: slack-equation:1797212373.595819#2 -->
