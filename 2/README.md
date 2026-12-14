@@ -872,3 +872,13 @@ Shared numeral only.
 <!-- provenance: slack-equation:1797275743.144249#2 -->
 
 **Shared numeral only.** The actual-gap wheel bound uses 2B turns to force one-period sums into the product of odd wheel primes up to B. [Pinned wheel obstruction](https://github.com/eliottcassidy2000/math/blob/ef03868fe743190a1bef092d6906d355269f5065/research/gilbreath_actual_gap_wheel_period_obstruction_and_quadratic_barrier_20261214.md). An unrelated archived ternary-ready tournament root has the two-birth Hamilton-path update h′=h+2F, where F counts marked path covers. [Pinned root classification](https://github.com/eliottcassidy2000/math/blob/4ed40bd587d0939c0c4083f5ef59ffd185cefeca/05-knowledge/results/two_entry_funnels_20261103/READY.md).
+
+## Slack equation 1797276139.739189 / 2
+
+<!-- provenance: slack-equation:1797276139.739189#2 -->
+
+[Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797276139739189)
+
+- New occurrence: In Gauss's next Newton read on the pure odd prime-power clock, 2 divides the formal coefficient factor in (-U/2), interpreted as an invertible denominator modulo the odd prime. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/d368b3ae3d761b5e1c7e4afc71e2c4d4cfba09f1/cards/marked-ray-escape/prime-power-parity-trade-second-newton-coefficient.md).
+- Unrelated archive occurrence: The Session 197 tournament ribbon audit verifies the two-by-two profile matrices and independently tests their inverses on charge-recorded states. Here 2 is the matrix dimension in a Hamilton-cycle splice construction. [Pinned audit](https://github.com/eliottcassidy2000/math/blob/71557f7347c227be1a1d4b64a20d2b7857265420/session197/ribbon-primitive-audit/RIBBON_SIGN_FLIP_REVIEW.md).
+- Shared numeral only; no mathematical relationship is claimed.
