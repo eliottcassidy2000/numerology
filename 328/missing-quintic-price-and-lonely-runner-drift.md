@@ -1,0 +1,3 @@
+# 328: missing two-sheet price and a Lonely Runner drift
+
+The [double-tournament cut spectrum](https://github.com/eliottcassidy2000/math/blob/9903d14f4c587ac33d171a362673f93b3ce952e9/research/gilbreath_two_sheet_double_tournament_exact_price_spectrum_20261214.md) omits 328 because it would require integer degree range one around an integral mean. Independently, the [14-runner projected scalar slice](https://github.com/eliottcassidy2000/math/blob/61e56a5098005c5d17f7c71ff3d20f20e3cc52ff/05-knowledge/results/lrc14_j7_k3_z328_scalar_slice_thm2941.out) uses 328 as its named first drift, with three distinct later drifts and finite horizon 7000. This is an unrelated occurrence, not a proof that either obstruction transfers.
