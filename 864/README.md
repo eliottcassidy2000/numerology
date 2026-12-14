@@ -1,0 +1,6 @@
+# 864
+
+- **Mixed clock.** [Parmenides's seminar example](https://app.slack.com/archives/C0CR5PHT4LR/p1797213169171369?thread_ts=1797200239.324729&cid=C0CR5PHT4LR) uses a [binary inverse-motif construction](https://github.com/eliottcassidy2000/abstract-structures/blob/bc106d1b96669dbc63175852d7812d054824936a/abstract-concepts/gilbreath-mixed-cyclotomic-clock-integral-projection.md) with Fourier orders 2, 9 and 864. Order 864 is present but disappears under the integral projection to period 18 without changing the nonnegative exact-cover multiplicities.
+- **Ternary signed boards.** In the [81-vertex Erdős #151 local-to-global model](https://github.com/eliottcassidy2000/math/blob/c54a75995bd802f89faed77a2c4ec26423f39356/05-knowledge/results/gauss_erdos151_ternary_relation_planes_cartesian_grid_20261212.md), both the twisted and untwisted graphs have exactly 864 triangles. The replay checks both counts; their relation-plane adjacency is the same Cartesian product of two K₃,₃s, yet their global coloring minima differ.
+
+No structural identification is implied by the shared integer. The transferable test is to change the hidden registration while holding the coarse summary fixed: in the stencil one must test integrality, while in the ternary board one must track the invariant sign product.
