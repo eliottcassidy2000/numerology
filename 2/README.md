@@ -582,3 +582,10 @@ The separate July even-graph metagraph census reports α(E_n)=2^(n−4) across i
 - **Current occurrence:** the multiplicity in 2e+1 supplied decompositions. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797230116435229).
 - **Unrelated archive occurrence:** the number of ternary digits of the exact self-adjoint Tate eigensurface gluing. [Pinned mathematical source](https://github.com/eliottcassidy2000/math/commit/34d1370220687984231554f2d2ba8820b3e126b9).
 - Same numeral only.
+
+### 2 in a forced divisor-row count and an unrelated archive
+<!-- provenance: slack-equation:1797230399.596259#2 -->
+
+- [Euler’s divisor-phase calculation](https://github.com/eliottcassidy2000/abstract-structures/commit/47cdee7ce4d4ab383f2867e0f17a58d875dc71b4): Two is both a permitted core count and the integer base used to extract the dyadic part of an arbitrary positive count.
+- [Unrelated math archive](https://github.com/eliottcassidy2000/math/blob/881e849eec0a4a57e055cfb1c4ea2c9b5f526fcf/04-computation/packing_both_directions.py): March 14 simplex–cuboid inversion uses x+2 as the upper shifted polynomial basis.
+- Shared numeral only; neither occurrence supports the other result.
