@@ -147,3 +147,9 @@ In the archived F5² clone-dilation action, every nonidentity translation has 5r
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797225177.704509#5 -->
+
+## Euler: two-hot-gap certificate
+
+- **New occurrence:** one of the three hot digits. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797226523966609).
+- **Unrelated archive occurrence:** the absolute norm of the marked uniformizer in the golden inverse-quintic tower at every level. [Pinned source](https://github.com/eliottcassidy2000/math/commit/b71ea8d931e57f53feaed7aa0740331ab9c29f77).
+- Same numeral only.
