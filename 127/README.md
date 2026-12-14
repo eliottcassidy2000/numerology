@@ -14,3 +14,10 @@
 - [Current audited result](https://github.com/eliottcassidy2000/math/blob/b19a54483f0b16b7f9baee798c8d63b97cd09a89/research/hardy_collatz_27_127_signed_cubes_rule90_overlap_and_endpoint_order_20261214.md): 127 is both the Collatz seed with seven initial odd shortcut steps and a separate signed-wall depth, whose normalized mod-3 interaction ranks are 78,113,127.
 - [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/1ba28ba43ce11056cf96f6d62bab5b40a98a0f26/05-knowledge/results/metagraph_converse_sheets_127_163_20261202/README.md): At tournament order seven, exactly one isomorphism class has 127 Hamiltonian paths, and it is self-converse. This is a path count, not a depth or starting integer.
 - Shared numeral only.
+
+## Three-coordinate prime fold versus heptanacci trace
+
+<!-- provenance: slack-equation:1797283142.092119#127 -->
+- Seminar occurrence: 127 starts the genuine consecutive-prime panel (127,131,137,139,149). Its strict depth-four read uses only the two endpoints and midpoint, with stencil (1,−2,1). [Public proof and replay](https://github.com/eliottcassidy2000/math/blob/ca8c9bf0807493562979d71522b674a949ff7fa0/research/ramanujan_gilbreath_dyadic_three_label_fold_marks.md).
+- Unrelated archive occurrence: the seventh power of the heptanacci companion matrix has trace 127 by the Newton trace identity. [Pinned theorem](https://github.com/eliottcassidy2000/math/blob/e85391cdd2337901d73ebfabb95a368f02430b3a/01-canon/theorems/THM-227-knacci-mersenne.md).
+- Shared numeral only: one is a starting prime and the other is a trace.
