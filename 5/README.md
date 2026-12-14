@@ -91,3 +91,11 @@ The old 3-adic trunk audit has the exact logarithmic coordinate `i*=log(5/2)/log
 The separate prime-displacement certificate uses `a(11)=5` as one endpoint of its sharp jump of 11. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/4d7ba7da7a1a13c503d0807ecfa44b77b75a6646/05-knowledge/results/a203069-sharp-window-and-isolated-prime-displacements.md).
 
 <!-- provenance: slack-equation:1797208959.582669#5 -->
+
+## 1797212681.023599 / 5
+
+**Shared numeral only.** For four-prime rows the sharp fractional cap is 1/5, giving exact bill e₂(w)/6. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797212681023599) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/c3f8ac31751ea259fcd25417781af55aa54c681e).
+
+The archived Schläfli phase table uses q=5 on the spherical side of the transition. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/a1823657e3bf92ad9d7a25142ddabebd0c2219f0/05-knowledge/results/pivot_six_s90w.out).
+
+<!-- provenance: slack-equation:1797212681.023599#5 -->
