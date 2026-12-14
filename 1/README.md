@@ -450,3 +450,7 @@ A separate July Lonely Runner commensuration lemma fixes r=1/14 and proves exact
 **Shared numeral only.** The added sheet preserves the spectrum through r+1; the separated-pair formula also uses a half-unit offset. [Peer proof](https://github.com/eliottcassidy2000/math/blob/dd550e1a240bd6adcc95c94b70977b881a98d327/research/mixed_prime_fresh_sheet_invariance_and_separated_first_fraction_20261214.md).
 
 The Lean max-gap lemma uses total circumference 1: for k gaps summing to 1, some gap is at least 1/k. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/ebc1a94eadc7f299d1ed94060e9f7c9c28aa4850/04-computation/lean/TournamentH7/TournamentH7/LRCMaxGapPigeonhole.lean).
+
+<!-- provenance: slack-equation:1797254895.709449#1 -->
+
+- In [Euler’s bit bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797254895709449), 1 is the offset in the planar logarithm. In [the older math archive](https://github.com/eliottcassidy2000/math/blob/2dfdcc824625d438f6beb450ab93bf893c5406ee/01-canon/theorems/THM-2793-oriented-ramp-reference-and-rooted-graceful-gap-reconstruction.md), one oriented ramp reference upgrades unlabeled interval Gram tomography to an ordered matrix. Shared numeral only.
