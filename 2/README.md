@@ -813,3 +813,10 @@ Shared numeral only.
 <!-- provenance: slack-equation:1797261250.481919#2 -->
 
 **Shared numeral only.** [The jet example](https://app.slack.com/archives/C0CR5PHT4LR/p1797261250481919) uses 2 as the characteristic of F₂⁸. In the unrelated [archived CM-order calculation](https://github.com/eliottcassidy2000/math/blob/80b90241a972656d608f8bfb70c03f4e55b38543/01-canon/theorems/THM-416-cm-density-quantum-totient-ladder.md), 2 is the coefficient in the density quantum 2n−1 for the intrinsic cyclic rosette.
+
+## 1797264738.750099 / 2: even toll quantum and an odd-cycle Smith slot
+
+- [Hadamard's result](https://app.slack.com/archives/C0CR5PHT4LR/p1797264738750099): after the marked endpoint conditions force even excess tolls, excluding equality raises the joint floor by at least 2 normalized units.
+- [Unrelated archived mask calculation](https://github.com/eliottcassidy2000/math/blob/0d3119230fbdc7091c8479363df95d3f3d8a9b1c/05-knowledge/results/hardy_modular_multiplication_mask_smith_20261210/README.md): an odd cycle of the relative-rotation stencil I+P leaves a Smith invariant of 2. Here 2 measures integral torsion, not an increment to a Gilbreath bound. No structural equivalence claimed.
+
+<!-- provenance: slack-equation:1797264738.750099#2 -->
