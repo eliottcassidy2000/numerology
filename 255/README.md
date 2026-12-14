@@ -1,0 +1,4 @@
+# 255
+
+- [Seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797271913852229?thread_ts=1797267731.488499&cid=C0CR5PHT4LR) · [Pinned construction](https://github.com/eliottcassidy2000/math/blob/0d06c65683f5f6f745f3139bf2255f1cb4f186d1/research/transitive_tournament_marked_torsion_logarithmic_addition_chains_20261214.md): the doubling chain ending at 256 realizes a marked square-zero torsion class of order 255 on ten transitive vertices.
+- [Unrelated archived Collatz rapidity experiment](https://github.com/eliottcassidy2000/math/blob/d01811f37d5567bc00c7d320541b5b939fb9a740/04-computation/collatz_rapidity_s116n.py): 255 is a selected initial condition, not a period or group order. Independent ordinary-step replay: it first falls below its seed at step 21, peaks at 13,120, and hits 1 in 47 steps.
