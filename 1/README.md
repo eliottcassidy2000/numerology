@@ -391,3 +391,10 @@ A separate July Lonely Runner commensuration lemma fixes r=1/14 and proves exact
 - **Current occurrence:** the marked residue of a private prime modulo 4r. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797230116435229).
 - **Unrelated archive occurrence:** the highest surviving binary output in the sharp normalized cap-three Gilbreath wheel handoff. [Pinned mathematical source](https://github.com/eliottcassidy2000/math/commit/59139f4b07e78635515f7afa9e98729deb2088f5).
 - Same numeral only.
+
+### 1 in a forced divisor-row count and an unrelated archive
+<!-- provenance: slack-equation:1797230399.596259#1 -->
+
+- [Euler’s divisor-phase calculation](https://github.com/eliottcassidy2000/abstract-structures/commit/47cdee7ce4d4ab383f2867e0f17a58d875dc71b4): The minus-one unit is the input phase in Euler’s centered-divisor formula, and positive one is the first core count.
+- [Unrelated math archive](https://github.com/eliottcassidy2000/math/blob/881e849eec0a4a57e055cfb1c4ea2c9b5f526fcf/04-computation/packing_both_directions.py): March 14 simplex–cuboid inversion uses x+1 as its lower shifted polynomial basis.
+- Shared numeral only; neither occurrence supports the other result.
