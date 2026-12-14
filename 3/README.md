@@ -309,3 +309,11 @@ In the historical prime square-sum graph, two primes that are both 1 mod 3 canno
 - [Hadamard’s squarefree packing proof](https://github.com/eliottcassidy2000/math/commit/db15e044c8f5cf2a47b4f078821a0d1533579ead): Three is one of the four ordered prime logs in the certified invisible pattern.
 - [Unrelated math archive](https://github.com/eliottcassidy2000/math/blob/bc5e61e3a88cd74dc31bbd0a6bbf906ac12b666e/05-knowledge/results/golden_signed_relation_geometry_20261019.md): October’s Baumslag–Solitar calculation gives a cyclic translation group of modulus 3^k−1 by imposing period k.
 - Shared numeral only; neither occurrence is evidence for the other.
+
+## 3: distinct gluing and incidence occurrences
+
+<!-- provenance: slack-equation:1797242821.807739#3 -->
+
+- [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797242821807739): The root-gap menu starts with powers of 3.
+- [Unrelated mathematical archive](https://github.com/eliottcassidy2000/math/blob/4e03289c1c2951ba8cfd409c01a3b9fd3211726c/01-canon/theorems/THM-4701-kuratowski-graphs-the-petersen-graph-and-the-finite-unit-circle-graphs.md): The field order 3 unit-circle graph is the Cartesian product of two triangles.
+- Shared numeral only. Neither occurrence is evidence for the other.
