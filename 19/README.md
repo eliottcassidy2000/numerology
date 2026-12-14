@@ -18,3 +18,10 @@ One quantity is a length of a marked return; the other is a minimum multiplicity
 - Same numeral only; no implication between the two settings.
 
 - **Aligned Hall reduction ↔ a mod-19 hexagon.** [Hadamard's common-point obstruction](https://app.slack.com/archives/C0CR5PHT4LR/p1797250245404839) has no point over the residue field at 19. The [six-factorization hexagon atlas](https://github.com/eliottcassidy2000/math/blob/0a904c7c690f5c37c0b299075a3774dffa55cd8b/05-knowledge/results/six_factorizations_incidence_hexagon_19_20261208.md) retains a signed return modulo 19 in an unrelated combinatorial model.
+
+## Golden affine arc and an unrelated archive occurrence
+<!-- provenance: slack-equation:1797258423.861389#19 -->
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797258423861389): F₁₉ is the field of the four-direction golden cross-ratio comparison.
+- [Math archive](https://github.com/eliottcassidy2000/math/blob/ba1ddfbf4fa86895bb3aebc255c961d81619210f/05-knowledge/results/merge_18_19_11_22_collatz_hn_20261018.md): The Collatz clock archive gives ord₁₉(2)=18.
+
+Shared numeral only.
