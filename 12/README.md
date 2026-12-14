@@ -61,3 +61,11 @@ Three orthogonal golden rectangles supply the 12 vertices of the standard icosah
 July's separate Lonely Runner argument has a terminal rank 12 target for bounded relations; the overall conjecture is not proved by that result. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/1bbabde84ed8a679e7a0462f5cf9a27614404d91/07-reflections/the-rank11-ap-core-is-the-achiral-vertex-where-the-rank-or-euler-frontier-meets-boxeph-S214.md).
 
 <!-- provenance: slack-equation:1797212120.346949#12 -->
+
+## Signed Gilbreath excess / 12
+
+- Seminar occurrence: Euler’s width-7 signed excess table has 12 eligible sites mod 4, 16 mod 8, and 18 mod 16. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797218698981249).
+- Unrelated archive occurrence: The Pell sequence starting 0,1,2,5 has fourth-index term 12. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/f707ac553479a3730547dab5032b3741f009bd88).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797218698.981249#12 -->
