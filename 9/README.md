@@ -110,3 +110,11 @@ Each exterior row in the fixed Moore completion sees exactly nine matched pairs.
 - [Seminar star calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797243644555309): Nine is the denominator of the sharp leading height coefficient 16/9.
 - [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/35b4b5cc4e64be68fc862a10a5469429eddb243d/research/paley_four_set_klein_loop_and_single_mark_20261213/README.md): A four-point Paley skew-sign matrix has determinant 9 exactly when its three loop signs are all negative.
 - Shared numeral only.
+
+## 9: fixed-center offset and an unrelated occurrence
+
+<!-- provenance: slack-equation:1797243918.656369#9 -->
+
+- [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797243918656369): Nine is the denominator of the fixed-center leading coefficient 16/9.
+- [Unrelated mathematical archive](https://github.com/eliottcassidy2000/math/blob/9992fd713eb8696c92884859b690b366c002d149/05-knowledge/results/chanpak_kaprekar_decimal_20261123/BASE14-CYCLES.md): Nine is the minimum tournament order for the optimal two-reversal Kaprekar walk in its two-phase orbit.
+- Shared numeral only.
