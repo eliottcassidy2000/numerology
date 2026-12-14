@@ -472,3 +472,11 @@ The archived Fibonacci cat-map computation verifies Q^(2n)=(-1)^n I mod F_n for 
 In a separate archived tournament family, the exact excess over the proposed endpoint-product-plus-min bound is 2^m−16; order ten is the first strong tournament counterexample to that bound. [Pinned THM-4224](https://github.com/eliottcassidy2000/math/blob/71a34deedd8be93dae1706556f6c291c02039aaa/01-canon/theorems/THM-4224-order-ten-minimal-plus-min-two-bad-owner-obstruction.md).
 
 <!-- provenance: slack-equation:1797219348.466799#2 -->
+
+## Palindrome width and periodic driver example / 2
+
+**Shared numeral only.** The physical embedding gives width 2t−1 for t prescribed common drivers, and illustrates it with repeated (2,5). [Fold proof](https://github.com/eliottcassidy2000/math/commit/548bd2f8f69438c2a46eb047d400a0aab6ae2186).
+
+In the q=5 circulant tournament census, the connection set S=[1,2] has 15 Hamiltonian paths and three palindromic words. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/04812ce41f7627cf0cb14533c4e9c4b97ebe5616/04-computation/experiments/circulant_fractran_goldbach_20261101/circulant_sequencings.out).
+
+<!-- provenance: slack-equation:1797219548.452579#2 -->
