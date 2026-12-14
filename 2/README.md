@@ -536,3 +536,19 @@ The separate July even-graph metagraph census reports α(E_n)=2^(n−4) across i
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797223641.300189#2 -->
+
+## Short register forecast / 2
+
+- [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797224183251439): two future successes give the quadratic wrapped law.
+- Unrelated archive occurrence: The binary Klein alternation factorization of Kaprekar's 6174 uses the prime 2. [Pinned source](https://github.com/eliottcassidy2000/math/commit/9ba59333f34bcdd3afdeb148af6455a7ba2c4902).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797224183.251439#2 -->
+
+## Short register forecast / 2
+
+- [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797224148869999): the joint wheel cycle uses the power of two 2^(k−1).
+- Unrelated archive occurrence: The Paley path-count program separates degree-two Walsh coefficients from higher-degree terms. [Pinned source](https://github.com/eliottcassidy2000/math/commit/8e98e51178618a8efa4541d5655a5cd53ae16135).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797224148.869999#2 -->
