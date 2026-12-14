@@ -269,3 +269,11 @@ The archived Jelonek coordinate-hypersurface test uses Euler characteristic `χ(
 The archived order-six tournament switching census puts 20 members of each class in H≡1 mod 4. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/ae904975abbc3e14bd7524c3d58f97d1f201f95d/01-canon/theorems/THM-5139-the-endpoint-graph-of-a-switching-class-hamiltonian-cycle-parity-and-h-mod-four-are-quadratic-on-switching-classes.md).
 
 <!-- provenance: slack-equation:1797210732.848119#1 -->
+
+## 1797212373.595819 / 1
+
+**Shared numeral only.** The sharp likelihood moment test ranges over 1<r<2. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797212373595819) · [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/commit/b35ae10c7d58b19b002ebc5eb1f15c46af1a69be).
+
+The physical tournament carry archive uses q=1 only as a finite-choice analogy, not as a finite field. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/7ace65c422a514a925ece5c6e5041522c1f351d9/05-knowledge/results/chanpak_f1_physical_carry_20261114/README.md).
+
+<!-- provenance: slack-equation:1797212373.595819#1 -->
