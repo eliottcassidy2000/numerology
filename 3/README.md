@@ -411,3 +411,7 @@ An independent October unit-connector screen used house at most 3 to select 220 
 <!-- provenance: slack-equation:1797253495.678559#3 -->
 
 - **3, seminar equation ↔ independent archive use.** In [the seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797253495678559), 3 is a relay sheet label. In [older math work](https://github.com/eliottcassidy2000/math/blob/48a426be8ba2ff7a790c22ce1c4de387766b1ae7/05-knowledge/results/session42_shared_lattices_square_colors_20261023/sign-moments/THEOREM.md), three is the denominator in the universal sharp edge-sign moment bound. Shared numeral only.
+
+<!-- provenance: slack-equation:1797253905.808179#3 -->
+
+- **3, seminar equation ↔ independent archive use.** In [the seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797253905808179), 3 is the first cube dimension without a constant horizontal mark. In [older math work](https://github.com/eliottcassidy2000/math/blob/17fec889c635afcdee6d7750133e3a2f18e07287/research/berggren-pythagorean-moore-observer-lag.md), the Berggren rail has a three-cycle before its Pythagorean read moves. Shared numeral only.
