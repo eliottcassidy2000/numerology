@@ -96,3 +96,11 @@ The July Lonely Runner archive gives an AP-core relation lattice of rank 11, dis
 - [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797243228244299): Eleven is a prime divisor in 4895=5·11·89.
 - [Unrelated mathematical archive](https://github.com/eliottcassidy2000/math/blob/e26a34d10e8fbc96ecb2444c15c1d0f82ab8559e/research/tournament_transitive_reversal_degree_eleven_exact_threshold_20261214.md): Eleven is the least detection degree at the 49-vertex transitive-reversal extremum.
 - Shared numeral only. Neither occurrence is evidence for the other.
+
+## Hall cubic parameter / square-sum port
+
+- Seminar occurrence: at p=23, the set of split Hall cubic parameters is {±1, ±11}. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797249682979689) · [proof](https://github.com/eliottcassidy2000/math/blob/e49b5113c6a49d9400af2705a858a138fff489b8/research/hall_cubic_ordered_roots_three_isogeny_20261214.md).
+- Unrelated archive occurrence: 11 is the entry vertex of the compulsory square-sum ear 11–25–24 in the order-25 transfer (the edge sums are 36 and 49). [Pinned port proof](https://github.com/eliottcassidy2000/math/blob/214586af6c8803d8b21959951e8f151e64bff36f/05-knowledge/results/session32_square_monster_20261023/ports/PORT_TRANSFER.md).
+- Shared integer only: a finite-field parameter is not the vertex label of a Hamilton path.
+
+<!-- provenance: slack-equation:1797249682.979689#11 -->
