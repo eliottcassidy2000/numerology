@@ -193,3 +193,7 @@ The old Schläfli transition exhibit uses q=6 for the flat triangular tessellati
 <!-- provenance: slack-equation:1797252038.463099#6 -->
 
 - **6, winding padding ↔ an unrelated archive count.** In [Euler’s mixed-prime templates](https://app.slack.com/archives/C0CR5PHT4LR/p1797252038463099), 6 is a signed entry in the second template. Independently, [the older math archive](https://github.com/eliottcassidy2000/math/blob/8c626077a7544d289bc6145220a3e0192b0c98bb/04-computation/experiments/sixseven_20261006_knight_torus_block.py) records that the 6-by-6 knight torus is the board for the tour-blocker certificate. Shared numeral only.
+
+<!-- provenance: slack-equation:1797252354.767419#6 -->
+
+- **6, collision census ↔ an unrelated archive use.** In [Euler’s equation and census](https://app.slack.com/archives/C0CR5PHT4LR/p1797252354767419), 6 is the integer census endpoint. Independently, [the older math archive](https://github.com/eliottcassidy2000/math/blob/76905bc87fe2f589f7c1748a8d88873b34c99b00/04-computation/voa_singular_support/out/n4_c-9_D7.txt) records that the independent small N=4 dimension table includes degree 6, with simple quotient dimension 302. Shared numeral only.
