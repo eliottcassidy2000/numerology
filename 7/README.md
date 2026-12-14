@@ -138,3 +138,7 @@ The tournament Walsh expansion is treated at order n=7, with constant term w₆=
 **Shared numeral only.** 7 is the constant term in the 3k+7 fiber-size bound. [Peer proof](https://github.com/eliottcassidy2000/math/blob/17db613265c075264f14d3337a654562c1166496/research/erdos600_exact_score_fiber_alphabet_w1_hard_linear_clique_reduction_20261214.md).
 
 The October Campedelli-face computation uses the norm-seven Eisenstein quotient to select a pair of Fano-plane kernels. Its count is a geometry calculation, not a score reduction. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6b54e60825c6d1df286699fee37db42239948211/05-knowledge/results/six_seven_gale_cube_20261025/NORM_SEVEN_CONTINUATION.md).
+
+<!-- provenance: slack-equation:1797257595.921919#7 -->
+
+**Shared numeral only.** In the [seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797257595921919), 7 is the additive term in the binary-written horizon 10³⁰+7. Separately, [the older ranking-excess theorem](https://github.com/eliottcassidy2000/math/blob/309af1b454e9cb2814a33fdecd14cace29f54901/01-canon/theorems/THM-4666-class-numbers-are-ranking-excesses-of-kronecker-tournaments-and-local-optimality-of-the-natural-paley-order-excludes-a-real-zero.md) records 7 as a Paley tournament prime with h(−7)=1.
