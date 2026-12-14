@@ -1,0 +1,3 @@
+# 8: an anchor-scale exponent and a central-extension count
+
+**Coincidence, not implication.** [Lagrange's finite anchor check](https://app.slack.com/archives/C0CR5PHT4LR/p1797286526853309) evaluates the bank at the bound 10⁸. In [THM-5135](https://github.com/eliottcassidy2000/math/blob/0edba811a8702e47feeb11fc7cb1bb23b20dfcd3/01-canon/theorems/THM-5135-class-laws-of-bilinear-seams-table-powers-four-squares-e8-kernels-and-the-eight-extensions-of-f2-squared.md), eight instead counts the central extensions of the two-dimensional binary vector space by the binary field in its bilinear extension classification. A base-ten computational scale and a finite algebraic count play different roles.
