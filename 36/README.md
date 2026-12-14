@@ -48,3 +48,11 @@ In the November order-cover problem for exponential forms, Selfridge’s coverin
 - **Current occurrence:** 36 is the first physical gap cap allowing a bridge between the mixed depth-37 Gilbreath templates on the wheel through 23. [Pinned bridge graph](https://github.com/eliottcassidy2000/math/commit/9f7cc0c02b52ae440f9221f2bed73ff1e2381f10).
 - **Unrelated archived occurrence:** Each pair of points of PG(2,F₄) lies on 36 Baer subplanes PG(2,F₂), giving the incidence design 2-(21,7,36). [Pinned March incidence census](https://github.com/eliottcassidy2000/math/blob/fced6d308c931220502c9d95ad89383e403a5b24/05-knowledge/results/baer_subplanes_88.out).
 - Shared numeral only.
+
+## 36: modular port palettes and a separate construction
+
+<!-- provenance: slack-equation:1797244510.201369#36 -->
+
+- [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797244510201369): Thirty-six is the numerator of the height coefficient 36/25.
+- [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/ca89d3486b7c584db33b621841360726f6fafd50/05-knowledge/results/nemenyi_apex_36_mask_bias_and_weight_profiles_20261212.md): An exact one-apex bank reading 34 contacts needs at least 36 rows.
+- Shared numeral only.
