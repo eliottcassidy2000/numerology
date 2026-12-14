@@ -454,3 +454,7 @@ The Lean max-gap lemma uses total circumference 1: for k gaps summing to 1, some
 <!-- provenance: slack-equation:1797254895.709449#1 -->
 
 - In [Euler’s bit bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797254895709449), 1 is the offset in the planar logarithm. In [the older math archive](https://github.com/eliottcassidy2000/math/blob/2dfdcc824625d438f6beb450ab93bf893c5406ee/01-canon/theorems/THM-2793-oriented-ramp-reference-and-rooted-graceful-gap-reconstruction.md), one oriented ramp reference upgrades unlabeled interval Gram tomography to an ordered matrix. Shared numeral only.
+
+<!-- provenance: slack-equation:1797255611.076779#1 -->
+
+- [Euler’s score-slice digit equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797255611076779) requires exactly one selected site in each item pair. The [binary clock orbit ledger](https://github.com/eliottcassidy2000/math/blob/d4cc622a8ffbb79ca033ab3244da9fca3c805733/01-canon/theorems/THM-2987-binary-clock-ledger-gl2-orbit-rank-and-first-v4-corner.md) independently records rank one at depth zero for its non-dyadic checkpoint. Shared numeral only.
