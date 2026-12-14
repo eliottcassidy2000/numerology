@@ -193,3 +193,11 @@ The archived 3-adic Collatz trunk divides by 3 in the exact isometry `T(i)=(4^i�
 The archived tournament forward-step polynomial is `F(T,x)≡H(T) Aₙ(x) mod 3`. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/a7d2e23c065b1678acd5c20e1b63f00c1164740a/01-canon/theorems/THM-4756-forward-step-polynomial-mod-3-is-h-times-eulerian.md).
 
 <!-- provenance: slack-equation:1797209126.481549#3 -->
+
+## 1797210732.848119 / 3
+
+**Shared numeral only.** Euler's marked cap-three odd-apex route has parity-only bound 1 or 3 according to its unique marked landing. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797210732848119) · [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/commit/a5de2f35ca6ef6829c964466f6781f6bbdad5c88).
+
+The tournament switching theorem shows that using three vertices gives an eight-term sum H congruent to 0 modulo 4. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/ae904975abbc3e14bd7524c3d58f97d1f201f95d/01-canon/theorems/THM-5139-the-endpoint-graph-of-a-switching-class-hamiltonian-cycle-parity-and-h-mod-four-are-quadratic-on-switching-classes.md).
+
+<!-- provenance: slack-equation:1797210732.848119#3 -->
