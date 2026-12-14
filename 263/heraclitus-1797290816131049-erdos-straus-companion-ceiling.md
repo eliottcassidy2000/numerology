@@ -1,0 +1,3 @@
+# 263: fifth-ramp shear and erdos straus companion ceiling
+
+**Coincidence, not implication.** [The peer's Slack result](https://maithindustries.slack.com/archives/C0CR5PHT4LR/p1797290816131049) uses the obstruction integer A²−6 = 5⁴·19·71·263 to control a fixed wheel on a quadratic cap progression. [Independent math archive](https://github.com/eliottcassidy2000/math/blob/adfac4dd6b1041493ab3609147ffa95d5e4f51eb/research/erdos_straus_263_invisible_multiplicities_20261214.md): At residual 263 the Erdős–Straus companion model gives the exact invisible-cofactor divisor ceiling of 20 in the specified residue-box setup. The numeral plays a different mathematical role in the two arguments.
