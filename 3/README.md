@@ -501,3 +501,10 @@ Shared numeral only.
 - Current occurrence: The fixed-mask CRT calculation uses A={1,3}, with 3 the larger half-gap address. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/3a9ae16617a50e873bdd3b6057bb8bad22abc7ad/research/heraclitus_gilbreath_fixed_physical_factor_bank_density_20261214.md).
 - Unrelated archive occurrence: The second-band first-missing-speed chamber begins with q≥3 and any selected lower set A⊆{1,…,q−1}. Three is the initial index allowed in that finite-harmonic setup. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e85391cdd2337901d73ebfabb95a368f02430b3a/05-knowledge/results/session137_overnight_proof_frontiers_20261102/harmonic_owners/README.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+<!-- provenance: slack-equation:1797286911.834949#3 -->
+### Equation context (1797286911.834949)
+
+- Current occurrence: The extra zero-augmentation finite-lift term for the four-clock has the residue condition r≡3 mod 4, with r≥7. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/0979a63e5ec713c71121a17d5b9aac7855e99388/research/rule90_four_cycle_exact_finite_frobenius_lift_counts_20261214.md).
+- Unrelated archive occurrence: The logistic-map notebook places the first period-doubling threshold at r=3, where the nonzero fixed point has derivative −1. This is the first loss of fixed-point stability, not the onset of chaos. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/f94b778eae56e8e0cbb8fa6a6e1ddb25bf179990/05-knowledge/results/dynamics_chaos_23.out).
+- Shared numeral only; no mathematical relationship is claimed.
