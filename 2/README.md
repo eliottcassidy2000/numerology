@@ -767,3 +767,7 @@ In a Fibonacci-box representation of a primitive Pythagorean triple, the middle 
 <!-- provenance: slack-equation:1797254895.709449#2 -->
 
 - In [Euler’s bit bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797254895709449), 2 is the offset in the genus-dependent logarithm. In [the older math archive](https://github.com/eliottcassidy2000/math/blob/2dfdcc824625d438f6beb450ab93bf893c5406ee/01-canon/theorems/THM-520-alcuin-conflict-tournament-bridge-and-minor-monotonicity.md), contracting an edge in K₂,₄ can change the Alcuin number from 2 to 3. Shared numeral only.
+
+<!-- provenance: slack-equation:1797255024.655229#2 -->
+
+- [Euler’s decoder bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797255024655229) uses 2 as the base in its state-count exponential. The [older staircase boundary calculation](https://github.com/eliottcassidy2000/math/blob/78a309d161e4f795b34392e8a9392a82bec66063/05-knowledge/results/shannon_staircase_two_leg_boundary_power_diagonal_20261212.md) independently adds two outer diagonals by keeping the shared corner marked. Shared numeral only.
