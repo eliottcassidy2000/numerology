@@ -295,3 +295,9 @@ The physical tournament carry archive uses q=1 only as a finite-choice analogy, 
 - Seminar occurrence: the pointwise-labeled Tate Weil pairing selects a lift of quotient coordinate 1. [Euler’s Slack report](https://app.slack.com/archives/C0CR5PHT4LR/p1797215633406189) · [Proof](https://github.com/eliottcassidy2000/abstract-structures/commit/a695b0e858daf100575491720d6e748fe29eb587).
 - Unrelated occurrence: the cap-three Gilbreath odd strand has local heights 1 or 3, where 1 is its baseline height below the orange threshold. [Archive proof](https://github.com/eliottcassidy2000/math/commit/42bc26d62b1508e5b90c7a9a1b6106b70c8849bf).
 - Shared numeral only.
+
+## Gilbreath reset / 1
+
+- Seminar occurrence: Euler’s optimal freely chosen reset length is ceil(log₂(floor(d/2)+1)). [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797219200914849).
+- Unrelated archive: A Catalan rounding lobe has one extra vertex on its surviving right shore; the resulting signed constant phase preserves its prescribed mass. [Pinned source](https://github.com/eliottcassidy2000/math/commit/6b1549d3851938707316237f07599908ce8c1764).
+- Shared numeral only.
