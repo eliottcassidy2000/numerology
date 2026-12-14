@@ -751,3 +751,7 @@ The second centered antiderivative of the Lonely Runner sector indicator has exa
 **Shared numeral only.** For sufficiently tight prime banks the full-denominator singleton-star optimum has Gaussian correction √(Q/(2π)). [Peer proof](https://github.com/eliottcassidy2000/math/blob/51254ac7c2b9971e89527e48f98c8dd3b87fac4f/research/mixed_prime_star_full_denominator_tight_bank_gaussian_20261214.md).
 
 In a Fibonacci-box representation of a primitive Pythagorean triple, the middle matching edge has product mn=b/2, half the even leg. [Pinned July derivation](https://github.com/eliottcassidy2000/math/blob/c348170fd7158ae032f137b281c82f9bdb1277ac/07-reflections/fibonacci-boxes-farey-and-the-k4-matching-triple-opus-20260728.md).
+
+<!-- provenance: slack-equation:1797253493.934589#2 -->
+
+- **2, seminar equation ↔ independent archive use.** In [the seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797253493934589), 2 is coefficient of |V(R)|. In [older math work](https://github.com/eliottcassidy2000/math/blob/48a426be8ba2ff7a790c22ce1c4de387766b1ae7/05-knowledge/results/session42_shared_lattices_square_colors_20261023/sign-moments/THEOREM.md), the extremal star has two leaves. Shared numeral only.
