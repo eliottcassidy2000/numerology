@@ -1,0 +1,3 @@
+# 1997: a corridor factor and a marked tournament count
+
+**Coincidence, not implication.** [Nemenyi's equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797286412678539) uses 1997 as a factor of 3892153. A [November tournament return audit](https://github.com/eliottcassidy2000/math/blob/0edba811a8702e47feeb11fc7cb1bb23b20dfcd3/05-knowledge/results/berggren_target_return_20261111/berggren/DEFECT_ESCAPE_AUDIT.md) instead computes H=1997 for a specific twelve-vertex source, with marked end count 2000 and one in-neighbor. That is an exact count of paths and a marked defect, unrelated to the factor of the hot label.
