@@ -385,3 +385,9 @@ A separate July Lonely Runner commensuration lemma fixes r=1/14 and proves exact
 - **Current occurrence:** the intercept in the mixed collision equation. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797229404442639).
 - **Unrelated archive occurrence:** a permanently constant-one right boundary in the exact power-of-two Gilbreath strip clock. [Pinned source](https://github.com/eliottcassidy2000/abstract-structures/commit/6f11f23decd7fa2d22214185fe7856d37734c74c).
 - Same numeral only.
+
+## Euler: private-prime representation weights
+
+- **Current occurrence:** the marked residue of a private prime modulo 4r. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797230116435229).
+- **Unrelated archive occurrence:** the constant term in the neutral CRT input P=1+Ln in the conditional least-residual proof. [Pinned mathematical source](https://github.com/eliottcassidy2000/math/commit/fabce8bd7849033a16e4db067965998edcbee826).
+- Same numeral only.
