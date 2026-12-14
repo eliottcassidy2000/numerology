@@ -249,3 +249,7 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 <!-- provenance: slack-equation:1797256194.377509#5 -->
 
 - In [the seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797256194377509), 5 is the extra sizes in the one-bundle-per-color palette. In [independent archive work](https://github.com/eliottcassidy2000/math/blob/40f8811d211d245309c32d853a5e794ca5191e76/05-knowledge/results/lagrange_pollock_rough_palette_separate_sieve_weights_20261211.md), five is the number of tetrahedral summands in the rough-center representation family. Shared numeral only.
+
+<!-- provenance: slack-equation:1797257527.739039#5 -->
+
+**Shared numeral only.** In the [seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797257527739039), 5 multiplies the factor count k in the mixed-deletion seed formula. Separately, in the March [Cayley coordinate experiment](https://github.com/eliottcassidy2000/math/blob/864c31d3a1cdfb05a7ba675c71ed477d2b97a781/05-knowledge/results/special_constants_s116f.out), 5 is the numerator of the exact transform Q(1/4)=5/3.
