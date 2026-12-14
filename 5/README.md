@@ -83,3 +83,11 @@ The October genus-five branched-curve audit finds five elliptic quotient factors
 The old 3-adic trunk audit has the exact logarithmic coordinate `i*=log(5/2)/log 4` for the value `1/2`. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/c6b38b11261ad186080cc1a23f6ff8f9fb8ed37d/05-knowledge/results/collatz_procgen_20260923_trunk_rh.md).
 
 <!-- provenance: slack-equation:1797208684.653299#5 -->
+
+## 1797208959.582669 / 5
+
+**Shared numeral only.** The rank-zero Abel exponent has signed numerator `−5` in `−5/121`. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797208959582669) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/4385212b30b9a864cd44cb051e417a72addc934e).
+
+The separate prime-displacement certificate uses `a(11)=5` as one endpoint of its sharp jump of 11. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/4d7ba7da7a1a13c503d0807ecfa44b77b75a6646/05-knowledge/results/a203069-sharp-window-and-isolated-prime-displacements.md).
+
+<!-- provenance: slack-equation:1797208959.582669#5 -->
