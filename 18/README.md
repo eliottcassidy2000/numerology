@@ -43,3 +43,9 @@
 <!-- provenance: slack-equation:1797253922.702779#18 -->
 
 - **18, seminar equation ↔ independent archive use.** In [the seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797253922702779), 18 is the denominator of the half-interval displacement threshold. In [older math work](https://github.com/eliottcassidy2000/math/blob/8c626077a7544d289bc6145220a3e0192b0c98bb/04-computation/experiments/wall_sun_sun_20261014/pisano_facts.py), the Fibonacci return period modulo 19 is 18. Shared numeral only.
+
+## 18: Frobenius size or edit ledger and independent archive entry
+
+- [Seminar occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797261333819409): Size 18 is missing at jet precision two and becomes attainable at three; 18 is also the precision-four edit budget.
+- [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/21795640ae5bd110d20c41f793994075268398d0/research/erdos600_sixteen_fiber_two_ternary_crowns_thinning_345_edges.md): 18 is the number of sites per shore of the doubly ternary crown parent before twin thinning.
+- Shared numeral only.
