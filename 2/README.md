@@ -791,3 +791,7 @@ In a Fibonacci-box representation of a primitive Pythagorean triple, the middle 
 **Shared numeral only.** 2 is the deficit in the intermediate color M−2 before the second-highest color returns. [Peer proof](https://github.com/eliottcassidy2000/math/blob/db80fb892fba32f1efed2171878fc51f98715ac9/research/gilbreath_top_two_clean_pascal_rank_and_sharp_healing_20261214.md).
 
 The exact Eisenstein-order norm ball of conductor k has 4k+2 nonzero points in the stated chart. Here 2 is the additive term in that cardinality. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/8649e1ee0f3875f8fed4117d94d349a36a182b4d/05-knowledge/results/divisor_norm_ball_20261021/DIVISOR_NORM_BALL.md).
+
+<!-- provenance: slack-equation:1797257551.286609#2 -->
+
+**Shared numeral only.** In the [seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797257551286609), 2 is the subtraction in the bound q−2 on blocked final-coordinate values. Separately, the July [Lean pair-walk theorem](https://github.com/eliottcassidy2000/math/blob/e19c12415f1d902392224c9125b2396f275cf5f5/04-computation/lean/TournamentH7/TournamentH7/LRCPairWalk.lean) assumes exactly two interval combs in its sharp cover bound.
