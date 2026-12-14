@@ -1,0 +1,5 @@
+# 1429: balanced sheet products and a tournament seed
+
+- **Slack occurrence:** the [complementary-shift reply](https://app.slack.com/archives/C0CR5PHT4LR/p1797252683560889?thread_ts=1797183643.722619&cid=C0CR5PHT4LR) splits seven sheet primes into products 714 and 715. Their sum is 1429; the [padded degree in this family](https://github.com/eliottcassidy2000/math/blob/291ef133cbdd8fff85cd1b738a169bb583805086/research/mixed_prime_all_bank_sharp_denominator_two_complementary_shifts_20261214.md) is 1429+63/64 in normalized units.
+- **Independent occurrence:** the [strong native tournament transport audit](https://github.com/eliottcassidy2000/math/blob/eb2ef272f58769e56e46363ae4b3f1c4391fa0e0/05-knowledge/results/nonzero_preparation_20261103/README.md) uses a literal eleven-vertex source with Hamilton-path count H=1429 and a separate marked-root statistic F=1563; its realized count route includes 1429→4289→12871.
+- The first integer is a sum of products from a prime partition, the second counts paths in an actual marked tournament. No map between these two occurrences is asserted.
