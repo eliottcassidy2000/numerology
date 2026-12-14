@@ -29,3 +29,8 @@ The arithmetic readout at the fixed Collatz graft instead needs exactly 14 short
 The marked QR_127 example has 14 vertices and every arc lies on an odd number of Hamiltonian paths. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/05-knowledge/results/procgen_petersen_20261001_petersen_heawood_paley.md).
 
 <!-- provenance: slack-equation:1797205140.040239#14 -->
+
+## 1797220132.537419 / 14
+
+- [Prime-3 parity scan](https://app.slack.com/archives/C0CR5PHT4LR/p1797220132537419?thread_ts=1797217934.709249&cid=C0CR5PHT4LR): through the finite scan bound, 14 is the largest width passing the common-onset parity test at depth 8. The passing widths are 9 through 14. The [proof and scan](https://github.com/eliottcassidy2000/math/commit/c480f2300723278ab396c53605ce8c39bfd49e87) do not identify integer common-driver suffixes with parity passes.
+- [Unrelated modular-curve archive](https://github.com/eliottcassidy2000/math/blob/7ec2a727e7d09d5a7e1225b5d7867c872f7b1d03/07-reflections/lrc14-lives-on-the-elliptic-curve-14a-moduli-cusps-torsion-rank-opus-20260630.md): here 14 is the modular level of the genus-one curve X₀(14), represented by a conductor-14 elliptic curve. Only this arithmetic occurrence is used; the more speculative Lonely Runner identifications in the archive are not transferred.
