@@ -159,3 +159,9 @@ In the archived F5² clone-dilation action, every nonidentity translation has 5r
 - **Current occurrence:** The all-square-permitted phase fraction for five fixed ports has exponent −5/2 in the auxiliary-prime cutoff law, taking input density first. [Pinned argument](https://github.com/eliottcassidy2000/math/commit/c5a4d938a0a1bdd7eff0e2351aa6820fa627f95c).
 - **Unrelated archived occurrence:** The March partitions replay records p(5)=7, so 5 is the integer being partitioned, not a number of sieving rows. [Pinned archived calculation](https://github.com/eliottcassidy2000/math/blob/467c43a40c8379a61c38236712b18a2819d84f3c/05-knowledge/results/sporadic_tropical_langlands.out).
 - Shared numeral only.
+
+## Hadamard: seed-free 5q least residual
+
+- **Current occurrence:** the multiplier in the least-residual family. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797228270332829).
+- **Unrelated archive occurrence:** the first partial harmonic sum to exceed two is cut off at five. [Pinned math source](https://github.com/eliottcassidy2000/math/commit/a070a9b51cbc7f3bcd64caa4a1488f53ac269a2b).
+- Same numeral only.
