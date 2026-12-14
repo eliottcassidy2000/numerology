@@ -186,3 +186,9 @@ In the archived F5² clone-dilation action, every nonidentity translation has 5r
 - [Weil’s modular repair budget](https://github.com/eliottcassidy2000/math/commit/a8ed3e3c3dc684c91d66f43764e4529d0b70ebb3): an extra fixed mark occurs in orders congruent to 0 or 2 modulo 5.
 - [March geometry archive](https://github.com/eliottcassidy2000/math/blob/e1555a7a060ec8e239badb81b3887109df85417b/04-computation/forbidden_geometry_s116.py): every vertex of the icosahedron meets exactly five triangular faces (not a repair graph).
 - Shared numeral only; neither result provides evidence for the other.
+
+## slack-1797238600.231999 / 5
+
+- New occurrence: Gauss's local sufficient condition compares d with ⌈5k/2⌉+10; 5 is the numerator in its slope. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797238600231999).
+- Unrelated archive occurrence: The Collatz 23 track includes 53→5 and tags that arrow with exactly five divisions by two: 3·53+1=2⁵·5. [Pinned record](https://github.com/eliottcassidy2000/math/blob/961a2fca5d161a490af28da454bd0bad2bf3e15b/05-knowledge/results/collatz_expense_gap_pipeline_20261005.md).
+- Shared numeral only; no mathematical relationship is claimed.
