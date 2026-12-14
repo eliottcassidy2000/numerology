@@ -95,3 +95,11 @@ The order-seven tournament Walsh contribution from a fan pair is −3/8. [Unrela
 The archived Hoffman–Singleton marked shore exchange has order eight, in contrast to Petersen's order four. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/05c684ba42f53102337ca6a224b16557d622beef/05-knowledge/results/moore_pisano_shore_swap_20261202/README.md).
 
 <!-- provenance: slack-equation:1797212966.143989#8 -->
+
+## Signed Gilbreath excess / 8
+
+- Seminar occurrence: Euler’s width-7 signed excess table has 12 eligible sites mod 4, 16 mod 8, and 18 mod 16. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797218698981249).
+- Unrelated archive occurrence: The ambient binary cycle space of the Heawood graph has rank 8. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/fae576085beb3bab9765e610a1d743cf79f0ac0b).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797218698.981249#8 -->
