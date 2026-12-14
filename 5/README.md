@@ -115,3 +115,11 @@ The archived Platonic curvature filter includes the integer pair (3,5) for face 
 In the archived F5² clone-dilation action, every nonidentity translation has 5r cycles of length 5. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/68be9ec6eb3cc0b4606a5de3625e00794f2a22eb/05-knowledge/results/session111_scale_connections_20261030/CANCELLATION.md).
 
 <!-- provenance: slack-equation:1797219548.452579#5 -->
+
+## Variable precision reserve / 5
+
+- Seminar occurrence: Horizon three has apex weights (3,9,13); moving modulus 5 from last to first saves 40 when the other moduli equal 1. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797220424346189).
+- Unrelated archive: A Frobenius action can fix the geometric determinant guard by a 5-cycle on its labels. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/d5c5752f608899bac511a954ac97e7b5c213fdfd).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797220424.346189#5 -->
