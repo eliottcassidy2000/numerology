@@ -1,0 +1,3 @@
+# 5: quintic cutoff and divisor-tournament path count
+
+[Euler's comparison](https://app.slack.com/archives/C0CR5PHT4LR/p1797209000233949?thread_ts=1797196945.104729) gives 5/121 as the logarithmic exponent in the stated quintic wheel normalization. Independently the [divisor-tournament census](https://github.com/eliottcassidy2000/math/blob/8666861efb2896176180489fe90dcf709011d31f/01-canon/theorems/THM-865-locker-parity-law.md) has five Hamiltonian paths at n=5. This is a numerical coincidence, not a proof connection.
