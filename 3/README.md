@@ -419,3 +419,7 @@ An independent October unit-connector screen used house at most 3 to select 220 
 <!-- provenance: slack-equation:1797255425.559879#3 -->
 
 - [Euler's center-sign decoder](https://app.slack.com/archives/C0CR5PHT4LR/p1797255425559879) uses base 3 because each center admits three signs. The [older sandpile/even-graph archive](https://github.com/eliottcassidy2000/math/blob/d4cc622a8ffbb79ca033ab3244da9fca3c805733/07-reflections/three-avenues-even-graph-cycle-sandpile-cut-zeta-spectrum-through-the-observer-opus-20260630.md) independently records 3 as the binary cycle-space dimension of K₄. Shared numeral only.
+
+<!-- provenance: slack-equation:1797255795.224159#3 -->
+
+- [Euler’s threshold-count complexity](https://app.slack.com/archives/C0CR5PHT4LR/p1797255795224159) has base three for the ternary bag signs. [Independent Pollock work](https://github.com/eliottcassidy2000/math/blob/40f8811d211d245309c32d853a5e794ca5191e76/05-knowledge/results/lagrange_pollock_rough_palette_separate_sieve_weights_20261211.md) uses three as the strict upper endpoint of the singleton-to-center ratio in its rough-index representation bank. Shared numeral only.
