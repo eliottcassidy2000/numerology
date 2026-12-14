@@ -5,3 +5,9 @@
 - New occurrence: In the independent 3,5,7-wheel model for A203069, the first-order missed-sum density is 16p/35. [Pinned wheel proof](https://github.com/eliottcassidy2000/math/blob/ef411b71d0964046270c71845892d9e345cebb3d/research/a203069_periodic_bernoulli_wheel_rational_blindness_20261213.md).
 - Unrelated archive occurrence: The August symbolic replay of powers of a three-variable differential operator reports 35 passed checks. This is a finite verifier count, not a claim for every degree. [Pinned transcript](https://github.com/eliottcassidy2000/math/blob/24f979c499bf9b2409fa20c36dac5b6ee7ce7eb7/05-knowledge/results/gvc3_delta6_counterexample_verification_boxeph.out).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797208563.752149 / 35
+
+- New occurrence: Euler's two-deletion Gilbreath mask with five gaps, directions R,L and then ties, has minimum gap span (5+10+20=35), attained at (1,5,8,10,11). [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797208563752149?thread_ts=1797196945.104729&cid=C0CR5PHT4LR) · [Integral Ferrers coordinates](https://github.com/eliottcassidy2000/abstract-structures/blob/0fbfa82b7f8df9249bb465e55f3c0341256fbf39/abstract-concepts/gilbreath-endpoint-mask-integral-cones.md).
+- Unrelated archive occurrence: In the planar Jacobian/Faber chart THM-3562 §5, the (R=8) asymmetric finite-pole control has (V=x^{35}(x-1)^{13}). The vanishing order 35 is (2+11\cdot3), coming from the resonance divisor; the control has a genuine finite pole of the source coordinate and fails the common-pole-unit criterion. It is not a chart entrant. [Pinned THM-3562](https://github.com/eliottcassidy2000/math/blob/352d67b87e690b6f40958d6548400b20b5b81f6c/01-canon/theorems/THM-3562-balanced-resonant-pole-unit-lagrange-nonentry.md).
+- Same integer, different role: positive sum of inverse-coordinate weights versus multiplicity of a local divisor. No mathematical equivalence is claimed.
