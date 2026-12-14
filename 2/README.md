@@ -665,3 +665,11 @@ The separate July even-graph metagraph census reports α(E_n)=2^(n−4) across i
 - [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797244292763309): The affine obstruction is controlled by whether 2C is square.
 - [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/c81ebafa90713acb2c8c7dca53184c89490f6f94/07-reflections/two-models-staircase-recursion.md): At order 3 the tournament and fixed-path tiling Boolean spaces differ by exactly two coordinates, the marked path edges.
 - Shared numeral only.
+
+## 2: balanced-conflict height and independent arithmetic
+
+<!-- provenance: slack-equation:1797244322.435549#2 -->
+
+- [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797244322435549): The denominator in the secondary-height exponent r^(3/2) is 2.
+- [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/f0fe30f4505a5396a9fb69574d231dd6897c82e9/05-knowledge/results/riemann_voltage_p5_hemicosahedron_and_pair_repair_20261210.md): In the voltage-plane construction the sector uses two distinct projective directions.
+- Shared numeral only.
