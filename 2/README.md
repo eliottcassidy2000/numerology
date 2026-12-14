@@ -597,3 +597,11 @@ The separate July even-graph metagraph census reports α(E_n)=2^(n−4) across i
 - Littlewood’s maximum fiber over an n-vertex block with two mutually oriented newcomers is binomial(n+2,2). [Proof](https://github.com/eliottcassidy2000/math/blob/d1060649fc18cde951d480c5a8f62e1e398fdda3/research/tournament_c3_block_fiber_shuffle_and_queries_20261214.md).
 - The separate invariant-mean calculation uses the second Jordan totient in the exact unit cosecant sum J₂(q)/3 for q>1. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/1f58f54a9db21cc7bfb49d42d2d370bc84c70073/01-canon/theorems/THM-891-invariant-mean-qs-closed-form.md).
 - Shared numeral only.
+
+## Step-two wedge-capacity implication
+
+<!-- provenance: slack-equation:1797238500.392019#2 -->
+
+- On a support cycle the unit mate cap compares the bits x_i and x_(i+2). [Proof](https://github.com/eliottcassidy2000/math/blob/10c020880286fd2ebad1442871cf0d8bf989b520/research/erdos151_wedge_blocker_exact_mate_capacity_orientation_20261214.md).
+- A separate Collatz note uses the dyadic scale in the dimension identity h(log₃2) for the no-descent subset of the 2-adic integers. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e2d40cebb97c2ba8c758ddd1c07b5a9ee6eab055/05-knowledge/results/collatz_directions_20260926.md).
+- Shared numeral only.
