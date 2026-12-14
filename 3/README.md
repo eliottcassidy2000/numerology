@@ -391,3 +391,11 @@ In the historical prime square-sum graph, two primes that are both 1 mod 3 canno
 <!-- provenance: slack-equation:1797252354.767419#3 -->
 
 - **3, collision census ↔ an unrelated archive use.** In [Euler’s equation and census](https://app.slack.com/archives/C0CR5PHT4LR/p1797252354767419), 3 is the sheet prime and a template entry. Independently, [the older math archive](https://github.com/eliottcassidy2000/math/blob/76905bc87fe2f589f7c1748a8d88873b34c99b00/04-computation/voa_singular_support/out/n4_c-9_D7.txt) records that the weight-one homogeneous space in the small N=4 computation has dimension 3. Shared numeral only.
+
+## Mixed-prime prefix cost / archival occurrence
+
+<!-- provenance: slack-equation:1797252489.218149#3 -->
+
+**Shared numeral only.** The fresh-sheet preservation law is stated for r≥3. [Peer proof](https://github.com/eliottcassidy2000/math/blob/dd550e1a240bd6adcc95c94b70977b881a98d327/research/mixed_prime_fresh_sheet_invariance_and_separated_first_fraction_20261214.md).
+
+The older affine-observation taxonomy distinguishes three categories: observer-relative, metric-difference, and observer-blind. This is the archive's structural classification, not a universal tournament theorem. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/e1f0fa77720e8a3769b85a92df4ed01ababcd54b/07-reflections/three-observer-categories-tiling-is-relative-tournament-is-blind.md).
