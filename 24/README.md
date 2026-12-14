@@ -38,3 +38,9 @@
 - New occurrence: For d=2, the original quadratic sparse prime-correlation bank has pair support at most 24 labels. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797280359367889) · [Pinned calculation](https://github.com/eliottcassidy2000/math/blob/7974f4644a99fc8f317c914a98117b9fc0ca4563/research/gilbreath_right_edge_sparse_low_order_prime_correlation_bank_20261214.md).
 - Unrelated archive occurrence: The March polytope program records 24 vertices for the regular 24-cell, given by the D4 root vectors, and separately 24=4! vertices for the three-dimensional permutohedron. [Pinned code](https://github.com/eliottcassidy2000/math/blob/30f37c9adbc9d67d0f708cfddd52099362b97908/04-computation/cell24_permutohedron_s179.py).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Common predecessor gap and the prime-valued square-sum graph
+
+- [Suffix transport](https://github.com/eliottcassidy2000/math/blob/78faee0589e7900dc1eb0452d3b53a432535c10c/research/gilbreath_cap14_suffix_hazard_predecessor_transport_20261214.md): a common full predecessor gap of 24 separates two earlier-trial outputs.
+- [Pinned archive](https://github.com/eliottcassidy2000/math/blob/a247cf77f77619c61f1ddee1367793f177e235f3/05-knowledge/results/square_birth_windows_20261103/README.md): the graph on the 25 primes below 100 has 24 square-sum edges, distinct from the integer-label board of order 24.
+- Shared numeral only.
