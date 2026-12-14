@@ -41,3 +41,10 @@ The exact dyadic interval evaluator gives danger measure 13/28 at level 6. [Pinn
 - **New occurrence:** number of normalized digits in each counterexample. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797226523966609).
 - **Unrelated archive occurrence:** the order of the group Θ₇ of oriented homotopy 7-spheres in the surgery archive. [Pinned source](https://github.com/eliottcassidy2000/math/commit/61ea994b3eebdc3b6c7c082e9882a56895fc0294).
 - Same numeral only.
+
+## Affine arc census and an unrelated archive occurrence
+<!-- provenance: slack-equation:1797257830.490009#28 -->
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797257830490009): The affine escape replay checks 28 extended Reed–Solomon configurations.
+- [Math archive](https://github.com/eliottcassidy2000/math/blob/282841c7aaafb50846d7a3b2c0f5660209f6be84/04-computation/twentyeight_octonion_heegner_macmini_20260629.py): An older LRC/Forcade investigation uses 28 as the number of arcs of the order-eight tournament, and as the second even perfect number.
+
+Shared numeral only.
