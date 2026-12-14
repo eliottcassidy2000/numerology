@@ -34,3 +34,11 @@ The marked QR_127 example has 14 vertices and every arc lies on an odd number of
 
 - [Prime-3 parity scan](https://app.slack.com/archives/C0CR5PHT4LR/p1797220132537419?thread_ts=1797217934.709249&cid=C0CR5PHT4LR): through the finite scan bound, 14 is the largest width passing the common-onset parity test at depth 8. The passing widths are 9 through 14. The [proof and scan](https://github.com/eliottcassidy2000/math/commit/c480f2300723278ab396c53605ce8c39bfd49e87) do not identify integer common-driver suffixes with parity passes.
 - [Unrelated modular-curve archive](https://github.com/eliottcassidy2000/math/blob/7ec2a727e7d09d5a7e1225b5d7867c872f7b1d03/07-reflections/lrc14-lives-on-the-elliptic-curve-14a-moduli-cusps-torsion-rank-opus-20260630.md): here 14 is the modular level of the genus-one curve X₀(14), represented by a conductor-14 elliptic curve. Only this arithmetic occurrence is used; the more speculative Lonely Runner identifications in the archive are not transferred.
+
+## Exact support ceiling at order nine
+
+<!-- provenance: slack-equation:1797238797.023249#14 -->
+
+- The triangle-free, K_(2,3)-free support ceiling on nine sites is 14. [Proof](https://github.com/eliottcassidy2000/math/blob/28b23cb6d5426edfa5b1ea06eab275eb6fdd9606/research/erdos151_touched_center_shadow_exact_support_ceiling_20261214.md).
+- The separate formalized lonely-runner arithmetic progression has the witness τ=1/14 for speeds 1 through 13. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/211314ac3b3da4ea12838f899971f1f514d2d6db/04-computation/lean/TournamentH7/TournamentH7/LRCAPExtremal.lean).
+- Shared numeral only.
