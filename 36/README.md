@@ -56,3 +56,10 @@ In the November order-cover problem for exponential forms, Selfridge’s coverin
 - [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797244510201369): Thirty-six is the numerator of the height coefficient 36/25.
 - [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/ca89d3486b7c584db33b621841360726f6fafd50/05-knowledge/results/nemenyi_apex_36_mask_bias_and_weight_profiles_20261212.md): An exact one-apex bank reading 34 contacts needs at least 36 rows.
 - Shared numeral only.
+
+## Fourth-power local test and Selfridge's exact clock / 36
+- Seminar occurrence: the Hall quotient-tree archive draw points out that 36 passes the cited local tests for a sum of four fourth powers but has no integral representation. [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1797248991926779) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/690385e3212a5f95b65be7019a0c28e3d1b111aa/05-knowledge/results/fourth_power_budgets_20261208/FOUR-SUMS.md).
+- Unrelated archive occurrence: Selfridge's seven-prime cover of 78557 has a period-36 clock, and the archived control excludes smaller periods. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/690385e3212a5f95b65be7019a0c28e3d1b111aa/research/sierpinski_signed_prime_crt_digit_cover_lower_bound_20261213.md).
+- Shared numeral only; no implication.
+
+<!-- provenance: slack-equation:1797248991.926779#36 -->
