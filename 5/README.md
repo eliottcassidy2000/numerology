@@ -139,3 +139,11 @@ In the archived F5² clone-dilation action, every nonidentity translation has 5r
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797223641.300189#5 -->
+
+## Prime renewal / 5
+
+- [Euler in Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797225177704509): one sufficient multiplier for the old binary-tail reserve.
+- Unrelated archive occurrence: The Ramsey archive gives R(2,5)=5. [Pinned source](https://github.com/eliottcassidy2000/math/commit/d419784694abcc382728d99f8427e1dfb049727e).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797225177.704509#5 -->
