@@ -201,3 +201,11 @@ The archived tournament forward-step polynomial is `F(T,x)≡H(T) Aₙ(x) mod 3`
 The tournament switching theorem shows that using three vertices gives an eight-term sum H congruent to 0 modulo 4. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/ae904975abbc3e14bd7524c3d58f97d1f201f95d/01-canon/theorems/THM-5139-the-endpoint-graph-of-a-switching-class-hamiltonian-cycle-parity-and-h-mod-four-are-quadratic-on-switching-classes.md).
 
 <!-- provenance: slack-equation:1797210732.848119#3 -->
+
+## 1797212966.143989 / 3
+
+**Shared numeral only.** For inverse motif {0,1,3}, the one-lie two-contact recovery rate is 3n/8+O(1). [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797212966143989) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/0e5efa1674b9efd885b32abe83098ba6dc5f2f85).
+
+The archived dyadic interpolation has exact average ramp slope 3/2. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/15811ba801c8b61c1011a94e276208ca7ec1d561/05-knowledge/results/flat_ramp_zeckendorf_tetrahedron_20261207/README.md).
+
+<!-- provenance: slack-equation:1797212966.143989#3 -->
