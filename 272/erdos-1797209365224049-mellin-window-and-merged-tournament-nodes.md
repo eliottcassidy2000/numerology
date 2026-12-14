@@ -1,0 +1,5 @@
+# 272: a support exponent and a merged metagraph count
+
+- **New occurrence.** Separating two Mellin widths in the rational Bring-wheel criterion gives support `[X/2^272,X]`. The exponent **272** is 8+264, optimal only for the particular dyadic sufficient bound used there, not for all such RH criteria. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/2e4ea47a4babfdfaa25a2809de3d6d5415a12863/05-knowledge/results/kaczynski_bring_compact_rational_asymmetric_mellin_window_20261214.md), [commit](https://github.com/eliottcassidy2000/math/commit/2e4ea47a4babfdfaa25a2809de3d6d5415a12863).
+- **Unrelated archive occurrence.** The March order-seven tournament computation reports **272** merged nodes under the converse involution, from 456 unmerged nodes and 88 fixed ones: (456+88)/2. [Pinned exact output](https://github.com/eliottcassidy2000/math/blob/374fa557d0d69d2105530e9b630eee6fa173c59e/05-knowledge/results/gn_n7_verify_s215.out).
+- **Scope.** An analytic support exponent and a finite orbit count. No transfer is asserted.
