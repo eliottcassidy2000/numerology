@@ -15,3 +15,11 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797223641.300189#18 -->
+
+## Cap-four wheel certificate / 18
+
+- [Euler in Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797225716060529): the first universally binary depth with one interior hot gap 4.
+- Unrelated archive occurrence: The Ramsey archive records R(4,4)=18. [Pinned source](https://github.com/eliottcassidy2000/math/commit/d419784694abcc382728d99f8427e1dfb049727e).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797225716.060529#18 -->
