@@ -446,3 +446,10 @@ In the archived bounded Lonely Runner scan, ratio three reappears after excludin
 - [Math archive](https://github.com/eliottcassidy2000/math/blob/ba1ddfbf4fa86895bb3aebc255c961d81619210f/05-knowledge/results/square_sum_ppt_bridges_20261019.md): The square-sum elliptic controller uses an exact valuation v₂(y(Q))=−3s.
 
 Shared numeral only.
+
+## Affine comparison and an unrelated archive occurrence
+<!-- provenance: slack-equation:1797258949.127509#3 -->
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797258949127509): 3 is the generic cross-ratio over F₅₉.
+- [Math archive](https://github.com/eliottcassidy2000/math/blob/ab0beae0cfe5cf7af44d4ad93055df856a02cbe1/05-knowledge/results/hadamard_golay_centroid_full_linear_stabilizer_20261212.md): Weight-three corrections are an explicit part of the older Golay centroid chart.
+
+Shared numeral only.
