@@ -13,3 +13,11 @@
 The July Lonely Runner controlled sweep found no 3/38 realizer with largest speed at most 34; this was a bounded check. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2c609033953465ad12f351b71bde28c41fbfe119/05-knowledge/results/lrc14_mod23_crt_feasibility_boxeph_S131.out).
 
 <!-- provenance: slack-equation:1797141745.059849#34 -->
+
+## Retained-Fermat cut and a torus Pythagorean row
+
+<!-- provenance: slack-equation:1797241335.028769#34 -->
+
+- New occurrence: phase 34 is the common endpoint of both distance-one sides in the retained-parity three-phase witness. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/e83cf6ae110b1c88bc7d859f6dc14e7fdf85a30e).
+- Unrelated older occurrence: the torus table at winding pair (3,5) gives the nonprimitive triple (16,30,34), halving to (8,15,17). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/3eb82434bab859434a69207e52a56fd1bc1d8f7e/05-knowledge/results/strong_blue_games_20261020f/torus.md).
+- Same numeral only: a phase label and a hypotenuse.
