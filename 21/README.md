@@ -42,3 +42,7 @@ The arithmetic order-21 board supports the full two-bit isogeny square, unlike t
 - Shared numeral only; no implication.
 
 <!-- provenance: slack-equation:1797249061.625449#21 -->
+
+<!-- provenance: slack-equation:1797254177.567999#21 -->
+
+- [Euler's guard calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797254177567999) counts 21 directed arcs of Paley(7). The [older harmonic-annulus construction](https://github.com/eliottcassidy2000/math/blob/16244232cc558eb79a50539e80dbde6559bedcb3/research/farey_optimal_sections_harmonic_annuli_20261213.md) independently counts 21 optimal Farey sections. Shared numeral only.
