@@ -172,3 +172,10 @@ In the archived F5² clone-dilation action, every nonidentity translation has 5r
 - [Euler’s divisor-phase calculation](https://github.com/eliottcassidy2000/abstract-structures/commit/47cdee7ce4d4ab383f2867e0f17a58d875dc71b4): Five is an attained value in the single-marker exact core.
 - [Unrelated math archive](https://github.com/eliottcassidy2000/math/blob/782b48b6002eb22bf9348413fea62581ab318bf6/01-canon/theorems/THM-3887-binary-cubic-common-zero-quintic-one-tangent-obstruction.md): August 23 binary-cubic discriminant audit excludes the specified common-zero unibranch case in the degree-at-most-five window.
 - Shared numeral only; neither occurrence supports the other result.
+
+### 5 in an arithmetic phase and an unrelated archive
+<!-- provenance: slack-equation:1797230918.672659#5 -->
+
+- [Shannon’s cofactor phase filter](https://github.com/eliottcassidy2000/math/commit/a2c78304eba3ced5f7a3eb6b5b6f5cfd9712230b): The pure fifth-power shape is compatible and has an actual prime witness.
+- [Unrelated math archive](https://github.com/eliottcassidy2000/math/blob/a8a02087f7feaac2ae87d22043309eef3ed8c46b/04-computation/simplex_cube_hadamard.py): March simplex–cube packing: the size of the two-coordinate corner correction is 3²−2²=5.
+- Shared numeral only; neither result is evidence for the other.
