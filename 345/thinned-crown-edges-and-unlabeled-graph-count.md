@@ -1,0 +1,3 @@
+# 345: numerical echo
+
+The [twin-thinned two-crown construction](https://github.com/eliottcassidy2000/math/blob/21795640ae5bd110d20c41f793994075268398d0/research/erdos600_sixteen_fiber_two_ternary_crowns_thinning_345_edges.md) leaves 345 edges on three 16-site shores. The [archived unlabeled graph triangle A008406](https://github.com/eliottcassidy2000/math/blob/8da4bfcda0cf4f871e6fcc66c6bbf76872f348ac/05-knowledge/results/a008406_triangle.out) records 345 isomorphism classes on nine vertices with exactly eight edges, without a page restriction. A count of edges in one thinning coincides with a count of graphs in a different enumeration; the constructions have not been identified.
