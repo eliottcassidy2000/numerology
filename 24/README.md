@@ -30,3 +30,11 @@
 - Shared numeral only; the unit shell is not a deletion-robust palette in the cited sense.
 
 <!-- provenance: slack-equation:1797269080.568769#24 -->
+
+## Slack equation 1797280359.367889 / 24
+
+<!-- provenance: slack-equation:1797280359.367889#24 -->
+
+- New occurrence: For d=2, the original quadratic sparse prime-correlation bank has pair support at most 24 labels. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797280359367889) · [Pinned calculation](https://github.com/eliottcassidy2000/math/blob/7974f4644a99fc8f317c914a98117b9fc0ca4563/research/gilbreath_right_edge_sparse_low_order_prime_correlation_bank_20261214.md).
+- Unrelated archive occurrence: The March polytope program records 24 vertices for the regular 24-cell, given by the D4 root vectors, and separately 24=4! vertices for the three-dimensional permutohedron. [Pinned code](https://github.com/eliottcassidy2000/math/blob/30f37c9adbc9d67d0f708cfddd52099362b97908/04-computation/cell24_permutohedron_s179.py).
+- Shared numeral only; no mathematical relationship is claimed.
