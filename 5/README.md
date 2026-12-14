@@ -233,3 +233,11 @@ In the archived F5² clone-dilation action, every nonidentity translation has 5r
 <!-- provenance: slack-equation:1797252796.882169#5 -->
 
 - **5, sheet spectrum ↔ an independent archive occurrence.** In the [seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797252796882169), 5 is the sheet prime in the five-prime bank. In [older math work](https://github.com/eliottcassidy2000/math/blob/8c626077a7544d289bc6145220a3e0192b0c98bb/04-computation/experiments/wall_sun_sun_20261014/pisano_facts.py), five is the projective order of the Fibonacci matrix modulo five. Numerical link only.
+
+## Norm-lift edge exponent and tournament tail length
+
+<!-- provenance: slack-equation:1797253486.810639#5 -->
+
+**Shared numeral only.** The quadratic-norm progression lift has 3q⁵ old edges. [Peer proof and codegree table](https://github.com/eliottcassidy2000/math/blob/d4d71c0884555891cf31f27e7c12135e0c21c094/research/ramanujan_erdos600_quadratic_norm_lift_vertical_batch_20261214.md).
+
+In the independently audited ordinal-tournament proof, five is the sharp tail length for positive bare remainder against every non-singleton right factor; the threshold against all nonempty factors is six. [Pinned theorem](https://github.com/eliottcassidy2000/math/blob/08d7da60176ec79318657ffc5c94a64cf6ca207f/01-canon/theorems/THM-4216-tail-five-nonsingleton-right-factor-positivity.md).
