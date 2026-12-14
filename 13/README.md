@@ -21,3 +21,9 @@ The July interval census certifies six two-chain partitions of 13 by their cover
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797220424.346189#13 -->
+
+## Euler: sole-exhaustion depth-46 witnesses
+
+- **New occurrence:** 13 is the sole exhausted prime modulus of one witness. [Euler’s seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797226285723469).
+- **Unrelated archive occurrence:** A cross-ratio pole chart has 13 lifted hexagons at the next 13-adic digit, before the newborn hexagons are counted. [Pinned math source](https://github.com/eliottcassidy2000/math/commit/d482e07920e6fc5e948768d31ca122e08e67e459).
+- Same numeral only; no implication between the two settings.
