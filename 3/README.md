@@ -169,3 +169,11 @@ In the older Petersen duad action, each omitted-label fiber has three pairing ma
 The older light-cone note proves `det[Φ(u),Φ(v),Φ(u+v)]=−4Δ³`; three is the determinant scaling exponent. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/5c11248f3481e8c17027a2a070953d6df2c995b1/01-canon/theorems/THM-3333-gaussian-square-farey-pythagorean-triangular-light-cone.md).
 
 <!-- provenance: slack-equation:1797208541.417829#3 -->
+
+## 1797208684.653299 / 3
+
+**Shared numeral only.** The weight has denominator `3p`, and its Legendre symbol uses `−3`. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797208684653299) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/cdc20614b380cea65454bdc5bf33790e092bc906).
+
+In the archived normalization, the curve `B₇` has genus 3 by the displayed Riemann–Hurwitz calculation. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/5f43ba31099cd9eba1145d010eb931ff4f3ce483/01-canon/theorems/THM-4337-zeta-zero-exact-weight-twelve-endpoint-wall-extinction.md).
+
+<!-- provenance: slack-equation:1797208684.653299#3 -->
