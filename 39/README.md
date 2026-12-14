@@ -11,3 +11,9 @@
 - **Current occurrence:** 39 is the loss allowance in the short-window lower bound 2n−39 for a first late Q≤8. [Proof](https://github.com/eliottcassidy2000/math/commit/c5517f8fba75906b9b3c703295877630282b379e).
 - **Unrelated older occurrence:** the chess/aliquot note uses 39 as the odd address (3·27−3)/2 on the minus side of the 40 seam. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/13372faf1dd78f8c7d82e5d415b2c7269a4bf2f3/05-knowledge/results/chess_39_aliquot_40_marked_41_binary_grid_20261208.md).
 - Shared number only, not a transport or descent identity.
+
+## Quarter offset and genus-two flag count
+
+- [Exact quarter law](https://github.com/eliottcassidy2000/math/blob/3ca9188d1903075659ea7c3a327b1db7f948cf1d/research/mixed_prime_exact_first_quarter_3_5_r_20261214.md): 39 is the numerator of the offset 39/4 in the first-quarter degree for sheets 3, 5, and r≥7.
+- [Pinned genus-two flag archive](https://github.com/eliottcassidy2000/math/blob/2b79e1311621a2330032bb4102ba3b5550f74779/05-knowledge/results/fifteen_flag_39_and_joint_marks_20261204/README.md): 39 counts 15 binary tree nodes plus 24 marked leaf positions.
+- Shared integer only.
