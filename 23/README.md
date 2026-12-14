@@ -41,3 +41,11 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797234880.277389#23 -->
+
+## Seven free neighbors: shadow 23
+
+<!-- provenance: slack-equation:1797238997.865299#23 -->
+
+- In Parmenides' exact shadow ledger the sufficient allowance is 23 exterior sites for 7 free neighbors. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/940a9148bc983ab49db263f3c8a3618557cfb822/erdos-151/marked-shadow-distinct-pairs-and-repeat-matching.md).
+- A November binary tournament automaton census at order six reports 23 distinct automaton types. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/02d31de51e61ced69991bc3d718a8c03fe27d2b2/04-computation/experiments/circulant_fractran_goldbach_20261101/tournament_automaton.out).
+- Shared numeral only.
