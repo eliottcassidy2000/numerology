@@ -59,3 +59,11 @@ The archived exact quartic discriminant check extracts a factor −27·2¹⁴ in
 - [Current audited result](https://github.com/eliottcassidy2000/math/blob/b19a54483f0b16b7f9baee798c8d63b97cd09a89/research/hardy_collatz_27_127_signed_cubes_rule90_overlap_and_endpoint_order_20261214.md): The signed-seed audit uses 27 as a starting value and as a separate Rule 90 depth. In the 3x−1 square the two depth-27 active supports are disjoint even though the mixed integer response is 96.
 - [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/1ba28ba43ce11056cf96f6d62bab5b40a98a0f26/05-knowledge/results/pythagorean_27_recurrence_crossover_brouwer_moore_transport_20261209.md): The 27-point cubic box has an induced planar unit-distance drawing but is a nonplanar graph: 54 edges exceed the bipartite planar cap of 50.
 - Shared numeral only.
+
+## Minimum correction obstructions and cubic surface lines
+
+**Shared numeral only.** The [six-wire quartic obstruction](https://github.com/eliottcassidy2000/abstract-structures/blob/8161dbbee8913c08d8661269986d1d84fa58678a/abstract-concepts/gilbreath-quartic-obstruction-affine-four-flat-dual.md) has exactly 27 affine four-flat dual witnesses on each optimal six-tap layout. These are minimum supports in a marked binary error-ball constraint system.
+
+The [older McKay exploration](https://github.com/eliottcassidy2000/math/blob/c06b227324a5d80d703b2a1b9150e4f5e68cfa18/05-knowledge/results/fifty_six_mckay.out) counts the 27 lines on a smooth cubic surface over an algebraically closed field and identifies the Weyl group W(E₆) of their incidence configuration. Here the objects are algebraic lines, not affine supports in the six-bit cube. No incidence-preserving correspondence is asserted.
+
+<!-- provenance: public-proof:gilbreath-quartic-obstruction-affine-four-flat-dual#27 -->
