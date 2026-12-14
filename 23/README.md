@@ -17,3 +17,11 @@
 - [Wall occurrence](https://github.com/eliottcassidy2000/math/blob/741ffd1cedee66b37fb06597d64047110ddb6daf/research/ramanujan_gilbreath_disjoint_hulls_cut_colors_and_wedge_phase_20261213.md): The unique shortest knight route staying in the chamber uses (23,6).
 - Independent older occurrence: [Square-sum birth 23](https://github.com/eliottcassidy2000/math/blob/b5b09a744ed4a02ee4768b15fcf8f325923ffc1a/05-knowledge/results/square_sum_ports_20261023/README.md) has ports 2 and 13 and produces a Hamilton-path onset.
 - Shared numeral only; no implication between the systems.
+
+## Cap-four wheel certificate / 23
+
+- [Euler in Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797225716060529): the cutoff for one interior gap 5 or 6 with the larger wheel.
+- Unrelated archive occurrence: The Ramsey archive records R(3,7)=23. [Pinned source](https://github.com/eliottcassidy2000/math/commit/d419784694abcc382728d99f8427e1dfb049727e).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797225716.060529#23 -->
