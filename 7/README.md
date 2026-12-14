@@ -61,3 +61,11 @@ The tournament Walsh expansion is treated at order n=7, with constant term w₆=
 - Seminar occurrence: 7 is a dyadic-minus-one width where the Gilbreath two-sided charge is always even. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797218495689229).
 - Unrelated archive occurrence: 7 is the number of equal edge-count blocks after a same-order progression-host repair, giving the 7/6 factor in its fixed host. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/25e57a0d54179b07787f14b2ff739d8388315c25).
 - Shared numeral only.
+
+## Signed Gilbreath excess / 7
+
+- Seminar occurrence: Euler’s width-7 signed excess table has 12 eligible sites mod 4, 16 mod 8, and 18 mod 16. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797218698981249).
+- Unrelated archive occurrence: The cyclic Heawood incidence chart has a literal translation of period 7. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/fae576085beb3bab9765e610a1d743cf79f0ac0b).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797218698.981249#7 -->
