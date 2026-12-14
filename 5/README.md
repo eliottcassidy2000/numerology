@@ -229,3 +229,7 @@ In the archived F5² clone-dilation action, every nonidentity translation has 5r
 - The seam radicand 5 and the independent prime-five occupancy test. [Euler's dihedral Hall seam](https://app.slack.com/archives/C0CR5PHT4LR/p1797250696555629); [independent archive occurrence](https://github.com/eliottcassidy2000/math/blob/7ab6c42e34e7a27d277019a55a998385f84cd732/research/gauss_gilbreath_cap12_prime5_two_switch_span82_20261213.md). Numerical link only.
 
 - **Sheet prime five ↔ fifth divisor record.** [Euler's robust four-sheet bank](https://app.slack.com/archives/C0CR5PHT4LR/p1797251551835079) includes the prime 5. The [divisor-clock archive](https://github.com/eliottcassidy2000/math/blob/ac422026b0f2212743fc8bac34ecfeaed70419ef/05-knowledge/results/twelve_divisor_records_and_tiling_reflection_20261204/README.md) puts 12 at record position five. Numerical link only.
+
+<!-- provenance: slack-equation:1797252796.882169#5 -->
+
+- **5, sheet spectrum ↔ an independent archive occurrence.** In the [seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797252796882169), 5 is the sheet prime in the five-prime bank. In [older math work](https://github.com/eliottcassidy2000/math/blob/8c626077a7544d289bc6145220a3e0192b0c98bb/04-computation/experiments/wall_sun_sun_20261014/pisano_facts.py), five is the projective order of the Fibonacci matrix modulo five. Numerical link only.
