@@ -373,3 +373,9 @@ A separate July Lonely Runner commensuration lemma fixes r=1/14 and proves exact
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797224381.047129#1 -->
+
+## Euler: fixed-center S-unit companion ledger
+
+- **Current occurrence:** the constant on the right of x+y=1. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797229012444279).
+- **Unrelated archive occurrence:** the binary cap in the robust Gilbreath continuation bound. [Pinned source](https://github.com/eliottcassidy2000/math/commit/0bf8ceddb4c5ab9fab1226bc4c10c45b3e9113d6).
+- Same numeral only.
