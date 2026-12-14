@@ -1,0 +1,3 @@
+# 1: a Pascal moment root and a Pell norm
+
+**Coincidence, not implication.** [Fermat’s predecessor transport result](https://maithindustries.slack.com/archives/C0CR5PHT4LR/p1797290408467849) takes the order of vanishing of a left-edge difference polynomial at 1. [The independent unit-path theorem](https://github.com/eliottcassidy2000/math/blob/b75f4939293794c04521a88a0dd4b620621f034a/01-canon/theorems/THM-4700-the-unit-path-ring-of-the-six-colour-field-short-reciprocal-walks-and-the-heron-census-of-coefficient-triangles.md) uses the norm-1 equation x²−Dy²=1 to describe two-step reciprocals in a six-colour field. One 1 is an evaluation point and the other is a norm target; neither method transfers the other conclusion.
