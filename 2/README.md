@@ -331,3 +331,20 @@ For an elliptic-lattice point R in 2L, the construction has exactly two rational
 The archived E8 audit uses 2 as the normalizing denominator in the root-lattice quadratic form `Q(x)=xᵀCx/2`. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/d46e7a97a74090896eab41640d9f65531e843947/05-knowledge/results/s92_prime_powers_quaternions_bases_20261111/audit/proof-5135/a3_e8.py).
 
 <!-- provenance: slack-equation:1797208395.167829#2 -->
+
+## 1797208519.431179 / 2
+
+**Shared numeral only.** The common-mask count uses powers of 2 in `2^(m−1)−1`. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797208519431179) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/f47027120d176786dfa2069c4f866884911370bc).
+
+The Farey–Pythagorean light-cone identity gives Lorentz product `2Δ²`. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/5c11248f3481e8c17027a2a070953d6df2c995b1/01-canon/theorems/THM-3333-gaussian-square-farey-pythagorean-triangular-light-cone.md).
+
+<!-- provenance: slack-equation:1797208519.431179#2 -->
+
+
+## 1797208534.378519 / 2
+
+**Shared numeral only.** The exclusion minimum has subtractive shift 2 in `m−i−r−2`. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797208534378519) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/0a3ba5b51f9f7704b3464594b5ab54e15980531c).
+
+The Lonely Runner decoupling ledger uses `2/425` as the exact measure for one named 13-speed set. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/b40125f07ac90d17aa6fbee3e8f3367eb6948f2e/01-canon/theorems/THM-523-lrc14-singular-series-proof-skeleton.md).
+
+<!-- provenance: slack-equation:1797208534.378519#2 -->
