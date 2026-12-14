@@ -1,0 +1,4 @@
+# 149: a prime-gap witness and an endpoint-state count
+
+- In the [actual Gilbreath ceiling witness](https://github.com/eliottcassidy2000/math/commit/70aaf87309d1486178f7e4e0d5490243536593c2), 149 is the last prime of the consecutive triple 137,139,149. Its gaps 2 and 10 attain the depth-one bound.
+- In the [archived square-sum composition audit](https://github.com/eliottcassidy2000/math/blob/190729d345f931a23f2cf4d8d1afd09816848a3a/05-knowledge/results/session33_continuation_states_20261023/composition-audit/REPORT.md), 149 is the raw endpoint-labeled state count for one block of the order-25 square-sum graph, before compression to five response classes including dead classes. It is not a prime label in that occurrence.
