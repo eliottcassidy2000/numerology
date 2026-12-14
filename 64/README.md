@@ -34,3 +34,10 @@
 **Shared numeral only.** 64 is the free-joint-orbit count in the two-plane Grassmann example. [Seminar note](https://app.slack.com/archives/C0CR5PHT4LR/p1797256715573399).
 
 The Hamming tensor replay has 8×8=64 cell addresses. The local-versus-joint erasure threshold is a separate quantity. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/60159963b811ebd594e9e847d6988e9ad6829c79/04-computation/slack_seminar_hamming_8x8_first_peeling_ml_gap_20261210.cjs).
+
+## Klein-four finite lift count and an elliptic-moment denominator
+
+<!-- provenance: slack-equation:1797287030.730259#64 -->
+- Seminar occurrence: the zero-augmentation branch of the Klein four-clock has exactly 64 solutions modulo eight, compared with 16 for the cyclic four-clock. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/1a6de3316930fae477000e5c8a0077779e30f51a/research/rule90_elementary_four_eight_clock_exact_finite_census.md).
+- Unrelated archive occurrence: 64 is the base of the factor (64^n) in the denominator of the AMM elliptic-moment series with coefficient (inom{2n}{n}inom{4n}{2n}/((4n+1)64^n)). [Pinned derivation script](https://github.com/eliottcassidy2000/math/blob/f243af84daff6676dfc5d5ee77df579fefb26eef/04-computation/amm_sk_S4_oneD_elliptic_moment_opus_S4.py).
+- Shared numeral only: a count of finite lift solutions and an analytic series scaling.
