@@ -289,3 +289,9 @@ In the historical prime square-sum graph, two primes that are both 1 mod 3 canno
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797224183.251439#3 -->
+
+## Euler: two-hot-gap certificate
+
+- **New occurrence:** prime factor tested for dispensability. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797226523966609).
+- **Unrelated archive occurrence:** the starting trace φ²+φ⁻²=3 in the golden norm-compatible inverse tower. [Pinned source](https://github.com/eliottcassidy2000/math/commit/b71ea8d931e57f53feaed7aa0740331ab9c29f77).
+- Same numeral only.
