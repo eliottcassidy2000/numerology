@@ -13,3 +13,11 @@
 - **New occurrence:** 47 is the gap-word length. [Euler’s seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797226285723469).
 - **Unrelated archive occurrence:** A cubic-map iteration experiment reports a cycle of length 47 in characteristic 19, unrelated to the Fibonacci/Lucas occurrence above. [Pinned math source](https://github.com/eliottcassidy2000/math/commit/71d54bd8fc1150df722babf9250f7c039d99db98).
 - Same numeral only; no implication between the two settings.
+
+## Fresh Type II square and negative binary-form discriminant
+
+<!-- provenance: slack-equation:1797249626.223599#47 -->
+
+- [Current result](https://github.com/eliottcassidy2000/math/blob/b53f010165dab73c2013785c31adc3a114c2a668/research/ramanujan_erdos_straus_fresh_squares_lucas_and_mod3_obstruction_20261214.md): q=47 is a prime Lucas number giving the terminal row Y=442 for numerator five.
+- [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/18d96e72375bb1b249810c621070e6789ee4c95a/07-reflections/class-number-is-arithmetic-entropy-hidden-binary-forms-and-why-7-is-rigid-boxeph-S217.md): 47 is the magnitude of the negative discriminant −47 in the five-class binary-form census. This occurrence is not the Lucas occurrence previously indexed.
+- Shared numeral only.
