@@ -145,3 +145,11 @@ The tournament switching Hessian controls Hamilton-path counts modulo 4. [Unrela
 - Seminar occurrence: The exceptional dyadic Kummer restriction at level 4 uses the fourth-power identity (1+i)^4=−4. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797215923894569).
 - Unrelated archive occurrence: Rank four in the A203069 XOR seam first permits a perfect parity-crossing kernel at width 16384. [Pinned source](https://github.com/eliottcassidy2000/math/commit/20b9483509f7f8b5885380e2a4ac7c7ecc29739e).
 - Shared numeral only.
+
+## Exact short-window sieve coefficient / 4
+
+**Shared numeral only.** 4 occurs in the term A−4/3 of the large-window sieve coefficient. [Sieve proof](https://github.com/eliottcassidy2000/math/commit/8734269b7e68f391e267ad9999dbbe2d8b4d12f4).
+
+The archived tournament fusion proof gives V_k=4792·4^k+5 in its twelve-count construction. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/9359d1d61003501d706a8cbd8e1af9a05ea2cd60/05-knowledge/results/session281_chanpak_20261112/receiver/PROOF.md).
+
+<!-- provenance: slack-equation:1797216688.586909#4 -->
