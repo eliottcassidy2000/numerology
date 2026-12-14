@@ -4,3 +4,9 @@
 - In an unrelated [older tournament census](https://github.com/eliottcassidy2000/math/blob/ebc9dbae52c5bbb1839548328c8b077ab146304b/05-knowledge/results/two_cycle_tournaments_gluing_20261104/receipts/minhc2conn_5_9.single_run.out), 19 is the minimum number of directed Hamiltonian cycles of a nine-vertex tournament that remains strong after every single-vertex deletion. Six isomorphism classes attain it in that census.
 
 One quantity is a length of a marked return; the other is a minimum multiplicity over a different finite family.
+
+## slack-1797215882.611799 / 19
+
+- Seminar occurrence: The Paley one-digit decision-tree instance at coefficient prime 19 has depth 4. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797215882611799).
+- Unrelated archive occurrence: A primitive traveling wave of width 19 first occurs on a 95-site ring. [Pinned source](https://github.com/eliottcassidy2000/math/commit/6bacd8d735dad8450f5cc3f52fc669f972c665a0).
+- Shared numeral only.
