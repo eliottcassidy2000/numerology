@@ -25,3 +25,9 @@
 - **New occurrence:** 17 is the sole exhausted prime modulus of one witness. [Euler’s seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797226285723469).
 - **Unrelated archive occurrence:** At odd temporal period 17 the moving-frame Rule 30 column graph has a genuinely branching recurrent piece. [Pinned math source](https://github.com/eliottcassidy2000/math/commit/30a834b4668b8bba35a36c5b69787cf8821f024f).
 - Same numeral only; no implication between the two settings.
+
+## Euler: two-hot-gap certificate
+
+- **New occurrence:** prime factor tested for dispensability. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797226523966609).
+- **Unrelated archive occurrence:** the cycle length of the forced, non-equivariant boundary in the conditional Moore(57) chart. [Pinned source](https://github.com/eliottcassidy2000/math/commit/c04cde2db2cacb2f7fdb1f173619cb8bce8e4a00).
+- Same numeral only.
