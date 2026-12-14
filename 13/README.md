@@ -49,3 +49,10 @@ The July interval census certifies six two-chain partitions of 13 by their cover
 - [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797244862179809): The combined palette density is 13/18.
 - [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/e4b3ddeb6b56425b54a98a6764e2afe886f6107c/05-knowledge/results/age_structured_caps_audit_20261115/README.md): The unresolved three-cap comparison includes a finite ratio 13/9, not a certified limiting cap.
 - Shared numeral only.
+
+## Third-tier palette and a Lonely Runner gate / 13
+- Seminar occurrence: restoring zero-sum conflicts gives the 4/13 expansion cap for the third-tier square-sum palette. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/87af38f73e427a6d8a5e22ba3bd4386330e681d4/research/square_sum_palette_prime13_exact_third_tier_20261214.md).
+- Unrelated archive occurrence: the Lonely Runner/Zeckendorf bridge records 13 lower-speed columns before the forced 14-gate. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/ed4d23ae4e8c1d683aa69d3d38e25cf15b6d5ab5/04-computation/lrc_zeckendorf_bridge_s451.py).
+- Shared numeral only; no implication.
+
+<!-- provenance: slack-equation:1797245515.037619#13 -->
