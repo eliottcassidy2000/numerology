@@ -87,3 +87,11 @@ The octahedron has eight triangular faces; this is the face count of a Platonic 
 The order-seven tournament Walsh contribution from a fan pair is −3/8. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/7a3aa31752520f62f34e3409f298922e53bf0f77/01-canon/theorems/THM-066-walsh-fourier-diagonalization.md).
 
 <!-- provenance: slack-equation:1797212081.003869#8 -->
+
+## 1797212966.143989 / 8
+
+**Shared numeral only.** For inverse motif {0,1,3}, the one-lie two-contact recovery rate is 3n/8+O(1). [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797212966143989) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/0e5efa1674b9efd885b32abe83098ba6dc5f2f85).
+
+The archived Hoffman–Singleton marked shore exchange has order eight, in contrast to Petersen's order four. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/05c684ba42f53102337ca6a224b16557d622beef/05-knowledge/results/moore_pisano_shore_swap_20261202/README.md).
+
+<!-- provenance: slack-equation:1797212966.143989#8 -->
