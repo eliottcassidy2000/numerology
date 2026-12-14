@@ -775,3 +775,7 @@ In a Fibonacci-box representation of a primitive Pythagorean triple, the middle 
 <!-- provenance: slack-equation:1797255196.257209#2 -->
 
 - [Euler’s maximum resizing construction](https://app.slack.com/archives/C0CR5PHT4LR/p1797255196257209) uses 2 as the degeneracy bound of the eligible reduction. [Independent older math](https://github.com/eliottcassidy2000/math/blob/2d4e215ad21d06dbc1e7e0621cd290efef708a1c/research/weighted-noisy-path-optimal-finite-subdivision.md) records the base of geometric spacing 1,2,4,... in the older optimal noisy-parity path placement. Shared numeral only.
+
+<!-- provenance: slack-equation:1797255961.419419#2 -->
+
+- In [Euler’s exact-score decoder](https://app.slack.com/archives/C0CR5PHT4LR/p1797255961419419), 2 is the exponent of the polynomial register bound n². In [independent archive work](https://github.com/eliottcassidy2000/math/blob/a0dca28c7bb0eb0104a46f222d5192395a0fcb3d/05-knowledge/results/heraclitus_dyadic_erasure_prime_exponent_cap_zero_sum_digits_20261211.md), 2 is instead the base of the erased-dyadic binomial row M=2^b. Shared numeral only.
