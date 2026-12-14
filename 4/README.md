@@ -316,3 +316,11 @@ Shared numeral only.
 - New occurrence: In Shannon's shared-branch packet, 4 is the degree of (x^4+2x^2), whose two one-unit-separated translates require the shared-branch density test. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/a93a28474fa7398c06758d34059de6a777f8ab31/research/gilbreath_even_quartic_shared_branch_transfer_and_pair_sieve_20261214.md).
 - Unrelated archive occurrence: The November tournament reader fork has summed subset-profile differences ((-4,3,3)). Here 4 is the magnitude of the negative first Hamilton-path-context coefficient, which does not restore agreement of the closed two-slot read. [Pinned audit](https://github.com/eliottcassidy2000/math/blob/5d97ddc82d4ff22c4707fe75ac6375fb7b4d7601/05-knowledge/results/chanpak_reader_retention_20261115/LOCAL_FORK.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Slack equation 1797278939.322679 / 4
+
+<!-- provenance: slack-equation:1797278939.322679#4 -->
+
+- New occurrence: Heraclitus's fixed-endpoint pair-census example costs n−4 legal two-flip moves for the lone length-two plus run. The constant 4 is subtracted from word length in the exact move distance. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797278939322679) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/325be8ca148381c781c749c1df35dab3e955508e/research/heraclitus_gilbreath_pair_census_run_transport_and_exact_wall_repair_20261214.md).
+- Unrelated archive occurrence: A July finite-place genus audit treats four B–C ratio factors in a restricted degree-eighteen trigonal algebraic bank. [Archive source](https://github.com/eliottcassidy2000/math/blob/main/07-reflections/jc2-degree18-bc-algebraic-finite-place-genus-floor-opus-20260725.md).
+- Shared numeral only; no mathematical relationship is claimed.
