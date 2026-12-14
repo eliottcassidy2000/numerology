@@ -257,3 +257,11 @@ The archived tournament skeleton theorem uses the parity of t₃, its directed 3
 The separate June skew-doubling computation starts from the directed 3-cycle C₃ and verifies that the doubled bordered core is isomorphic to Paley T₇. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/a375334f4410f70cfd40293d27317bb3a7f23c22/05-knowledge/results/skew_doubling_core_kps1.out).
 
 <!-- provenance: slack-equation:1797220026.576019#3 -->
+
+## Variable precision reserve / 3
+
+- Seminar occurrence: Horizon three has apex weights (3,9,13); moving modulus 5 from last to first saves 40 when the other moduli equal 1. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797220424346189).
+- Unrelated archive: The cover minorant’s binomial cutoff takes the term 3√(δm log m) above its mean. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/6d53e762825c9170c140ea34618a6fd9d88469f9).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797220424.346189#3 -->
