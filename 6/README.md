@@ -134,3 +134,10 @@ The old Schläfli transition exhibit uses q=6 for the flat triangular tessellati
 - [Hadamard’s squarefree packing proof](https://github.com/eliottcassidy2000/math/commit/db15e044c8f5cf2a47b4f078821a0d1533579ead): Each translated detecting footprint contains six group positions.
 - [Unrelated math archive](https://github.com/eliottcassidy2000/math/blob/bc5e61e3a88cd74dc31bbd0a6bbf906ac12b666e/05-knowledge/results/golden_signed_relation_geometry_20261019.md): October’s affine-period construction uses a modulus coprime to 6 so halving is defined and the parity bit can be retained.
 - Shared numeral only; neither occurrence is evidence for the other.
+
+### 6 in an arithmetic phase and an unrelated archive
+<!-- provenance: slack-equation:1797230918.672659#6 -->
+
+- [Shannon’s cofactor phase filter](https://github.com/eliottcassidy2000/math/commit/a2c78304eba3ced5f7a3eb6b5b6f5cfd9712230b): The exact phase test is gcd(6,e₁,…,eₖ)=1.
+- [Unrelated math archive](https://github.com/eliottcassidy2000/math/blob/dfef346e4edd5a2042977abf5d0b9c7020976792/05-knowledge/results/k6_minor_g7z2_deathstar_S59x.out): July’s tournament metagraph replay exhibited a K₆ minor in the order-seven duality quotient.
+- Shared numeral only; neither result is evidence for the other.
