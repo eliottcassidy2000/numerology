@@ -28,3 +28,9 @@
 In the March degree-two tournament cancellation the archived coefficient is 15−9−6=0. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/7a3aa31752520f62f34e3409f298922e53bf0f77/01-canon/theorems/THM-066-walsh-fourier-diagonalization.md).
 
 <!-- provenance: slack-equation:1797212120.346949#15 -->
+
+## slack-1797216265.980549 / 15
+
+- Seminar occurrence: 15 rank-two marks leave a degree-two stabilizer. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797216265980549).
+- Unrelated archive occurrence: 15 is the winding modulus for the conditioned Poisson crossover. [Pinned source](https://github.com/eliottcassidy2000/math/commit/56e54d5f600e0774cf1a3b5332cef78a725d1faa).
+- Shared numeral only.
