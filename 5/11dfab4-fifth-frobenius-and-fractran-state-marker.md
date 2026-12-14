@@ -1,0 +1,3 @@
+# 5: Frobenius depth and state phase
+
+The [mixed Tate witness](https://github.com/eliottcassidy2000/math/blob/11dfab45620e4d68a5eb89d4e7b6032e29303aa8/research/tate_finite_one_mixed_cyclic_fixed_count_erdos_20261214.md) uses Frobenius exponent 5 at coefficient modulus 125. The unrelated [two-phase FRACTRAN replay](https://github.com/eliottcassidy2000/math/blob/640df13b2c8c2a7c3266c848f68893670e5962e0/05-knowledge/results/session323_computability_and_native_descent_20261113/replay_fractran.py) assigns the prime 5 to one phase of its first instruction state; alternation preserves a detectable state marker under fraction reduction. The shared integer is a coincidence, not an implication.
