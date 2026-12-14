@@ -12,3 +12,9 @@ Same number, different roles: arithmetic tests around a boundary versus vertices
 - Unrelated archive occurrence: 37 is the first irregular prime, dividing the numerator of the Bernoulli number \(B_{32}\). [Pinned irregular-pair census](https://github.com/eliottcassidy2000/math/blob/cfff527de6eba9ac8655775c65463faac64cf103/05-knowledge/results/prime_shells_20260921_primes.md).
 
 <!-- provenance: slack-equation:1797201046.996939#37 -->
+
+## Hadamard: far-prime repeat thresholds
+
+- **Current occurrence:** one of the reference added primes. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797227683982499).
+- **Unrelated archive occurrence:** one of the hypotenuses of Pythagorean triples sharing leg 12 in the lattice census. [Pinned source](https://github.com/eliottcassidy2000/math/commit/3b156ecd6d2e767043007d1ec99eac79b9adf7e8).
+- Same numeral only, not a transfer of theorems.
