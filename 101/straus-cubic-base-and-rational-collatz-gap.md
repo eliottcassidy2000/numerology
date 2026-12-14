@@ -1,0 +1,5 @@
+# 101: fresh cube base and the Collatz multiplier gap
+
+[Peer's Type II result](https://app.slack.com/archives/C0CR5PHT4LR/p1797249825474569) uses q=101, m=102 and (91,111) to attain the fresh cubic cutoff. [A separate Type II cube](https://github.com/eliottcassidy2000/math/blob/c5fd0a17b1af2687af0552b6616b94dee9369d1f/research/ramanujan_erdos_straus_lucas_first_hit_divisor_cube_20261214.md) uses 101 as an optional modulus multiplier while its base remains q=7.
+
+[Unrelated math archive occurrence](https://github.com/eliottcassidy2000/math/blob/e87e2746229f7873e2ed0b7e218b73eb388a2c93/05-knowledge/results/cycle101_tournament_collatz_dictionary_20261029.md): the rational Collatz word (1,1,5) has multiplier gap 2^7−3^3=101 and normalized points 19,79,169 over that denominator; its rotation models a seven-vertex circulant tournament. This arithmetic gap is not the Type II fresh prime, even though both are used as named modular data.
