@@ -207,3 +207,11 @@ In the archived F5² clone-dilation action, every nonidentity translation has 5r
 - [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797242856806729): Five is the numerator of the sharp ratio 5/4.
 - [Unrelated mathematical archive](https://github.com/eliottcassidy2000/math/blob/4e03289c1c2951ba8cfd409c01a3b9fd3211726c/01-canon/theorems/THM-4701-kuratowski-graphs-the-petersen-graph-and-the-finite-unit-circle-graphs.md): Five is the size of the norm-one residue pentagon whose two-sum layer in Clebsch is Petersen.
 - Shared numeral only. Neither occurrence is evidence for the other.
+
+## 5: modular port palettes and a separate construction
+
+<!-- provenance: slack-equation:1797244510.201369#5 -->
+
+- [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797244510201369): Five is the numerator in the retained root density 5/6.
+- [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/8ee13e71f68aed5d2cf78c50dd4e42897061bfed/05-knowledge/results/fermat_bott_doubling_gaussian_petersen_spin_20261209.md): The Clifford doubling atlas records five three-edge Petersen fibers.
+- Shared numeral only.
