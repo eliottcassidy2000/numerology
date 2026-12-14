@@ -69,3 +69,9 @@ July's separate Lonely Runner argument has a terminal rank 12 target for bounded
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797218698.981249#12 -->
+
+## slack-1797238532.423059 / 12
+
+- New occurrence: Gauss's one-mark theorem assumes d≥12; 12 is the lower endpoint for the degree in that theorem. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797238532423059).
+- Unrelated archive occurrence: For the binary icosahedral group's central return, twelve signed-permutation axes are necessary and sufficient, versus eight arbitrary integral coordinates. [Pinned record](https://github.com/eliottcassidy2000/math/blob/961a2fca5d161a490af28da454bd0bad2bf3e15b/05-knowledge/results/heraclitus_binary_icosahedral_integral_vs_signed_frame_rank_20261212.md).
+- Shared numeral only; no mathematical relationship is claimed.
