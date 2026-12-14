@@ -1,0 +1,3 @@
+# 3: sign changes from three narrow root blocks
+
+In the [Hall alphabet bound](https://github.com/eliottcassidy2000/math/blob/21f5b70e621932791d1865e0ca63e926af92b396/research/erdos600_hall_unequal_exit_fpt_marked_gain_defects_20261214.md) the base 3 comes from a marked row being traversed forward, backward, or not at all. Unrelatedly, the [Newton-cluster theorem](https://github.com/eliottcassidy2000/math/blob/690385e3212a5f95b65be7019a0c28e3d1b111aa/05-knowledge/results/continuing8_20260906_newton_clusters.md) for three doubly occupied narrow root blocks has (d=6) and exactly (2\cdot3-3=3) circuit sign changes, reaching the maximum among its four circuit entries. No ternary gain encoding is involved.
