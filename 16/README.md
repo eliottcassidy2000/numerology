@@ -33,3 +33,11 @@ The positive-genus collapsed-valuation certificate has rational-chart Jacobian �
 - [Current setup](https://github.com/eliottcassidy2000/math/blob/d813088267dd7011ade25dd1084348092227c4ed/research/gilbreath_sparse_contact_two_three_probe_density_20261213.md): The cancelling twins are spaced 16 ticks apart, producing the n−16 term. This records the stated occurrence, not a claim that its older lower bound is sharp.
 - [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/b06b8ede5ec8bdcf8f8147871a726508aa580343/05-knowledge/results/zenodo_square_20260925.md): The older square-edge clock writes 25=9+16 for the two squared legs of the primitive 3–4–5 triangle.
 - Shared integer only.
+
+## 1797208788.390279 / 16
+
+**Shared numeral only.** The exact leading relative correction is `1/(16a²)`. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797208788390279) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/f7e095230e43812ab4ff72d8a67c9020d2351741).
+
+The archived A203069 certificate uses `a(10)=16` and `a(11)=5` to witness the sharp jump of 11. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/4d7ba7da7a1a13c503d0807ecfa44b77b75a6646/05-knowledge/results/a203069-sharp-window-and-isolated-prime-displacements.md).
+
+<!-- provenance: slack-equation:1797208788.390279#16 -->
