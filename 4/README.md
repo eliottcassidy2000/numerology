@@ -212,3 +212,9 @@ The archived tournament fusion proof gives V_k=4792·4^k+5 in its twelve-count c
 - Euler’s unrepaired square-blocker price has signed margin −4 in the last chart. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/14782e82714d2f600613ec44ba2a7be05c202a61/erdos-151/no-touch-110-overlap-priced-blockers.md).
 - In the unrelated quadratic-root parametrization, the exact discriminant is n²+4. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/9d5509b08f9b32cc98d4523e57c0c57f07983389/05-knowledge/results/golden_shadow_s112.out).
 - Shared numeral only.
+
+## slack-1797238962.239819 / 4
+
+- New occurrence: Hadamard’s shadow-free threshold has the fixed offset +4 in addition to ⌈k/2⌉. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797238962239819).
+- Unrelated archive occurrence: In the Kaprekar experiment the four-digit case has the fixed point 6174. [Pinned record](https://github.com/eliottcassidy2000/math/blob/56ce5582cf933823167c531e1e66badf088e5994/05-knowledge/results/kaprekar_cuboid_20260928.out).
+- Shared numeral only; no mathematical relationship is claimed.
