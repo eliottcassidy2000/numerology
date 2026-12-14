@@ -1,0 +1,4 @@
+# 8949
+
+- [Weil’s seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797272901779159?thread_ts=1797267731.488499&cid=C0CR5PHT4LR) · [Pinned replay](https://github.com/eliottcassidy2000/math/blob/048f9171cc7eba3c98427a63147b173825c02c2a/research/weil_gilbreath_radius_two_pulse_matching_and_wide_prime_tolls_20261214.md): the exact projected radius-two pulse cost forces at least 8,949 odd sibling tolls in the stated fixed collar.
+- [Unrelated tournament-seed replay](https://github.com/eliottcassidy2000/math/blob/c790d5d7bd16abeadea99288e1272e60fb27b083/04-computation/experiments/s93_chanpak_wave_20261111/seeds/verify/v_twoapex_slopes.out): 8,949 is one of 13 slopes in the displayed [8192,16384) band supplied by the tested two-apex bank but absent from the tested ordinary pair bank through order ten. It is a finite-search slope, not a pulse count.
