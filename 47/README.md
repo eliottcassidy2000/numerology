@@ -36,3 +36,10 @@
 - [Math archive](https://github.com/eliottcassidy2000/math/blob/6f123d952265478d38264b94ed4a9d9381db710b/research/square_sum_signed_two_prime_root_register_20261213.md): 47 is the second prime in the exact signed-root joint square-contact register with 37.
 
 Shared numeral only.
+
+## Late-bank optimum and the Paley determinant
+
+<!-- provenance: slack-equation:1797286402.062569#47 -->
+- Seminar occurrence: exactly 47 product-capped anchors are needed to cover all 104 eligible factors before launch 363589, distinct from the two-anchor bank for the already identified composites. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/a2cc20e1406b083ea2bcf6fc358487457e2f7dc8/research/gilbreath_pre_corridor_full_prime_bank_exact47_cubic_saving_20261214.md).
+- Unrelated archive occurrence: in the Paley order-47 computation, 47 appears as the exponent in the denominator (2^{47}) of (det(I+A)=48^{24}/2^{47}). [Pinned exact output](https://github.com/eliottcassidy2000/math/blob/0edba811a8702e47feeb11fc7cb1bb23b20dfcd3/05-knowledge/results/paley_det_exact.out).
+- Shared numeral only: a minimum bank size and a power-of-two normalization.
