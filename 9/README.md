@@ -79,3 +79,11 @@ Each exterior row in the fixed Moore completion sees exactly nine matched pairs.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797234665.889219#9 -->
+
+## Maximum degree in a safe-set swap
+
+- Seminar occurrence: 9 is the maximum degree in the n≥40, d=9 safe-set exchange bound. [Public proof](https://github.com/eliottcassidy2000/math/commit/2a5902f1935efde8782b8ae0fbcf699c25d22e8e).
+- Unrelated archive occurrence: the Syracuse last digit 9 returns to 9 with probability 8/15 under the archived Haar model. This is a distribution over the model, not a claim about a prescribed integer trajectory. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/246ccb871fdd758b81bd2002dba09ec60799b470/01-canon/theorems/THM-4473-collatz-digit-chains-rotation-repunits.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797235574.293469#9 -->
