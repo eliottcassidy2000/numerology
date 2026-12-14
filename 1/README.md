@@ -466,3 +466,7 @@ The Lean max-gap lemma uses total circumference 1: for k gaps summing to 1, some
 **Shared numeral only.** 1 is subtracted from the cap in the recovered second-highest color M−1. [Peer proof](https://github.com/eliottcassidy2000/math/blob/db80fb892fba32f1efed2171878fc51f98715ac9/research/gilbreath_top_two_clean_pascal_rank_and_sharp_healing_20261214.md).
 
 The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in every stated finite section; the singular gap differs. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6504dfcf9f85d16f573badb5422c14cad210a1e9/05-knowledge/results/syracuse_transfer_finite_section_20261027.md).
+
+<!-- provenance: slack-equation:1797271611.776209#1 -->
+
+**Shared numeral only.** The integral divided-Frobenius computation sends elementary coordinate s to ps with leading coefficient +1 or −1. [Pinned fold proof](https://github.com/eliottcassidy2000/math/blob/16f44f7a8105bae15ecd1733988075a3006ffb59/research/rule90_integral_virtual_multiset_lambda_overlap_20261214.md). The older voting analyzer has the unrelated score criterion n−1 for a Condorcet winner in a tournament on n candidates. [Pinned election analyzer](https://github.com/eliottcassidy2000/math/blob/27ca9b868a403ee155653ae58f40b4bdbae0f001/04-computation/tournament_election.py).
