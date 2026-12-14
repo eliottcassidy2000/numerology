@@ -19,3 +19,10 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797219728.964399#64 -->
+
+## Lag-transfer price and a Rule 30 characteristic
+- Current occurrence: The lag-28 parity transfer gives a ranked-price discount of at least 64a when c≥2a. [Source](https://app.slack.com/archives/C0CR5PHT4LR/p1797242762796709).
+- Unrelated archive occurrence: The fair Rule 30 characteristic has eight three-flip word counts (1,3,5,7,3,9,7,29) out of 64. [Pinned calculation](https://github.com/eliottcassidy2000/math/blob/dc0e2b01904771095b857b2247d4b089df07f6f2/research/rule30-fair-characteristic-zero-run-nonmarkov.md).
+- Shared numeral only; no implication.
+
+<!-- provenance: slack-equation:1797242762.796709#64 -->
