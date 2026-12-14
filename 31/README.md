@@ -17,3 +17,11 @@
 - **Current occurrence:** one of the reference added primes. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797227683982499).
 - **Unrelated archive occurrence:** the term 31 in the Mersenne Fricke chain carried by the accelerated Collatz map. [Pinned source](https://github.com/eliottcassidy2000/math/commit/d179e0e5c52a23ded8e18233ed7ca6d289c58596).
 - Same numeral only, not a transfer of theorems.
+
+## Mixed Schur-orbit routing
+
+- Seminar occurrence: 31 is the first prime base in the mixed terminal gcd. [Public proof](https://github.com/eliottcassidy2000/math/commit/1ab02759b9397772385581746e1c7b3b43b4c429).
+- Unrelated archive occurrence: At N=31 the archived single-far Egyptian-fraction census obtains an occupied D=4, slack-one rung that refutes its proposed band law. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/5b4ab97be70bba7a9b2f1231fb053a1770972221/01-canon/theorems/THM-1256-N31-populated-D4-rung-and-Dgraded-gate.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797234050.806299#31 -->
