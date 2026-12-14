@@ -130,3 +130,11 @@ The tournament Walsh expansion is treated at order n=7, with constant term w₆=
 <!-- provenance: slack-equation:1797252724.480779#7 -->
 
 - **7, sheet spectrum ↔ an independent archive occurrence.** In the [seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797252724480779), 7 is the largest sheet in the displayed four-prime bank. In [older math work](https://github.com/eliottcassidy2000/math/blob/8c626077a7544d289bc6145220a3e0192b0c98bb/04-computation/experiments/sixseven_20261006_knight_torus_block.py), seven is the forced tour-blocking count on the 6-by-6 knight torus. Numerical link only.
+
+## Exact score alphabet and an unrelated archived structure
+
+<!-- provenance: slack-equation:1797256134.136259#7 -->
+
+**Shared numeral only.** 7 is the constant term in the 3k+7 fiber-size bound. [Peer proof](https://github.com/eliottcassidy2000/math/blob/17db613265c075264f14d3337a654562c1166496/research/erdos600_exact_score_fiber_alphabet_w1_hard_linear_clique_reduction_20261214.md).
+
+The October Campedelli-face computation uses the norm-seven Eisenstein quotient to select a pair of Fano-plane kernels. Its count is a geometry calculation, not a score reduction. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6b54e60825c6d1df286699fee37db42239948211/05-knowledge/results/six_seven_gale_cube_20261025/NORM_SEVEN_CONTINUATION.md).
