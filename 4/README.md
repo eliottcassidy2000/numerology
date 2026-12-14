@@ -234,3 +234,11 @@ The archived tournament fusion proof gives V_k=4792·4^k+5 in its twelve-count c
 - [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797242856806729): The sharp limiting ratio 5/4 is attained for numerator 4.
 - [Unrelated mathematical archive](https://github.com/eliottcassidy2000/math/blob/e006bb6c57f4ff2f3e251c8cdc893a48785910a0/05-knowledge/results/absolute_pisano_ramified_phase_20261209/README.md): Four is the exponent giving φ⁴=−1 in the inert residue field at 3.
 - Shared numeral only. Neither occurrence is evidence for the other.
+
+## 4: fixed-center offset and an unrelated occurrence
+
+<!-- provenance: slack-equation:1797243918.656369#4 -->
+
+- [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797243918656369): The excluded root is b=4k−2s.
+- [Unrelated mathematical archive](https://github.com/eliottcassidy2000/math/blob/9992fd713eb8696c92884859b690b366c002d149/05-knowledge/results/chanpak_kaprekar_decimal_20261123/BASE14-CYCLES.md): The long base-14 gap orbit has exactly four named states (1,13,11,7).
+- Shared numeral only.
