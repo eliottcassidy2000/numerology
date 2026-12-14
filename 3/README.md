@@ -407,3 +407,7 @@ The older affine-observation taxonomy distinguishes three categories: observer-r
 **Shared numeral only.** The separated singleton-star median misses the full denominator when the bank contains 2, and its best eligible center adds 3 numerator units. [Peer proof](https://github.com/eliottcassidy2000/math/blob/8b7c4773787b062b67b5f2e26b9a0bc56d827fa4/research/weil_mixed_prime_separated_star_median_parity_20261214.md).
 
 An independent October unit-connector screen used house at most 3 to select 220 targets. It found no survivors in that explicit finite search, not a theorem excluding every unit connector. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/452d14a7b36b3e105910b8653c2d782485db2d6e/04-computation/experiments/three_step_connectors_20261018/three_step_search.out).
+
+<!-- provenance: slack-equation:1797253495.678559#3 -->
+
+- **3, seminar equation ↔ independent archive use.** In [the seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797253495678559), 3 is a relay sheet label. In [older math work](https://github.com/eliottcassidy2000/math/blob/48a426be8ba2ff7a790c22ce1c4de387766b1ae7/05-knowledge/results/session42_shared_lattices_square_colors_20261023/sign-moments/THEOREM.md), three is the denominator in the universal sharp edge-sign moment bound. Shared numeral only.
