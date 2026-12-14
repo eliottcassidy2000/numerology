@@ -4,3 +4,5 @@
 - **Berggren positive two-cube slopes.** The historical bounded atlas takes the denominator range `3 <= n <= 401` with n odd, m even, and n/2 < m < n to test positive two-cube Pell rays. Here 401 is the endpoint of a denominator census, not the number of allowable slopes. The source labels the census provisional pending independent audit. [Pinned atlas](https://github.com/eliottcassidy2000/math/blob/98a989104c55c43fd8af3605e078ad8d45e61917/01-canon/theorems/THM-3639-berggren-positive-cube-slope-atlas-through-401.md).
 
 No transfer between the cut count and the denominator bound is claimed.
+
+- **Guarded Hamiltonian resource port.** An independent enumeration finds 401 Hamiltonian paths in the source tournament, 19 satisfying two marked moving blocks, and exactly two surviving the target restriction. Here 401 counts all paths before the guards select ports. [Pinned XOR-tree audit](https://github.com/eliottcassidy2000/math/blob/d886ac40ddadbddd5facf97b89180058d81d87af/05-knowledge/results/guarded_component_completion_20261024/native/XOR_TREE.md). The deletion and path counts merely share an integer.
