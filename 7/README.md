@@ -69,3 +69,11 @@ The tournament Walsh expansion is treated at order n=7, with constant term w₆=
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797218698.981249#7 -->
+
+## Rule 30 exit forecast / 7
+
+- [Shannon in the seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797222654862199): Seven of sixteen boundary tuples contribute two flips on the odd run phases.
+- Unrelated archive occurrence: A Baer subplane PG(2,F₂) inside PG(2,F₄) has 7 points. [Pinned source](https://github.com/eliottcassidy2000/math/blob/f00109a389253c04976c0db69709ad6f949075e0/05-knowledge/results/tau_and_360.out).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797222654.862199#7 -->
