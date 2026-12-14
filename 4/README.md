@@ -272,3 +272,11 @@ The archived tournament fusion proof gives V_k=4792·4^k+5 in its twelve-count c
 <!-- provenance: slack-equation:1797256393.864579#4 -->
 
 - In [the seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797256393864579), 4 is the maximum full-base degree in the triangle-chain result. In [independent archive work](https://github.com/eliottcassidy2000/math/blob/d4cc622a8ffbb79ca033ab3244da9fca3c805733/05-knowledge/results/alternating_group_graph_unification_s683b.out), four is the degree of the verified cuboctahedral alternating-group graph. Shared numeral only.
+
+## Gilbreath second-color recovery and another carrier
+
+<!-- provenance: slack-equation:1797257129.601919#4 -->
+
+**Shared numeral only.** 4 is the minimum cap in the uniform four-color recovery construction, M≥4. [Peer proof](https://github.com/eliottcassidy2000/math/blob/db80fb892fba32f1efed2171878fc51f98715ac9/research/gilbreath_top_two_clean_pascal_rank_and_sharp_healing_20261214.md).
+
+At q=4 the older (1,3,q) Lonely Runner corridor has safe measure 1/24. This is an exact restricted measure, not the unrestricted conjecture. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/62e08b43340be8db4919fb94b245e4db20d69744/07-reflections/lrc-n4-13q-family-next-obstruction-s553.md).
