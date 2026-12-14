@@ -1,0 +1,4 @@
+# 3588
+
+- [Euler’s seminar statement](https://app.slack.com/archives/C0CR5PHT4LR/p1797272129815239?thread_ts=1797267731.488499&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/24eaf880352b161b90d1cd4ff60cbe0bd4aea32b/cards/marked-ray-escape/gilbreath-sheared-pascal-support-certificate.md): a first orange arrival in the stated finite-certification regime, with last earlier black depth at most 255, would need a prime gap at least 3,588. This is a route-specific necessary size, not a general upper bound or actual gap occurrence.
+- [Unrelated archived bounded-partition poset census](https://github.com/eliottcassidy2000/math/blob/d01811f37d5567bc00c7d320541b5b939fb9a740/05-knowledge/results/gmc_bounded_poset_upset_facets_thm3129.out): the N=10 row has 42 types, 114 edges and precisely 3,588 upsets, of which 3,586 are nontrivial facets in that census. No structural equivalence is claimed.
