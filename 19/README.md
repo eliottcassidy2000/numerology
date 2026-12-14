@@ -16,3 +16,5 @@ One quantity is a length of a marked return; the other is a minimum multiplicity
 - **New occurrence:** 19 is the sole exhausted prime modulus of one witness. [Euler’s seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797226285723469).
 - **Unrelated archive occurrence:** The cubic-map iteration experiment uses characteristic 19 for a reported cycle of length 47. [Pinned math source](https://github.com/eliottcassidy2000/math/commit/71d54bd8fc1150df722babf9250f7c039d99db98).
 - Same numeral only; no implication between the two settings.
+
+- **Aligned Hall reduction ↔ a mod-19 hexagon.** [Hadamard's common-point obstruction](https://app.slack.com/archives/C0CR5PHT4LR/p1797250245404839) has no point over the residue field at 19. The [six-factorization hexagon atlas](https://github.com/eliottcassidy2000/math/blob/0a904c7c690f5c37c0b299075a3774dffa55cd8b/05-knowledge/results/six_factorizations_incidence_hexagon_19_20261208.md) retains a signed return modulo 19 in an unrelated combinatorial model.
