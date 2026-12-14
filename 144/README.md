@@ -13,3 +13,10 @@
 - [Permutation lattices](https://github.com/eliottcassidy2000/math/blob/4ebc3fda818ebfdfdf8fbcc23b2f7eb3773a9878/research/artin_integral_all_prime_permutation_gluing_sharp_144_20261214.md): 144 points per side are necessary and sufficient for the exhibited kind of local-lattice ambiguity for C₂²×C₃²; the two sets have distinct joint fixed counts.
 - [Earlier tournament flip census](https://github.com/eliottcassidy2000/math/blob/282841c7aaafb50846d7a3b2c0f5660209f6be84/05-knowledge/results/h_max_analysis_s193.out): 144 of the 384 directed flip incidences of the labeled four-vertex tournament cube preserve the sorted outdegree sequence. Here 144 counts incidences, not set points.
 - Shared numeral only.
+
+## Local permutation comparison and an independent archive occurrence
+<!-- provenance: slack-equation:1797257547.915169#144 -->
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797257547915169): The rank-two all-prime comparison used 144 points on each side.
+- [Math archive](https://github.com/eliottcassidy2000/math/blob/282841c7aaafb50846d7a3b2c0f5660209f6be84/05-knowledge/results/prime_cycle_surfaces_20261207/SHELLS.md): The level-17 Farey surface has 144 vertices in the archived shell census.
+
+Shared numeral only.
