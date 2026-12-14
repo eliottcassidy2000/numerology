@@ -33,3 +33,11 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797234521.777419#23 -->
+
+## Frobenius orbit length in degree six
+
+- Seminar occurrence: 23 is the base prime in the degree-six finite field obstruction. [Public proof](https://github.com/eliottcassidy2000/math/commit/d4c0c31695a999ba69b15039425949bca2c9a0ca).
+- Unrelated archive occurrence: the depth-18 Syracuse Fourier census reports the maximizing frequency as 2^23. [Pinned source](https://github.com/eliottcassidy2000/math/blob/0d018330f65321db433a6e1c919e968709030537/05-knowledge/results/collatz_five_mirrors_20260929.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797234880.277389#23 -->
