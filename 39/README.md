@@ -5,3 +5,9 @@
 - **Current occurrence:** At (p=7561), (q=19) gives a second successful residual (2q+1=39) by the paired denominator identity. [Pinned formulas and decomposition](https://github.com/eliottcassidy2000/math/commit/9f4db27475fe9ca68619d37bd6981de325281d19).
 - **Unrelated archived occurrence:** The October Virasoro (6,7) replay at grading (D=39), length 15, finds a four-dimensional kernel with transfer orders 1, 2, 3, and 4. [Pinned computational receipt](https://github.com/eliottcassidy2000/math/blob/dcbb7ffa8ab0eb8607cb516cd801a0061be66c0c/04-computation/quantum_transfer_s44/orders_67_D40.out).
 - Shared numeral only.
+
+## Hofstadter crash constant and a signed Collatz address
+<!-- provenance: slack-equation:1797235566.605139#39 -->
+- **Current occurrence:** 39 is the loss allowance in the short-window lower bound 2n−39 for a first late Q≤8. [Proof](https://github.com/eliottcassidy2000/math/commit/c5517f8fba75906b9b3c703295877630282b379e).
+- **Unrelated older occurrence:** the chess/aliquot note uses 39 as the odd address (3·27−3)/2 on the minus side of the 40 seam. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/13372faf1dd78f8c7d82e5d415b2c7269a4bf2f3/05-knowledge/results/chess_39_aliquot_40_marked_41_binary_grid_20261208.md).
+- Shared number only, not a transport or descent identity.
