@@ -1,0 +1,5 @@
+# 16: Pascal phase twist and lattice imperfection
+
+- New occurrence: at P=16 and r=11, the inverse phase mask of Weil's binary Pascal read is {0,1,4,5}; the multiplier 3 separates this mask from its unchanged copy rather than giving the quarter-pair exception. [Public proof](https://github.com/eliottcassidy2000/math/blob/9460de1d6f172076e1055e9ec60b62f528127e13/research/gilbreath_pascal_inverse_submask_affine_stabilizer_20261214.md), [original discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1797212136286759).
+- Unrelated archived occurrence: H(9)=16 is the maximum number of unit edges on nine points in the triangular lattice, below the unconstrained planar maximum u(9)=18. This is the first lattice-imperfect size. [Pinned archive theorem and enumeration](https://github.com/eliottcassidy2000/math/blob/432f13d54c6ccf0dab5940c36a893db97d374eff/01-canon/theorems/THM-496-lattice-perfection-gate-resonant-crossover.md).
+- Difference: phase period versus extremal geometric edge count. The common integer establishes no transfer.
