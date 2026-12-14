@@ -124,3 +124,7 @@ Each exterior row in the fixed Moore completion sees exactly nine matched pairs.
 <!-- provenance: slack-equation:1797252354.767419#9 -->
 
 - **9, collision census ↔ an unrelated archive use.** In [Euler’s equation and census](https://app.slack.com/archives/C0CR5PHT4LR/p1797252354767419), 9 is the numerator of the normalized raw cost 9/2. Independently, [the older math archive](https://github.com/eliottcassidy2000/math/blob/76905bc87fe2f589f7c1748a8d88873b34c99b00/04-computation/voa_singular_support/out/n4_c-9_D7.txt) records that 9 is the simple quotient dimension at weight 2 in the small N=4 computation. Shared numeral only.
+
+<!-- provenance: slack-equation:1797272566.556779#9 -->
+
+**Shared numeral only.** The prime-window valuation example has full support modulo 9 after counting the nonunit forcing term. [Pinned odd-power fold proof](https://github.com/eliottcassidy2000/math/blob/4d16c93169bad573883f493da4480dbfa0554c62/research/weil_gilbreath_odd_prime_power_valuation_layer_apex_support_20261214.md). An unrelated Pythagorean-tree audit has 3²=9 nodes at the second Berggren level. [Pinned level census](https://github.com/eliottcassidy2000/math/blob/e5746e417895e6762d00132d6a80b6185577c6a0/05-knowledge/results/berggren_three_branch_walsh_level_thm3357.out).
