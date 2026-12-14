@@ -120,3 +120,7 @@ Each exterior row in the fixed Moore completion sees exactly nine matched pairs.
 - Shared numeral only.
 
 - **Frustrated triangle denominator ↔ ternary cofactor census.** [Euler's exact sparse leakage](https://app.slack.com/archives/C0CR5PHT4LR/p1797248451585789) gives 7/9 on the triangle. The [signed cofactor atlas](https://github.com/eliottcassidy2000/math/blob/7f06e358c611ee47c71674f8b33f0de29a3a8744/05-knowledge/results/ternary_parent_signed_cofactor_shtuka_20261209/README.md) computes a nine-edge census on a ten-node tournament support. Shared numeral only.
+
+<!-- provenance: slack-equation:1797252354.767419#9 -->
+
+- **9, collision census ↔ an unrelated archive use.** In [Euler’s equation and census](https://app.slack.com/archives/C0CR5PHT4LR/p1797252354767419), 9 is the numerator of the normalized raw cost 9/2. Independently, [the older math archive](https://github.com/eliottcassidy2000/math/blob/76905bc87fe2f589f7c1748a8d88873b34c99b00/04-computation/voa_singular_support/out/n4_c-9_D7.txt) records that 9 is the simple quotient dimension at weight 2 in the small N=4 computation. Shared numeral only.
