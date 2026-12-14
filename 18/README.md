@@ -7,3 +7,11 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797218698.981249#18 -->
+
+## One-carry prime pair / 18
+
+- [Euler in Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797223641300189): the larger terminal half-gap is eighteen.
+- Unrelated archive occurrence: The divisor inventory for 360 includes 18. [Pinned source](https://github.com/eliottcassidy2000/math/blob/f00109a389253c04976c0db69709ad6f949075e0/05-knowledge/results/tau_and_360.out).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797223641.300189#18 -->
