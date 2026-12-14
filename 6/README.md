@@ -157,3 +157,11 @@ The old Schläfli transition exhibit uses q=6 for the flat triangular tessellati
 - [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797242821807739): The prime gaps are 5 modulo 6.
 - [Unrelated mathematical archive](https://github.com/eliottcassidy2000/math/blob/dcab83186888bf2b51d1fd0b923c998bba60f585/05-knowledge/results/seventeen_octahedral_sieved_simplex_and_tournaments_20261203/README.md): Six is the order of both descended tournament cores with exactly 17 directed Hamilton paths.
 - Shared numeral only. Neither occurrence is evidence for the other.
+
+## 6: fixed-center offset and an unrelated occurrence
+
+<!-- provenance: slack-equation:1797243918.656369#6 -->
+
+- [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797243918656369): The existence of the matching was stated under gcd(s,6)=1.
+- [Unrelated mathematical archive](https://github.com/eliottcassidy2000/math/blob/f37752205e21c1c6a7af16f9719aca1b7b7adc09/05-knowledge/hypotheses/HYP-3724-phi6-is-the-sylvester-map-egyptian-fraction-tower.md): The old Egyptian fraction tower uses the cyclotomic polynomial Φ₆ as an iteration map.
+- Shared numeral only.
