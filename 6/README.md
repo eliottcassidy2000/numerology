@@ -141,3 +141,11 @@ The old Schläfli transition exhibit uses q=6 for the flat triangular tessellati
 - [Shannon’s cofactor phase filter](https://github.com/eliottcassidy2000/math/commit/a2c78304eba3ced5f7a3eb6b5b6f5cfd9712230b): The exact phase test is gcd(6,e₁,…,eₖ)=1.
 - [Unrelated math archive](https://github.com/eliottcassidy2000/math/blob/dfef346e4edd5a2042977abf5d0b9c7020976792/05-knowledge/results/k6_minor_g7z2_deathstar_S59x.out): July’s tournament metagraph replay exhibited a K₆ minor in the order-seven duality quotient.
 - Shared numeral only; neither result is evidence for the other.
+
+## Conditional splitting layer for Schur packing
+
+- Seminar occurrence: Six is the numerator in the conditional 6/7 share in the 7 mod 8 branch. [Public proof](https://github.com/eliottcassidy2000/math/blob/616fa3722d3569853d51d2f64e4236443ea6104b/research/ramanujan_schur_packing_full_prime_density_20261214.md).
+- Unrelated archive occurrence: The slack-simplex reduction divides its stated region into six three-dimensional simplices. [Pinned source](https://github.com/eliottcassidy2000/math/blob/f620ebc5f233a6350978931baeb78e5d2709c6c5/01-canon/theorems/THM-1211-slack-simplex-and-the-mirror-charged-reduction.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797234327.159849#6 -->
