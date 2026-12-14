@@ -416,3 +416,5 @@ A separate July Lonely Runner commensuration lemma fixes r=1/14 and proves exact
 - Shared numeral only.
 
 - **Unit sign-factor coefficient ↔ unit shifted-product value.** [Shannon's signed Hall factor](https://app.slack.com/archives/C0CR5PHT4LR/p1797247400507709) is (1+x)/(1−x). In the [Fibonacci shifted-product archive](https://github.com/eliottcassidy2000/math/blob/f707ac553479a3730547dab5032b3741f009bd88/05-knowledge/results/fibonacci_deep_dive.out), the p=5 value at shift zero is 1. Shared unit only; no claimed transfer.
+
+- **Unit coefficient in the binary inverse ↔ singleton target orbit.** [Shannon's binomial condition law](https://app.slack.com/archives/C0CR5PHT4LR/p1797247560102089) uses the polynomial (1+z)^m. In the [dyadic Pollock selector](https://github.com/eliottcassidy2000/math/blob/02d31ae377fd1a3f62bedfeb5ca4264f52df825a/05-knowledge/results/pollock_dyadic_shrikhande_contact_counts_20261210.md), the target orbit sizes modulo four include one singleton. Numerical cross-reference only.
