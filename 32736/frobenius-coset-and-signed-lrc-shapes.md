@@ -1,0 +1,3 @@
+# 32736: numerical echo
+
+The [projective Frobenius cycle proof](https://github.com/eliottcassidy2000/math/blob/53aeaf1e3e86dd351a49df7badd1a1c0f775fb3a/research/pgl2_frobenius_coset_all_extension_degrees_cycle_read_20261214.md) explicitly counts the 32,736 elements of the F₃₂ Frobenius coset; this is the projective group order 32(32²−1). The [earlier signed Lonely Runner size census](https://github.com/eliottcassidy2000/math/blob/e4f480fa1088714a08994d95f7f9facc52509c3a/05-knowledge/results/signed_lrc_sizehist_s708c.out) records 32,736 orbit classes at n=17, C=33, from 32,768 shapes and a deficit of 32. The orbit count is not a coset order. Both specialize arithmetically to 2¹⁵−2⁵; that equality does not identify the group action or the objects.
