@@ -341,3 +341,11 @@ The archived Sigma enumeration has an independent k+1: a constraint at k consecu
 A separate July Lonely Runner commensuration lemma fixes r=1/14 and proves exact phase-independent overlap (2r)²=1/49 when precisely one of the two speeds is divisible by 7. [Pinned Lean archive](https://github.com/eliottcassidy2000/math/blob/803b8d558ef8e6ada210987841ecdfaab766ba95/04-computation/lean/TournamentH7/TournamentH7/LRCCommensuration.lean).
 
 <!-- provenance: slack-equation:1797223483.723049#1 -->
+
+## One-carry prime pair / 1
+
+- [Euler in Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797223641300189): the live correction is at depth one.
+- Unrelated archive occurrence: The archived non-Galois cubic Dedekind zeta residue is taken at s=1. [Pinned source](https://github.com/eliottcassidy2000/math/commit/5d191516b7b47b870fcbb88527d635cdab222627).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797223641.300189#1 -->
