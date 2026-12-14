@@ -1,0 +1,3 @@
+# 255
+
+A transitive tournament realizing marked torsion of order 255 uses ten vertices in the [addition-chain construction](https://github.com/eliottcassidy2000/math/blob/0d06c65683f5f6f745f3139bf2255f1cb4f186d1/research/transitive_tournament_marked_torsion_logarithmic_addition_chains_20261214.md). Independently, the [square-sum divisor grids](https://github.com/eliottcassidy2000/math/blob/d01811f37d5567bc00c7d320541b5b939fb9a740/05-knowledge/results/square_sum_divisor_pythagorean_grids_20261130/README.md) use 255 as the short leg of (255,340,425), one of several right triangles sharing hypotenuse 425. These are different mathematical roles for 255, not a proved bridge.
