@@ -121,3 +121,9 @@ The old Schläfli transition exhibit uses q=6 for the flat triangular tessellati
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797219728.964399#6 -->
+
+## Euler: two-hot-gap certificate
+
+- **New occurrence:** one of the three hot digits. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797226523966609).
+- **Unrelated archive occurrence:** the necklace census order with exactly eight unique-cycle isotypes. [Pinned source](https://github.com/eliottcassidy2000/math/commit/d93519e3cb85a1e33b1e1a21a609d476567283ce).
+- Same numeral only.
