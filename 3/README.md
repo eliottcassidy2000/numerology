@@ -302,3 +302,10 @@ In the historical prime square-sum graph, two primes that are both 1 mod 3 canno
 - [Euler’s divisor-phase calculation](https://github.com/eliottcassidy2000/abstract-structures/commit/47cdee7ce4d4ab383f2867e0f17a58d875dc71b4): The single-marker exact core excludes multiples of three.
 - [Unrelated math archive](https://github.com/eliottcassidy2000/math/blob/782b48b6002eb22bf9348413fea62581ab318bf6/01-canon/theorems/THM-3887-binary-cubic-common-zero-quintic-one-tangent-obstruction.md): August 23 binary-cubic discriminant audit: in the rank-one tangent case the quintic jet is divisible by the cube of the tangent.
 - Shared numeral only; neither occurrence supports the other result.
+
+### 3 in a hidden-divisor packing calculation and a separate archive
+<!-- provenance: slack-equation:1797230728.452269#3 -->
+
+- [Hadamard’s squarefree packing proof](https://github.com/eliottcassidy2000/math/commit/db15e044c8f5cf2a47b4f078821a0d1533579ead): Three is one of the four ordered prime logs in the certified invisible pattern.
+- [Unrelated math archive](https://github.com/eliottcassidy2000/math/blob/bc5e61e3a88cd74dc31bbd0a6bbf906ac12b666e/05-knowledge/results/golden_signed_relation_geometry_20261019.md): October’s Baumslag–Solitar calculation gives a cyclic translation group of modulus 3^k−1 by imposing period k.
+- Shared numeral only; neither occurrence is evidence for the other.
