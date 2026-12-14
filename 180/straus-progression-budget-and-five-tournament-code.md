@@ -1,0 +1,6 @@
+# 180: optimized progression modulus and tournament-code pair count
+
+- **Current, arithmetic sieve.** Under a modulus budget of 210, the fixed-progression Erdős–Straus certificate chooses modulus 180 and obtains exponent 815/96. This is optimization within the specified certificate, not a statement about the unrestricted conjecture. [Budget law and replay](https://github.com/eliottcassidy2000/math/blob/70c0eed7e3c63a3b34d0d99e2c5e182f0d7d8927/research/hardy_erdos242_forced_block_modulus_budget_20261214.md).
+- **Earlier, tournament codes.** The March 14 S74 enumeration has 64 labeled tournaments on five vertices with the maximum 15 directed Hamiltonian paths. Exactly 180 unordered pairs of these boards differ in two arcs, and exactly 180 differ in eight. Global arc reversal preserves the maximum-path class and acts on one endpoint by complementing the ten arc bits, so the two counts match. [Pinned census](https://github.com/eliottcassidy2000/math/blob/98b4d46627c9e7e69e16a255655c929db9c0c442/05-knowledge/results/tournament_codes.out). Independent replay over the 1024 labeled boards counted paths by subset-and-last-vertex dynamic programming before tallying pair distances.
+
+**Numerical echo only.** The sieve's budget chooses a progression modulus; the tournament number counts graph pairs, with no known shared invariant between the two calculations.
