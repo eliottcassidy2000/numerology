@@ -44,3 +44,11 @@ The archived exact quartic discriminant check extracts a factor −27·2¹⁴ in
 - **New occurrence:** binary target depth. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797226523966609).
 - **Unrelated archive occurrence:** the vertex order shared by three inequivalent Paley, Heisenberg, and lexicographic carriers. [Pinned source](https://github.com/eliottcassidy2000/math/commit/aa8b0582b92b36dcdd64798574f460b33c34a583).
 - Same numeral only.
+
+## Cardano radicand modulus and a golden-norm order
+
+<!-- provenance: slack-equation:1797250062.632889#27 -->
+
+- [Current result](https://github.com/eliottcassidy2000/math/blob/5af1d78850c472c898090a349e65e28f5b5c5fab/research/hall_cubic_exact_bad_prime_fields_common_pure_cubic_20261214.md): 27 is the modulus in the irreducible 3-adic lane's Cardano radicand congruence to 2.
+- [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/e87e2746229f7873e2ed0b7e218b73eb388a2c93/05-knowledge/results/cyclotomic_depth_towers_20261004.out): 27 is one of the exact golden norm-branch orders at layer 3, with other branch order 54 and norm 5779.
+- Shared numeral only.
