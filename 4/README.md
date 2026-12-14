@@ -115,3 +115,11 @@ A nontrivial rational central-sign sector for the quaternion factor has dimensio
 Four binary norm-sign probes are necessary for the 16 promised tables, even adaptively. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/05-knowledge/results/session112_counting_interfaces_20261030/norms/NORM_SIGNS.md).
 
 <!-- provenance: slack-equation:1797205140.040239#4 -->
+
+## 1797208457.981819 / 4
+
+**Shared numeral only.** Gaps `(1,4,1)` demonstrate the unconstrained case for `m≥4`. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797208457981819) · [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/commit/fc0b7ac14c8ded00fbe9b15e3cc540269216e15a).
+
+In the archived Petersen duad map, an edge marks the omitted label and a pairing of the other four labels. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/05-knowledge/results/petersen_3_5_15_flat_and_spc_20261208/README.md).
+
+<!-- provenance: slack-equation:1797208457.981819#4 -->
