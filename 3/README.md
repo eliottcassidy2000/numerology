@@ -439,3 +439,10 @@ In the archived bounded Lonely Runner scan, ratio three reappears after excludin
 <!-- provenance: slack-equation:1797256194.377509#3 -->
 
 - In [the seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797256194377509), 3 is the coefficient of k in the older palette size. In [independent archive work](https://github.com/eliottcassidy2000/math/blob/ffb97a69efdcef7b9c2e2e7e34eac05f552abed3/05-knowledge/results/session138_stability_and_actual_contexts_20261102/stability/TRIANGLE_VARIANCE.md), three variance coordinates index the Bernstein calculation. Shared numeral only.
+
+## Golden affine arc and an unrelated archive occurrence
+<!-- provenance: slack-equation:1797258423.861389#3 -->
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797258423861389): 3 is the generic cross-ratio in the F₁₉ comparison.
+- [Math archive](https://github.com/eliottcassidy2000/math/blob/ba1ddfbf4fa86895bb3aebc255c961d81619210f/05-knowledge/results/square_sum_ppt_bridges_20261019.md): The square-sum elliptic controller uses an exact valuation v₂(y(Q))=−3s.
+
+Shared numeral only.
