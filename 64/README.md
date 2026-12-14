@@ -26,3 +26,11 @@
 - Shared numeral only; no implication.
 
 <!-- provenance: slack-equation:1797242762.796709#64 -->
+
+## Joint reads and a second carrier
+
+<!-- provenance: slack-equation:1797256715.573399#64 -->
+
+**Shared numeral only.** 64 is the free-joint-orbit count in the two-plane Grassmann example. [Seminar note](https://app.slack.com/archives/C0CR5PHT4LR/p1797256715573399).
+
+The Hamming tensor replay has 8×8=64 cell addresses. The local-versus-joint erasure threshold is a separate quantity. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/60159963b811ebd594e9e847d6988e9ad6829c79/04-computation/slack_seminar_hamming_8x8_first_peeling_ml_gap_20261210.cjs).
