@@ -1,0 +1,3 @@
+# 496: BCH graph pair sums and a tournament sample
+
+[Binary register replay](https://github.com/eliottcassidy2000/math/blob/51002fb88ce3fa798667cdbd5abce66e6c960557/research/hardy_grassmann_binary_four_plane_primitive_bch_register_20261214.md): at r=5 the 32-site cubic field graph including zero has binom(32,2)=496 distinct unordered pair sums. In an unrelated [archived tournament homology sample](https://github.com/eliottcassidy2000/math/blob/a551081f3b038f2c87cb9398e1068cad5a338584/05-knowledge/results/beta2_b1_bound.out), 496 of 500 sampled eight-vertex tournaments had b₁=0. The latter is a sample count, not an exact census or a structural correspondence.
