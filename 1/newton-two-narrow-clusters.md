@@ -1,0 +1,3 @@
+# 1: one Newton-circuit sign change
+
+In the [Hall bound](https://github.com/eliottcassidy2000/math/blob/21f5b70e621932791d1865e0ca63e926af92b396/research/erdos600_hall_unequal_exit_fpt_marked_gain_defects_20261214.md), the 1 in (1+2\cdot3^k) counts the zero label. Unrelatedly, the [narrow-root-cluster theorem](https://github.com/eliottcassidy2000/math/blob/690385e3212a5f95b65be7019a0c28e3d1b111aa/05-knowledge/results/continuing8_20260906_newton_clusters.md) gives exactly (2K-3=1) circuit sign change for two sufficiently separated narrow blocks of positive root parameters, each of multiplicity at least two. This is one change after deleting zeros, not a count of labels or a statement for unrestricted root separation.
