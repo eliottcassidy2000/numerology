@@ -17,3 +17,11 @@
 - **Current occurrence:** the number of triple supports on seven binary ports. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797229849288479).
 - **Unrelated archive occurrence:** the input order of an exact unlabeled-tournament enumeration. [Pinned source](https://github.com/eliottcassidy2000/math/blob/8eb9c0475d21ac727db3162616c6d158f206c2bb/04-computation/a000568_n35_verified.txt).
 - Same numeral only.
+
+## Joint reads and a second carrier
+
+<!-- provenance: slack-equation:1797256715.573399#35 -->
+
+**Shared numeral only.** 35 is the minimum erasure count in the Hamming tensor replay for a peeling stall that is still jointly recoverable. [Seminar note](https://app.slack.com/archives/C0CR5PHT4LR/p1797256715573399).
+
+In the October linear-forest cluster audit, 35 is the order of the regular circulant tournament R_35, whose Hamilton-path count is computed exactly. It is not an erasure count. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2bf99b9fff7dd37bbafd6dcef24c517392eee091/04-computation/experiments/sierpinski_ocf_20261022/R35.out).
