@@ -291,3 +291,10 @@ Shared numeral only.
 <!-- provenance: slack-equation:1797260459.772749#4 -->
 
 **Shared numeral only.** In [the seminar mask](https://app.slack.com/archives/C0CR5PHT4LR/p1797260459772749), 4 is the side length of a 4×4 adjacency block. In the unrelated [March Cayley-coordinate computation](https://github.com/eliottcassidy2000/math/blob/864c31d3a1cdfb05a7ba675c71ed477d2b97a781/05-knowledge/results/special_constants_s116f.out), 4 is the denominator of the input 1/4 to the transform Q(1/4)=5/3.
+
+## 1797264532.611669 / 4: prime-rib budget and a multiplication-mask invariant
+
+- [Lagrange's one-sided bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797264532611669): 4 is the first achievable normalized budget on the even constant-parity lane in the displayed prime examples.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/0d3119230fbdc7091c8479363df95d3f3d8a9b1c/05-knowledge/results/hardy_modular_multiplication_mask_smith_20261210/README.md): a two-label mask mod 7 has rank 4 over F₂, so 4 counts independent directions. Same numeral in a different role; no transfer claimed.
+
+<!-- provenance: slack-equation:1797264532.611669#4 -->
