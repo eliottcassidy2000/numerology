@@ -233,3 +233,11 @@ The recovered tournament fusion proof gives the renewable bank’s marked C1 pac
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797219728.964399#3 -->
+
+## The modulus 3 palindrome barrier
+
+**Shared numeral only.** A palindromic half-gap row of even width passing the mod-3 wheel must have every half-gap divisible by 3. [Proof](https://github.com/eliottcassidy2000/math/commit/a69ec87e1a1db1e5ab21647d1998272dbf4a6fe3).
+
+The archived Lonely Runner connected-cascade calculation separately isolates the t=3 multiplicative box count from inherited pair deviations. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b41a1fce4a08bfeb6e3393f5f150d6a3b9436dfe/01-canon/theorems/THM-684-t3-connected-cascade.md).
+
+<!-- provenance: slack-equation:1797219751.477599#3 -->
