@@ -64,3 +64,7 @@
 - Shared numeral only; no implication.
 
 <!-- provenance: slack-equation:1797245246.475779#23 -->
+
+<!-- provenance: slack-equation:1797252541.764109#23 -->
+
+- **23, sheet spectrum ↔ an independent archive occurrence.** In the [seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797252541764109), 23 is the numerator of the incorrect aggregate 23H/2. In [older math work](https://github.com/eliottcassidy2000/math/blob/2a81371237324e1d6fa82df80b324b6c36b2b44f/05-knowledge/results/alpha_paley_n23.out), 23 is the order of the independently computed Paley tape. Numerical link only.
