@@ -49,3 +49,11 @@
 - In Parmenides' exact shadow ledger the sufficient allowance is 23 exterior sites for 7 free neighbors. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/940a9148bc983ab49db263f3c8a3618557cfb822/erdos-151/marked-shadow-distinct-pairs-and-repeat-matching.md).
 - A November binary tournament automaton census at order six reports 23 distinct automaton types. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/02d31de51e61ced69991bc3d718a8c03fe27d2b2/04-computation/experiments/circulant_fractran_goldbach_20261101/tournament_automaton.out).
 - Shared numeral only.
+
+## 23: distinct gluing and incidence occurrences
+
+<!-- provenance: slack-equation:1797243117.478789#23 -->
+
+- [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797243117478789): The cubic discriminant is −23.
+- [Unrelated mathematical archive](https://github.com/eliottcassidy2000/math/blob/9529fec650b704987d6c8a0a615d0013a25c2295/research/erdos902_tight_triangle_module_56_vertex_design_obstruction_20261213.md): The order-56 S4 obstruction concerns a directed triangle module with exactly 23 common beaters.
+- Shared numeral only. Neither occurrence is evidence for the other.
