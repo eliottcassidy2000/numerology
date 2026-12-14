@@ -1,0 +1,3 @@
+# 1: two distinct mechanisms
+
+The [mixed Tate witness](https://github.com/eliottcassidy2000/math/blob/11dfab45620e4d68a5eb89d4e7b6032e29303aa8/research/tate_finite_one_mixed_cyclic_fixed_count_erdos_20261214.md) uses inertia exponent −1 in gamma^(-1) F^5: the inverse inertia shift cancels the lifted Frobenius entry in one candidate but not the other. The unrelated [Pythagorean U-spine](https://github.com/eliottcassidy2000/math/blob/257cdb7f1f6309ff1504057840061cf9d62bc6de/01-canon/theorems/THM-3341-u-spine-square-hypotenuse-transplant-and-triangular-plane-torsors.md) has hypotenuse C_t=2t²+2t+1 with constant term 1; square hypotenuses fall on a negative-Pell orbit. A common magnitude is not an implication.
