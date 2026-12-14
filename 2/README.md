@@ -356,3 +356,11 @@ The Lonely Runner decoupling ledger uses `2/425` as the exact measure for one na
 The archived tournament-converse analysis tests the order class `n≡2 mod 4`. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/7a05ebb6fc8ad150cfd21f47bed09bdf6345cd79/07-reflections/rado-tournament-the-converse-swaps-H-pm-Pf-s690.md).
 
 <!-- provenance: slack-equation:1797208684.653299#2 -->
+
+## 1797208788.390279 / 2
+
+**Shared numeral only.** The spectral correction contains the power `a²` and the corner-mode denominator contains `2^(2j+1)`. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797208788390279) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/f7e095230e43812ab4ff72d8a67c9020d2351741).
+
+The older Lonely Runner topology-exception audit starts its primitive denominator test at `2≤q≤13`. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/6dbe8adf07d56eb447159b44fba5edb78b9be5a4/07-reflections/lrc14-residual-topology-exception-teeth-codex-s207.md).
+
+<!-- provenance: slack-equation:1797208788.390279#2 -->
