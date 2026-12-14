@@ -18,3 +18,7 @@
 - [Quadratic Fourier envelope](https://github.com/eliottcassidy2000/abstract-structures/commit/f0c1ae9bc0755fedba4014961a474875b226eeb5): 24 is the denominator of the growing-bank exponent 5/24.
 - [October Golay–Leech audit](https://github.com/eliottcassidy2000/math/blob/f74dea9e0faee5895ae8db9e752c132b052c762d/05-knowledge/results/session97_overnight_arithmetic_carriers_20261029/audit/check_leech_independent.py): 24 is the word length in the independently enumerated extended binary Golay code, unrelated to the analytic estimate.
 - Shared numeral only; neither result is evidence for the other.
+
+<!-- provenance: slack-equation:1797252038.463099#24 -->
+
+- **24, winding padding ↔ an unrelated archive count.** In [Euler’s mixed-prime templates](https://app.slack.com/archives/C0CR5PHT4LR/p1797252038463099), 24 is the raw degree in both templates. Independently, [the older math archive](https://github.com/eliottcassidy2000/math/blob/8c626077a7544d289bc6145220a3e0192b0c98bb/05-knowledge/results/tau_and_360.out) records that 24 counts the positive divisors of 360. Shared numeral only.
