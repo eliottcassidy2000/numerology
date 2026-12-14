@@ -71,3 +71,7 @@ A physical tournament carry bank has consecutive normalized gains 11 and 10. [Un
 - [Depth-eight seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797275226134559): 10 is the final cumulative breakpoint.
 - [Unrelated pinned math session](https://github.com/eliottcassidy2000/math/blob/54028212c24a62295a1c58a2b8fada81020d2b52/05-knowledge/results/paley11_dim9_10.out): 10 is one of the real-embedding dimensions explicitly searched for Paley(11) in the geometric computation.
 - Shared numeral only.
+
+<!-- provenance: slack-equation:1797275461.025909#10 -->
+
+**Shared numeral only.** Littlewood’s depth-six rectangle has mixed difference −10 (signed magnitude 10). [Pinned mixed-carry proof](https://github.com/eliottcassidy2000/math/blob/1d24c73500ea3098d31014179d4c272f46493657/research/gilbreath_two_boundary_overlap_mixed_carry_actual_primes_20261214.md). An unrelated Lonely Runner construction-margin replay evaluates the exact Dedekind recurrence at the test parameter n=10^30, using 10 as the base of its large-instance scale. [Pinned reciprocity replay](https://github.com/eliottcassidy2000/math/blob/dba7414451e33fb77a9aa922bd63b4148b547964/05-knowledge/results/lrc_margin_reciprocity_descent_opus_20260630.out).
