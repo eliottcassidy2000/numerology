@@ -836,3 +836,11 @@ Shared numeral only.
 - Current: Ramanujan’s inverse-fold count gives at most 2^r possible appended half-gaps for a prescribed output at depth r. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797265137391709).
 - Unrelated archive: the Mahler affine cylinder keeps the base 2 in A=r_m+2^m k while its image uses 3^m k. [Archived reset and terminal-clock note](https://github.com/eliottcassidy2000/math/blob/ea15e743620a2f4823930fde4fae9689459113c1/05-knowledge/results/continuing8_20260906_mahler_reset_cost.md).
 - Shared numeral only; a cylinder dilation is not a count of fold preimages.
+
+## 2: an orange quotient and a path-homology degree
+
+<!-- provenance: slack-equation:1797267991.681909#2 -->
+
+- Current: Euler’s orange-source budget charges the quotient ⌊sibling height/2⌋ at a step, in addition to a possible residue rise. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797267991681909).
+- Unrelated archive: a five-vertex missing-edge census uses Betti number β₂ to isolate degree-two cycles in directed path homology. [March source](https://github.com/eliottcassidy2000/math/blob/19088de80f70bbaefec6966e5b9f2108ee32a229/04-computation/beta2_missing_edge_mechanism.py).
+- Shared numeral only; an orange quotient is not a homology degree.
