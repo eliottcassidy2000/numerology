@@ -406,3 +406,11 @@ A separate July Lonely Runner commensuration lemma fixes r=1/14 and proves exact
 - The residual ranks have at most 2s+1 equal-cost runs. [Proof](https://github.com/eliottcassidy2000/math/blob/a8354139b24c34a350961cd756e331dbec9ef4b7/research/tournament-noisy-insertion-ordered-run-state.md).
 - For n=1, the unrelated positive quadratic-root parametrization gives (−1+√5)/2=1/φ. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/9d5509b08f9b32cc98d4523e57c0c57f07983389/05-knowledge/results/golden_shadow_s112.out).
 - Shared numeral only.
+
+## Planar Keller degree collision
+
+<!-- provenance: slack-equation:1797242850.374099#1 -->
+
+- In the two-layer planar Keller calculation the only possible shifted-degree collision is e=2d−1; the constant term is negative. [Proof](https://github.com/eliottcassidy2000/math/commit/afa6b162620cb0e3a55be19c7d0253f9d732737b).
+- The October tournament padding complex records rank d₀=1 for its first deletion-sum map. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/ec3a6fc942b0e4479f8fe6f518e5ec27dad74c11/05-knowledge/results/tournament_padding_complex_20261019/PADDING_COMPLEX.md).
+- Shared numeral only.
