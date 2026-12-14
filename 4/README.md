@@ -242,3 +242,11 @@ The archived tournament fusion proof gives V_k=4792·4^k+5 in its twelve-count c
 - [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797243918656369): The excluded root is b=4k−2s.
 - [Unrelated mathematical archive](https://github.com/eliottcassidy2000/math/blob/9992fd713eb8696c92884859b690b366c002d149/05-knowledge/results/chanpak_kaprekar_decimal_20261123/BASE14-CYCLES.md): The long base-14 gap orbit has exactly four named states (1,13,11,7).
 - Shared numeral only.
+
+## Marked square-sum lift height
+
+<!-- provenance: slack-equation:1797245710.974799#4 -->
+
+- The positive-cone argument lowers the exponent to 4+ε. [Proof](https://github.com/eliottcassidy2000/math/commit/a14829c61533d0ab328fe028e8e7b346938463c9).
+- The March simplex ledger gives four triangular faces for four tournament vertices. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/ca1a695b90b51775a6398296c33a17b3938d1710/05-knowledge/results/polygon_tournament_s201.out).
+- Shared numeral only.
