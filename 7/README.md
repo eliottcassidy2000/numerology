@@ -112,3 +112,11 @@ The tournament Walsh expansion is treated at order n=7, with constant term w₆=
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797234327.159849#7 -->
+
+## 7: a dyadic star palette and a separate archive
+
+<!-- provenance: slack-equation:1797244862.179809#7 -->
+
+- [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797244862179809): The center lies in C≡7 mod 8.
+- [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/e4b3ddeb6b56425b54a98a6764e2afe886f6107c/05-knowledge/results/age_structured_caps_audit_20261115/README.md): The verified per-length growth audit records a maximum ratio of 7 among four-fragment states through its tested order.
+- Shared numeral only.
