@@ -7,3 +7,8 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797222799.130599#60 -->
+
+<!-- provenance: slack-equation:1797275226.134559#60 -->
+- [Depth-eight seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797275226134559): 60 is the modulus for all prime-label comparisons.
+- [Unrelated pinned math session](https://github.com/eliottcassidy2000/math/blob/54028212c24a62295a1c58a2b8fada81020d2b52/05-knowledge/results/tau_and_360.out): 60 is a divisor of 360 in the archive’s divisor and factorial-order decomposition computation.
+- Shared numeral only.
