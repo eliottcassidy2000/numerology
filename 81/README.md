@@ -19,3 +19,7 @@
 - Shared numeral only: one undirected model graph and a census of all directed tournaments are different carriers.
 
 <!-- provenance: slack-equation:1797253613.448329#81 -->
+
+<!-- provenance: slack-equation:1797254571.107579#81 -->
+
+- In [Euler’s formula](https://app.slack.com/archives/C0CR5PHT4LR/p1797254571107579), 81 is the base of the FPT exponent in Euler’s obstruction-packing algorithm. [Independent older math](https://github.com/eliottcassidy2000/math/blob/17fec889c635afcdee6d7750133e3a2f18e07287/research/berggren-pythagorean-moore-observer-lag.md): At modulus 81 a nine-cycle projects three-to-one onto the marked elliptic cycle. Shared numeral only.
