@@ -17,3 +17,7 @@
 - [Exact quarter law](https://github.com/eliottcassidy2000/math/blob/3ca9188d1903075659ea7c3a327b1db7f948cf1d/research/mixed_prime_exact_first_quarter_3_5_r_20261214.md): 39 is the numerator of the offset 39/4 in the first-quarter degree for sheets 3, 5, and r≥7.
 - [Pinned genus-two flag archive](https://github.com/eliottcassidy2000/math/blob/2b79e1311621a2330032bb4102ba3b5550f74779/05-knowledge/results/fifteen_flag_39_and_joint_marks_20261204/README.md): 39 counts 15 binary tree nodes plus 24 marked leaf positions.
 - Shared integer only.
+
+<!-- provenance: slack-equation:1797252844.773549#39 -->
+
+- **39, sheet spectrum ↔ an independent archive occurrence.** In the [seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797252844773549), 39 is the numerator of the first-quarter increment 39/4. In [older math work](https://github.com/eliottcassidy2000/math/blob/8c626077a7544d289bc6145220a3e0192b0c98bb/05-knowledge/results/nim39_fraction_dynamics_20261210/KNIGHT.md), 39 is the rank of the binary line-parity target matrix of the knight-tour problem. Numerical link only.
