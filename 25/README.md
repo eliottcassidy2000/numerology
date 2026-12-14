@@ -23,3 +23,10 @@
 **Shared numeral only.** 25 is the numerator of the saturation offset 25/2 in the bank without the twin sheet. [Peer proof](https://github.com/eliottcassidy2000/math/blob/d1f617f0a66c1e6c85abad2466a6c4768ee97c9f/research/mixed_prime_eighth_saturation_twin_sheet_exact_20261214.md).
 
 The July Lonely Runner finite covering lemma uses modulus 25 to certify a rational-point margin. It is a local covering lemma, not a proof of the unrestricted conjecture. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/9bfbd656ab840b33544fa7ecd4d4e0d43945ce96/04-computation/lean/TournamentH7/TournamentH7/LRCMod25Floor.lean).
+
+## Affine comparison and an unrelated archive occurrence
+<!-- provenance: slack-equation:1797258949.127509#25 -->
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797258949127509): 25 is the golden cross-ratio over F₅₉.
+- [Math archive](https://github.com/eliottcassidy2000/math/blob/ab0beae0cfe5cf7af44d4ad93055df856a02cbe1/05-knowledge/results/square_sum_odd_sheet_seam_and_chanpak_cube_selector_20261209.md): 25 is the middle square in the archived square-sum seam 1,25,49.
+
+Shared numeral only.
