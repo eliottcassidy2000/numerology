@@ -153,3 +153,11 @@ The October Campedelli-face computation uses the norm-seven Eisenstein quotient 
 - [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/0d3119230fbdc7091c8479363df95d3f3d8a9b1c/05-knowledge/results/hardy_modular_multiplication_mask_smith_20261210/README.md): 7 is the the table modulus for the archived mask with product labels 1 and 2. Same numeral, different role.
 
 <!-- provenance: slack-equation:1797265171.439869#7 -->
+
+## 7 in a ternary probe lower bound and a unit-distance polynomial
+
+<!-- provenance: slack-equation:1797272756.524999#7 -->
+
+- [Riemann's signed-digit filter](https://github.com/eliottcassidy2000/math/blob/2789af8ff5f29ad959b3aed4b4d7a84a0d501bae/research/gilbreath_even_ternary_chamber_budget_signed_digit_polynomial_20261214.md): one extra physical read costs at most seven degrees, yielding `7k ≥ r−2` on the all-one transcript.
+- [Unrelated unit-distance archive](https://github.com/eliottcassidy2000/math/blob/c790d5d7bd16abeadea99288e1272e60fb27b083/07-reflections/hn-moser-spindle-field-tower-fta-s687.md): the seven roots of `z^7−z` in the complex plane are the six vertices of a unit hexagon and its center, giving a unit-distance wheel.
+- Shared numeral only: a degree budget for adaptive ternary reads is not a count of geometric vertices.
