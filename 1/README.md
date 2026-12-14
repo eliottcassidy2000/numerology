@@ -237,3 +237,11 @@ The Lonely Runner proof skeleton records `1/1260` as the proved single-perturbat
 The archived Catalan/Collatz comparison explicitly uses `−1/2` as the fixed point of `h↦3h+1`. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/8c31b5a84adc6a21f924665c03c17bb1fb454065/05-knowledge/results/golden_collatz_resonance_20261007.md).
 
 <!-- provenance: slack-equation:1797208534.378519#1 -->
+
+## 1797208684.653299 / 1
+
+**Shared numeral only.** The cubic is `j²(j+1)`. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797208684653299) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/cdc20614b380cea65454bdc5bf33790e092bc906).
+
+The archived quotient-converse test identifies singleton modules by `|Aᵢ|=1`. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/97632252db49c2d3dce55cb9393a1cb0725c263b/01-canon/theorems/THM-4864-one-child-mod4-separation-of-quotient-converses-singleton-and-transitive-children.md).
+
+<!-- provenance: slack-equation:1797208684.653299#1 -->
