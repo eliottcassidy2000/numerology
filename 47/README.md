@@ -29,3 +29,10 @@
 - Shared numeral only: a numerator of an exact cost is not a finite search bound.
 
 <!-- provenance: slack-equation:1797252541.764109#47 -->
+
+## Affine comparison and an unrelated archive occurrence
+<!-- provenance: slack-equation:1797259150.280219#47 -->
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797259150280219): 47 is the prime field under the degree-two example for residual freedom.
+- [Math archive](https://github.com/eliottcassidy2000/math/blob/6f123d952265478d38264b94ed4a9d9381db710b/research/square_sum_signed_two_prime_root_register_20261213.md): 47 is the second prime in the exact signed-root joint square-contact register with 37.
+
+Shared numeral only.
