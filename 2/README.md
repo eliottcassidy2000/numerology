@@ -564,3 +564,9 @@ The separate July even-graph metagraph census reports α(E_n)=2^(n−4) across i
 - **New occurrence:** bad apex value; also the hot-gap quota. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797226523966609).
 - **Unrelated archive occurrence:** the common Frobenius trace of the commuting distinct-prime isogeny grid. [Pinned source](https://github.com/eliottcassidy2000/math/commit/39f6cf962972ad85fd5dd754dbcfec6e0d2b75da).
 - Same numeral only.
+
+## Euler: fixed-center S-unit companion ledger
+
+- **Current occurrence:** the multiplier of d in d′=2d+1. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797229012444279).
+- **Unrelated archive occurrence:** the nonbinary apex of the literal sparse-hot counterexamples. [Pinned source](https://github.com/eliottcassidy2000/math/commit/f351d7add44d6a5454d6caaeea3fa4bd3bb26d0a).
+- Same numeral only.
