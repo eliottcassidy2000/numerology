@@ -1,0 +1,3 @@
+# 4: cyclic-clock precision slope and ternary homology multiplicity
+
+**Coincidence, not implication.** [Lagrange's formula](https://app.slack.com/archives/C0CR5PHT4LR/p1797287090313389) uses 4 as the slope in 4e comparison digits for e retained zero digits on the cyclic four-clock (e≥2). In the [ternary norm clique-complex computation](https://github.com/eliottcassidy2000/math/blob/f243af84daff6676dfc5d5ee77df579fefb26eef/research/ternary-norm-820-clique-complex-integral-homology.md), four is instead the number of trivial copies of Z in integral H₂ as a cyclic module alongside two regular modules. A filtered local congruence and an integral homology multiplicity arise independently.
