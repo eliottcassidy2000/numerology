@@ -53,3 +53,11 @@ Three orthogonal golden rectangles supply the 12 vertices of the standard icosah
 - Current occurrence: 12 is the least exact quasiperiod of the RR-then-ties four-gap selection count, from weights (4,6,4). [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797208718355109?thread_ts=1797196945.104729&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/9b4d77b7a1ecd8641b68d6778247e0b63cc7b3de/05-knowledge/results/shannon_gilbreath_rare_turn_exact_period_and_frequency_20261214.md).
 - Unrelated archive occurrence: THM-1287's explicit Lonely Runner family F_12(9699691) has exact optimum 12/116396303. At the archived integer phase a=15182127 the minimum circular distance before normalization is 12. This is a proved-and-verified single family, not the general D-graded classification. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/8666861efb2896176180489fe90dcf709011d31f/01-canon/theorems/THM-1287-D12-rung-femtowindow-and-D9-necessity.md).
 - Shared numeral only: a quasiperiod versus a minimum modular clearance.
+
+## 1797212120.346949 / 12
+
+**Shared numeral only.** The comparison density for the width-nine contact tape is 1/2 for 4–7 contacts, 2/3 for 8–11, and 3/4 for 12–15. A weight-two inverse needs at least 10 in one direction and at least 6 in reverse. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797212120346949) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/c637abdbc0f5117505b33f5ef8a6ca595c1bcd45/research/gilbreath_width9_all_contact_thresholds_two_twist_rails_20261214.md).
+
+July's separate Lonely Runner argument has a terminal rank 12 target for bounded relations; the overall conjecture is not proved by that result. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/1bbabde84ed8a679e7a0462f5cf9a27614404d91/07-reflections/the-rank11-ap-core-is-the-achiral-vertex-where-the-rank-or-euler-frontier-meets-boxeph-S214.md).
+
+<!-- provenance: slack-equation:1797212120.346949#12 -->
