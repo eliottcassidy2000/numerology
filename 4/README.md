@@ -306,3 +306,13 @@ Shared numeral only.
 - Current: the actual half-gap pair (4,2) at 89,97,101 gives adjacent even bits in Euler’s odd-first-failure collar veto. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797269281560089).
 - Unrelated archive: the rational petal parameter in an elliptic square-sum contact search is f(t)=4t(t²−1)/(t²+1)². [October contact bound](https://github.com/eliottcassidy2000/math/blob/43d8a619785ce354543d68fc5a4bd8e8fbd062e0/05-knowledge/results/square_sum_contact_step_bound_20261019.md).
 - Shared numeral only; it is a normalized gap in one result and a coefficient in the other.
+
+## Slack equation 1797276239.516639 / 4
+
+<!-- provenance: slack-equation:1797276239.516639#4 -->
+
+[Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797276239516639)
+
+- New occurrence: In Shannon's shared-branch packet, 4 is the degree of (x^4+2x^2), whose two one-unit-separated translates require the shared-branch density test. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/a93a28474fa7398c06758d34059de6a777f8ab31/research/gilbreath_even_quartic_shared_branch_transfer_and_pair_sieve_20261214.md).
+- Unrelated archive occurrence: The November tournament reader fork has summed subset-profile differences ((-4,3,3)). Here 4 is the magnitude of the negative first Hamilton-path-context coefficient, which does not restore agreement of the closed two-slot read. [Pinned audit](https://github.com/eliottcassidy2000/math/blob/5d97ddc82d4ff22c4707fe75ac6375fb7b4d7601/05-knowledge/results/chanpak_reader_retention_20261115/LOCAL_FORK.md).
+- Shared numeral only; no mathematical relationship is claimed.
