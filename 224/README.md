@@ -15,3 +15,11 @@ Unrelated October archive occurrence: for the shortcut Collatz map, the seed 112
 In a July dyadic interval-coverage replay for a Lonely Runner census reduction, the largest missed-measure certificate among the six stated branches was 219/224. This is a finite evaluator certificate for those branches, not a general Lonely Runner bound. [Pinned evaluator output](https://github.com/eliottcassidy2000/math/blob/307948d7db7b85df55b7bcab4c662756f84ee45c/05-knowledge/results/lrc_mu_evaluator_emitter_boxeph_S17.out).
 
 <!-- provenance: slack-equation:1797141648.819579#224 -->
+
+## 224 in fixed-center geometry and an independent archive
+
+<!-- provenance: slack-equation:1797245449.237579#224 -->
+
+- [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797245449237579): The third coefficient is (224/179)².
+- [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/9f951a2319de7f8c174213b89e6eb139de4a4f7a/research/additive-seam-64-exact-224-direction-pair-quotient.md): The unrestricted 64-row seam has exactly 224 errors at its optimum.
+- Shared numeral only.
