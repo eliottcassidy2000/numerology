@@ -420,3 +420,11 @@ The older Brouwer obstruction separates a sign from the positive magnitude ½Σ(
 Mahler’s real carry recurrence uses denominator 2 in the dilation (3/2)^n. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/10f27d0dc4b260a2258fbdd45e144d319aff46f1/05-knowledge/results/mahler_waring_pillai_carry_separation_20261130/README.md).
 
 <!-- provenance: slack-equation:1797212881.430919#2 -->
+
+## 1797213035.294729 / 2
+
+**Shared numeral only.** For arithmetic weights a,a+d,… the optimal prefix cuts at √(2a/d)+O(1), truncated at packet length. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797213035294729) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/20051a49bbaef589692c3e0a2e1db0e7d956da93).
+
+The archived Cayley boost trichotomy uses the product 84=2·42 in its first column, not a guard cutoff. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/466a94ee5695d71cf37037a082cc48d17278997f/01-canon/theorems/THM-253-boost-trichotomy.md).
+
+<!-- provenance: slack-equation:1797213035.294729#2 -->
