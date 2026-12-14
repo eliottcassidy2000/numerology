@@ -104,3 +104,7 @@ The March five-vertex tournament path formula has constant summand 120/16 before
 - [Seminar star calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797243644555309): Sixteen is the numerator of the sharp leading height coefficient 16/9.
 - [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/0fba6c30eeeec05e4c6f3ec5002349c8f9fa1bc3/04-computation/experiments/chessboard_weave_20261006_knight_rings.out): On the 8×8 knight board the third ring has eight matching edges covering exactly 16 squares.
 - Shared numeral only.
+
+<!-- provenance: slack-equation:1797253045.897169#16 -->
+
+- **16, sheet spectrum ↔ an independent archive occurrence.** In the [seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797253045897169), 16 is the the full denominator of a five-sheet star. In [older math work](https://github.com/eliottcassidy2000/math/blob/8c626077a7544d289bc6145220a3e0192b0c98bb/01-canon/theorems/THM-487-the-72-frame.md), 16 is the proposed extremal minimum weight of the length-72 Type II code. Numerical link only.
