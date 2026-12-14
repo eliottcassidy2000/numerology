@@ -388,3 +388,11 @@ The September Collatz digit-chain archive gives `T^(k+1)(2^k−1)=(3^k−1)/2`. 
 The March tournament archive has degree-two component w₂=12t₃−30 at order five. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/7a3aa31752520f62f34e3409f298922e53bf0f77/01-canon/theorems/THM-066-walsh-fourier-diagonalization.md).
 
 <!-- provenance: slack-equation:1797212105.470179#2 -->
+
+## 1797212330.254089 / 2
+
+**Shared numeral only.** The local law at a prime without a collision differs by O(p⁻²). [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797212330254089) · [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/commit/41bb2a24c430071a2dfe61694f3138a6546e9cf8).
+
+The older signed Lonely Runner pair-clock work gives the matching cap floor(N/2). [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/4c3cdead213e3918fa6a1f78e2433374b4407104/01-canon/theorems/THM-414-signed-lrc-additive-face-matching-cap-and-cyclotomic-realization.md).
+
+<!-- provenance: slack-equation:1797212330.254089#2 -->
