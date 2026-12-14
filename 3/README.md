@@ -333,3 +333,11 @@ In the historical prime square-sum graph, two primes that are both 1 mod 3 canno
 - [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797244322435549): The first secondary lower term has exponent 3/2.
 - [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/c81ebafa90713acb2c8c7dca53184c89490f6f94/07-reflections/two-models-staircase-recursion.md): The order-4 fixed-path tiling space has exactly three free chord bits.
 - Shared numeral only.
+
+## 3: modular port palettes and a separate construction
+
+<!-- provenance: slack-equation:1797244510.201369#3 -->
+
+- [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797244510201369): The center is required to be a multiple of 3.
+- [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/0b4facbb23c8aaeb0e21f386b7a1592f562cdf39/05-knowledge/results/ternary_phase_recursion_paley_polya_torsion_20261209/README.md): Three Frobenius-related Paley directions give a basis in the field chart for the walk.
+- Shared numeral only.
