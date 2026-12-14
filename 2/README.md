@@ -809,3 +809,7 @@ Shared numeral only.
 - [Math archive](https://github.com/eliottcassidy2000/math/blob/ab0beae0cfe5cf7af44d4ad93055df856a02cbe1/05-knowledge/results/endpoint_pythagorean_fibers_20261019.md): The endpoint tournament norm-fiber census has two primitive shapes in its second nonexceptional address quotient.
 
 Shared numeral only.
+
+<!-- provenance: slack-equation:1797261250.481919#2 -->
+
+**Shared numeral only.** [The jet example](https://app.slack.com/archives/C0CR5PHT4LR/p1797261250481919) uses 2 as the characteristic of F₂⁸. In the unrelated [archived CM-order calculation](https://github.com/eliottcassidy2000/math/blob/80b90241a972656d608f8bfb70c03f4e55b38543/01-canon/theorems/THM-416-cm-density-quantum-totient-ladder.md), 2 is the coefficient in the density quantum 2n−1 for the intrinsic cyclic rosette.
