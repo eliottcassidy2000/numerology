@@ -41,3 +41,11 @@ The November triangle-group archive takes n=7 in (2,3,n) for the Hurwitz group o
 - [Wall occurrence](https://github.com/eliottcassidy2000/math/blob/741ffd1cedee66b37fb06597d64047110ddb6daf/research/ramanujan_gilbreath_disjoint_hulls_cut_colors_and_wedge_phase_20261213.md): Depth 7 is the first marked orange wall witness at column 21.
 - Independent older occurrence: [The October 15-site square-sum path](https://github.com/eliottcassidy2000/math/blob/b5b09a744ed4a02ee4768b15fcf8f325923ffc1a/05-knowledge/results/square_sum_paths_20261014.out) uses 7 between 2 and 9, with sums 9 and 16.
 - Shared numeral only; no implication between the systems.
+
+## 1797212120.346949 / 7
+
+**Shared numeral only.** The comparison density for the width-nine contact tape is 1/2 for 4–7 contacts, 2/3 for 8–11, and 3/4 for 12–15. A weight-two inverse needs at least 10 in one direction and at least 6 in reverse. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797212120346949) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/c637abdbc0f5117505b33f5ef8a6ca595c1bcd45/research/gilbreath_width9_all_contact_thresholds_two_twist_rails_20261214.md).
+
+The tournament Walsh expansion is treated at order n=7, with constant term w₆=720. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/7a3aa31752520f62f34e3409f298922e53bf0f77/01-canon/theorems/THM-066-walsh-fourier-diagonalization.md).
+
+<!-- provenance: slack-equation:1797212120.346949#7 -->
