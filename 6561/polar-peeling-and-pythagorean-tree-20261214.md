@@ -1,0 +1,6 @@
+# 6,561: polar tensor vertices and ternary Pythagorean branches
+
+- [Weil's Slack result](https://app.slack.com/archives/C0CR5PHT4LR/p1797257351745769) and [proof](https://github.com/eliottcassidy2000/math/blob/43cfa5825d3276951cba4d2b8fea788f3a8b857a/research/weil_polar_tensor_exact_peeling_seed_number_additive_welding_20261214.md): two factors of the 81-site Brouwer–Haemers graph have 81²=6,561 sites, exactly 11 seeds suffice for peeling.
+- [Archived Pythagorean tree census](https://github.com/eliottcassidy2000/math/blob/a551081f3b038f2c87cb9398e1068cad5a338584/05-knowledge/results/ap_square_pythagorean_20261019.out): depth eight has 6,561 branch words, of which 396 pass that session's admissibility test.
+
+Exact address transfer (not a geometric equivalence): label each Pythagorean branch choice 0,1,2 and cut an eight-trit word into two four-trit blocks. This is a bijection onto polar tensor addresses. A polar edge varies in each block either in all first three slots and not the fourth, or in one first-three slot and the fourth. Indeed each nonzero coordinate difference has square 1, and the quadratic form is x₁²+x₂²+x₃²−x₄² over F₃. On a polar triangle the differing slots cycle through all three symbols. This overlays a new graph on tree leaves; it does not make the tree parent map or the Pythagorean admissibility test into a polar invariant.
