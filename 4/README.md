@@ -256,3 +256,7 @@ The archived tournament fusion proof gives V_k=4792·4^k+5 in its twelve-count c
 - The norm factor 4 and the denominator 4 in the two-switch vacancy cross-ratio. [Euler's dihedral Hall seam](https://app.slack.com/archives/C0CR5PHT4LR/p1797250696555629); [independent archive occurrence](https://github.com/eliottcassidy2000/math/blob/7ab6c42e34e7a27d277019a55a998385f84cd732/research/gauss_gilbreath_cap12_prime5_two_switch_span82_20261213.md). Numerical link only.
 
 - **Replication coefficient four ↔ four-corner threshold.** [Euler's degree coefficient](https://app.slack.com/archives/C0CR5PHT4LR/p1797251784221879) is four at β=2 with two copies. The [small-graphs arithmetic law](https://github.com/eliottcassidy2000/math/blob/5edc42b511e0e5f359d559f1479333a8a5869db5/01-canon/theorems/THM-4505-small-graphs-encoding-arithmetic-square-sum-zigzag-fences-collatz-alphabet.md) gives the square-sum chain at k=4 in a different model. Numeric reference only.
+
+<!-- provenance: slack-equation:1797252354.767419#4 -->
+
+- **4, collision census ↔ an unrelated archive use.** In [Euler’s equation and census](https://app.slack.com/archives/C0CR5PHT4LR/p1797252354767419), 4 is a signed entry in the mixed footprint. Independently, [the older math archive](https://github.com/eliottcassidy2000/math/blob/76905bc87fe2f589f7c1748a8d88873b34c99b00/04-computation/voa_singular_support/out/n4_c-9_D7.txt) records that the weight-3/2 space in the small N=4 computation has dimension 4. Shared numeral only.
