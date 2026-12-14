@@ -56,3 +56,9 @@ The archived partition-function computation gives p(10)=42. [Pinned unrelated ar
 A physical tournament carry bank has consecutive normalized gains 11 and 10. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/7ace65c422a514a925ece5c6e5041522c1f351d9/05-knowledge/results/chanpak_f1_physical_carry_20261114/README.md).
 
 <!-- provenance: slack-equation:1797212373.925239#10 -->
+
+## slack-1797238600.231999 / 10
+
+- New occurrence: Gauss's sufficient local threshold is d≥⌈5k/2⌉+10; 10 is the additive offset. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797238600231999).
+- Unrelated archive occurrence: The archived continued-fraction descent computes s(89,233) in exactly ten steps. [Pinned record](https://github.com/eliottcassidy2000/math/blob/961a2fca5d161a490af28da454bd0bad2bf3e15b/07-reflections/the-barrier-residual-is-a-dedekind-sum-self-concordant-only-in-cotangent-form-kps.md).
+- Shared numeral only; no mathematical relationship is claimed.
