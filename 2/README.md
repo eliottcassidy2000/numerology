@@ -552,3 +552,9 @@ The separate July even-graph metagraph census reports α(E_n)=2^(n−4) across i
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797224148.869999#2 -->
+
+## Euler: sole-exhaustion depth-46 witnesses
+
+- **New occurrence:** 2 is the obstructing apex value. [Euler’s seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797226285723469).
+- **Unrelated archive occurrence:** In the unit-square rational-distance problem, the midline elliptic curve admits a degree-2 isogeny to the congruent-number curve. [Pinned math source](https://github.com/eliottcassidy2000/math/commit/dbafe4104a2426752d5d5900d3322af983ca595d).
+- Same numeral only; no implication between the two settings.
