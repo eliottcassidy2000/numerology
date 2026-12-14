@@ -1,0 +1,4 @@
+# 91: ordered cubic collisions and a runner overlap denominator
+
+- **New occurrence.** Modulo 49, (x^3+3x) produces **91** ordered equal-output pairs, even though its output set has the same size as that of (x^3+x). [Published exact count](https://github.com/eliottcassidy2000/math/blob/6e841f7194ed667b44e1a62fd5c34f49f377dc7a/research/gilbreath-cubic-wheel-exact-prime-power-collision-count.md).
+- **Unrelated archive occurrence.** In the June lonely-runner forbidden-arc calculation, the overlap for speeds 1 and 13 is (1/(7\cdot13)=1/91). This is an arc measure in the archived pair formula, not a finite-field collision count. [Pinned computation](https://github.com/eliottcassidy2000/math/blob/8b91b76dffff2af54812bbaf29d01a5851d4f1b2/05-knowledge/results/lrc_symbolic_overlap_closedform_macmini_S64.out#L5-L10).
