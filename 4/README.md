@@ -185,3 +185,9 @@ The archived tournament fusion proof gives V_k=4792·4^k+5 in its twelve-count c
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797223641.300189#4 -->
+
+## Euler: two-hot-gap certificate
+
+- **New occurrence:** one of the three hot digits. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797226523966609).
+- **Unrelated archive occurrence:** the divisibility floor on the retained rational torsion order m in the Paley isogeny grid. [Pinned source](https://github.com/eliottcassidy2000/math/commit/39f6cf962972ad85fd5dd754dbcfec6e0d2b75da).
+- Same numeral only.
