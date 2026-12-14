@@ -6,3 +6,11 @@
 - **Independent archive occurrence (Gaussian norms):** 65 is the common hypotenuse of the two primitive triples \((63,16,65)\) and \((33,56,65)\), constructed from Gaussian parameters \(8-i\) and \(4+7i\). The two split primes \(5,13\) give exactly two allocations up to simultaneous conjugation. [October proof and inverse, §4](https://github.com/eliottcassidy2000/math/blob/211c26fe3126bd697991ccce8e493ba123d4ca80/05-knowledge/results/endpoint_pythagorean_fibers_20261019.md#4-e3-e4-e5-worked-out).
 
 Same number, different roles: a forced vertex count versus a Gaussian norm. No transfer theorem between the two is known here.
+
+## Prime renewal / 65
+
+- [Euler in Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797224880981829): the largest normalized gap in the finite prefix.
+- Unrelated archive occurrence: The SRCP anatomy gives an Omega graph with 65 edges at H=33. [Pinned source](https://github.com/eliottcassidy2000/math/blob/9bc990f74f768f4e9ce3f1d16a622052e545d97f/01-canon/theorems/THM-265-srcp-anatomy.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797224880.981829#65 -->
