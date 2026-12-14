@@ -7,3 +7,9 @@
 An exact July dyadic danger cover at level 7 has 49 intervals. [Pinned evaluator output](https://github.com/eliottcassidy2000/math/blob/307948d7db7b85df55b7bcab4c662756f84ee45c/05-knowledge/results/lrc_mu_evaluator_emitter_boxeph_S17.out)
 
 <!-- provenance: slack-equation:1797142017.128679#49 -->
+
+## Forest mark gate and tournament census
+
+- [Current forest proof](https://github.com/eliottcassidy2000/math/blob/bf0da9292f02f2bfd9a73b3b0b230e92fcd846db/research/erdos600_forest_endpoint_modulus_gate_sharp_order_20261214.md): 49 is the modulus that fails in the smallest 7-versus-49 example and passes in the 49-versus-343 example.
+- [Pinned older archive](https://github.com/eliottcassidy2000/math/blob/36d09b48e60fc79e3909de0321dda727f28d1492/05-knowledge/results/apex_tile_H49_75_kps.out): In the order-seven apex tile census, Hamilton-path count 49 is realized by 343 tilings, of which 231 leave the apex unflipped.
+- Shared numeral only.
