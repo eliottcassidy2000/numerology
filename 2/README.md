@@ -715,3 +715,5 @@ The separate July even-graph metagraph census reports α(E_n)=2^(n−4) across i
 - Shared numeral only.
 
 - **Twice the proxy error ↔ halved overlap power.** [Euler's approximate Hall decoder](https://app.slack.com/archives/C0CR5PHT4LR/p1797248976353089) gives regret at most 2ε. The [monotone valuation distortion theorem](https://github.com/eliottcassidy2000/math/blob/3ca7140a2cc4034accac6acadcbbd808a6991ad0/research/erdos25_monotone_shared_anchor_likelihood_sharp_constants_20261214.md) instead gets the exponent (k−1)/2. Numerical cross-reference only.
+
+- **Treewidth two ↔ shortest staircase range.** [Hadamard's hardness reduction](https://app.slack.com/archives/C0CR5PHT4LR/p1797249241139489) has treewidth two. The [staircase's two bases](https://github.com/eliottcassidy2000/math/blob/8ca4adba6fdc2dad65062bbc6e4d0cc36e16fe62/05-knowledge/results/dual_bases_45deg_s329.out) starts its fixed-scaffold range list at difference two. Numerical cross-reference only.
