@@ -4,3 +4,10 @@
 - In an unrelated [older Collatz session](https://github.com/eliottcassidy2000/math/blob/2a4b11b61dba05c06cafcca571c9f536b30a6555/05-knowledge/results/session53_g27_collatz_cooper_20261024/collatz27-repeated-block/REPORT.md) 59 is the exact first descent time from 27 under the shortcut map, to 23. The preceding values are all at least 27. The descent has 37 odd steps and takes 96 steps under the ordinary convention.
 
 Same number, different type: a prime modulus versus a count of steps. Neither computation implies the other.
+
+## Affine comparison and an unrelated archive occurrence
+<!-- provenance: slack-equation:1797258949.127509#59 -->
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797258949127509): The golden-vs-generic pair-graph example is over F₅₉.
+- [Math archive](https://github.com/eliottcassidy2000/math/blob/ab0beae0cfe5cf7af44d4ad93055df856a02cbe1/05-knowledge/results/fermat_pollock_pell_affine_lift_unique_20261211.md): A Pollock–Pell affine calculation records 59 as the first type-I value of D at n=2.
+
+Shared numeral only.
