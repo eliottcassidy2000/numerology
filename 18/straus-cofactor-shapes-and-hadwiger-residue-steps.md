@@ -1,0 +1,6 @@
+# 18: hidden factorization shapes and Hadwiger residue directions
+
+- **Current.** For the specified hard shared-minus phase and exact forced valuation at the 131→263 Erdős–Straus collision, the mod-7 condition keeps 18 of the 26 formal invisible cofactor exponent shapes. All 18 have certified examples; 16 have an exponent-one factor eligible for the linear Dickson argument. [Phase filter](https://github.com/eliottcassidy2000/math/commit/a2c78304eba3ced5f7a3eb6b5b6f5cfd9712230b) and [all finite prime certificates](https://github.com/eliottcassidy2000/math/commit/1765244ea657fa99a83eb5349d465cd505867f39).
+- **Earlier.** A Hadwiger–Nelson direction ring with trace 1/26 has exactly 18 genuine residue steps at prime 53. The relevant split Eisenstein unit has order nine, and its image is combined with the rotations. This is a finite residue-direction result, not a coloring of the entire plane. [Pinned direction-ring read](https://github.com/eliottcassidy2000/math/blob/cfcc2cc550c421d6f594604a7038bac238ac4e8a/05-knowledge/results/lagrange_hadwiger_exact_ramified_residue_steps_20261211.md).
+
+**Numerical echo only.** One count is over cofactor exponent shapes surviving congruence tests; the other counts geometric directions after a residue specialization.
