@@ -520,3 +520,11 @@ An unrelated March tournament metagraph spectral fit of the normalized weighted 
 A separate tournament-tiling computation works on the binary Hamming scheme H(m,2) with m=binom(n−1,2), using Krawtchouk eigenspaces for its distance matrices. [Pinned March archive](https://github.com/eliottcassidy2000/math/blob/c3b3f223d5de633b17d619d9ef150e0a21766cc9/04-computation/krawtchouk_s305.py).
 
 <!-- provenance: slack-equation:1797223250.866859#2 -->
+
+## Closed parity bank size / 2
+
+**Shared numeral only.** The model has 2^N−1 nonzero histories and, at sufficient finite repetition, needs all those forecast laws even with randomized mixtures. [Proof](https://github.com/eliottcassidy2000/math/commit/b70fff68479beebf5ea8e14dd1ceaa19137430ad).
+
+The separate July even-graph metagraph census reports α(E_n)=2^(n−4) across its sampled orders n≥4; the unrestricted formula is not inferred from this census. [Pinned metagraph archive](https://github.com/eliottcassidy2000/math/blob/44d84c06b88d604abde6c5fae787c795b6efee53/05-knowledge/results/en_dual_sweep_deathstar_S80.out).
+
+<!-- provenance: slack-equation:1797223621.033589#2 -->
