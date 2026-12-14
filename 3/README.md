@@ -423,3 +423,7 @@ An independent October unit-connector screen used house at most 3 to select 220 
 <!-- provenance: slack-equation:1797255795.224159#3 -->
 
 - [Euler’s threshold-count complexity](https://app.slack.com/archives/C0CR5PHT4LR/p1797255795224159) has base three for the ternary bag signs. [Independent Pollock work](https://github.com/eliottcassidy2000/math/blob/40f8811d211d245309c32d853a5e794ca5191e76/05-knowledge/results/lagrange_pollock_rough_palette_separate_sieve_weights_20261211.md) uses three as the strict upper endpoint of the singleton-to-center ratio in its rough-index representation bank. Shared numeral only.
+
+<!-- provenance: slack-equation:1797255961.419419#3 -->
+
+- In [Euler’s exact-score decoder](https://app.slack.com/archives/C0CR5PHT4LR/p1797255961419419), 3 is the base of the width factor for ternary signs. In [independent archive work](https://github.com/eliottcassidy2000/math/blob/d4cc622a8ffbb79ca033ab3244da9fca3c805733/01-canon/theorems/THM-2987-binary-clock-ledger-gl2-orbit-rank-and-first-v4-corner.md), 3 is a stabilized non-dyadic orbit rank in the binary clock ledger. Shared numeral only.
