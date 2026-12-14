@@ -11,3 +11,9 @@
 - New occurrence: Euler's two-deletion Gilbreath mask with five gaps, directions R,L and then ties, has minimum gap span (5+10+20=35), attained at (1,5,8,10,11). [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797208563752149?thread_ts=1797196945.104729&cid=C0CR5PHT4LR) · [Integral Ferrers coordinates](https://github.com/eliottcassidy2000/abstract-structures/blob/0fbfa82b7f8df9249bb465e55f3c0341256fbf39/abstract-concepts/gilbreath-endpoint-mask-integral-cones.md).
 - Unrelated archive occurrence: In the planar Jacobian/Faber chart THM-3562 §5, the (R=8) asymmetric finite-pole control has (V=x^{35}(x-1)^{13}). The vanishing order 35 is (2+11\cdot3), coming from the resonance divisor; the control has a genuine finite pole of the source coordinate and fails the common-pole-unit criterion. It is not a chart entrant. [Pinned THM-3562](https://github.com/eliottcassidy2000/math/blob/352d67b87e690b6f40958d6548400b20b5b81f6c/01-canon/theorems/THM-3562-balanced-resonant-pole-unit-lagrange-nonentry.md).
 - Same integer, different role: positive sum of inverse-coordinate weights versus multiplicity of a local divisor. No mathematical equivalence is claimed.
+
+## Euler: minimum batches in the companion collision graph
+
+- **Current occurrence:** the number of triple supports on seven binary ports. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797229849288479).
+- **Unrelated archive occurrence:** the input order of an exact unlabeled-tournament enumeration. [Pinned source](https://github.com/eliottcassidy2000/math/blob/8eb9c0475d21ac727db3162616c6d158f206c2bb/04-computation/a000568_n35_verified.txt).
+- Same numeral only.
