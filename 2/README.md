@@ -759,3 +759,7 @@ In a Fibonacci-box representation of a primitive Pythagorean triple, the middle 
 <!-- provenance: slack-equation:1797253860.571479#2 -->
 
 - **2, seminar equation ↔ independent archive use.** In [the seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797253860571479), 2 is the numerator in the exact nonzero mark’s weight ratio 2/3. In [older math work](https://github.com/eliottcassidy2000/math/blob/17fec889c635afcdee6d7750133e3a2f18e07287/research/wild-dyadic-frobenius-antiisometry-lift-count.md), 2 is the residue characteristic of a wild dyadic lattice count. Shared numeral only.
+
+<!-- provenance: slack-equation:1797254742.679579#2 -->
+
+- [Euler’s resize certificate](https://app.slack.com/archives/C0CR5PHT4LR/p1797254742679579) divides the target by 2 because a disjoint-edge packet guarantees quadratic gain two. The [higher trace-clock Smith calculation](https://github.com/eliottcassidy2000/math/blob/2dfdcc824625d438f6beb450ab93bf893c5406ee/05-knowledge/results/heraclitus_higher_trace_clock_smith_carry_gaussian_20261212.md) independently distinguishes two zero-residue mechanisms in its Fourier carry analysis. Shared numeral only.
