@@ -852,3 +852,7 @@ Shared numeral only.
 - Current: in the height-six to height-three transition, the row just before entry has residue 2 modulo 3 exactly in the height-5 parent branch of the local classification. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797269046139729).
 - Unrelated archive: the Stern divisor-star congruence for maximal-vertex indegree is 2Ω(q) mod 4, where Ω counts prime factors with multiplicity. [THM-4076](https://github.com/eliottcassidy2000/math/blob/a56b4584abf06d28cf1f9f8fe1723b1ab1a31705/01-canon/theorems/THM-4076-stern-inverse-orbit-mod8-and-apex-degree-congruence.md).
 - Shared numeral only; the parity of a Stern apex degree is not a Gilbreath toll.
+
+<!-- provenance: slack-equation:1797271738.985419#2 -->
+
+**Shared numeral only.** Gauss’s cyclic Rule 90 norm compares period N=2^k m with period 2N, and at small nilpotence depth divides the sum of identical lifts by 2. [Pinned norm proof](https://github.com/eliottcassidy2000/math/commit/ed4c714b8b15b20bf9a8dbe172258e3dab49b6c0). An unrelated March circulant-tournament spectral calculation uses the half-size parameter m=(p−1)/2 in its sine quotient, explicitly m=2 at p=5. [Pinned spectral output](https://github.com/eliottcassidy2000/math/blob/4527a84df275445e9bf0b1ed35ffbeea79393743/05-knowledge/results/kam_stability_connection.out).
