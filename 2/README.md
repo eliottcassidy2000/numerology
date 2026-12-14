@@ -920,3 +920,10 @@ Shared numeral only.
 - Current occurrence: The strict dyadic three-label fold reads ±(1,−2,1), with −2 on the midpoint. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/ca8c9bf0807493562979d71522b674a949ff7fa0/research/ramanujan_gilbreath_dyadic_three_label_fold_marks.md).
 - Unrelated archive occurrence: The mixed-power Lonely Runner speed row for base p/q=3/2 has maximum loneliness 2/5 at every nontrivial level, in the archived finite-prefix family. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e85391cdd2337901d73ebfabb95a368f02430b3a/01-canon/theorems/THM-3848-rational-base-prefix-atom-tree-and-lonely-runner-separation.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+<!-- provenance: slack-equation:1797286507.072789#2 -->
+### Equation context (1797286507.072789)
+
+- Current occurrence: The odd-clock Rule 90 tap count at modulus 2^r is min(n,2^(r−1)+1). Two is the prime-adic base. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/b002adfedd8308fb5e049f327569bc62535f71c6/research/selfridge_fermat_pascal_named_holes_and_rule90_clock_lift_20261214.md).
+- Unrelated archive occurrence: The negative five-cycle supplies the odd-step valuation tuple (1,2), which the positive return example 123→139→157 follows twice. This is a modular return, not a positive integer cycle. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/0edba811a8702e47feeb11fc7cb1bb23b20dfcd3/05-knowledge/results/fermat_signed_collatz_triangle_probe_20261202/RETURNS.md).
+- Shared numeral only; no mathematical relationship is claimed.
