@@ -123,3 +123,11 @@ Four binary norm-sign probes are necessary for the 16 promised tables, even adap
 In the archived Petersen duad map, an edge marks the omitted label and a pairing of the other four labels. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/05-knowledge/results/petersen_3_5_15_flat_and_spc_20261208/README.md).
 
 <!-- provenance: slack-equation:1797208457.981819#4 -->
+
+## 1797208541.417829 / 4
+
+**Shared numeral only.** The nonconstant-row bound is `3/4+m/(4P)`. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797208541417829) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/cbfc6ac2fd48a132471bea503cbdec3bf79e6daf).
+
+The Lonely Runner champion computation identifies 4 arcs in the stated gap set after removing speed 12. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/b40125f07ac90d17aa6fbee3e8f3367eb6948f2e/01-canon/theorems/THM-523-lrc14-singular-series-proof-skeleton.md).
+
+<!-- provenance: slack-equation:1797208541.417829#4 -->
