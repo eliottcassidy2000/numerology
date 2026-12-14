@@ -135,3 +135,11 @@ Each exterior row in the fixed Moore completion sees exactly nine matched pairs.
 - Seminar occurrence: after lane 248 is erased at prime 84,047, nine new reads are necessary and sufficient for the 35-payment target when the erasure is known. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/bfa34be6f01696e0076559ab64ab4fd2a669af2b/research/gilbreath_pascal_adaptive_repair_40_exact8_248_exact9_20261214.md).
 - Unrelated archive occurrence: gluing the 20 lifted face disks of an icosahedral fold of the 24-clock graph yields a connected orientable surface of genus nine: 24 vertices, 60 edges and 20 faces. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/f94b778eae56e8e0cbb8fa6a6e1ddb25bf179990/05-knowledge/results/hadamard_pollock_icosahedral_two_polarities_genus_nine_20261211.md).
 - Shared numeral only: number of fresh measurements versus genus.
+
+## Pooled-code denominator and a shaved tournament order / 9
+
+- Current occurrence: 9 is the denominator in the exact even-distance length formula ceil(17d/9) for the pair-pooled returned-frame code. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/be2d3073a7c413323f23a966311431e9f49327d9/research/gilbreath_homogeneous_59_exact_two_tap_all_returned_distances_20261214.md).
+- Unrelated archive occurrence: the October shaving census verifies kappa(9)=22=1+C(7,2) at tournament order nine. [Pinned record](https://github.com/eliottcassidy2000/math/blob/98f9545fe77a9759501289cbe26702b6304855ac/05-knowledge/results/shaved_tournaments_proved_vs_conjectured_20261001.md).
+- Shared numeral only; no mathematical relationship is claimed.
+
+<!-- provenance: slack-equation:1797291307.922749#9 -->
