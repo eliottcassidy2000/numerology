@@ -75,3 +75,11 @@ The October genus-five branched-curve audit finds five elliptic quotient factors
 - [Current exact setup](https://github.com/eliottcassidy2000/math/blob/85e0eda73fe1d28e59ac64f439b60200f9cea716/research/fermat_gilbreath_marked_k4_even_block_restart_20261213.md): 5 is the exceptional final entry in the worked odd base (1,1,5).
 - [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/b06b8ede5ec8bdcf8f8147871a726508aa580343/05-knowledge/results/zenodo_square_20260925.md): The marked square-edge path fits in Q_(c²−5); 5 is its bound offset.
 - Shared integer only; no dynamical transfer is claimed.
+
+## 1797208684.653299 / 5
+
+**Shared numeral only.** The exact theorem assumes `p≥5`. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797208684653299) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/cdc20614b380cea65454bdc5bf33790e092bc906).
+
+The old 3-adic trunk audit has the exact logarithmic coordinate `i*=log(5/2)/log 4` for the value `1/2`. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/c6b38b11261ad186080cc1a23f6ff8f9fb8ed37d/05-knowledge/results/collatz_procgen_20260923_trunk_rh.md).
+
+<!-- provenance: slack-equation:1797208684.653299#5 -->
