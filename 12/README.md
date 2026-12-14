@@ -99,3 +99,7 @@ July's separate Lonely Runner argument has a terminal rank 12 target for bounded
 <!-- provenance: slack-equation:1797252038.463099#12 -->
 
 - **12, winding padding ↔ an unrelated archive count.** In [Euler’s mixed-prime templates](https://app.slack.com/archives/C0CR5PHT4LR/p1797252038463099), 12 is the terminal signed entry in both templates. Independently, [the older math archive](https://github.com/eliottcassidy2000/math/blob/8c626077a7544d289bc6145220a3e0192b0c98bb/04-computation/experiments/wall_sun_sun_20261014/pisano_facts.py) records that 12 is the modulus in the Fibonacci return π(12)=24. Shared numeral only.
+
+<!-- provenance: slack-equation:1797255196.257209#12 -->
+
+- [Euler’s maximum resizing construction](https://app.slack.com/archives/C0CR5PHT4LR/p1797255196257209) uses 12 as the lower girth threshold in the eligible reduction. [Independent older math](https://github.com/eliottcassidy2000/math/blob/d4cc622a8ffbb79ca033ab3244da9fca3c805733/05-knowledge/results/alternating_group_graph_unification_s683b.out) records twelve vertices in the verified cuboctahedral alternating-group graph. Shared numeral only.
