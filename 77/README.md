@@ -14,3 +14,7 @@ Shared numeral only: a maximum vertex label versus a sufficient cylinder lift in
 - Shared numeral only: a price numerator is not a Hamilton-count gap.
 
 <!-- provenance: slack-equation:1797252976.726089#77 -->
+
+<!-- provenance: slack-equation:1797252984.360579#77 -->
+
+- **77, sheet spectrum ↔ an independent archive occurrence.** In the [seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797252984360579), 77 is the numerator of the first-eighth increment 77/8. In [older math work](https://github.com/eliottcassidy2000/math/blob/2a81371237324e1d6fa82df80b324b6c36b2b44f/05-knowledge/results/hadamard_golay_centroid_full_linear_stabilizer_20261212.md), 77 is the weight-three contribution to a binary Golay centroid cell. Numerical link only.
