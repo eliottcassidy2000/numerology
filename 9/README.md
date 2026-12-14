@@ -118,3 +118,5 @@ Each exterior row in the fixed Moore completion sees exactly nine matched pairs.
 - [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797243918656369): Nine is the denominator of the fixed-center leading coefficient 16/9.
 - [Unrelated mathematical archive](https://github.com/eliottcassidy2000/math/blob/9992fd713eb8696c92884859b690b366c002d149/05-knowledge/results/chanpak_kaprekar_decimal_20261123/BASE14-CYCLES.md): Nine is the minimum tournament order for the optimal two-reversal Kaprekar walk in its two-phase orbit.
 - Shared numeral only.
+
+- **Frustrated triangle denominator ↔ ternary cofactor census.** [Euler's exact sparse leakage](https://app.slack.com/archives/C0CR5PHT4LR/p1797248451585789) gives 7/9 on the triangle. The [signed cofactor atlas](https://github.com/eliottcassidy2000/math/blob/7f06e358c611ee47c71674f8b33f0de29a3a8744/05-knowledge/results/ternary_parent_signed_cofactor_shtuka_20261209/README.md) computes a nine-edge census on a ten-node tournament support. Shared numeral only.
