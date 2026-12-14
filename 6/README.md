@@ -189,3 +189,7 @@ The old Schläfli transition exhibit uses q=6 for the flat triangular tessellati
 - **Six rational points ↔ six factorization sheets.** The [global quadratic Hall analysis](https://app.slack.com/archives/C0CR5PHT4LR/p1797250590206329) uses rank-zero j=0 quotients; one has six rational points. The [factorization–hexagon archive](https://github.com/eliottcassidy2000/math/blob/0a904c7c690f5c37c0b299075a3774dffa55cd8b/05-knowledge/results/six_factorizations_incidence_hexagon_19_20261208.md) independently has six K6 factorization sheets. Shared count only.
 
 - **First mixed collision cycle length ↔ hexagonal neighborhood.** [Euler's first binary–ternary alias](https://app.slack.com/archives/C0CR5PHT4LR/p1797251377331799) contains a 6-cycle. The [Eisenstein hexagon script](https://github.com/eliottcassidy2000/math/blob/638e739da39e09e073084efb221553b2c329d343/04-computation/hexagonal_forbidden_s116m.py) independently marks six neighbors around a center. Numeric reference only.
+
+<!-- provenance: slack-equation:1797252038.463099#6 -->
+
+- **6, winding padding ↔ an unrelated archive count.** In [Euler’s mixed-prime templates](https://app.slack.com/archives/C0CR5PHT4LR/p1797252038463099), 6 is a signed entry in the second template. Independently, [the older math archive](https://github.com/eliottcassidy2000/math/blob/8c626077a7544d289bc6145220a3e0192b0c98bb/04-computation/experiments/sixseven_20261006_knight_torus_block.py) records that the 6-by-6 knight torus is the board for the tour-blocker certificate. Shared numeral only.
