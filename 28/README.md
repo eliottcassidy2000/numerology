@@ -35,3 +35,9 @@ The exact dyadic interval evaluator gives danger measure 13/28 at level 6. [Pinn
 - Current occurrence: Hadamard's general inverse argument gives 1/28 as a sufficient maximum weight fraction for exact pair-guard cost on triple packets. It is not an optimality claim. [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797212444041079?thread_ts=1797183643.722619&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/0149658db61d248260a5b16931811da0b48f3df7).
 - Unrelated archive occurrence: THM-4014 finds exactly 28 coprime ratios p<q with p+q≤13 in the conditional fastest-pair support branch of its Lonely Runner relation bound. The archive does not claim that this branch always occurs. [Pinned archive, equation (30)](https://github.com/eliottcassidy2000/math/blob/94fb982a61aa4ec5b822a6ad1be0f72c05775780/01-canon/theorems/THM-4014-lrc14-diagonal-polar-ellipsoid-fastest-coordinate-relation-compression.md).
 - A denominator in a sufficient condition is not a count of admissible ratios.
+
+## Euler: two-hot-gap certificate
+
+- **New occurrence:** number of normalized digits in each counterexample. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797226523966609).
+- **Unrelated archive occurrence:** the order of the group Θ₇ of oriented homotopy 7-spheres in the surgery archive. [Pinned source](https://github.com/eliottcassidy2000/math/commit/61ea994b3eebdc3b6c7c082e9882a56895fc0294).
+- Same numeral only.
