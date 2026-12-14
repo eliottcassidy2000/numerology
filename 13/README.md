@@ -33,3 +33,11 @@ The July interval census certifies six two-chain partitions of 13 by their cover
 - **New occurrence:** prime factor tested for dispensability. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797226523966609).
 - **Unrelated archive occurrence:** the lattice-filter degree whose only reciprocal residual factor is 1+w after six conjugate zero pairs. [Pinned source](https://github.com/eliottcassidy2000/math/commit/fe4491cec6b0da75b21b7c4460ac794656789027).
 - Same numeral only.
+
+## Four free neighbors: shadow 13
+
+<!-- provenance: slack-equation:1797238997.865299#13 -->
+
+- In Parmenides' exact shadow ledger the sufficient allowance is 13 exterior sites for 4 free neighbors. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/940a9148bc983ab49db263f3c8a3618557cfb822/erdos-151/marked-shadow-distinct-pairs-and-repeat-matching.md).
+- A July Eisenstein residue calculation gets 14²≡13 mod 183. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/58f31f46b4cc6b528c671ac131415295ae6cc662/05-knowledge/results/comb13_eisenstein_resonance_opus_20260703_S52.out).
+- Shared numeral only.
