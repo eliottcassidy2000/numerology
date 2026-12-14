@@ -1,0 +1,3 @@
+# 1949: a corridor factor and a ribbon-spectrum gap
+
+**Coincidence, not implication.** [Nemenyi's equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797286412678539) factors the hot label 3892153 as 1949×1997. In [THM-5202](https://github.com/eliottcassidy2000/math/blob/0edba811a8702e47feeb11fc7cb1bb23b20dfcd3/01-canon/theorems/THM-5202-bottleneck-factorization-floor-powers-are-rank-one-so-prime-counts-pay-a-premium-of-1.035-per-vertex-over-the-moon-busch-floor.md), 1949 is one missing Hamilton-path count in the scanned near-floor window of the order-14 span-three ribbon family. This is a finite census with prefix pruning, not a general tournament nonexistence claim. A compositeness witness and a missing enumerated graph statistic are unrelated.
