@@ -146,3 +146,10 @@ The October Campedelli-face computation uses the norm-seven Eisenstein quotient 
 <!-- provenance: slack-equation:1797260150.181329#7 -->
 
 **Shared numeral only.** In [the sparse seminar bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797260150181329), 7 is the value m=7 at which the polynomial union bound first beats the ambient projective-group exponent in that argument. In the unrelated [July two-scale Lonely Runner proof](https://github.com/eliottcassidy2000/math/blob/ee642d8839c67b9cc827932a6ed1869f925f2049/01-canon/theorems/THM-692-seven-torsion-dichotomy-complete-dead-zone-theorem.md), 7 is the denominator of the tested rational point a/7; residue surjectivity forces at least one of its two adjacent slivers to be clear.
+
+## 1797265171.439869 / 7: exact prime packet and modular mask
+
+- [Littlewood's census](https://app.slack.com/archives/C0CR5PHT4LR/p1797265171439869): 7 is the number of internal gaps of the maximal prime packet.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/0d3119230fbdc7091c8479363df95d3f3d8a9b1c/05-knowledge/results/hardy_modular_multiplication_mask_smith_20261210/README.md): 7 is the the table modulus for the archived mask with product labels 1 and 2. Same numeral, different role.
+
+<!-- provenance: slack-equation:1797265171.439869#7 -->
