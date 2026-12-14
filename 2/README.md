@@ -795,3 +795,10 @@ The exact Eisenstein-order norm ball of conductor k has 4k+2 nonzero points in t
 <!-- provenance: slack-equation:1797257551.286609#2 -->
 
 **Shared numeral only.** In the [seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797257551286609), 2 is the subtraction in the bound q−2 on blocked final-coordinate values. Separately, the July [Lean pair-walk theorem](https://github.com/eliottcassidy2000/math/blob/e19c12415f1d902392224c9125b2396f275cf5f5/04-computation/lean/TournamentH7/TournamentH7/LRCPairWalk.lean) assumes exactly two interval combs in its sharp cover bound.
+
+## Golden affine arc and an unrelated archive occurrence
+<!-- provenance: slack-equation:1797258423.861389#2 -->
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797258423861389): A coefficient of 2 multiplies (z−1)⁴, the golden-minus-generic census correction.
+- [Math archive](https://github.com/eliottcassidy2000/math/blob/ba1ddfbf4fa86895bb3aebc255c961d81619210f/05-knowledge/results/gauss_borsuk_rank_two_margin_at_38995_20261211.md): The Borsuk contact investigation uses a separate rank-two coercivity comparison.
+
+Shared numeral only.
