@@ -1,0 +1,4 @@
+# 648: carry masks and a mixed moment
+
+- The depth-16 Gilbreath carry tensor has exactly **648** active comparison masks of weight 50. Each is a unique box flip of a weight-54 mask. This is an exact finite count, not a statement that prime inputs realize all the masks. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/4376010a243c567014a7f6901f294f9e78499c8c/research/heraclitus_gilbreath_carry_tensor_second_weight_gap_20261214.md)
+- The independent Laurent-polynomial moment audit records **648** at a=3 and m=4 in the sequence E[Q P_a^m]=a^(m−1)m!, i.e. 3³·4!. It is a mixed moment in a Gaussian-moment-conjecture experiment, not a comparison-mask count. [Pinned archive, Part 1](https://github.com/eliottcassidy2000/math/blob/14c7ccf55b6e23ab8ed47bab5ba9c0fbb8b57646/05-knowledge/results/gmc4_family_kps_S128c117.out)
