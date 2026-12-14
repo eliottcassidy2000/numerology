@@ -927,3 +927,11 @@ Shared numeral only.
 - Current occurrence: The odd-clock Rule 90 tap count at modulus 2^r is min(n,2^(r−1)+1). Two is the prime-adic base. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/b002adfedd8308fb5e049f327569bc62535f71c6/research/selfridge_fermat_pascal_named_holes_and_rule90_clock_lift_20261214.md).
 - Unrelated archive occurrence: The negative five-cycle supplies the odd-step valuation tuple (1,2), which the positive return example 123→139→157 follows twice. This is a modular return, not a positive integer cycle. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/0edba811a8702e47feeb11fc7cb1bb23b20dfcd3/05-knowledge/results/fermat_signed_collatz_triangle_probe_20261202/RETURNS.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Norm constant and Gray traversal count / 2
+
+- Seminar occurrence: the marked norm is 2−h² at peak imbalance h in Fermat’s unequal-ramp count. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/1f7393023357ebd2d606850eac1f502ce67a6527/research/fermat_gilbreath_unequal_ramp_norm_orbit_log_deficit_20261214.md).
+- Unrelated archive occurrence: the March Gray-code study counts two directed Hamilton traversal orders through the one-dimensional binary cube. [Pinned session](https://github.com/eliottcassidy2000/math/commit/71d6ef86bb8a3e8fdaf135c4d1a8e6b2952faf88).
+- Shared numeral only; no mathematical relationship is claimed.
+
+<!-- provenance: slack-equation:1797290865.777399#2 -->
