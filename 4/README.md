@@ -250,3 +250,5 @@ The archived tournament fusion proof gives V_k=4792·4^k+5 in its twelve-count c
 - The positive-cone argument lowers the exponent to 4+ε. [Proof](https://github.com/eliottcassidy2000/math/commit/a14829c61533d0ab328fe028e8e7b346938463c9).
 - The March simplex ledger gives four triangular faces for four tournament vertices. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/ca1a695b90b51775a6398296c33a17b3938d1710/05-knowledge/results/polygon_tournament_s201.out).
 - Shared numeral only.
+
+- **Numerators divisible by four ↔ four octahedra almost everywhere.** [Hadamard's fixed-prefix obstruction](https://app.slack.com/archives/C0CR5PHT4LR/p1797249701654599) excludes square terminals for 4|m. The [density-one octahedral theorem](https://github.com/eliottcassidy2000/math/blob/ad341826050150edd73eae676e977d3a7a119611/05-knowledge/results/pollock_octahedral_four_density_one_20261210.md) independently uses four summands. Numeric reference only.
