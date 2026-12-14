@@ -398,3 +398,11 @@ A separate July Lonely Runner commensuration lemma fixes r=1/14 and proves exact
 - [Euler’s divisor-phase calculation](https://github.com/eliottcassidy2000/abstract-structures/commit/47cdee7ce4d4ab383f2867e0f17a58d875dc71b4): The minus-one unit is the input phase in Euler’s centered-divisor formula, and positive one is the first core count.
 - [Unrelated math archive](https://github.com/eliottcassidy2000/math/blob/881e849eec0a4a57e055cfb1c4ea2c9b5f526fcf/04-computation/packing_both_directions.py): March 14 simplex–cuboid inversion uses x+1 as its lower shifted polynomial basis.
 - Shared numeral only; neither occurrence supports the other result.
+
+## Ordered run count in noisy insertion
+
+<!-- provenance: slack-equation:1797238502.294779#1 -->
+
+- The residual ranks have at most 2s+1 equal-cost runs. [Proof](https://github.com/eliottcassidy2000/math/blob/a8354139b24c34a350961cd756e331dbec9ef4b7/research/tournament-noisy-insertion-ordered-run-state.md).
+- For n=1, the unrelated positive quadratic-root parametrization gives (−1+√5)/2=1/φ. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/9d5509b08f9b32cc98d4523e57c0c57f07983389/05-knowledge/results/golden_shadow_s112.out).
+- Shared numeral only.
