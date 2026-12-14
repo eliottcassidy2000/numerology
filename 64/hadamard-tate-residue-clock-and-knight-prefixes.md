@@ -1,0 +1,6 @@
+# 64: a residue return and a knight-tour prefix bank
+
+**Shared numeral only.** No implication between the two results is claimed.
+
+- **New calculation.** Over a residue field of eight elements, if the primitive residue unit is fixed separately, the first unmarked paired tame thickness scaling that returns the residue unit is 64. The Frobenius period is three and the square condition requires an even exponent; the first common exponent is six, giving 2^6. [Calculation](https://github.com/eliottcassidy2000/math/blob/df70bd890130d166b40c7e4626f98c2c06ba4739/research/tate_residue_frobenius_twists_unlabeled_tame_thickness.md) · [Discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1797215745861159)
+- **Independent archived occurrence.** A particular matched-square knight-tour audit compares 64 cyclic prefixes per starting cell with its cumulative line-parity masks. On that particular tour it found no nonempty proper invisible interval for ordinary line parity, requiring 63 retained move probes plus an anchor. [Archived chessboard calculation](https://github.com/eliottcassidy2000/math/blob/d0e658d46d3e5d0fc6d367e81ba02ca58a468320/05-knowledge/results/chess_four_line_rank39_knight_probes_20261204/README.md).
