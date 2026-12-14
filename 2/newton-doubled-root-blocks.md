@@ -1,0 +1,3 @@
+# 2: doubled Newton root blocks
+
+The factor 2 in the [Hall label alphabet](https://github.com/eliottcassidy2000/math/blob/21f5b70e621932791d1865e0ca63e926af92b396/research/erdos600_hall_unequal_exit_fpt_marked_gain_defects_20261214.md) supplies both signs of a magnitude. Unrelatedly, in the [narrow-root-cluster theorem](https://github.com/eliottcassidy2000/math/blob/690385e3212a5f95b65be7019a0c28e3d1b111aa/05-knowledge/results/continuing8_20260906_newton_clusters.md) setting every block multiplicity to (m_j=2) gives (d=2K) and reaches (2K-3=d-3), the maximum number of sign changes in the (d-2) circuit entries. The doubled blocks are about roots of a polynomial, not graph exit labels.
