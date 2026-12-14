@@ -245,3 +245,7 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 <!-- provenance: slack-equation:1797253495.678559#5 -->
 
 - **5, seminar equation ↔ independent archive use.** In [the seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797253495678559), 5 is a parity relay sheet. In [older math work](https://github.com/eliottcassidy2000/math/blob/48a426be8ba2ff7a790c22ce1c4de387766b1ae7/05-knowledge/results/moore57_mod5_image_gap_59_to_65_20261210.md), five is the Laplacian residue characteristic in the Moore-57 image-weight test. Shared numeral only.
+
+<!-- provenance: slack-equation:1797256194.377509#5 -->
+
+- In [the seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797256194377509), 5 is the extra sizes in the one-bundle-per-color palette. In [independent archive work](https://github.com/eliottcassidy2000/math/blob/40f8811d211d245309c32d853a5e794ca5191e76/05-knowledge/results/lagrange_pollock_rough_palette_separate_sieve_weights_20261211.md), five is the number of tetrahedral summands in the rough-center representation family. Shared numeral only.
