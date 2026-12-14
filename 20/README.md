@@ -19,3 +19,11 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797225997.517519#20 -->
+
+## Six free neighbors: shadow 20
+
+<!-- provenance: slack-equation:1797238997.865299#20 -->
+
+- In Parmenides' exact shadow ledger the sufficient allowance is 20 exterior sites for 6 free neighbors. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/940a9148bc983ab49db263f3c8a3618557cfb822/erdos-151/marked-shadow-distinct-pairs-and-repeat-matching.md).
+- The September AMM recursion certificate proves C*≥27/20; 20 is the denominator of the certified rational bound. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/a7fe343f393826b3c8235fb3b1c8395db5cedbb8/01-canon/theorems/THM-4467-uniform-polya-capacity-gap-amm12592.md).
+- Shared numeral only.
