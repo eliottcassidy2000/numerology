@@ -1,0 +1,5 @@
+# 65: extra wall certificates and the fruit curve's torsion field
+
+- [Centered-endpoint Gilbreath test](https://github.com/eliottcassidy2000/math/blob/fe9405ed76a7122f989ab23f289f8ae854537a70/research/hardy_gilbreath_centered_endpoint_tolls_and_height_four_20261214.md): on the first 4,096 consecutive prime half-gaps, the centered endpoint bound certifies 65 previously undecided wall cells against the parity-only bound with the same exact first step. This is a finite count, not 65 new verified prime gaps or an asymptotic theorem.
+- [September fruit-curve halving proof](https://github.com/eliottcassidy2000/math/blob/14c7ccf55b6e23ab8ed47bab5ba9c0fbb8b57646/05-knowledge/results/creation_elliptic_20260925.md): the two nonzero roots of the 2-torsion polynomial on y²=x³+109x²+224x have discriminant 10,985 = 13²·65. They require Q(√65), leaving just the origin and (0,0) as rational 2-torsion. Two rational halves in the generated subgroup thus differ by (0,0).
+- Numerical echo only: a count of successful local integer bounds versus a quadratic squareclass distinguishing rational lifts.
