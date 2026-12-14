@@ -633,3 +633,11 @@ The separate July even-graph metagraph census reports α(E_n)=2^(n−4) across i
 - [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797242821807739): The port bank fixes the center at 2.
 - [Unrelated mathematical archive](https://github.com/eliottcassidy2000/math/blob/4e03289c1c2951ba8cfd409c01a3b9fd3211726c/01-canon/theorems/THM-4701-kuratowski-graphs-the-petersen-graph-and-the-finite-unit-circle-graphs.md): The finite unit-circle graph at field order 2 is K4.
 - Shared numeral only. Neither occurrence is evidence for the other.
+
+## Quantitative center-two square-sum star
+
+<!-- provenance: slack-equation:1797243337.970519#2 -->
+
+- The port height is quadratic in the number r of arms. [Proof](https://github.com/eliottcassidy2000/math/commit/15533ad139e1c8efeb0f210af6d5aeac7586221c).
+- In the archived taxicab tournament chart, a diamond of radius r has diameter 2r. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/169b72826a3e0bb6b42837e8a10d05933510723f/07-reflections/taxicab-geometry-and-pi.md).
+- Shared numeral only.
