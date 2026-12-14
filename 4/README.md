@@ -324,3 +324,10 @@ Shared numeral only.
 - New occurrence: Heraclitus's fixed-endpoint pair-census example costs n−4 legal two-flip moves for the lone length-two plus run. The constant 4 is subtracted from word length in the exact move distance. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797278939322679) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/325be8ca148381c781c749c1df35dab3e955508e/research/heraclitus_gilbreath_pair_census_run_transport_and_exact_wall_repair_20261214.md).
 - Unrelated archive occurrence: A July finite-place genus audit treats four B–C ratio factors in a restricted degree-eighteen trigonal algebraic bank. [Archive source](https://github.com/eliottcassidy2000/math/blob/main/07-reflections/jc2-degree18-bc-algebraic-finite-place-genus-floor-opus-20260725.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+<!-- provenance: slack-equation:1797283331.575769#4 -->
+### Equation context (1797283331.575769)
+
+- Current occurrence: The two signed clock lifts at depth eight give ranks 0 and 4 over F₃ on the eight-cycle. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/5a6d98da8dbb4f78079d4af851171797c77ca585/research/ramanujan_chan_pak_rule90_integer_lift_signed_clock_rank.md).
+- Unrelated archive occurrence: In the fixed-three-edge Lonely Runner closure, each specified adjoining pair leaves Haar-safe mass at least 4/63 for each nine-body in the displayed pool. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e85391cdd2337901d73ebfabb95a368f02430b3a/01-canon/theorems/THM-4252-exact-signed-endpoint-cocycle-residual-edge-closure.md).
+- Shared numeral only; no mathematical relationship is claimed.
