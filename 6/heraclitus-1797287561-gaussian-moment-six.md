@@ -1,0 +1,3 @@
+# 6: mixed-gap increment and factorial-moment detection
+
+**Coincidence, not implication.** [Euler's marked random strip](https://app.slack.com/archives/C0CR5PHT4LR/p1797287561170989) uses 6 as the extra integer increment in the edge-reward equation with weights d and d+6. In [THM-2812](https://github.com/eliottcassidy2000/math/blob/7d5f79b4e7e366b7db94f57455dd183fb2630225/01-canon/theorems/THM-2812-consecutive-three-slot-factorial-moment-six-detection.md), six is the sharp Gaussian moment detection order for the consecutive three-slot two-charge family specified there. A CRT increment and a Wick-moment order are unrelated.
