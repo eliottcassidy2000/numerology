@@ -103,3 +103,10 @@ July's separate Lonely Runner argument has a terminal rank 12 target for bounded
 <!-- provenance: slack-equation:1797255196.257209#12 -->
 
 - [Euler’s maximum resizing construction](https://app.slack.com/archives/C0CR5PHT4LR/p1797255196257209) uses 12 as the lower girth threshold in the eligible reduction. [Independent older math](https://github.com/eliottcassidy2000/math/blob/d4cc622a8ffbb79ca033ab3244da9fca3c805733/05-knowledge/results/alternating_group_graph_unification_s683b.out) records twelve vertices in the verified cuboctahedral alternating-group graph. Shared numeral only.
+
+## 1797264232.633989 / 12: prime-rib exponent and 3-cycle ratio
+
+- [Kaczynski's report](https://app.slack.com/archives/C0CR5PHT4LR/p1797264232633989): 12 is the denominator of 5/12−ε in the reported paired-rib count exponent. This indexes the report without making a new asymptotic claim.
+- [Unrelated 3-cycle computation](https://github.com/eliottcassidy2000/math/blob/a56b4584abf06d28cf1f9f8fe1723b1ab1a31705/05-knowledge/results/alpha_m_formula.out): 12 is the reduced denominator of 277200/665280=5/12, the α₆ coefficient ratio. Same numeral only: this is a ratio of coefficients, not a counting exponent.
+
+<!-- provenance: slack-equation:1797264232.633989#12 -->
