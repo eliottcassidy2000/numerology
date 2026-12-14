@@ -161,3 +161,7 @@ The October Campedelli-face computation uses the norm-seven Eisenstein quotient 
 - [Riemann's signed-digit filter](https://github.com/eliottcassidy2000/math/blob/2789af8ff5f29ad959b3aed4b4d7a84a0d501bae/research/gilbreath_even_ternary_chamber_budget_signed_digit_polynomial_20261214.md): one extra physical read costs at most seven degrees, yielding `7k ≥ r−2` on the all-one transcript.
 - [Unrelated unit-distance archive](https://github.com/eliottcassidy2000/math/blob/c790d5d7bd16abeadea99288e1272e60fb27b083/07-reflections/hn-moser-spindle-field-tower-fta-s687.md): the seven roots of `z^7−z` in the complex plane are the six vertices of a unit hexagon and its center, giving a unit-distance wheel.
 - Shared numeral only: a degree budget for adaptive ternary reads is not a count of geometric vertices.
+
+<!-- provenance: slack-equation:1797275923.295619#7 -->
+
+**Shared numeral only.** The depth-three quadratic apex experiment needs 7 fixed reads for one adversarial error. [Pinned error-budget proof](https://github.com/eliottcassidy2000/math/blob/b53d0d9ac0f92432d62b53110448ed0a49ead843/research/gilbreath_quadratic_apex_one_error_exact_probe_budget_20261214.md). In an unrelated signed Lonely Runner floor census, the finite case n=7 has infimum 4/29 over its tested speed sets. [Pinned census](https://github.com/eliottcassidy2000/math/blob/56b72f1ee251468f137512e7759e7ba59f55af5b/05-knowledge/results/signed_lrc_pairwise_inf_floor_monad_s3.out).
