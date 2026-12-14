@@ -1,0 +1,3 @@
+# 4096: clock cutoff and tournament determinant
+
+**Coincidence, not implication.** [Nemenyi's eight-clock calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797286851315579) uses 4096 as the first modulus excluding the last nonexact seeds. [THM-472](https://github.com/eliottcassidy2000/math/blob/98cd373e82ea4772d623b3fb30352012e4adfd44/01-canon/theorems/THM-472-tournament-hadamard-ceiling.md) instead gives 4096 as the attained maximum of det(I+S) over order-eight tournament skew matrices S, attained by skew-conference classes. A lift's finite precision and a spectral determinant extremum are unrelated.
