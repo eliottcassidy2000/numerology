@@ -17,3 +17,10 @@
 - [Reset occurrence](https://github.com/eliottcassidy2000/math/blob/8b0bd7d0ea967b200395139f3e3346f298d8c52a/research/hardy_gilbreath_shortest_reset_prime_span_20261213.md): 62 is the minimum raw span at cap 32.
 - [Independent older occurrence](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/07-reflections/number-theory-tournament-carriers-s651.md): A former tournament-carrier comparison takes exactly 62 edge flips to get from the twin-gap-2 board to the Euler p=41 board.
 - Shared integer only; not a transfer of the theorem.
+
+
+## slack-1797209022.478909 / 62
+
+- Current occurrence: the nine-site ternary Newton wheel with codimension two has 62 rootless words. A fixed matched pair cancels in 36 of them. [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797209022478909?thread_ts=1797196945.104729&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/27ac600b8036807a913ba43a5323899a630e4223/research/gilbreath_pascal_matched_tags_weight_enumerator_derivative_20261214.md).
+- Unrelated archive occurrence: THM-2430 finds 62 guarded exact covers of a 91-root runner stalk after affine guard normalization, before quotienting by reflection (34 after). The cover has one normalized 26-cell guard and five disjoint 13-cell unit-step progressions. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/8666861efb2896176180489fe90dcf709011d31f/01-canon/theorems/THM-2430-guard-top-common-ninety-one-root-tiling-spectrum.md).
+- Different finite counts. Both mark a coordinate system before aggregating, but the words and the covers are not identified.
