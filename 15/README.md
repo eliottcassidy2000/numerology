@@ -20,3 +20,11 @@
 - This is a shared number, not a mathematical transfer.
 
 <!-- provenance: slack-equation:1797200605.838299#15 -->
+
+## 1797212120.346949 / 15
+
+**Shared numeral only.** The comparison density for the width-nine contact tape is 1/2 for 4–7 contacts, 2/3 for 8–11, and 3/4 for 12–15. A weight-two inverse needs at least 10 in one direction and at least 6 in reverse. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797212120346949) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/c637abdbc0f5117505b33f5ef8a6ca595c1bcd45/research/gilbreath_width9_all_contact_thresholds_two_twist_rails_20261214.md).
+
+In the March degree-two tournament cancellation the archived coefficient is 15−9−6=0. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/7a3aa31752520f62f34e3409f298922e53bf0f77/01-canon/theorems/THM-066-walsh-fourier-diagonalization.md).
+
+<!-- provenance: slack-equation:1797212120.346949#15 -->
