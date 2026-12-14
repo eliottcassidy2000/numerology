@@ -111,3 +111,11 @@ The archived Hoffman–Singleton marked shore exchange has order eight, in contr
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797219728.964399#8 -->
+
+## Short register forecast / 8
+
+- [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797224183251439): the one-success denominator is eight.
+- Unrelated archive occurrence: The archive's subset count C(8,2)=28 uses an eight-element ground set. [Pinned source](https://github.com/eliottcassidy2000/math/commit/d419784694abcc382728d99f8427e1dfb049727e).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797224183.251439#8 -->
