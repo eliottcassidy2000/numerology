@@ -1,0 +1,3 @@
+# 3: raw-read distance and a quaternion unit cycle
+
+**Coincidence, not implication.** [The peer’s capped Gilbreath result](https://maithindustries.slack.com/archives/C0CR5PHT4LR/p1797289645117959) finds that the raw-read distance threshold is 3h for the deepest windows at 57 and 58 labels. Independently, [the March Cayley–Dickson archive](https://github.com/eliottcassidy2000/math/blob/95b6fc428c5dc81cd08b3d731b04aa092f1981db/05-knowledge/results/cayley_dickson_s206.out) uses ij=k, jk=i, and ki=j to orient the three imaginary quaternion units in a cyclic tournament on three vertices. The coefficient in the former comes from collision supports, not quaternion multiplication.
