@@ -1,0 +1,3 @@
+# 47: a worst-case Lucas window length and a Pisano prime modulus
+
+The [separable Lucas bank theorem](https://github.com/eliottcassidy2000/math/blob/1424aee45238e92d6b4f6a26fd08bac9523d2167/research/gilbreath_largest_meet_closed_lucas_subbank_20261214.md) gives a sharp worst-case size of 16 for consecutive windows of 47 labels. Independently the [Pisano census](https://github.com/eliottcassidy2000/math/blob/fd3f351dcff08143ee8d17fec582916720044ce3/05-knowledge/results/pisano_s116l.out) gives Fibonacci period 32 and first positive zero index 16 modulo the prime 47. The roles of 47 and 16 differ; the shared numbers are not a proof transfer.
