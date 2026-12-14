@@ -1,0 +1,3 @@
+# 5: the exceptional odd prime for four fourth powers
+
+In the [Hall parallel-row gauge example](https://github.com/eliottcassidy2000/math/blob/48cf8f490ad8f83f00caf45cc3f644897977c38f/research/erdos600_hall_optimize_approximate_gauge_cut_criterion_20261214.md), 5 is the denominator of the optimal certified error (3/5). Unrelatedly, the [four-fourth-power local test](https://github.com/eliottcassidy2000/math/blob/690385e3212a5f95b65be7019a0c28e3d1b111aa/05-knowledge/results/fourth_power_budgets_20261208/FOUR-SUMS.md) requires (v_5(n)\equiv0\pmod4): each unit fourth power is 1 mod 5, so one to four unit bases cannot sum to zero mod 5. If the target is divisible by 5 all bases must be divisible by 5, and removing their fourth powers of 5 gives the condition by iteration.
