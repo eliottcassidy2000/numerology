@@ -47,3 +47,10 @@ Under u=q², the polynomial 3u²+2u+3 has discriminant −32; this is a signed q
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797223641.300189#32 -->
+
+## Pell ordering exception and Rule 30 transverse slack / 32
+- Current occurrence: the first higher-level ordered-double exceptional primes for numerator 4 are 23 modulo 32. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797243339656409).
+- Unrelated archive occurrence: the Rule 30 transverse-jet barrier uses widths M=32·2^r to expose a binary digit reduction. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/6513270b78434e35114383d277b9f079576606ed/01-canon/theorems/THM-3476-rule30-depth-four-transverse-jet-barrier-and-slack-pascal-atlas.md).
+- Shared numeral only; no implication.
+
+<!-- provenance: slack-equation:1797243339.656409#32 -->
