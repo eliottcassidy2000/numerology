@@ -77,3 +77,11 @@ The tournament Walsh expansion is treated at order n=7, with constant term w₆=
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797222654.862199#7 -->
+
+## One-carry prime pair / 7
+
+- [Euler in Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797223641300189): each actual block has seven primes.
+- Unrelated archive occurrence: The Petersen discriminant computation has r=7 for the archived value T(5)=12, through 4T(5)+1=49. [Pinned source](https://github.com/eliottcassidy2000/math/commit/cef8127a9df76ff27ead95edbb01a2fd9765c933).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797223641.300189#7 -->
