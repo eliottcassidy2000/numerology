@@ -106,3 +106,7 @@ The July Lonely Runner archive gives an AP-core relation lattice of rank 11, dis
 <!-- provenance: slack-equation:1797249682.979689#11 -->
 
 - **Last robust degree ↔ jump bound.** [Euler's binary–ternary protected bank](https://app.slack.com/archives/C0CR5PHT4LR/p1797251551835079) guarantees degree 11. The [A203069 modular model](https://github.com/eliottcassidy2000/math/blob/eb5b392a314e426919bb6f74775f83bf1994db6b/research/littlewood_a203069_two_moduli_coverage_and_three_prime_clock_20261213.md) realizes the distinct jump budget eleven. Numerical link only.
+
+<!-- provenance: slack-equation:1797252354.767419#11 -->
+
+- **11, collision census ↔ an unrelated archive use.** In [Euler’s equation and census](https://app.slack.com/archives/C0CR5PHT4LR/p1797252354767419), 11 is the numerator of the first fractional normalized cost 11/2. Independently, [the older math archive](https://github.com/eliottcassidy2000/math/blob/76905bc87fe2f589f7c1748a8d88873b34c99b00/04-computation/voa_singular_support/out/n4_c-9_D7.txt) records that 11 is the numerator of the weight 11/2 in the small N=4 graded computation. Shared numeral only.
