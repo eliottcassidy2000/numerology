@@ -15,3 +15,11 @@
 - [Cauchy's exact temporal Pascal decoder](https://github.com/eliottcassidy2000/math/blob/23be2e19bade5399a0aaef37378010524bacd598/research/gilbreath_exact_temporal_pascal_twist_decoder_20261214.md): the actual prime-sign panel with D=1024 and q=512 has exact constrained cost 28,535.
 - [Unrelated numeration archive](https://github.com/eliottcassidy2000/math/blob/16f44f7a8105bae15ecd1733988075a3006ffb59/01-canon/theorems/THM-869-milgram-corona-sedenion.md): 2^10=1,024 lies near 10^3 because 10/3 is a continued-fraction convergent of log₂10. The archive contrasts this real near-dilation with the exact congruence for decimal blocks modulo 1001.
 - Shared numeral only: a stride in an edit calculation does not follow from a base-conversion approximation.
+
+## Symbolic wheel inverse and a Pollock height
+
+<!-- provenance: slack-equation:1797282549.087459#1024 -->
+
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797282549087459) and [pinned proof](https://github.com/eliottcassidy2000/math/blob/004e7ca3ede890dde810b81df697f1ed88a4d374/research/gilbreath_wheel_chain_pareto_and_symbolic_radius_inverse_20261214.md): 1024 is the count of exact positive-composition checks of the one-span inverse at top-phase radii, including impossible classes.
+- [Unrelated Pell–Pollock archive](https://github.com/eliottcassidy2000/math/blob/f9225a499f6304394ddace014fb5b18925eb45ce/05-knowledge/results/pollock_pell_square_letters_20261128/README.md): at translation t=9, 1024 is the second of four five-tetrahedron heights (1015, 1024, 1031, 1040), the first height plus 3². The two gains 3² and 4² close at 5².
+- Shared numeral only: sample count versus exact figural height.
