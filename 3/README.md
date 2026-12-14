@@ -249,3 +249,11 @@ The archived Lonely Runner connected-cascade calculation separately isolates the
 The archived tournament skeleton theorem uses the parity of t₃, its directed 3-cycle count, as the bipartition color at odd order. [Unrelated pinned THM-059](https://github.com/eliottcassidy2000/math/blob/12965f060df81a1fc5bcf025ed010098990c4551/01-canon/theorems/THM-059-bipartite-skeleton.md).
 
 <!-- provenance: slack-equation:1797219894.917759#3 -->
+
+## Exact fold difference counts / 3
+
+**Shared numeral only.** The rich and sparse orders have respectively B^k−3^(k−1) and 3^(k−1) distinct differences at k scales. [Proof](https://github.com/eliottcassidy2000/math/commit/8feffb4f9b78d4e98a17e7c1b4247f987327c4f5).
+
+The separate June skew-doubling computation starts from the directed 3-cycle C₃ and verifies that the doubled bordered core is isomorphic to Paley T₇. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/a375334f4410f70cfd40293d27317bb3a7f23c22/05-knowledge/results/skew_doubling_core_kps1.out).
+
+<!-- provenance: slack-equation:1797220026.576019#3 -->
