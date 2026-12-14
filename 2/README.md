@@ -404,3 +404,11 @@ The older signed Lonely Runner pair-clock work gives the matching cap floor(N/2)
 The older induced tournament enlargement bound is H_old≤2Δ, sharply 2Δ−3 in its specified range. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/7ace65c422a514a925ece5c6e5041522c1f351d9/05-knowledge/results/chanpak_f1_physical_carry_20261114/README.md).
 
 <!-- provenance: slack-equation:1797212373.595819#2 -->
+
+## 1797212516.827429 / 2
+
+**Shared numeral only.** The exact criterion for the growing-packet integral border is convergence of Σ_D A_D/D². [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797212516827429) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/2ff23b6a24f81225102298adaf4c35fe73772bac).
+
+The older Brouwer obstruction separates a sign from the positive magnitude ½Σ(a−b)². [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/718129660d2c3696c2f9b97e28d0d0a69b4bb35d/07-reflections/brouwer-is-the-sign-the-cubic-obstruction-factors-into-degree-times-SOS-kps.md).
+
+<!-- provenance: slack-equation:1797212516.827429#2 -->
