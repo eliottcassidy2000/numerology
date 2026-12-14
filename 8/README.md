@@ -150,3 +150,7 @@ The archived Hoffman–Singleton marked shore exchange has order eight, in contr
 <!-- provenance: slack-equation:1797252354.767419#8 -->
 
 - **8, collision census ↔ an unrelated archive use.** In [Euler’s equation and census](https://app.slack.com/archives/C0CR5PHT4LR/p1797252354767419), 8 is an initial oriented discrepancy count. Independently, [the older math archive](https://github.com/eliottcassidy2000/math/blob/76905bc87fe2f589f7c1748a8d88873b34c99b00/05-knowledge/results/tau_and_360.out) records that 8=2³ occurs in the divisor list for 360. Shared numeral only.
+
+<!-- provenance: slack-equation:1797252724.480779#8 -->
+
+- **8, sheet spectrum ↔ an independent archive occurrence.** In the [seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797252724480779), 8 is the denominator of the four-sheet singleton witness. In [older math work](https://github.com/eliottcassidy2000/math/blob/8c626077a7544d289bc6145220a3e0192b0c98bb/01-canon/theorems/THM-487-the-72-frame.md), 8 is the length at which the extremal extended quadratic-residue code ladder starts. Numerical link only.
