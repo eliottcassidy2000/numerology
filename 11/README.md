@@ -88,3 +88,11 @@ The July Lonely Runner archive gives an AP-core relation lattice of rank 11, dis
 - **Current occurrence:** the fixed numerator in the successful divisor ratio. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797228270332829).
 - **Unrelated archive occurrence:** the field order in the Ihara zeta and oriented-cycle comparison for a Paley tournament. [Pinned math source](https://github.com/eliottcassidy2000/math/commit/8b4540c938cc8d70d18acde19ae49eacdd70a334).
 - Same numeral only.
+
+## 11: distinct gluing and incidence occurrences
+
+<!-- provenance: slack-equation:1797243228.244299#11 -->
+
+- [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797243228244299): Eleven is a prime divisor in 4895=5·11·89.
+- [Unrelated mathematical archive](https://github.com/eliottcassidy2000/math/blob/e26a34d10e8fbc96ecb2444c15c1d0f82ab8559e/research/tournament_transitive_reversal_degree_eleven_exact_threshold_20261214.md): Eleven is the least detection degree at the 49-vertex transitive-reversal extremum.
+- Shared numeral only. Neither occurrence is evidence for the other.
