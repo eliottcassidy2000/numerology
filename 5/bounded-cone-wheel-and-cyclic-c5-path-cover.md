@@ -1,0 +1,3 @@
+# 5: finite wheel and a tournament fixed factor
+
+The [cap-six walk](https://github.com/eliottcassidy2000/math/commit/141def889f9696286430b150edb0e92e27db577d) uses 5 as a prime-wheel factor. In a separate [ordered tournament path-cover calculation](https://github.com/eliottcassidy2000/math/commit/f74b45e261dd5ca38e5bca2c89fed0622c5ee2a4), the cyclic C5 chart has a factor 5 in every evaluation because cyclic rotation acts freely on ordered path words. These are unrelated uses of 5, not a transfer of the action to the wheel.
