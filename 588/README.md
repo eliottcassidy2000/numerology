@@ -4,3 +4,10 @@
 - In the unrelated [October Collatz inverse-section session](https://github.com/eliottcassidy2000/math/blob/2a4b11b61dba05c06cafcca571c9f536b30a6555/05-knowledge/results/collatz_source_refinement_floor_20261005.md), 588 is the largest formal ratio in the cost-five finite boundary. For the beta-mixture weights at (L,K)=(0,1), the weight is 1/3 and the test charge uses the weight 1/126 at (L+1,K+5). Thus the ratio is (1/3)^3/(1/126)^2=588. This is a formal inverse-weight bound, not a stopping time or a proof of convergence.
 
 <!-- provenance: slack-equation:1797005869.512919#588 -->
+
+## Cap-two order 58 and an independent LRC denominator
+
+- [Cap-two witness at order 58](https://github.com/eliottcassidy2000/math/blob/b60c9982d15c056a148f2b9e68d5deb2aaa609cb/research/erdos600_same_order_gain_through_fifty_eight_equality_carriers_20261214.md): the trimmed three-copy carrier has 588 edges, beating the cap-one upper bound 579.
+- [Consecutive-speed LRC replay](https://github.com/eliottcassidy2000/math/blob/0785d0df926e48eb5ba9181efbb15dbc1da63642/05-knowledge/results/lrc14_k5_sanity.out): the pure-consecutive mean at k=11 is μ₁₁=127/588, where 588 is a reduced denominator, not an edge count.
+
+These are independent occurrences. Neither transports a proof to the other's setting.
