@@ -40,3 +40,11 @@ In the March degree-two tournament cancellation the archived coefficient is 15âˆ
 - Seminar occurrence: 15 is one dyadic-minus-one width at which the signed Gilbreath packet charge is always even. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797218495689229) Â· [Proof](https://github.com/eliottcassidy2000/abstract-structures/commit/05dcc1f3278d32351495d0a031267399a0f89445).
 - Unrelated archive occurrence: 15 is the minimal cyclic isogeny degree in the archived golden quintic-wheel chart. [Pinned source](https://github.com/eliottcassidy2000/math/commit/de1f10a64d572e90d4a5aeb1a8435323f8b57449).
 - Shared numeral only.
+
+## Fermat quotient staircase: 15 in the slope 15/4
+
+<!-- provenance: slack-equation:1797241488.586319#15 -->
+
+- Euler's nested witnesses yield the coefficient 15/4 for the arbitrary-binary-query relaxation. [Proof](https://github.com/eliottcassidy2000/abstract-structures/blob/996352445b37e7f527b6f9fbaa2a0bebfa6b16fc/abstract-concepts/fermat-phase-quotient/nested-cut-staircase.md).
+- In the archived Virasoro finite transfer audit, filtration length N=15 for Vir(6,7) first exhibits the four transfer orders at weights 33, 35, 37 and 39, respectively. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/dcbb7ffa8ab0eb8607cb516cd801a0061be66c0c/04-computation/quantum_transfer_s44/PREREGISTRATION_orders_67_57.md).
+- Shared numeral only.
