@@ -131,3 +131,11 @@ In the archived F5² clone-dilation action, every nonidentity translation has 5r
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797222799.130599#5 -->
+
+## One-carry prime pair / 5
+
+- [Euler in Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797223641300189): the first five half-gaps coincide over the integers.
+- Unrelated archive occurrence: The archived decomposition 360=2³·3²·5 has 5 as its largest prime divisor. [Pinned source](https://github.com/eliottcassidy2000/math/blob/f00109a389253c04976c0db69709ad6f949075e0/05-knowledge/results/tau_and_360.out).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797223641.300189#5 -->
