@@ -81,3 +81,10 @@ The March five-vertex tournament path formula has constant summand 120/16 before
 - New occurrence: 16 simple parents support exactly 40 triangle-free, K_(2,3)-free edges at most; Clebsch attains it. [Seminar proof](https://github.com/eliottcassidy2000/math/commit/181e191303fadd66df465c9ae6bc76f5ca2fa27b).
 - Independent archived occurrence: the Golay octad complement carries 16 addresses that split across parallel affine three-spaces. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/1f0b14377aef44453e1610abb91c94a95929fd05/05-knowledge/results/micro_macro_descent_atlas_20261205/GOLAY-BOTT-AND-THE-PRECISION-SAFE-INFINITE-TOURNAMENT.md).
 - Shared cardinality only; the Golay marking does not provide the support-edge extremum.
+
+## Rational residue bank and a Rule 30 characteristic
+- Current occurrence: Fermat’s residue −16 splits into one base ray, two coprimality-marked rays, and one exception. [Source](https://github.com/eliottcassidy2000/each-problem/blob/d8239f57f0f6e857152efc75a0a60d48b1b4bf89/erdos-242/short-type-ii-rational-bank-square-divisor-rays.md).
+- Unrelated archive occurrence: For a fair Rule 30 characteristic, the chance of two next flips after a run of zero flips is 9/16 or 7/16 according to the parity of that run. [Pinned calculation](https://github.com/eliottcassidy2000/math/blob/dc0e2b01904771095b857b2247d4b089df07f6f2/research/rule30-fair-characteristic-zero-run-nonmarkov.md).
+- Shared numeral only; no implication.
+
+<!-- provenance: slack-equation:1797242604.478819#16 -->
