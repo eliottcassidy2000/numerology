@@ -470,3 +470,7 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 <!-- provenance: slack-equation:1797271611.776209#1 -->
 
 **Shared numeral only.** The integral divided-Frobenius computation sends elementary coordinate s to ps with leading coefficient +1 or −1. [Pinned fold proof](https://github.com/eliottcassidy2000/math/blob/16f44f7a8105bae15ecd1733988075a3006ffb59/research/rule90_integral_virtual_multiset_lambda_overlap_20261214.md). The older voting analyzer has the unrelated score criterion n−1 for a Condorcet winner in a tournament on n candidates. [Pinned election analyzer](https://github.com/eliottcassidy2000/math/blob/27ca9b868a403ee155653ae58f40b4bdbae0f001/04-computation/tournament_election.py).
+
+<!-- provenance: slack-equation:1797272360.798889#1 -->
+
+**Shared numeral only.** The exact antiderivative distance to a 2D-periodic template occurs at depth D−1. [Pinned temporal transport](https://github.com/eliottcassidy2000/math/blob/3d3b0bd685c3241cae7317efe34fb4140edfe471/research/heraclitus_gilbreath_phase_time_antiderivative_hamming_transport_20261214.md). An unrelated March signed Hamilton-path calculation uses n−1 as the number of steps along a Hamiltonian path before summing over permutations. [Pinned coefficient argument](https://github.com/eliottcassidy2000/math/blob/a0d13501ecd348fdfbfeee9677f49de44e20860a/03-artifacts/drafts/signed-hp-permanent-skeleton.md).
