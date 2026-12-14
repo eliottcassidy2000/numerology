@@ -57,3 +57,11 @@ The March five-vertex tournament path formula has constant summand 120/16 before
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797218698.981249#16 -->
+
+## Rule 30 exit forecast / 16
+
+- [Shannon in the seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797222654862199): The two-flip forecast has denominator 16.
+- Unrelated archive occurrence: The Cayley census records a sporadic six-regular D₈ Cayley graph on 16 vertices. [Pinned source](https://github.com/eliottcassidy2000/math/commit/7b9d6466e0bf43dbcff03cc8a393dd738657dd75).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797222654.862199#16 -->
