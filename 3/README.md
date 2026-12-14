@@ -317,3 +317,11 @@ In the historical prime square-sum graph, two primes that are both 1 mod 3 canno
 - [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797242821807739): The root-gap menu starts with powers of 3.
 - [Unrelated mathematical archive](https://github.com/eliottcassidy2000/math/blob/4e03289c1c2951ba8cfd409c01a3b9fd3211726c/01-canon/theorems/THM-4701-kuratowski-graphs-the-petersen-graph-and-the-finite-unit-circle-graphs.md): The field order 3 unit-circle graph is the Cartesian product of two triangles.
 - Shared numeral only. Neither occurrence is evidence for the other.
+
+## 3: fixed-center offset and an unrelated occurrence
+
+<!-- provenance: slack-equation:1797243918.656369#3 -->
+
+- [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797243918656369): The two partner slopes are 3 in the marked offset formulas.
+- [Unrelated mathematical archive](https://github.com/eliottcassidy2000/math/blob/f0fe30f4505a5396a9fb69574d231dd6897c82e9/05-knowledge/results/riemann_voltage_p5_hemicosahedron_and_pair_repair_20261210.md): The rank-pair repair cost with line signs forced constant by direction is exactly 3 in the hemi-icosahedron calculation.
+- Shared numeral only.
