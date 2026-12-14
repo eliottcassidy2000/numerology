@@ -333,3 +333,11 @@ The archived Sigma enumeration has an independent k+1: a constraint at k consecu
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797222654.862199#1 -->
+
+## The quarter-bias stochastic forecast / 1
+
+**Shared numeral only.** At q=1/4 the stopped forecast codebook has known upper exponent about 0.883770 and common-information lower exponent about 0.609526. [Proof](https://github.com/eliottcassidy2000/math/commit/eac81d477a11c4d4fdc141dc0b0a010050239ae6).
+
+A separate July Lonely Runner commensuration lemma fixes r=1/14 and proves exact phase-independent overlap (2r)²=1/49 when precisely one of the two speeds is divisible by 7. [Pinned Lean archive](https://github.com/eliottcassidy2000/math/blob/803b8d558ef8e6ada210987841ecdfaab766ba95/04-computation/lean/TournamentH7/TournamentH7/LRCCommensuration.lean).
+
+<!-- provenance: slack-equation:1797223483.723049#1 -->
