@@ -107,3 +107,11 @@ The archived Schläfli phase table uses q=5 on the spherical side of the transit
 The archived Platonic curvature filter includes the integer pair (3,5) for face size and vertex valence; it is not a determinant. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/2787d6fc80553635d2c62f34e1f28e27cf4a88a4/05-knowledge/results/platonic_f1_fermat_independent_edits_20261205/README.md).
 
 <!-- provenance: slack-equation:1797216106.675939#5 -->
+
+## Palindrome width and periodic driver example / 5
+
+**Shared numeral only.** The physical embedding gives width 2t−1 for t prescribed common drivers, and illustrates it with repeated (2,5). [Fold proof](https://github.com/eliottcassidy2000/math/commit/548bd2f8f69438c2a46eb047d400a0aab6ae2186).
+
+In the archived F5² clone-dilation action, every nonidentity translation has 5r cycles of length 5. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/68be9ec6eb3cc0b4606a5de3625e00794f2a22eb/05-knowledge/results/session111_scale_connections_20261030/CANCELLATION.md).
+
+<!-- provenance: slack-equation:1797219548.452579#5 -->
