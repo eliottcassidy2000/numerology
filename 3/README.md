@@ -464,3 +464,11 @@ Shared numeral only.
 - [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/0d3119230fbdc7091c8479363df95d3f3d8a9b1c/05-knowledge/results/hardy_modular_multiplication_mask_smith_20261210/README.md): a three-label mask mod 5 has Smith diagonal (1,1,1,3), so 3 is the nonunit Smith factor. Same numeral in a different role; no transfer claimed.
 
 <!-- provenance: slack-equation:1797264532.611669#3 -->
+
+## Slack equation 1797279141.091199 / 3
+
+<!-- provenance: slack-equation:1797279141.091199#3 -->
+
+- New occurrence: Shannon's ordered gate construction has depth (3cdot 2^r-2); 3 is the prefactor in the single-source depth formula. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797279141091199) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/00adc4548fe96a58fd670df7d9658187898d9b64/research/gilbreath_all_order_pure_gate_carries_20261214.md).
+- Unrelated archive occurrence: The October Collatz–Farey dictionary includes the angle (3/7) at the airplane root in its periodic external-angle list. Here 3 is the numerator of that angle. [Pinned record](https://github.com/eliottcassidy2000/math/blob/cf47d8595837f9cac21c6f95ce05f09ea11e3d80/01-canon/theorems/THM-4714-collatz-parity-numbers-are-mandelbrot-external-angles-and-minkowski-farey-addresses.md).
+- Shared numeral only; no mathematical relationship is claimed.
