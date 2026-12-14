@@ -289,3 +289,9 @@ The physical tournament carry archive uses q=1 only as a finite-choice analogy, 
 - Seminar occurrence: the image of \(g-1\) is Euler’s intrinsic cyclotomic line at finite Tate depth whenever the cyclotomic character is not \(1\) modulo \(p\). [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797215529156199) · [Proof](https://github.com/eliottcassidy2000/abstract-structures/commit/4fa00a2819969c52ae9a0abf071a283aaad10232).
 - Unrelated occurrence: the A203069 parity-repair census uses \((q-1)\mathbin{\mathrm{XOR}}d\) as the allowable submask for a one-based row sum. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/20b9483509f7f8b5885380e2a4ac7c7ecc29739e).
 - Shared numeral only: subtraction of the identity in a Galois action versus the final row index of a dyadic array.
+
+## slack-1797215633.406189 / 1
+
+- Seminar occurrence: the pointwise-labeled Tate Weil pairing selects a lift of quotient coordinate 1. [Euler’s Slack report](https://app.slack.com/archives/C0CR5PHT4LR/p1797215633406189) · [Proof](https://github.com/eliottcassidy2000/abstract-structures/commit/a695b0e858daf100575491720d6e748fe29eb587).
+- Unrelated occurrence: the cap-three Gilbreath odd strand has local heights 1 or 3, where 1 is its baseline height below the orange threshold. [Archive proof](https://github.com/eliottcassidy2000/math/commit/42bc26d62b1508e5b90c7a9a1b6106b70c8849bf).
+- Shared numeral only.
