@@ -34,3 +34,11 @@ In the November order-cover problem for exponential forms, Selfridge’s coverin
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797222799.130599#36 -->
+
+## Short register forecast / 36
+
+- [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797224183251439): the two-success denominator contains 36.
+- Unrelated archive occurrence: The Ramsey table records R(3,9)=36. [Pinned source](https://github.com/eliottcassidy2000/math/commit/d419784694abcc382728d99f8427e1dfb049727e).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797224183.251439#36 -->
