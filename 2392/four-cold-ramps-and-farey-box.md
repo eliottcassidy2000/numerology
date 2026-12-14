@@ -1,0 +1,6 @@
+# 2,392: equal-ramp comparisons and Farey edges
+
+- [Gilbreath equal-ramp census](https://github.com/eliottcassidy2000/math/blob/2e035da7769486768b5ebeb19e96be7ee3a991e2/research/ramanujan_gilbreath_unit_floor_four_ramp_exact_first_height.md): the first all-prime-admissible four-ramp word with unit floor and the specified hot append has cap 1,198 and 2,392 cold comparisons. This is not a block known to occur on consecutive primes.
+- [Harmonic K4/Fibonacci exact audit](https://github.com/eliottcassidy2000/math/blob/a247cf77f77619c61f1ddee1367793f177e235f3/05-knowledge/results/reduced_fraction_harmonic_k4_fibonacci_thm3509.out): the denominator-64 Farey box has 2,392 edges in that audit. Its [arithmetic theorem](https://github.com/eliottcassidy2000/math/blob/c06b227324a5d80d703b2a1b9150e4f5e68cfa18/01-canon/theorems/THM-3509-reduced-fraction-harmonic-k4-face-and-fibonacci-unit-cassini-ray.md) also uses the harmonic spine `(u,v,z)=(t,t+1,t(t+1))` with a fixed-cusp determinant of minus one.
+
+The equal counts are an echo, not a bijection. The exact common expression is t(t+1): it sums the ascending even gaps to index t on the Gilbreath side and is forced by the harmonic identity 1/t=1/(t+1)+1/[t(t+1)] on the Farey side. The cutoffs have different meanings: a maximal gap height versus a denominator bound.
