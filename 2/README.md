@@ -576,3 +576,9 @@ The separate July even-graph metagraph census reports α(E_n)=2^(n−4) across i
 - **Current occurrence:** the slope of the companion list. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797229404442639).
 - **Unrelated archive occurrence:** the lower-degree coefficient 2 in the cyclotomic carry weight k+2v_p(k!). [Pinned source](https://github.com/eliottcassidy2000/math/commit/c1ba89261e500f74bf4fd5ed477d3fe82b888afc).
 - Same numeral only.
+
+## Euler: private-prime representation weights
+
+- **Current occurrence:** the multiplicity in 2e+1 supplied decompositions. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797230116435229).
+- **Unrelated archive occurrence:** the number of ternary digits of the exact self-adjoint Tate eigensurface gluing. [Pinned mathematical source](https://github.com/eliottcassidy2000/math/commit/34d1370220687984231554f2d2ba8820b3e126b9).
+- Same numeral only.
