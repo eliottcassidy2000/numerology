@@ -39,3 +39,7 @@
 - [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797244862179809): The combined palette denominator is 18.
 - [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/08c95688e4aea9084fce3863bb7270fc9286bf63/05-knowledge/results/simplex_ternary_uniform_two_summand_lift_20261213.md): Dimension 18 is the first of the 2·3^j simplex family requiring only two summands uniformly modulo all powers of 3.
 - Shared numeral only.
+
+<!-- provenance: slack-equation:1797253922.702779#18 -->
+
+- **18, seminar equation ↔ independent archive use.** In [the seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797253922702779), 18 is the denominator of the half-interval displacement threshold. In [older math work](https://github.com/eliottcassidy2000/math/blob/8c626077a7544d289bc6145220a3e0192b0c98bb/04-computation/experiments/wall_sun_sun_20261014/pisano_facts.py), the Fibonacci return period modulo 19 is 18. Shared numeral only.
