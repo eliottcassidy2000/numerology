@@ -49,3 +49,9 @@ The November triangle-group archive takes n=7 in (2,3,n) for the Hurwitz group o
 The tournament Walsh expansion is treated at order n=7, with constant term w₆=720. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/7a3aa31752520f62f34e3409f298922e53bf0f77/01-canon/theorems/THM-066-walsh-fourier-diagonalization.md).
 
 <!-- provenance: slack-equation:1797212120.346949#7 -->
+
+## slack-1797216319.195819 / 7
+
+- Seminar occurrence: The K5 physical cut code corrects one lie in seven adaptive reads. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797216319195819).
+- Unrelated archive occurrence: 7 is one permitted digit in the Cantor-type decimal-tail geometry. [Pinned source](https://github.com/eliottcassidy2000/math/commit/d6d9454a4a5322f0da63184b98bc19ee427d2e59).
+- Shared numeral only.
