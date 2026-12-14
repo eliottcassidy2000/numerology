@@ -265,3 +265,11 @@ The separate June skew-doubling computation starts from the directed 3-cycle Câ‚
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797220424.346189#3 -->
+
+## Rule 30 exit forecast / 3
+
+- [Euler in the seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797222799130599): The five-flip numerator formula applies for nâ‰¥3.
+- Unrelated archive occurrence: In the archive's Collatz Cayley coordinates, multiplying by 3 adds (log 3)/2 to the real coordinate. [Pinned source](https://github.com/eliottcassidy2000/math/commit/958f5c2d7f3318a3029d96bfb5638db980016b34).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797222799.130599#3 -->
