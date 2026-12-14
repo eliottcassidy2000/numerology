@@ -494,3 +494,10 @@ Shared numeral only.
 - Current occurrence: In the fixed-chart exact-gap example the margin 3 is absent between 0 and 6. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/1ef39dd5054b26707d420ae1eb38e8f0c5729a48/abstract-concepts/gilbreath-overlap-unit-marked-rail-and-zero-cycle-torsion.md).
 - Unrelated archive occurrence: The Local Hopf source intake records the reported bound (3/10)ρ on the quadratic contribution, not a Gilbreath bound or an independent replay of the curvature proof. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e85391cdd2337901d73ebfabb95a368f02430b3a/05-knowledge/results/local_hopf_roundable_wilson_20261126/README.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+<!-- provenance: slack-equation:1797286150.918449#3 -->
+### Equation context (1797286150.918449)
+
+- Current occurrence: The fixed-mask CRT calculation uses A={1,3}, with 3 the larger half-gap address. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/3a9ae16617a50e873bdd3b6057bb8bad22abc7ad/research/heraclitus_gilbreath_fixed_physical_factor_bank_density_20261214.md).
+- Unrelated archive occurrence: The second-band first-missing-speed chamber begins with q≥3 and any selected lower set A⊆{1,…,q−1}. Three is the initial index allowed in that finite-harmonic setup. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e85391cdd2337901d73ebfabb95a368f02430b3a/05-knowledge/results/session137_overnight_proof_frontiers_20261102/harmonic_owners/README.md).
+- Shared numeral only; no mathematical relationship is claimed.
