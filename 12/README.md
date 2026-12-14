@@ -47,3 +47,9 @@ At level 12 the exact dyadic interval evaluator gives 955 cover intervals. [Pinn
 Three orthogonal golden rectangles supply the 12 vertices of the standard icosahedron coordinate construction. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/7237a27337a0062c2c670a74bf1c57c340023e48/05-knowledge/results/collatz_coincidence_atlas_20260927.md).
 
 <!-- provenance: slack-equation:1797197150.749739#12 -->
+
+## slack-1797208718.355109 / 12
+
+- Current occurrence: 12 is the least exact quasiperiod of the RR-then-ties four-gap selection count, from weights (4,6,4). [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797208718355109?thread_ts=1797196945.104729&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/9b4d77b7a1ecd8641b68d6778247e0b63cc7b3de/05-knowledge/results/shannon_gilbreath_rare_turn_exact_period_and_frequency_20261214.md).
+- Unrelated archive occurrence: THM-1287's explicit Lonely Runner family F_12(9699691) has exact optimum 12/116396303. At the archived integer phase a=15182127 the minimum circular distance before normalization is 12. This is a proved-and-verified single family, not the general D-graded classification. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/8666861efb2896176180489fe90dcf709011d31f/01-canon/theorems/THM-1287-D12-rung-femtowindow-and-D9-necessity.md).
+- Shared numeral only: a quasiperiod versus a minimum modular clearance.
