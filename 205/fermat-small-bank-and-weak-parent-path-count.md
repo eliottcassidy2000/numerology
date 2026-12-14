@@ -1,0 +1,6 @@
+# 205: a Fermat slot count and a tournament path count
+
+- **Current Fermat construction.** The [205-slot small-prime bank](https://github.com/eliottcassidy2000/math/blob/5f0dafc3bb8bb91a20646cad6fc78df8172dd25e/research/fermat_mixed_endpoint_global_274340_to_274381_20261214.md) works with the full nonconstant large-prime bank at the mixed quotient ceiling of 68,400 wrong replies. It was a constructive upper bound, not a minimum.
+- **Earlier tournament archive.** The [Session 194 weak-parent certificate](https://github.com/eliottcassidy2000/math/blob/d886ac40ddadbddd5facf97b89180058d81d87af/session194/weak-parent-certificate/PROOF.md) excludes a specific one-vertex ancestry: no strong child with **205** Hamiltonian paths can come from a weak parent with 67 Hamiltonian paths while preserving all old arcs. Strong tournaments with 205 paths do exist. The proof reduces arbitrary weak parents to bounded rooted strong cores and checks their endpoint responses.
+
+**Numerical echo.** One 205 counts raw observations, the other counts paths. The archive's distinction between an available target and an unavailable local route is relevant to search design, but it does not supply a distance bound for Fermat banks.
