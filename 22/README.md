@@ -21,3 +21,10 @@ The archived partition-function computation gives p(8)=22, so the numeral counts
 - [Current result](https://github.com/eliottcassidy2000/math/blob/ce17abfa98086f476d519c33b1e245c4dedfde18/research/ramanujan_square_sum_adjacent_prescribed_centers_two_sign_path_barrier_20261214.md): 22 is the larger center in 3+22=25.
 - [Pinned archive](https://github.com/eliottcassidy2000/math/blob/cb7d7113a75fafe2ff9a79bd165daf46f4bc5864/05-knowledge/results/euler_product_tournament_s291.out): 22 is the magnitude of Δ=−22 in a weighted tournament Euler-product contribution for cycle type (1,1,1,3,3).
 - Shared numeral only.
+
+## Marked affine escape data and an unrelated archive occurrence
+<!-- provenance: slack-equation:1797258660.958059#22 -->
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797258660958059): The marked coordinate-ray pair has 22 4-cycles in the second F₂₃ bank.
+- [Math archive](https://github.com/eliottcassidy2000/math/blob/ba1ddfbf4fa86895bb3aebc255c961d81619210f/05-knowledge/results/prime_gap_pisano_memory_20261209/PISANO_AND_SELECTOR.md): The Fibonacci matrix M^16 mod 7² has lower-right entry 22 in the prime-gap clock chart.
+
+Shared numeral only.
