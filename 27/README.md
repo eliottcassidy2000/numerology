@@ -32,3 +32,9 @@ The weight of a return word is not the seed of its parity process, and no equiva
 The archived exact quartic discriminant check extracts a factor −27·2¹⁴ in its normalized family. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/8831b1a40bea324b69888af4d3b53fa91e48670c/04-computation/jc2_quintic_parameter_rational_collapsed_cubic_thm3917.py).
 
 <!-- provenance: slack-equation:1797197890.640889#27 -->
+
+## slack-1797215927.057229 / 27
+
+- Seminar occurrence: Level 27 is the comparison level in the ternary adaptive interval transition. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797215927057229).
+- Unrelated archive occurrence: Fixing 27 complete branch stars in the hypothetical degree-57 Moore comparison leaves loss degrees 28 and 29. [Pinned source](https://github.com/eliottcassidy2000/math/commit/8d2cd2e6a387729eea8c53118ca3b2c1669c5f98).
+- Shared numeral only.
