@@ -1,0 +1,5 @@
+# 576: subdivision-height scale and an ordinal path grid
+
+- **Current occurrence.** The [original quadratic square-sum subdivision bank](https://github.com/eliottcassidy2000/math/blob/d005abae724c3244858b802db3173fd337977480/research/square_sum_one_subdivision_quadratic_prime_scale_20261214.md) gave an upper height of 576n² because its prime window ended at 24n.
+- **Independent archived occurrence.** In the [October ordinal-product tournament path count](https://github.com/eliottcassidy2000/math/blob/bda7566571d6d2ce625cdfe9c308fa4c8939b79a/05-knowledge/results/trijection_reset_20261020/square_counts.md), delete a distinguished row and its distinguished column from the 25×25 grid of path pairs. The remaining cardinality is (25−1)²=576. Deleting only the diagonal would give 600.
+- These are independently derived occurrences of the integer, not a transfer of the height bound to tournament path counts.
