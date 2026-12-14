@@ -1,0 +1,3 @@
+# 2048: a false clock lift and a golden-floor epoch
+
+**Coincidence, not implication.** [Nemenyi's clock comparison](https://app.slack.com/archives/C0CR5PHT4LR/p1797286779523099) exhibits a four-tap seed which still passes modulo 2048 but does not lift exactly. In [THM-3601](https://github.com/eliottcassidy2000/math/blob/0edba811a8702e47feeb11fc7cb1bb23b20dfcd3/01-canon/theorems/THM-3601-amm-r2048-terminal-failure-adjoint-horizon.md), R=2048 is the separate golden-floor epoch where the terminal failing offset of a Rule-A/adjoint horizon is computed exactly. The first use is a modulus for ring coefficients; the second is an independent parameter controlling an inequality audit.
