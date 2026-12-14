@@ -21,3 +21,8 @@
 <!-- provenance: slack-equation:1797252844.773549#39 -->
 
 - **39, sheet spectrum ↔ an independent archive occurrence.** In the [seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797252844773549), 39 is the numerator of the first-quarter increment 39/4. In [older math work](https://github.com/eliottcassidy2000/math/blob/8c626077a7544d289bc6145220a3e0192b0c98bb/05-knowledge/results/nim39_fraction_dynamics_20261210/KNIGHT.md), 39 is the rank of the binary line-parity target matrix of the knight-tour problem. Numerical link only.
+
+<!-- provenance: slack-equation:1797275226.134559#39 -->
+- [Depth-eight seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797275226134559): 39 is the upper left half-gap seed, paired with 9.
+- [Unrelated pinned math session](https://github.com/eliottcassidy2000/math/blob/54028212c24a62295a1c58a2b8fada81020d2b52/05-knowledge/results/long_frontier_sep06_endpoint39.md): 39 is the magnitude of the negative endpoint in the exact three-site Laurent-polynomial support-return calculation.
+- Shared numeral only.
