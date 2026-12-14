@@ -260,3 +260,7 @@ The archived tournament fusion proof gives V_k=4792·4^k+5 in its twelve-count c
 <!-- provenance: slack-equation:1797252354.767419#4 -->
 
 - **4, collision census ↔ an unrelated archive use.** In [Euler’s equation and census](https://app.slack.com/archives/C0CR5PHT4LR/p1797252354767419), 4 is a signed entry in the mixed footprint. Independently, [the older math archive](https://github.com/eliottcassidy2000/math/blob/76905bc87fe2f589f7c1748a8d88873b34c99b00/04-computation/voa_singular_support/out/n4_c-9_D7.txt) records that the weight-3/2 space in the small N=4 computation has dimension 4. Shared numeral only.
+
+<!-- provenance: slack-equation:1797253493.934589#4 -->
+
+- **4, seminar equation ↔ independent archive use.** In [the seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797253493934589), 4 is coefficient of |E(R)|. In [older math work](https://github.com/eliottcassidy2000/math/blob/48a426be8ba2ff7a790c22ce1c4de387766b1ae7/05-knowledge/results/session42_shared_lattices_square_colors_20261023/sign-moments/THEOREM.md), four is the length of the extremal cycle for the edge-sign moment. Shared numeral only.
