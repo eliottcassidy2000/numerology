@@ -504,3 +504,11 @@ In a separate archived tournament calculation, the Hamilton-path count on the ed
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797222654.862199#2 -->
+
+## Dyadic zero-run phase / 2
+
+**Shared numeral only.** For biased divided bits the cap-two height forecast at lag 2^r has least period 2^(r+1) in the preceding zero-run length. [Proof](https://github.com/eliottcassidy2000/math/commit/b41e23e5f524e286ca9b9f4b5fcbec93c56c6ec8).
+
+An unrelated March tournament metagraph spectral fit of the normalized weighted adjacency against plain adjacency recorded R²=0.975590, but had max residual 0.7559 and was not a proportionality. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/772130c742801f6e1e7a2ec2edd9a3216f9a9ea0/05-knowledge/results/aw_precision_s20ew.out).
+
+<!-- provenance: slack-equation:1797223100.953129#2 -->
