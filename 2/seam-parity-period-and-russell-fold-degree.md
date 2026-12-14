@@ -1,0 +1,3 @@
+# 2: wheel and archive occurrence
+
+The [periodic wheel parity calculation](https://github.com/eliottcassidy2000/abstract-structures/commit/217c9d46e17bf887098ca08c860361fbfe82e5f2) uses a power-of-two motif count, with recurrence order twice that count. In a separate polynomial-map calculation, the degree of the vertical input coordinate in the [Russell even-fold chart](https://github.com/eliottcassidy2000/math/commit/d54eb586d4284ab4bcbb05fd81592bc02d3fdda0) is 2: its second coordinate is Q(x)+t². That archived rigidity candidate is scoped to its chart. This matches a literal degree/clock number, not the mechanisms.
