@@ -66,3 +66,8 @@ A physical tournament carry bank has consecutive normalized gains 11 and 10. [Un
 <!-- provenance: slack-equation:1797253860.571479#10 -->
 
 - **10, seminar equation ↔ independent archive use.** In [the seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797253860571479), 10 is the offset scale in the exact gcd kernel law. In [older math work](https://github.com/eliottcassidy2000/math/blob/8c626077a7544d289bc6145220a3e0192b0c98bb/04-computation/experiments/wall_sun_sun_20261014/pisano_facts.py), the Fibonacci return period modulo 11 is 10. Shared numeral only.
+
+<!-- provenance: slack-equation:1797275226.134559#10 -->
+- [Depth-eight seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797275226134559): 10 is the final cumulative breakpoint.
+- [Unrelated pinned math session](https://github.com/eliottcassidy2000/math/blob/54028212c24a62295a1c58a2b8fada81020d2b52/05-knowledge/results/paley11_dim9_10.out): 10 is one of the real-embedding dimensions explicitly searched for Paley(11) in the geometric computation.
+- Shared numeral only.
