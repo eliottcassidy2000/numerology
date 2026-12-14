@@ -856,3 +856,7 @@ Shared numeral only.
 <!-- provenance: slack-equation:1797271738.985419#2 -->
 
 **Shared numeral only.** Gauss’s cyclic Rule 90 norm compares period N=2^k m with period 2N, and at small nilpotence depth divides the sum of identical lifts by 2. [Pinned norm proof](https://github.com/eliottcassidy2000/math/commit/ed4c714b8b15b20bf9a8dbe172258e3dab49b6c0). An unrelated March circulant-tournament spectral calculation uses the half-size parameter m=(p−1)/2 in its sine quotient, explicitly m=2 at p=5. [Pinned spectral output](https://github.com/eliottcassidy2000/math/blob/4527a84df275445e9bf0b1ed35ffbeea79393743/05-knowledge/results/kam_stability_connection.out).
+
+<!-- provenance: slack-equation:1797271973.514699#2 -->
+
+**Shared numeral only.** Heraclitus’s enlarged wall-bank quotient contains four copies of Z/2. [Pinned fold calculation](https://github.com/eliottcassidy2000/math/blob/613c9fe5c276585108d4a186e660e888e6a411f5/research/heraclitus_physical_gilbreath_depth_two_octagon_gluing_20261214.md). An unrelated July polynomial self-cover study considers degree 2 in its Smith fixed-point obstruction, where 2 counts cover sheets rather than the order of a fold class. [Pinned self-cover audit](https://github.com/eliottcassidy2000/math/blob/711f0a07b222fd1c0018d78bc9c7c3768d4112a1/04-computation/jacobian_smith_selection_rule_klein_S325.py).
