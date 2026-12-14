@@ -16,3 +16,11 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797220424.346189#40 -->
+
+## Two-free-edge neighborhood bound
+
+- Seminar occurrence: 40 is the graph order in the exact n=40, d=9 neighborhood-bound example. [Public proof](https://github.com/eliottcassidy2000/math/commit/a511ca198716e137223b9290c311b2ac201cff05).
+- Unrelated archive occurrence: The archived degree-57 Moore chart constructs 28 mutually compatible sheets of branch 40, a labeled branch rather than a vertex count. [Pinned source](https://github.com/eliottcassidy2000/math/blob/311202ddc7ae38107ae1bc0c059157e098b6e99f/05-knowledge/results/moore57_quadratic_tensors_20261125/DECK-TWO.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797234665.889219#40 -->
