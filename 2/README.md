@@ -844,3 +844,11 @@ Shared numeral only.
 - Current: Euler’s orange-source budget charges the quotient ⌊sibling height/2⌋ at a step, in addition to a possible residue rise. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797267991681909).
 - Unrelated archive: a five-vertex missing-edge census uses Betti number β₂ to isolate degree-two cycles in directed path homology. [March source](https://github.com/eliottcassidy2000/math/blob/19088de80f70bbaefec6966e5b9f2108ee32a229/04-computation/beta2_missing_edge_mechanism.py).
 - Shared numeral only; an orange quotient is not a homology degree.
+
+## 2: a route-entry residue and a Stern apex coefficient
+
+<!-- provenance: slack-equation:1797269046.139729#2 -->
+
+- Current: in the height-six to height-three transition, the row just before entry has residue 2 modulo 3 exactly in the height-5 parent branch of the local classification. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797269046139729).
+- Unrelated archive: the Stern divisor-star congruence for maximal-vertex indegree is 2Ω(q) mod 4, where Ω counts prime factors with multiplicity. [THM-4076](https://github.com/eliottcassidy2000/math/blob/a56b4584abf06d28cf1f9f8fe1723b1ab1a31705/01-canon/theorems/THM-4076-stern-inverse-orbit-mod8-and-apex-degree-congruence.md).
+- Shared numeral only; the parity of a Stern apex degree is not a Gilbreath toll.
