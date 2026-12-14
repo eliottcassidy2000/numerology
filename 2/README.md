@@ -802,3 +802,10 @@ The exact Eisenstein-order norm ball of conductor k has 4k+2 nonzero points in t
 - [Math archive](https://github.com/eliottcassidy2000/math/blob/ba1ddfbf4fa86895bb3aebc255c961d81619210f/05-knowledge/results/gauss_borsuk_rank_two_margin_at_38995_20261211.md): The Borsuk contact investigation uses a separate rank-two coercivity comparison.
 
 Shared numeral only.
+
+## Affine comparison and an unrelated archive occurrence
+<!-- provenance: slack-equation:1797259150.280219#2 -->
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797259150280219): Exactly two of the compatible address comparisons over F₄₇² are field automorphisms.
+- [Math archive](https://github.com/eliottcassidy2000/math/blob/ab0beae0cfe5cf7af44d4ad93055df856a02cbe1/05-knowledge/results/endpoint_pythagorean_fibers_20261019.md): The endpoint tournament norm-fiber census has two primitive shapes in its second nonexceptional address quotient.
+
+Shared numeral only.
