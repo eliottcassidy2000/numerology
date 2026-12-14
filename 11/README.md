@@ -56,3 +56,11 @@ The projective action experiment uses the group `PSL(2,11)` acting on the projec
 The negative-Pell block-lift audit uses 11 as one unit representative modulo 18 in its direct normalized block checks. It is a residue representative, not a multiplicative order modulus. [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/2a8fcbd9d75eca4a1c1be108161625983c079918/04-computation/lrc14_negative_pell_normalized_unit_independent_audit_thm3858.py).
 
 <!-- provenance: slack-equation:1797198104.982079#11 -->
+
+## 1797212136.286759 / 11
+
+**Shared numeral only.** In the corrected cyclic Pascal example, multiplier 3 works for P=16 and r=11. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797212136286759) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/9460de1d6f172076e1055e9ec60b62f528127e13).
+
+The July Lonely Runner archive gives an AP-core relation lattice of rank 11, distinct from the rank-11 bounded-relation space. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/1bbabde84ed8a679e7a0462f5cf9a27614404d91/07-reflections/the-rank11-ap-core-is-the-achiral-vertex-where-the-rank-or-euler-frontier-meets-boxeph-S214.md).
+
+<!-- provenance: slack-equation:1797212136.286759#11 -->
