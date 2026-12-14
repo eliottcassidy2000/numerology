@@ -1,0 +1,3 @@
+# 15: an Erdős–Straus row modulus and a fourth-power density denominator
+
+The [Type II certificate](https://github.com/eliottcassidy2000/math/blob/9fde635800083cf2605ba4ca4e250ef3cd898e94/research/erdos_straus_composite_first_type_ii_prefix_compatibility_20261214.md) at (m=4,Y=4) has (mY-1=15). Unrelatedly, in the [four-fourth-power local analysis](https://github.com/eliottcassidy2000/math/blob/690385e3212a5f95b65be7019a0c28e3d1b111aa/05-knowledge/results/fourth_power_budgets_20261208/FOUR-SUMS.md) the natural density of integers whose lowest nonzero base-16 digit belongs to 1 through 4 is (4/15): the disjoint densities are (4/16^{j+1}) for digit positions (j\ge0), a geometric series. This is only the 2-adic condition, before the separate 5-adic test.
