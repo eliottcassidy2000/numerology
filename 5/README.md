@@ -223,3 +223,5 @@ In the archived F5² clone-dilation action, every nonidentity translation has 5r
 - [Current result](https://github.com/eliottcassidy2000/math/blob/d0a0b51655fb35ee6fdd359138c08faddad96d28/research/erdos600_hall_gauge_error_compact_flow_dual_20261214.md): 5 is the denominator in the physical error 3s/5 with s copies of each of two parallel rows.
 - [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/18d96e72375bb1b249810c621070e6789ee4c95a/07-reflections/class-number-is-arithmetic-entropy-hidden-binary-forms-and-why-7-is-rigid-boxeph-S217.md): 5 is the class number at discriminant −47 in the reduced binary-form enumeration.
 - Shared numeral only.
+
+- **Numerator five ↔ a negative Collatz shadow.** [Gauss's Vieta calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797249755433639) singles out m=5. The [negative-cycle shadow analysis](https://github.com/eliottcassidy2000/math/blob/473fe9f67b2a121c4cf0e8aa8a1a832c60e7c205/05-knowledge/results/collatz_negative_cycle_positive_shadows_20261202/README.md) independently marks the cycle through 5. Numeric reference only.
