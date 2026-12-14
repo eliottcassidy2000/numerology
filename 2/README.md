@@ -882,3 +882,11 @@ Shared numeral only.
 - New occurrence: In Gauss's next Newton read on the pure odd prime-power clock, 2 divides the formal coefficient factor in (-U/2), interpreted as an invertible denominator modulo the odd prime. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/d368b3ae3d761b5e1c7e4afc71e2c4d4cfba09f1/cards/marked-ray-escape/prime-power-parity-trade-second-newton-coefficient.md).
 - Unrelated archive occurrence: The Session 197 tournament ribbon audit verifies the two-by-two profile matrices and independently tests their inverses on charge-recorded states. Here 2 is the matrix dimension in a Hamilton-cycle splice construction. [Pinned audit](https://github.com/eliottcassidy2000/math/blob/71557f7347c227be1a1d4b64a20d2b7857265420/session197/ribbon-primitive-audit/RIBBON_SIGN_FLIP_REVIEW.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Slack equation 1797279637.163359 / 2
+
+<!-- provenance: slack-equation:1797279637.163359#2 -->
+
+- New occurrence: The flat endpoint checksum stencil uses 2^(b−1)−1 variable labels at dyadic-minus-one depth. Here 2 is the radix of the modulus and stencil size. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797279637163359) · [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/6a0814769197db632916c74174b9d0f2e014ef51/abstract-concepts/gilbreath-dyadic-odd-prime-endpoint-checksum-all-precisions.md).
+- Unrelated archive occurrence: The July two-axis figurate atlas verifies the polygonal and simplex columns agree through k=2; their second-order difference truncation begins at j=2 in a distinct Vandermonde-tail identity. [Pinned code](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/04-computation/figurate_two_axes_macmini_S109.py).
+- Shared numeral only; no mathematical relationship is claimed.
