@@ -331,3 +331,10 @@ Shared numeral only.
 - Current occurrence: The two signed clock lifts at depth eight give ranks 0 and 4 over F₃ on the eight-cycle. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/5a6d98da8dbb4f78079d4af851171797c77ca585/research/ramanujan_chan_pak_rule90_integer_lift_signed_clock_rank.md).
 - Unrelated archive occurrence: In the fixed-three-edge Lonely Runner closure, each specified adjoining pair leaves Haar-safe mass at least 4/63 for each nine-body in the displayed pool. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e85391cdd2337901d73ebfabb95a368f02430b3a/01-canon/theorems/THM-4252-exact-signed-endpoint-cocycle-residual-edge-closure.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+<!-- provenance: slack-equation:1797283882.976799#4 -->
+### Equation context (1797283882.976799)
+
+- Current occurrence: Four is the protected paid-cell threshold in the report-channel problem, with the exact guarantee e+2f≤1+r for the displayed check family. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/ae684ffc66e74cdf83a56408698e8a53505ad4bb/research/hardy_pascal_transport_four_paid_25_check_frontier_20261214.md).
+- Unrelated archive occurrence: An angle-potential limitation for Friedman's fences has the explicit expression (4−12^(1/4))/(6−12^(1/4)). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e85391cdd2337901d73ebfabb95a368f02430b3a/01-canon/theorems/THM-4509-fence-corner-lemma-and-density-bound.md).
+- Shared numeral only; no mathematical relationship is claimed.
