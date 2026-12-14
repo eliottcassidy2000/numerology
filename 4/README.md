@@ -177,3 +177,11 @@ The archived tournament fusion proof gives V_k=4792·4^k+5 in its twelve-count c
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797222654.862199#4 -->
+
+## One-carry prime pair / 4
+
+- [Euler in Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797223641300189): the live correction offset is four.
+- Unrelated archive occurrence: The Petersen archive solves (n−2)(n−3)=T(3) at n=4. [Pinned source](https://github.com/eliottcassidy2000/math/commit/cef8127a9df76ff27ead95edbb01a2fd9765c933).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797223641.300189#4 -->
