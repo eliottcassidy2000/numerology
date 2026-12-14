@@ -75,3 +75,11 @@ July's separate Lonely Runner argument has a terminal rank 12 target for bounded
 - New occurrence: Gauss's one-mark theorem assumes d≥12; 12 is the lower endpoint for the degree in that theorem. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797238532423059).
 - Unrelated archive occurrence: For the binary icosahedral group's central return, twelve signed-permutation axes are necessary and sufficient, versus eight arbitrary integral coordinates. [Pinned record](https://github.com/eliottcassidy2000/math/blob/961a2fca5d161a490af28da454bd0bad2bf3e15b/05-knowledge/results/heraclitus_binary_icosahedral_integral_vs_signed_frame_rank_20261212.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Exact support ceiling at order eight
+
+<!-- provenance: slack-equation:1797238797.023249#12 -->
+
+- The triangle-free, K_(2,3)-free support ceiling on eight sites is 12. [Proof](https://github.com/eliottcassidy2000/math/blob/28b23cb6d5426edfa5b1ea06eab275eb6fdd9606/research/erdos151_touched_center_shadow_exact_support_ceiling_20261214.md).
+- The July lonely-runner computation records c(181)=12 in its residue-class control batch. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/c84d469aac6d64a1cdb946154caf6a31f077e50a/04-computation/lrc14_extinction_analysis_kps_S128c91.py).
+- Shared numeral only.
