@@ -1,0 +1,5 @@
+# 25: minimum gap span and a Hamilton-path height
+
+- **New occurrence.** Five integer gaps with common endpoint winner word R,R followed by ties have minimum span **25**. The positive endpoint coordinates have weights (5,10,10). [Published derivation](https://github.com/eliottcassidy2000/abstract-structures/blob/0fbfa82b7f8df9249bb465e55f3c0341256fbf39/abstract-concepts/gilbreath-endpoint-mask-integral-cones.md#exact-cost-and-generating-function).
+- **Unrelated archived occurrence.** In the marked Chan–Pak relay, **25** counts Hamiltonian paths in the lower tournament of a 25→27 reversal pair. Exhaustion excludes such a pair on at most six vertices; a pair exists on seven. The height is nevertheless unreachable from the recorded 23→25 seeds by the fixed-mark (+2) walk cut off at order seven. [Pinned archive, exhaustive small-order result](https://github.com/eliottcassidy2000/math/blob/e02df680d55187dd629987d19ff49a5413458c95/05-knowledge/results/chanpak_marked_move_relay_23_25_27_20261208.md#exhaustive-small-order-result).
+- **Scope.** The first number measures span; the second counts directed Hamiltonian paths. Numerical coincidence only.
