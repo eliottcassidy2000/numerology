@@ -906,3 +906,10 @@ Shared numeral only.
 - New occurrence: Lagrange’s inverse-Pascal cooling charge for k future appends is 2^popcount(k), where 2 is the radix. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797280130579749) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/b6e7328c9c07e85e0769f448be87823fed095051/research/gilbreath_binary_tail_block_certificate_inverse_pascal_20261214.md).
 - Unrelated archive occurrence: A November tournament reader audit proves the exact sealed-context identity H_close=rH(S)+U P_S(2). In that formula the 2 counts optional ordered Hamilton-path slots in the common tail, rather than binary taps. [Pinned record](https://github.com/eliottcassidy2000/math/blob/5d97ddc82d4ff22c4707fe75ac6375fb7b4d7601/05-knowledge/results/chanpak_reader_retention_20261115/LOCAL_FORK.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+<!-- provenance: slack-equation:1797282549.087459#2 -->
+### Equation context (1797282549.087459)
+
+- Current occurrence: The lower-total pair contributes the exponent 2 in the retained-state bound O((1+rW)²(r+1)). [Pinned proof](https://github.com/eliottcassidy2000/math/blob/004e7ca3ede890dde810b81df697f1ed88a4d374/research/gilbreath_wheel_chain_pareto_and_symbolic_radius_inverse_20261214.md).
+- Unrelated archive occurrence: In the dyadic totient fiber formula A(2^a)=2c(a)+∑_{0≤h<a}c(h), the coefficient 2 counts the two choices of the 2-part at zero exponent contribution. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/f9225a499f6304394ddace014fb5b18925eb45ce/05-knowledge/results/session219_fermat_totient_chanpak_20261107/totient/FERMAT_FIBER_TRANSFERS.md).
+- Shared numeral only; no mathematical relationship is claimed.
