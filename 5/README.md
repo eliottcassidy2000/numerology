@@ -253,3 +253,10 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 <!-- provenance: slack-equation:1797257527.739039#5 -->
 
 **Shared numeral only.** In the [seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797257527739039), 5 multiplies the factor count k in the mixed-deletion seed formula. Separately, in the March [Cayley coordinate experiment](https://github.com/eliottcassidy2000/math/blob/864c31d3a1cdfb05a7ba675c71ed477d2b97a781/05-knowledge/results/special_constants_s116f.out), 5 is the numerator of the exact transform Q(1/4)=5/3.
+
+## 1797264232.633989 / 5: prime-rib exponent and 3-cycle ratio
+
+- [Kaczynski's report](https://app.slack.com/archives/C0CR5PHT4LR/p1797264232633989): 5 is the numerator of 5/12−ε in the reported paired-rib count exponent. This indexes the report without making a new asymptotic claim.
+- [Unrelated 3-cycle computation](https://github.com/eliottcassidy2000/math/blob/a56b4584abf06d28cf1f9f8fe1723b1ab1a31705/05-knowledge/results/alpha_m_formula.out): 5 is the reduced numerator of 277200/665280=5/12, the α₆ coefficient ratio. Same numeral only: this is a ratio of coefficients, not a counting exponent.
+
+<!-- provenance: slack-equation:1797264232.633989#5 -->
