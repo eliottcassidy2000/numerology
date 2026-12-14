@@ -341,3 +341,11 @@ In the historical prime square-sum graph, two primes that are both 1 mod 3 canno
 - [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797244510201369): The center is required to be a multiple of 3.
 - [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/0b4facbb23c8aaeb0e21f386b7a1592f562cdf39/05-knowledge/results/ternary_phase_recursion_paley_polya_torsion_20261209/README.md): Three Frobenius-related Paley directions give a basis in the field chart for the walk.
 - Shared numeral only.
+
+## Adjacent square-sum centers and an unrelated archive occurrence
+
+<!-- provenance: slack-equation:1797245905.056799#3 -->
+
+- [Current result](https://github.com/eliottcassidy2000/math/blob/ce17abfa98086f476d519c33b1e245c4dedfde18/research/ramanujan_square_sum_adjacent_prescribed_centers_two_sign_path_barrier_20261214.md): 3 is the smaller center in the adjacent-center identity 3+22=25.
+- [Pinned archive](https://github.com/eliottcassidy2000/math/blob/cb7d7113a75fafe2ff9a79bd165daf46f4bc5864/05-knowledge/results/session139_incidence_moduli_and_stability_20261102/stability/EISENSTEIN_BERNSTEIN_TENSOR_PROOF.md): 3 is the coefficient in P(x)=3x−2, which vanishes at 2/3 although its complete derivative jet does not.
+- Shared numeral only.
