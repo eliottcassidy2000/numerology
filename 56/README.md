@@ -22,3 +22,11 @@ Here too the shared integer does not identify the carriers.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797224517.066269#56 -->
+
+## Euler’s upper blocker budget
+
+<!-- provenance: slack-equation:1797238897.342259#56 -->
+
+- The seven mates have at most 56−2g crossed-blocker slots. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/9f3e4d2914b423fcdd5ed5d51ebb38a5fedf6998/erdos-151/order-43-seven-mates-impossible.md).
+- The November Chan–Pak terrace calculation records the rank-one kernel entry D₁₃=56². [Pinned archive](https://github.com/eliottcassidy2000/math/blob/3100adece089aeb8f7734345548fb0b07103a948/05-knowledge/results/chanpak_waves_20261113/README.md).
+- Shared numeral only.
