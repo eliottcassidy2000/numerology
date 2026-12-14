@@ -1,0 +1,6 @@
+# 128: light Fermat slots and a chessboard cover
+
+- **Fermat omission bank.** The [exact lag-14 short-mask census](https://github.com/eliottcassidy2000/abstract-structures/blob/e1f694dac0298c97f82de4f8087d82f2b27da2bd/abstract-concepts/fermat-phase-quotient/lag14-short-cut-compatibility.md) has **128** physical slots with minimum positive cut weight 18. The slots split into two 64-element rotation orbits which admit a perfect matching by disjointness of their critical-edge masks.
+- **Earlier chessboard archive.** The October [glued-board scaffold and colour-cover note, §7](https://github.com/eliottcassidy2000/math/blob/4fa5fe8f58b626949c820cacd6d45bef828a084e/05-knowledge/results/glued_chessboard_rings_scaffolds_20261006.md#7-theorem-4-one-parity-bit-decides-whether-the-scaffolds-fuse-the-bishop-lives-on-the-colour-cover-proved) identifies a **128**-cell pillowcase, made from two 8×8 boards sewn along their edges. It is the common colour cover for the projective-plane gluing and the 442 sphere gluing.
+
+**Numerical echo.** Both counts admit a two-by-64 description, but the arithmetic rotation orbits and the geometric cover's two boards have no established equivariant identification. In particular disjointness of the Fermat masks is not the deck action of the pillowcase.
