@@ -103,3 +103,11 @@ The archived Hoffman–Singleton marked shore exchange has order eight, in contr
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797218698.981249#8 -->
+
+## Ordered multiscale fold banks / 8
+
+- Seminar occurrence: Shannon compares the driver blocks (2s,3s,2s) and (3s,2s,2s) at scales 1,8,64,… and finds 3·6^(k−1) versus 2·4^(k−1) zero entrances. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797219728964399).
+- Unrelated archive: The balanced-split/matching Smith chart at six axes has one nonzero Smith factor 8. [Pinned source](https://github.com/eliottcassidy2000/math/commit/e42f286c93e86fb281be8674b67c64264256f5f3).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797219728.964399#8 -->
