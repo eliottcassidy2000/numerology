@@ -12,3 +12,10 @@
 - [Frobenius coset count](https://github.com/eliottcassidy2000/math/blob/30d70c1ffea8ad6616cf726b093a92b620504afe/research/hardy_pgl2_shintani_cycle_index_and_frobenius_stable_density_20261214.md): the six-label quadratic case has leading coefficient 76, the number of permutations of six letters with order dividing two. This involution count already occurs in the tournament determinant above.
 - [Unrelated matrix computation](https://github.com/eliottcassidy2000/math/blob/e4f480fa1088714a08994d95f7f9facc52509c3a/04-computation/a246107_stderr.log): at n=7 the archived 48-symbol square matrix enumeration prints a 76-digit answer. Here 76 is decimal length, not a permutation count.
 - Shared numeral only.
+
+## Gap-cap refinement and two-sided tournament audit
+
+<!-- provenance: slack-equation:1797283452.938869#76 -->
+- Seminar occurrence: at prime 84,047, three added reads refine one odd square and raise the certified trial-gap cap to 76. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/793c8dd5f7d7ab78246ade389f22718a6f9ad928/research/gilbreath_pascal_optimal_read_refinement_37_paid_with_38_lanes_20261214.md).
+- Unrelated archive occurrence: the two-sided tournament wrapper's full path-cover-polynomial audit verified exactly 76 controls including the empty input. [Pinned replay receipt](https://github.com/eliottcassidy2000/math/blob/f94b778eae56e8e0cbb8fa6a6e1ddb25bf179990/session197/two-sided-audit/TWOSIDED_REVIEW.md).
+- Shared numeral only: a gap cap and a count of audit controls.
