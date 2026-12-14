@@ -1,0 +1,4 @@
+# 432
+
+- **Walk factorization audit.** [Shannon’s seminar announcement](https://app.slack.com/archives/C0CR5PHT4LR/p1797219847385769?thread_ts=1797217934.709249&cid=C0CR5PHT4LR) reports 432 cap/horizon checks for the exact product law in the fair adjacent-driver two-rail reset model. This is a finite audit count, not a mean or a limiting coefficient. [Proof](https://github.com/eliottcassidy2000/math/commit/f66e711fc6eaa1d5b9d47f8f2aba102e0ed8e5ba).
+- **Unrelated graded dimension.** An archived [small N=4, central charge −9 calculation](https://github.com/eliottcassidy2000/math/blob/481c78238c693803b359f8afa797e34d98fcdfff/04-computation/voa_singular_support/out/n4_c-9_D7.txt) gives quotient dimension 432 at weight 13/2, from 1168−736. The arc Hilbert-series coefficient matches at that weight in the same finite audit; this numeral does not relate the quotient and the walk law.
