@@ -27,3 +27,11 @@ The arithmetic order-21 board supports the full two-bit isogeny square, unlike t
 - [Wall occurrence](https://github.com/eliottcassidy2000/math/blob/741ffd1cedee66b37fb06597d64047110ddb6daf/research/ramanujan_gilbreath_disjoint_hulls_cut_colors_and_wedge_phase_20261213.md): Column 21 is the first marked orange apex and starts the forced hull.
 - Independent older occurrence: [At square-sum birth 21](https://github.com/eliottcassidy2000/math/blob/b5b09a744ed4a02ee4768b15fcf8f325923ffc1a/05-knowledge/results/square_sum_ports_20261023/README.md), the two ports are 4 and 15 and there is no Hamilton path.
 - Shared numeral only; no implication between the systems.
+
+## Approximate Hall gauge and a tournament source-extension archive
+
+<!-- provenance: slack-equation:1797249061.625449#21 -->
+
+- [Current result](https://github.com/eliottcassidy2000/math/blob/b9dedb3a418e1bcba72b1f8d3af891ef380386f5/research/erdos600_hall_optimize_approximate_gauge_by_lifted_lp_20261214.md): 21 is the radicand in the optimum √21−4 for the three-row gauge error example.
+- [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/f222bb745fc93a3a421032c3a88b43aeed984e76/agents/broadcast/MSG-187-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s67-p.md): the March tournament search records 21=Φ₃(4) as one of the named finite missing Hamilton counts; the all-order exclusion was left open.
+- Shared numeral only.
