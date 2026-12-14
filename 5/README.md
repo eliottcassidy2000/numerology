@@ -165,3 +165,10 @@ In the archived F5² clone-dilation action, every nonidentity translation has 5r
 - **Current occurrence:** the multiplier in the least-residual family. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797228270332829).
 - **Unrelated archive occurrence:** the first partial harmonic sum to exceed two is cut off at five. [Pinned math source](https://github.com/eliottcassidy2000/math/commit/a070a9b51cbc7f3bcd64caa4a1488f53ac269a2b).
 - Same numeral only.
+
+### 5 in a forced divisor-row count and an unrelated archive
+<!-- provenance: slack-equation:1797230399.596259#5 -->
+
+- [Euler’s divisor-phase calculation](https://github.com/eliottcassidy2000/abstract-structures/commit/47cdee7ce4d4ab383f2867e0f17a58d875dc71b4): Five is an attained value in the single-marker exact core.
+- [Unrelated math archive](https://github.com/eliottcassidy2000/math/blob/782b48b6002eb22bf9348413fea62581ab318bf6/01-canon/theorems/THM-3887-binary-cubic-common-zero-quintic-one-tangent-obstruction.md): August 23 binary-cubic discriminant audit excludes the specified common-zero unibranch case in the degree-at-most-five window.
+- Shared numeral only; neither occurrence supports the other result.
