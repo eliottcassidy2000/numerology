@@ -338,3 +338,11 @@ Shared numeral only.
 - Current occurrence: Four is the protected paid-cell threshold in the report-channel problem, with the exact guarantee e+2f≤1+r for the displayed check family. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/ae684ffc66e74cdf83a56408698e8a53505ad4bb/research/hardy_pascal_transport_four_paid_25_check_frontier_20261214.md).
 - Unrelated archive occurrence: An angle-potential limitation for Friedman's fences has the explicit expression (4−12^(1/4))/(6−12^(1/4)). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e85391cdd2337901d73ebfabb95a368f02430b3a/01-canon/theorems/THM-4509-fence-corner-lemma-and-density-bound.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Opposed ramp center and the four-vertex forward-edge polynomial
+
+- Current occurrence: in the unequal-ramp discussion the potentially blocking collision occurs at an inert prime p≡3 mod 4. [Pinned ramp replay](https://github.com/eliottcassidy2000/math/blob/2e035da7769486768b5ebeb19e96be7ee3a991e2/research/ramanujan_gilbreath_unit_floor_four_ramp_exact_first_height.md).
+- Unrelated archive occurrence: the March forward-edge polynomial census reports no palindromic examples among the 64 labeled tournaments at order 4. [Pinned Worpitzky session](https://github.com/eliottcassidy2000/math/commit/a3a355049ccb8934316df7a60ca10ac6ddb655d9).
+- Shared numeral only; no mathematical relationship is claimed.
+
+<!-- provenance: slack-equation:1797290488.547139#4 -->
