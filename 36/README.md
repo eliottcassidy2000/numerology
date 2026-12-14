@@ -69,3 +69,9 @@ In the November order-cover problem for exponential forms, Selfridge’s coverin
 <!-- provenance: slack-equation:1797252038.463099#36 -->
 
 - **36, winding padding ↔ an unrelated archive count.** In [Euler’s mixed-prime templates](https://app.slack.com/archives/C0CR5PHT4LR/p1797252038463099), 36 is the first legal degree of the second template. Independently, [the older math archive](https://github.com/eliottcassidy2000/math/blob/8c626077a7544d289bc6145220a3e0192b0c98bb/01-canon/theorems/THM-487-the-72-frame.md) records that 36 is the target dimension of a binary Type II length-72 code. Shared numeral only.
+
+## Rule 90 clock and a separate Walsh count / 36
+
+- [Seminar occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797286507072789): width 36 supports Selfridge's arithmetic cover but the nearest-neighbor Rule 90 symbol fails the lift equation modulo 8.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/d08bc52667611d0a1b7806b07142f2aacdc87247/05-knowledge/results/dihedral_tournament.out): 36 is the number of independent degree-two pair coefficients in the interval-side Walsh comparison (the dihedral side has 4).
+- Shared numeral only.
