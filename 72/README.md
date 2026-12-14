@@ -5,3 +5,11 @@
 - Shared numeral only: codeword pairs and edge crossings solve different optimization problems.
 
 <!-- provenance: slack-equation:1797186199.662139#72 -->
+
+## 72: distinct gluing and incidence occurrences
+
+<!-- provenance: slack-equation:1797243228.244299#72 -->
+
+- [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797243228244299): The first golden modulus is 72²−17².
+- [Unrelated mathematical archive](https://github.com/eliottcassidy2000/math/blob/5d3b4b3eec7526b91bd388751d04ba8fd1aa755a/05-knowledge/results/moore57_triple_reader_72_replacements_sparse_cancellation_20261210.md): The eight-symbol triple-reader template needs at least 72 matching replacements.
+- Shared numeral only. Neither occurrence is evidence for the other.
