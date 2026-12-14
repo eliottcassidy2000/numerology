@@ -277,3 +277,9 @@ The archived order-six tournament switching census puts 20 members of each class
 The physical tournament carry archive uses q=1 only as a finite-choice analogy, not as a finite field. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/7ace65c422a514a925ece5c6e5041522c1f351d9/05-knowledge/results/chanpak_f1_physical_carry_20261114/README.md).
 
 <!-- provenance: slack-equation:1797212373.595819#1 -->
+
+## slack-1797215416.620759 / 1
+
+- Seminar occurrence: the rational principal unit is \(1+p\) in the optimal wild Tate probe \(q=p^N(1+p)\). [Slack proof report](https://app.slack.com/archives/C0CR5PHT4LR/p1797215416620759) · [Proof](https://github.com/eliottcassidy2000/abstract-structures/commit/6324750303b83fa67db7064dc1f57995cc4748dc).
+- Unrelated archive occurrence: the shared primitive Erdős–Straus rectangle descent forces \(u^2-Cuv+v^2=1\) for its primitive Pell rays. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/b981581ff715ee4ce086c22a35e73f2353a13ec5).
+- Shared numeral only: a principal unit offset versus a norm-one Pell equation.
