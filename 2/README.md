@@ -558,3 +558,9 @@ The separate July even-graph metagraph census reports α(E_n)=2^(n−4) across i
 - **New occurrence:** 2 is the obstructing apex value. [Euler’s seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797226285723469).
 - **Unrelated archive occurrence:** In the unit-square rational-distance problem, the midline elliptic curve admits a degree-2 isogeny to the congruent-number curve. [Pinned math source](https://github.com/eliottcassidy2000/math/commit/dbafe4104a2426752d5d5900d3322af983ca595d).
 - Same numeral only; no implication between the two settings.
+
+## Euler: two-hot-gap certificate
+
+- **New occurrence:** bad apex value; also the hot-gap quota. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797226523966609).
+- **Unrelated archive occurrence:** the common Frobenius trace of the commuting distinct-prime isogeny grid. [Pinned source](https://github.com/eliottcassidy2000/math/commit/39f6cf962972ad85fd5dd754dbcfec6e0d2b75da).
+- Same numeral only.
