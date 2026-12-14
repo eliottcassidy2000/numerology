@@ -480,3 +480,10 @@ Shared numeral only.
 - New occurrence: In Erdős’s Pascal profile dictionary the first full dyadic width-M window fits at depth 3M−3. The numeral 3 appears twice in the affine threshold. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797279741353239) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/c213eb56925a2367d80d071adaf2fa3066357210/research/gilbreath_wall_profiles_pascal_language_exact_dictionary_and_dyadic_horizon_20261214.md).
 - Unrelated archive occurrence: The numerator-four Type II prefix classification counts attainable terminal row indices through K as (8/3+o(1))K/log K. The 3 is the denominator of the density constant, not a claim of a first hit at all input primes. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/319d400bf4be8706c3430c9909439661bbc04080/research/erdos_straus_full_prefix_complete_m4_and_density_20261214.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+<!-- provenance: slack-equation:1797282679.760789#3 -->
+### Equation context (1797282679.760789)
+
+- Current occurrence: In 3a+2b=8 for the 97–113 alternating packet, 3 counts occurrences of the first half-gap. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/71b1cb8d1c74a5df4dd6afe5e96d503562a1f64a/research/hardy_shared_alternating_landmark_wheel_rank_one_inverse_20261214.md).
+- Unrelated archive occurrence: The 13-speed Lonely Runner triple assembly begins cap₁₀=1−3/7+o(1,12)+o(1,13)+o(12,13)−F(1,12,13). The coefficient 3 counts the forbidden sets in inclusion–exclusion. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/f9225a499f6304394ddace014fb5b18925eb45ce/01-canon/theorems/THM-577-symbolic-forbidden-arc-overlap-and-cap.md).
+- Shared numeral only; no mathematical relationship is claimed.
