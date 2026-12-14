@@ -488,3 +488,10 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - Current occurrence: The sufficient cyclic stopping modulus is p^(2D−1), with one subtracted from twice the wild width in the precision exponent. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/c1667d0bafa67d61fa07894d54c25e24958ab699/research/rule90_binary_clock_terminal_precision_ramified_trace_20261214.md).
 - Unrelated archive occurrence: The primitive W28 factor of the sixth reciprocal-pivot strict transform reduces to the constant 1 mod 2 in the verified calculation. The broader archived statement is marked as a proof candidate awaiting independent audit. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/c62a60d8e2dcd41b75cf52204339d08c6a7b6828/01-canon/theorems/THM-3239-universal-sixth-resonant-prs-strict-transform-wall-and-pell-atlas.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+<!-- provenance: slack-equation:1797287262.577619#1 -->
+### Equation context (1797287262.577619)
+
+- Current occurrence: The unfiltered Hart transition defines L=1 plus the number of extra allowed centers. One includes the first tested center. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/35fa0bd93e38ad0e5e085aa8ea87a286ee1fff53/research/gilbreath_hart_near_diagonal_exact_multiplier_transition_20261214.md).
+- Unrelated archive occurrence: The tournament lower-bound formula B*(m)=1+2⌊(m−1)²/4⌋ has an initial contribution of one. It is a lower bound for the minimum Hamilton count, not a factoring budget. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/af093952a4685dd06362b8536a220ceb92c7cc20/05-knowledge/results/camion_busch_gaps_polyhedra_collatz_20261002.md).
+- Shared numeral only; no mathematical relationship is claimed.
