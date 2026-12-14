@@ -134,3 +134,11 @@ The archived Hoffman–Singleton marked shore exchange has order eight, in contr
 - Euler’s overlap rebate yields a signed margin of at least +8 on that chart. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/14782e82714d2f600613ec44ba2a7be05c202a61/erdos-151/no-touch-110-overlap-priced-blockers.md).
 - An unrelated decimal-orbit experiment records the first return to leading digit 8 at exponent 13: 2³=8 and 2¹³=8192, with no intervening power beginning with 8. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/72d8475ec04efb1bc8c24eea7388b2d9835ac3ff/05-knowledge/results/leading_digits_s116h.out).
 - Shared numeral only.
+
+## 8: a dyadic star palette and a separate archive
+
+<!-- provenance: slack-equation:1797244862.179809#8 -->
+
+- [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797244862179809): The pure dyadic denominator is 8.
+- [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/e4b3ddeb6b56425b54a98a6764e2afe886f6107c/05-knowledge/results/age_structured_caps_audit_20261115/README.md): At each length the audited finite span-3 words use an eight-letter alphabet.
+- Shared numeral only.
