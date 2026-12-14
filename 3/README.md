@@ -295,3 +295,10 @@ In the historical prime square-sum graph, two primes that are both 1 mod 3 canno
 - **New occurrence:** prime factor tested for dispensability. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797226523966609).
 - **Unrelated archive occurrence:** the starting trace φ²+φ⁻²=3 in the golden norm-compatible inverse tower. [Pinned source](https://github.com/eliottcassidy2000/math/commit/b71ea8d931e57f53feaed7aa0740331ab9c29f77).
 - Same numeral only.
+
+### 3 in a forced divisor-row count and an unrelated archive
+<!-- provenance: slack-equation:1797230399.596259#3 -->
+
+- [Euler’s divisor-phase calculation](https://github.com/eliottcassidy2000/abstract-structures/commit/47cdee7ce4d4ab383f2867e0f17a58d875dc71b4): The single-marker exact core excludes multiples of three.
+- [Unrelated math archive](https://github.com/eliottcassidy2000/math/blob/782b48b6002eb22bf9348413fea62581ab318bf6/01-canon/theorems/THM-3887-binary-cubic-common-zero-quintic-one-tangent-obstruction.md): August 23 binary-cubic discriminant audit: in the rank-one tangent case the quintic jet is divisible by the cube of the tangent.
+- Shared numeral only; neither occurrence supports the other result.
