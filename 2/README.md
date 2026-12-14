@@ -450,3 +450,11 @@ In the older Petersen shore-swap calculation, the common affine slope must be ±
 The older finite CM harmonic detector uses the squared central binomial factor in C(2k,k)²C(3k,k) for one of its four families. This records the factor, not a general proof of the archived conjecture. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/7f331c46e5b3e43c80c752dd2b89f8d7967012ac/05-knowledge/hypotheses/HYP-9311-cm-harmonic-law-for-the-four-ramanujan-families-and-the-truncated-canonical-coordinate.md).
 
 <!-- provenance: slack-equation:1797215696.537649#2 -->
+
+## Exact short-window sieve coefficient / 2
+
+**Shared numeral only.** 2 is the window-exponent breakpoint A≤2 versus A≥2. [Sieve proof](https://github.com/eliottcassidy2000/math/commit/8734269b7e68f391e267ad9999dbbe2d8b4d12f4).
+
+The archived Fibonacci cat-map computation verifies Q^(2n)=(-1)^n I mod F_n for n=1 through 60. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/9f5abf3a3b675219e5303b478c4c017ce6c26b77/04-computation/experiments/chessboard_weave_20261006_fib_catmap.out).
+
+<!-- provenance: slack-equation:1797216688.586909#2 -->
