@@ -68,3 +68,11 @@ In the March degree-two tournament cancellation the archived coefficient is 15âˆ
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797264408.603999#15 -->
+
+## Ordered rib cut / nonrigid pure-blue tournament
+
+- Current occurrence: on the consecutive-prime half-gap packet (1,5,15,6,4), the named seed 15 pays at least six in the ordered staircase, against five from matching alone. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/b59f023f6d36d30c2c653d12f3786e5f1079da84/research/gilbreath_ordered_rib_toll_staircase_beyond_matching_20261214.md).
+- Unrelated archive occurrence: the unique nonrigid nine-vertex class in the pure-blue census has 15 directed Hamilton paths, with automorphism group order 5 and tiling count 3. [Pinned tournament census](https://github.com/eliottcassidy2000/math/blob/a56b4584abf06d28cf1f9f8fe1723b1ab1a31705/01-canon/theorems/THM-2444-pure-blue-count-refutation-and-rigid-class-law.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797264581.797629#15 -->
