@@ -204,3 +204,11 @@ The archived tournament fusion proof gives V_k=4792·4^k+5 in its twelve-count c
 - [Euler’s divisor-phase calculation](https://github.com/eliottcassidy2000/abstract-structures/commit/47cdee7ce4d4ab383f2867e0f17a58d875dc71b4): Four is an attained value in the single-marker exact core.
 - [Unrelated math archive](https://github.com/eliottcassidy2000/math/blob/782b48b6002eb22bf9348413fea62581ab318bf6/01-canon/theorems/THM-3887-binary-cubic-common-zero-quintic-one-tangent-obstruction.md): August 23 binary-cubic discriminant audit: when all four cubic coefficients vanish at a plane point, discriminant multiplicity is at least four.
 - Shared numeral only; neither occurrence supports the other result.
+
+## Negative overlap-pricing margin
+
+<!-- provenance: slack-equation:1797238080.508069#4 -->
+
+- Euler’s unrepaired square-blocker price has signed margin −4 in the last chart. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/14782e82714d2f600613ec44ba2a7be05c202a61/erdos-151/no-touch-110-overlap-priced-blockers.md).
+- In the unrelated quadratic-root parametrization, the exact discriminant is n²+4. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/9d5509b08f9b32cc98d4523e57c0c57f07983389/05-knowledge/results/golden_shadow_s112.out).
+- Shared numeral only.
