@@ -8,3 +8,11 @@
 - Seminar occurrence: Three adaptive ternary reads distinguish up to 40 consecutive thicknesses. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797215927057229).
 - Unrelated archive occurrence: Square-symmetric recovery of directional scans on the 8×8 board takes 40 full lines. [Pinned source](https://github.com/eliottcassidy2000/math/commit/ee706aaf3c1559527a1e859c80cd5ff93df5dfd3).
 - Shared numeral only.
+
+## Variable precision reserve / 40
+
+- Seminar occurrence: Horizon three has apex weights (3,9,13); moving modulus 5 from last to first saves 40 when the other moduli equal 1. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797220424346189).
+- Unrelated archive: The equality case at 40 marks in the dyadic Klein chart has six projective orbits. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/28bca7c0be266ca00659d59d1edb6c479fe4c4f4).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797220424.346189#40 -->
