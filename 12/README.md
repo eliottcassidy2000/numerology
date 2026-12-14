@@ -91,3 +91,5 @@ July's separate Lonely Runner argument has a terminal rank 12 target for bounded
 - [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797244510201369): The initial local optimality certificate was modulo 12.
 - [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/ca89d3486b7c584db33b621841360726f6fafd50/05-knowledge/results/nemenyi_apex_36_mask_bias_and_weight_profiles_20261212.md): At common mean 1/6 the 34-contact reader has 12 rows of weight 19.
 - Shared numeral only.
+
+- **First mixed-prime degree threshold ↔ Gilbreath gap cap.** [Euler's binary–ternary alias](https://app.slack.com/archives/C0CR5PHT4LR/p1797251377331799) first occurs at degree 12. The [two-switch Gilbreath analysis](https://github.com/eliottcassidy2000/math/blob/7ab6c42e34e7a27d277019a55a998385f84cd732/research/gauss_gilbreath_cap12_prime5_two_switch_span82_20261213.md) works at raw gap cap 12. Numeric reference only.
