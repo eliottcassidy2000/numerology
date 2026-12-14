@@ -570,3 +570,9 @@ The separate July even-graph metagraph census reports α(E_n)=2^(n−4) across i
 - **Current occurrence:** the multiplier of d in d′=2d+1. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797229012444279).
 - **Unrelated archive occurrence:** the nonbinary apex of the literal sparse-hot counterexamples. [Pinned source](https://github.com/eliottcassidy2000/math/commit/f351d7add44d6a5454d6caaeea3fa4bd3bb26d0a).
 - Same numeral only.
+
+## Euler: auxiliary-prime companion quotients
+
+- **Current occurrence:** the slope of the companion list. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797229404442639).
+- **Unrelated archive occurrence:** the lower-degree coefficient 2 in the cyclotomic carry weight k+2v_p(k!). [Pinned source](https://github.com/eliottcassidy2000/math/commit/c1ba89261e500f74bf4fd5ed477d3fe82b888afc).
+- Same numeral only.
