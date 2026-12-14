@@ -280,3 +280,10 @@ The archived tournament fusion proof gives V_k=4792·4^k+5 in its twelve-count c
 **Shared numeral only.** 4 is the minimum cap in the uniform four-color recovery construction, M≥4. [Peer proof](https://github.com/eliottcassidy2000/math/blob/db80fb892fba32f1efed2171878fc51f98715ac9/research/gilbreath_top_two_clean_pascal_rank_and_sharp_healing_20261214.md).
 
 At q=4 the older (1,3,q) Lonely Runner corridor has safe measure 1/24. This is an exact restricted measure, not the unrestricted conjecture. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/62e08b43340be8db4919fb94b245e4db20d69744/07-reflections/lrc-n4-13q-family-next-obstruction-s553.md).
+
+## Golden affine arc and an unrelated archive occurrence
+<!-- provenance: slack-equation:1797258423.861389#4 -->
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797258423861389): 4 is the golden cross-ratio in the F₁₉ comparison.
+- [Math archive](https://github.com/eliottcassidy2000/math/blob/ba1ddfbf4fa86895bb3aebc255c961d81619210f/05-knowledge/hypotheses/HYP-2454-triangular-power-balance-towers.md): The triangular-power-balance archive has a distinct exact factorization in exponent 4, D₄(C,n)=C(C³−4n(n+1)C²−2n²(n+1)²).
+
+Shared numeral only.
