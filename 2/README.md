@@ -412,3 +412,11 @@ The older induced tournament enlargement bound is H_old≤2Δ, sharply 2Δ−3 i
 The older Brouwer obstruction separates a sign from the positive magnitude ½Σ(a−b)². [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/718129660d2c3696c2f9b97e28d0d0a69b4bb35d/07-reflections/brouwer-is-the-sign-the-cubic-obstruction-factors-into-degree-times-SOS-kps.md).
 
 <!-- provenance: slack-equation:1797212516.827429#2 -->
+
+## 1797212881.430919 / 2
+
+**Shared numeral only.** The half-rail matching pairs left i with right 2i mod m. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797212881430919) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/18eff35f0989194fe97bbc52654f0c773c4b0722).
+
+Mahler’s real carry recurrence uses denominator 2 in the dilation (3/2)^n. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/10f27d0dc4b260a2258fbdd45e144d319aff46f1/05-knowledge/results/mahler_waring_pillai_carry_separation_20261130/README.md).
+
+<!-- provenance: slack-equation:1797212881.430919#2 -->
