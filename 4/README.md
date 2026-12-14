@@ -298,3 +298,11 @@ Shared numeral only.
 - [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/0d3119230fbdc7091c8479363df95d3f3d8a9b1c/05-knowledge/results/hardy_modular_multiplication_mask_smith_20261210/README.md): a two-label mask mod 7 has rank 4 over F₂, so 4 counts independent directions. Same numeral in a different role; no transfer claimed.
 
 <!-- provenance: slack-equation:1797264532.611669#4 -->
+
+## 4: an anchored parity witness and a square-sum elliptic parameter
+
+<!-- provenance: slack-equation:1797269281.560089#4 -->
+
+- Current: the actual half-gap pair (4,2) at 89,97,101 gives adjacent even bits in Euler’s odd-first-failure collar veto. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797269281560089).
+- Unrelated archive: the rational petal parameter in an elliptic square-sum contact search is f(t)=4t(t²−1)/(t²+1)². [October contact bound](https://github.com/eliottcassidy2000/math/blob/43d8a619785ce354543d68fc5a4bd8e8fbd062e0/05-knowledge/results/square_sum_contact_step_bound_20261019.md).
+- Shared numeral only; it is a normalized gap in one result and a coefficient in the other.
