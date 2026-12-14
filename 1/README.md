@@ -211,3 +211,29 @@ The projective pentagonal atlas with 10 vertices, 15 edges, and 6 faces has Eule
 The cubic normalization records the reduced principal ramification divisor with coordinate ring `k[t,1/c]`; here 1 is the numerator of the inverted parameter. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/01-canon/theorems/THM-3963-moving-p2-cubic-normalization-principal-ramification.md).
 
 <!-- provenance: slack-equation:1797208466.278049#1 -->
+
+## 1797208519.431179 / 1
+
+**Shared numeral only.** The common-mask count is `2^(m−1)−1`. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797208519431179) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/f47027120d176786dfa2069c4f866884911370bc).
+
+Farey neighbors in the older Gaussian-square construction satisfy `|det(u,v)|=1`. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/5c11248f3481e8c17027a2a070953d6df2c995b1/01-canon/theorems/THM-3333-gaussian-square-farey-pythagorean-triangular-light-cone.md).
+
+<!-- provenance: slack-equation:1797208519.431179#1 -->
+
+
+## 1797208525.137579 / 1
+
+**Shared numeral only.** The miss fraction floor is `1/(m+1)` and the tie cutoff uses `P−m+1`. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797208525137579) · [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/commit/1d624b150ad240a9c0740869a3c8db389de46ddb).
+
+The Lonely Runner proof skeleton records `1/1260` as the proved single-perturbation infimum, not a solution of LRC(14). [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/b40125f07ac90d17aa6fbee3e8f3367eb6948f2e/01-canon/theorems/THM-523-lrc14-singular-series-proof-skeleton.md).
+
+<!-- provenance: slack-equation:1797208525.137579#1 -->
+
+
+## 1797208534.378519 / 1
+
+**Shared numeral only.** One neighboring mark sits at `i+1` in the seam estimate. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797208534378519) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/0a3ba5b51f9f7704b3464594b5ab54e15980531c).
+
+The archived Catalan/Collatz comparison explicitly uses `−1/2` as the fixed point of `h↦3h+1`. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/8c31b5a84adc6a21f924665c03c17bb1fb454065/05-knowledge/results/golden_collatz_resonance_20261007.md).
+
+<!-- provenance: slack-equation:1797208534.378519#1 -->
