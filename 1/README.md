@@ -414,3 +414,5 @@ A separate July Lonely Runner commensuration lemma fixes r=1/14 and proves exact
 - In the two-layer planar Keller calculation the only possible shifted-degree collision is e=2d−1; the constant term is negative. [Proof](https://github.com/eliottcassidy2000/math/commit/afa6b162620cb0e3a55be19c7d0253f9d732737b).
 - The October tournament padding complex records rank d₀=1 for its first deletion-sum map. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/ec3a6fc942b0e4479f8fe6f518e5ec27dad74c11/05-knowledge/results/tournament_padding_complex_20261019/PADDING_COMPLEX.md).
 - Shared numeral only.
+
+- **Unit sign-factor coefficient ↔ unit shifted-product value.** [Shannon's signed Hall factor](https://app.slack.com/archives/C0CR5PHT4LR/p1797247400507709) is (1+x)/(1−x). In the [Fibonacci shifted-product archive](https://github.com/eliottcassidy2000/math/blob/f707ac553479a3730547dab5032b3741f009bd88/05-knowledge/results/fibonacci_deep_dive.out), the p=5 value at shift zero is 1. Shared unit only; no claimed transfer.
