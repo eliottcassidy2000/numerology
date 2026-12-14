@@ -28,6 +28,6 @@
 ## Marked-frame counts and an unrelated archive occurrence
 <!-- provenance: slack-equation:1797261117.189049#62 -->
 - [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797261117189049): 62 is the minimax edit cost at jet precision six in the binary degree-eight example.
-- [Math archive](https://github.com/eliottcassidy2000/math/blob/cb0bce5556561d0ee35af2615ba93dd8c8f4e979/04-computation/h21_cases_81_62.py): The older Hamilton-path H=21 case audit distinguishes the (6,2) split from the (8,1) split.
+- [Math archive](https://github.com/eliottcassidy2000/math/blob/cb0bce5556561d0ee35af2615ba93dd8c8f4e979/04-computation/a000568_n62_verified.txt): The older tournament-class computation independently evaluates a(62) exactly at order 62.
 
 Shared numeral only.
