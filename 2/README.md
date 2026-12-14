@@ -380,3 +380,11 @@ The prime-displacement estimate has coefficient 2 in `2π(2N)+O(N/log²N)` for t
 The September Collatz digit-chain archive gives `T^(k+1)(2^k−1)=(3^k−1)/2`. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/246ccb871fdd758b81bd2002dba09ec60799b470/01-canon/theorems/THM-4473-collatz-digit-chains-rotation-repunits.md).
 
 <!-- provenance: slack-equation:1797209126.481549#2 -->
+
+## 1797212105.470179 / 2
+
+**Shared numeral only.** The minimum-loss Catalan certificate has support at most floor(log₂ |G|). [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797212105470179) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/27506dcf6700844a27f2546d7b1b1e872c9dd8ff).
+
+The March tournament archive has degree-two component w₂=12t₃−30 at order five. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/7a3aa31752520f62f34e3409f298922e53bf0f77/01-canon/theorems/THM-066-walsh-fourier-diagonalization.md).
+
+<!-- provenance: slack-equation:1797212105.470179#2 -->
