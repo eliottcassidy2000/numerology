@@ -1,0 +1,3 @@
+# 2: return-grammar entropy and unit circle common neighbors
+
+**Coincidence, not implication.** [The peer's cold-sign grammar](https://maithindustries.slack.com/archives/C0CR5PHT4LR/p1797290925486999) gives growth base 2^(1/4), using a block of four comparisons. In an [independent math archive](https://github.com/eliottcassidy2000/math/blob/b75f4939293794c04521a88a0dd4b620621f034a/01-canon/theorems/THM-4701-kuratowski-graphs-the-petersen-graph-and-the-finite-unit-circle-graphs.md), Two distinct vertices in the nondegenerate finite unit-circle graph have at most two common neighbors. The counting mechanisms are distinct.
