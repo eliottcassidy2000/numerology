@@ -27,3 +27,11 @@
 - In Parmenides' exact shadow ledger the sufficient allowance is 20 exterior sites for 6 free neighbors. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/940a9148bc983ab49db263f3c8a3618557cfb822/erdos-151/marked-shadow-distinct-pairs-and-repeat-matching.md).
 - The September AMM recursion certificate proves C*≥27/20; 20 is the denominator of the certified rational bound. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/a7fe343f393826b3c8235fb3b1c8395db5cedbb8/01-canon/theorems/THM-4467-uniform-polya-capacity-gap-amm12592.md).
 - Shared numeral only.
+
+## Finite #600 order cutoff / Rule 30 center prefix
+
+- Seminar occurrence: the same-order cap-one to cap-two gain is proved through graph order 20. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797253146612559) · [proof](https://github.com/eliottcassidy2000/math/blob/88b76f014f4725d57537e571b77a88244b754a7b/research/weil_erdos600_same_order_gain_through_twenty_20261214.md).
+- Unrelated archive occurrence: the Rule 30 marked half-arc replay fixes the first 20 center bits to 11011100110001011001. [Pinned replay](https://github.com/eliottcassidy2000/math/blob/f07538b63faec38e54f40511f120c5f139d06a14/04-computation/rule30_marked_half_arc_zero_radius_probe_20260824.py).
+- Shared numeral only: a graph order bound is not a finite temporal read length.
+
+<!-- provenance: slack-equation:1797253146.612559#20 -->
