@@ -99,3 +99,11 @@ The separate prime-displacement certificate uses `a(11)=5` as one endpoint of it
 The archived Schläfli phase table uses q=5 on the spherical side of the transition. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/a1823657e3bf92ad9d7a25142ddabebd0c2219f0/05-knowledge/results/pivot_six_s90w.out).
 
 <!-- provenance: slack-equation:1797212681.023599#5 -->
+
+## 1797216106.675939 / 5
+
+**Shared numeral only.** Over Q₃ the golden trace anchors for x²−3x+1 each have determinant 5. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797216106675939) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/7aca0ef56b2cf280496379e88fef8a7e06bc0d7d).
+
+The archived Platonic curvature filter includes the integer pair (3,5) for face size and vertex valence; it is not a determinant. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/2787d6fc80553635d2c62f34e1f28e27cf4a88a4/05-knowledge/results/platonic_f1_fermat_independent_edits_20261205/README.md).
+
+<!-- provenance: slack-equation:1797216106.675939#5 -->
