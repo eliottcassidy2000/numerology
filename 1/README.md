@@ -261,3 +261,11 @@ In the older 3-adic trunk audit, 1 is a fixed point of `T(i)=(4^i−1)/3`. [Unre
 The archived Jelonek coordinate-hypersurface test uses Euler characteristic `χ(T)=1` when `T≅A²`. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/5fe78e26dd593951b0b90fadf0c899fd4aba325f/01-canon/theorems/THM-3560-jelonek-euler-gate-monomial-target-shear-no-go.md).
 
 <!-- provenance: slack-equation:1797209126.481549#1 -->
+
+## 1797210732.848119 / 1
+
+**Shared numeral only.** Euler's marked cap-three odd-apex route has parity-only bound 1 or 3 according to its unique marked landing. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797210732848119) · [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/commit/a5de2f35ca6ef6829c964466f6781f6bbdad5c88).
+
+The archived order-six tournament switching census puts 20 members of each class in H≡1 mod 4. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/ae904975abbc3e14bd7524c3d58f97d1f201f95d/01-canon/theorems/THM-5139-the-endpoint-graph-of-a-switching-class-hamiltonian-cycle-parity-and-h-mod-four-are-quadratic-on-switching-classes.md).
+
+<!-- provenance: slack-equation:1797210732.848119#1 -->
