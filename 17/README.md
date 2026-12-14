@@ -19,3 +19,9 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797225716.060529#17 -->
+
+## Euler: sole-exhaustion depth-46 witnesses
+
+- **New occurrence:** 17 is the sole exhausted prime modulus of one witness. [Euler’s seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797226285723469).
+- **Unrelated archive occurrence:** At odd temporal period 17 the moving-frame Rule 30 column graph has a genuinely branching recurrent piece. [Pinned math source](https://github.com/eliottcassidy2000/math/commit/30a834b4668b8bba35a36c5b69787cf8821f024f).
+- Same numeral only; no implication between the two settings.
