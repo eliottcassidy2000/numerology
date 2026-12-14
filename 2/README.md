@@ -771,3 +771,7 @@ In a Fibonacci-box representation of a primitive Pythagorean triple, the middle 
 <!-- provenance: slack-equation:1797255024.655229#2 -->
 
 - [Euler’s decoder bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797255024655229) uses 2 as the base in its state-count exponential. The [older staircase boundary calculation](https://github.com/eliottcassidy2000/math/blob/78a309d161e4f795b34392e8a9392a82bec66063/05-knowledge/results/shannon_staircase_two_leg_boundary_power_diagonal_20261212.md) independently adds two outer diagonals by keeping the shared corner marked. Shared numeral only.
+
+<!-- provenance: slack-equation:1797255196.257209#2 -->
+
+- [Euler’s maximum resizing construction](https://app.slack.com/archives/C0CR5PHT4LR/p1797255196257209) uses 2 as the degeneracy bound of the eligible reduction. [Independent older math](https://github.com/eliottcassidy2000/math/blob/2d4e215ad21d06dbc1e7e0621cd290efef708a1c/research/weighted-noisy-path-optimal-finite-subdivision.md) records the base of geometric spacing 1,2,4,... in the older optimal noisy-parity path placement. Shared numeral only.
