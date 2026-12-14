@@ -79,3 +79,11 @@ The negative-Pell two-cube sieve retains normalized unit class 8. [Pinned unrela
 The octahedron has eight triangular faces; this is the face count of a Platonic solid, not a probe count. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/05-knowledge/results/the_number_8_s90l.out).
 
 <!-- provenance: slack-equation:1797200756.568519#8 -->
+
+## 1797212081.003869 / 8
+
+**Shared numeral only.** The even-modulus shore decoder uses modulus 8 in its two-triangle example. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797212081003869) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/b15b3a9b350783d57f96908f079d18bee3db3704).
+
+The order-seven tournament Walsh contribution from a fan pair is −3/8. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/7a3aa31752520f62f34e3409f298922e53bf0f77/01-canon/theorems/THM-066-walsh-fourier-diagonalization.md).
+
+<!-- provenance: slack-equation:1797212081.003869#8 -->
