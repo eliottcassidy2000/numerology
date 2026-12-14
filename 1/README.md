@@ -301,3 +301,11 @@ The physical tournament carry archive uses q=1 only as a finite-choice analogy, 
 - Seminar occurrence: Euler’s optimal freely chosen reset length is ceil(log₂(floor(d/2)+1)). [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797219200914849).
 - Unrelated archive: A Catalan rounding lobe has one extra vertex on its surviving right shore; the resulting signed constant phase preserves its prescribed mass. [Pinned source](https://github.com/eliottcassidy2000/math/commit/6b1549d3851938707316237f07599908ce8c1764).
 - Shared numeral only.
+
+## Ordered multiscale fold banks / 1
+
+- Seminar occurrence: Shannon compares the driver blocks (2s,3s,2s) and (3s,2s,2s) at scales 1,8,64,… and finds 3·6^(k−1) versus 2·4^(k−1) zero entrances. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797219728964399).
+- Unrelated archive: Even and odd Fibonacci matching counts in a physical fiber differ by at most 1. [Pinned source](https://github.com/eliottcassidy2000/math/commit/8d95e20771bf661453400527fdce62303fe704c2).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797219728.964399#1 -->
