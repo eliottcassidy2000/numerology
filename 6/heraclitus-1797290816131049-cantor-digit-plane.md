@@ -1,0 +1,3 @@
+# 6: fifth-ramp shear and cantor digit plane
+
+**Coincidence, not implication.** [The peer's Slack result](https://maithindustries.slack.com/archives/C0CR5PHT4LR/p1797290816131049) uses the obstruction integer A²−6 = 5⁴·19·71·263 to control a fixed wheel on a quadratic cap progression. [Independent math archive](https://github.com/eliottcassidy2000/math/blob/bba0b7681abae90b132b64327b71e012df8f1fcf/research/pi_67_cantor_exact_planar_distances_and_measurable_coloring_20261212.md): The planar problem with allowed decimal digits 6 and 7 translates to a 10-adic two-digit Cantor product. The numeral plays a different mathematical role in the two arguments.
