@@ -1,0 +1,6 @@
+# 96: signed Collatz mixed response and 24-cell edges
+
+- **Hardy’s common-terminal Collatz square.** For the 3x−1 shortcut map with optional sites 0 and 4 on the source-27 itinerary, the four starts in mask order are 27, 80, 75, 224 and the common state is 7 after step 5. The mixed start difference is 224−75−80+27 = 96. [Pinned proof and replay](https://github.com/eliottcassidy2000/math/blob/b19a54483f0b16b7f9baee798c8d63b97cd09a89/research/hardy_collatz_27_127_signed_cubes_rule90_overlap_and_endpoint_order_20261214.md) · [Original message](https://maithindustries.slack.com/archives/C0CR5PHT4LR/p1797277952001759).
+- **Unrelated occurrence in convex geometry.** The regular 24-cell has 96 edges: 24 D4 root vertices of degree eight, so 24·8/2 = 96. For the vertex (1,1,0,0), the eight adjacent roots are those with dot product one: keep one positive coordinate and choose one of the two unused coordinates with either sign. [Pinned 24-cell archive](https://github.com/eliottcassidy2000/math/blob/30f37c9adbc9d67d0f708cfddd52099362b97908/04-computation/cell24_permutohedron_s179.py).
+
+One 96 is an alternating sum in an arithmetic orbit, the other an undirected incidence count. No transfer follows from equality.
