@@ -458,3 +458,11 @@ The Lean max-gap lemma uses total circumference 1: for k gaps summing to 1, some
 <!-- provenance: slack-equation:1797255611.076779#1 -->
 
 - [Euler’s score-slice digit equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797255611076779) requires exactly one selected site in each item pair. The [binary clock orbit ledger](https://github.com/eliottcassidy2000/math/blob/d4cc622a8ffbb79ca033ab3244da9fca3c805733/01-canon/theorems/THM-2987-binary-clock-ledger-gl2-orbit-rank-and-first-v4-corner.md) independently records rank one at depth zero for its non-dyadic checkpoint. Shared numeral only.
+
+## Gilbreath second-color recovery and another carrier
+
+<!-- provenance: slack-equation:1797257129.601919#1 -->
+
+**Shared numeral only.** 1 is subtracted from the cap in the recovered second-highest color M−1. [Peer proof](https://github.com/eliottcassidy2000/math/blob/db80fb892fba32f1efed2171878fc51f98715ac9/research/gilbreath_top_two_clean_pascal_rank_and_sharp_healing_20261214.md).
+
+The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in every stated finite section; the singular gap differs. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6504dfcf9f85d16f573badb5422c14cad210a1e9/05-knowledge/results/syracuse_transfer_finite_section_20261027.md).
