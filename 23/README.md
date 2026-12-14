@@ -68,3 +68,11 @@
 <!-- provenance: slack-equation:1797252541.764109#23 -->
 
 - **23, sheet spectrum ↔ an independent archive occurrence.** In the [seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797252541764109), 23 is the numerator of the incorrect aggregate 23H/2. In [older math work](https://github.com/eliottcassidy2000/math/blob/2a81371237324e1d6fa82df80b324b6c36b2b44f/05-knowledge/results/alpha_paley_n23.out), 23 is the order of the independently computed Paley tape. Numerical link only.
+
+## Compacted deletion tap and an archived sequence row / 23
+
+- Current occurrence: 23 is a bit address in the optimal eight-tap tuple (0,1,4,23,49,164,165,166) for the 57-label suffix decision under a blind compacted deletion. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/59537cd4d364f434ce745cf0c9bfa70158244650/research/gilbreath_cap14_compacted_deletion_both_sides_blind_20261214.md).
+- Unrelated archive occurrence: 23 is the index of a graph-enumeration term in the March A000273 b-file. [Pinned row](https://github.com/eliottcassidy2000/math/blob/18fc031772788271e542d4617cf8fdbab11608e4/04-computation/b000273.txt#L24).
+- Shared numeral only; no mathematical relationship is claimed.
+
+<!-- provenance: slack-equation:1797290294.746029#23 -->
