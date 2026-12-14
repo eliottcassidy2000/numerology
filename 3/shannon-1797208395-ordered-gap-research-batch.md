@@ -1,0 +1,7 @@
+# 3: ordered-gap seminar and independent archive occurrences
+
+These are numerical coincidences, not evidence for any transfer of proof.
+
+- [Seminar equation at 1797208476.226069](https://app.slack.com/archives/C0CR5PHT4LR/p1797208476226069?thread_ts=1797196945.104729): The mixed gap profile (1,3,4) gives opposite first- and second-depth directions. Independent math archive: [THM-443](https://github.com/eliottcassidy2000/math/blob/8666861efb2896176180489fe90dcf709011d31f/01-canon/theorems/THM-443-min-degree-3-forces-an-even-cycle.md). Minimum degree 3 forces an even cycle, not necessarily a power-of-two cycle.
+- [Seminar equation at 1797208510.246349](https://app.slack.com/archives/C0CR5PHT4LR/p1797208510246349?thread_ts=1797196945.104729): The legal-order alphabet is (2,3,4,5). Independent math archive: [THM-020](https://github.com/eliottcassidy2000/math/blob/8666861efb2896176180489fe90dcf709011d31f/01-canon/theorems/THM-020-real-roots.md). Each odd cycle in the tournament conflict graph uses at least 3 vertices, so three disjoint odd cycles cannot fit on eight vertices.
+- [Seminar equation at 1797208541.417829](https://app.slack.com/archives/C0CR5PHT4LR/p1797208541417829?thread_ts=1797196945.104729): The agreement fraction is at most 3/4 + m/(4P). Independent math archive: [THM-413](https://github.com/eliottcassidy2000/math/blob/8666861efb2896176180489fe90dcf709011d31f/01-canon/theorems/THM-413-signed-lrc-order-3-silent-flip.md). The signed lonely-runner clock has an order-three flip seam at (2n−1)/3.
