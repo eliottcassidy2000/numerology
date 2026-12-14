@@ -1,0 +1,5 @@
+# 93: conjugate-triple checks and the numerator of a mean gap
+
+- **New occurrence.** The signed-trace contrast between rational triples and rational-root-plus-conjugate-pair triples was checked over the **93** primes from 7 through 503, using extension-field fiber arrays. [Public proof and check scope](https://github.com/eliottcassidy2000/math/blob/e601c6d330fb6fc21438eae0650a4529180c1df4/research/gilbreath-quintic-conjugate-triples-and-trace-balanced-wheel-product.md). This is the separate conjugate-triple check, not the original quintic wheel identity replay.
+- **Unrelated archive occurrence.** The July three-gap integration for the 13-term arithmetic-progression runner pattern gives an exact mean largest gap of **93**/440. [Pinned table, line 9](https://github.com/eliottcassidy2000/math/blob/35bc6f1d4d0658ddde52238ba8c47aae9a9c6490/05-knowledge/results/lrc_Emaxgap_exact_opus_S133.out#L9). This is the mean for the indicated pattern, not an extremality claim over all runner patterns.
+- **Scope.** A replay count and a numerator, with no asserted mathematical transfer.
