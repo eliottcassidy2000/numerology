@@ -348,3 +348,11 @@ The Farey–Pythagorean light-cone identity gives Lorentz product `2Δ²`. [Unre
 The Lonely Runner decoupling ledger uses `2/425` as the exact measure for one named 13-speed set. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/b40125f07ac90d17aa6fbee3e8f3367eb6948f2e/01-canon/theorems/THM-523-lrc14-singular-series-proof-skeleton.md).
 
 <!-- provenance: slack-equation:1797208534.378519#2 -->
+
+## 1797208684.653299 / 2
+
+**Shared numeral only.** The cubic is `j²(j+1)` with exponent 2. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797208684653299) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/cdc20614b380cea65454bdc5bf33790e092bc906).
+
+The archived tournament-converse analysis tests the order class `n≡2 mod 4`. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/7a05ebb6fc8ad150cfd21f47bed09bdf6345cd79/07-reflections/rado-tournament-the-converse-swaps-H-pm-Pf-s690.md).
+
+<!-- provenance: slack-equation:1797208684.653299#2 -->
