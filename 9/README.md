@@ -102,3 +102,11 @@ Each exterior row in the fixed Moore completion sees exactly nine matched pairs.
 - The center-two height coefficient has denominator 9 in 16/9. [Proof](https://github.com/eliottcassidy2000/math/commit/15533ad139e1c8efeb0f210af6d5aeac7586221c).
 - The archived tournament padding complex predicts rank 9 for d₅ from exactness and the class counts; its direct matrix audit stops one order earlier. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/ec3a6fc942b0e4479f8fe6f518e5ec27dad74c11/05-knowledge/results/tournament_padding_complex_20261019/PADDING_COMPLEX.md).
 - Shared numeral only.
+
+## 9: star moments and an independent archive
+
+<!-- provenance: slack-equation:1797243644.555309#9 -->
+
+- [Seminar star calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797243644555309): Nine is the denominator of the sharp leading height coefficient 16/9.
+- [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/35b4b5cc4e64be68fc862a10a5469429eddb243d/research/paley_four_set_klein_loop_and_single_mark_20261213/README.md): A four-point Paley skew-sign matrix has determinant 9 exactly when its three loop signs are all negative.
+- Shared numeral only.
