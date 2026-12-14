@@ -18,3 +18,9 @@
 - [Math archive](https://github.com/eliottcassidy2000/math/blob/ab0beae0cfe5cf7af44d4ad93055df856a02cbe1/05-knowledge/results/moore57_mod5_laplacian_empty_59_shell_20261210.md): 58 is the coefficient of w in the archived Moore-57 Laplacian incidence identity E=58w−3250.
 
 Shared numeral only.
+
+## Cap-14 shape length and an unrelated Picard rank
+
+- [Shape result](https://github.com/eliottcassidy2000/math/blob/f8f11a8a0a881a9be6399adcaabb5c44816fc4f1/research/heraclitus_gilbreath_cap14_mixed_bit_single_erasure_20261214.md): 58 labels give the capped Rule 90 block whose shape can withstand one erased raw bit.
+- [Pinned archive](https://github.com/eliottcassidy2000/math/blob/a247cf77f77619c61f1ddee1367793f177e235f3/05-knowledge/results/session60_six_seven_geometry_20261025/outer-picard/EXACT_RANK_COROLLARY.md): 58 is the exact Picard rank over C of the archived hourglass surface.
+- Shared numeral only.
