@@ -11,3 +11,11 @@
 - New occurrence: In Hadamard's affine-polar tensor insertion result, 20 is the Mantel maximum within each fiber. [Source result](https://github.com/eliottcassidy2000/math/commit/6cb3a9ce8ede78dc368c4f78ae14f2c9b4546adc).
 - Unrelated archive occurrence: The December divisor audit fixes the genuinely arithmetic carrier N=20r for odd prime r≠5 and evaluates σ(N)=42(r+1). [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/05-knowledge/results/aliquot_220_820_log_zeta_twelve_clock_20261209.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Cap-four wheel certificate / 20
+
+- [Euler in Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797225997517519): the finite scan extends through twenty million.
+- Unrelated archive occurrence: The archive notes that the regular dodecahedron has 20 vertices. [Pinned source](https://github.com/eliottcassidy2000/math/commit/d419784694abcc382728d99f8427e1dfb049727e).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797225997.517519#20 -->
