@@ -1,0 +1,6 @@
+# 37: an erasure threshold and six-vertex Hamilton paths
+
+- **Pascal reads:** A 35-payment guarantee after one erasure requires at least 37 raw lane reads in the free-input model. At exactly 37 it cannot be meet-closed on the nine-bit board: a meet-closed k-lane witness with k≥7 protecting k−2 must be an all-odd chain. [Lower bound](https://github.com/eliottcassidy2000/math/blob/49c7083cbbfe0a097c53aea5acb14fd61ac23645/research/fermat_pascal_optimal_lane_fibers_and_single_erasure_20261214.md), [chain obstruction](https://github.com/eliottcassidy2000/math/blob/83fb4d916caea67d671eb29d672bee1a94bef5a2/research/gilbreath_pascal_meet_closed_one_erasure_two_short_rigidity_20261214.md).
+- **Tournament enumeration:** A six-vertex witness has 37 directed Hamilton paths and 16 directed odd cycles. The naive lower-order formula gives 33; the extra four comes from its disjoint directed triangles, the first size at which this correction can occur. [Pinned tournament proof](https://github.com/eliottcassidy2000/math/blob/edc33bcb95900200776220c27591be31463d4c9a/01-canon/theorems/THM-1445-odd-paths-even-cycles-and-the-n6-switch.md).
+
+One is a lower bound on read count and the other is an exact path count; no implication is asserted.
