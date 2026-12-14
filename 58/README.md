@@ -11,3 +11,10 @@
 - **Current occurrence:** second physical repeat threshold. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797227683982499).
 - **Unrelated archive occurrence:** the label count in a duad design used for a degree-57 Moore scaffold. [Pinned source](https://github.com/eliottcassidy2000/math/commit/d02f77e59b240a29d719dce2eb4fb899b6cb8138).
 - Same numeral only, not a transfer of theorems.
+
+## Affine comparison and an unrelated archive occurrence
+<!-- provenance: slack-equation:1797258949.127509#58 -->
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797258949127509): 58 is the alternate gain-ratio order in the F₅₉ ray pairs.
+- [Math archive](https://github.com/eliottcassidy2000/math/blob/ab0beae0cfe5cf7af44d4ad93055df856a02cbe1/05-knowledge/results/moore57_mod5_laplacian_empty_59_shell_20261210.md): 58 is the coefficient of w in the archived Moore-57 Laplacian incidence identity E=58w−3250.
+
+Shared numeral only.
