@@ -31,3 +31,11 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797234050.806299#18 -->
+
+## 18: a dyadic star palette and a separate archive
+
+<!-- provenance: slack-equation:1797244862.179809#18 -->
+
+- [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797244862179809): The combined palette denominator is 18.
+- [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/08c95688e4aea9084fce3863bb7270fc9286bf63/05-knowledge/results/simplex_ternary_uniform_two_summand_lift_20261213.md): Dimension 18 is the first of the 2·3^j simplex family requiring only two summands uniformly modulo all powers of 3.
+- Shared numeral only.
