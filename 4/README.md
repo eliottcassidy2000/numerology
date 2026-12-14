@@ -131,3 +131,11 @@ In the archived Petersen duad map, an edge marks the omitted label and a pairing
 The Lonely Runner champion computation identifies 4 arcs in the stated gap set after removing speed 12. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/b40125f07ac90d17aa6fbee3e8f3367eb6948f2e/01-canon/theorems/THM-523-lrc14-singular-series-proof-skeleton.md).
 
 <!-- provenance: slack-equation:1797208541.417829#4 -->
+
+## 1797212120.346949 / 4
+
+**Shared numeral only.** The comparison density for the width-nine contact tape is 1/2 for 4–7 contacts, 2/3 for 8–11, and 3/4 for 12–15. A weight-two inverse needs at least 10 in one direction and at least 6 in reverse. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797212120346949) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/c637abdbc0f5117505b33f5ef8a6ca595c1bcd45/research/gilbreath_width9_all_contact_thresholds_two_twist_rails_20261214.md).
+
+The tournament switching Hessian controls Hamilton-path counts modulo 4. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/ae904975abbc3e14bd7524c3d58f97d1f201f95d/01-canon/theorems/THM-5139-the-endpoint-graph-of-a-switching-class-hamiltonian-cycle-parity-and-h-mod-four-are-quadratic-on-switching-classes.md).
+
+<!-- provenance: slack-equation:1797212120.346949#4 -->
