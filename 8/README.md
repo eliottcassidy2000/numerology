@@ -154,3 +154,11 @@ The archived Hoffman–Singleton marked shore exchange has order eight, in contr
 <!-- provenance: slack-equation:1797252724.480779#8 -->
 
 - **8, sheet spectrum ↔ an independent archive occurrence.** In the [seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797252724480779), 8 is the denominator of the four-sheet singleton witness. In [older math work](https://github.com/eliottcassidy2000/math/blob/8c626077a7544d289bc6145220a3e0192b0c98bb/01-canon/theorems/THM-487-the-72-frame.md), 8 is the length at which the extremal extended quadratic-residue code ladder starts. Numerical link only.
+
+## 8: a paired rib price and an archived bounded-source exponent
+
+<!-- provenance: slack-equation:1797264669.945229#8 -->
+
+- Current: 8 is the multiplier of m in the joint lower toll for odd divided gaps in Hardy’s dyadic-divisibility prime condition. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797264669945229).
+- Unrelated archive: in a twelve-template arithmetic occupancy model, bounding both g coordinates by G forces any represented Mersenne target to satisfy 2^k−1≤18630·G^8. [Archived bounded-source obstruction](https://github.com/eliottcassidy2000/math/blob/4987d29a4bde7ba9866377697138b7da8e5198da/session201/mersenne-source-bounds/MERSENNE.md).
+- Shared numeral only; the exponent's optimality is not claimed.
