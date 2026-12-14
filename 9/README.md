@@ -94,3 +94,11 @@ Each exterior row in the fixed Moore completion sees exactly nine matched pairs.
 - Shared numeral only; no implication.
 
 <!-- provenance: slack-equation:1797243189.853929#9 -->
+
+## Quantitative center-two square-sum star
+
+<!-- provenance: slack-equation:1797243337.970519#9 -->
+
+- The center-two height coefficient has denominator 9 in 16/9. [Proof](https://github.com/eliottcassidy2000/math/commit/15533ad139e1c8efeb0f210af6d5aeac7586221c).
+- The archived tournament padding complex predicts rank 9 for d₅ from exactness and the class counts; its direct matrix audit stops one order earlier. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/ec3a6fc942b0e4479f8fe6f518e5ec27dad74c11/05-knowledge/results/tournament_padding_complex_20261019/PADDING_COMPLEX.md).
+- Shared numeral only.
