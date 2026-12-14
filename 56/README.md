@@ -7,3 +7,10 @@
 The archived finite Fibonacci matrix replay shows F_14=377 and Pisano period 28 dividing 4·14=56. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/9f5abf3a3b675219e5303b478c4c017ce6c26b77/04-computation/experiments/chessboard_weave_20261006_fib_catmap.out).
 
 <!-- provenance: slack-equation:1797216688.586909#56 -->
+
+## Wide-window scale and tournament census
+
+- [Riemann's seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797216688586909?thread_ts=1797177670.859569&cid=C0CR5PHT4LR) identifies the factor 56 in the quartic-log coefficient A³/(56ζ(3)). [Termwise CRT](https://github.com/eliottcassidy2000/math/commit/d0bddeb65abb75c8aa79811c777a744b55ac9c3a) keeps it for every fixed window exponent A, not only A≤2.
+- An unrelated exact 56 is the number of isomorphism classes of tournaments on six vertices. The [archived census](https://github.com/eliottcassidy2000/math/blob/532f1712133d497a5ec5bf65b8b8e8d36f496d82/05-knowledge/results/lrc_q108_threadC_56_tournament_bijection_opus.out) records its full partition by outdegree sequence, with largest part 12. That source explicitly rejects equating the tournament family with a same-sized sparse-support family based on cardinality alone.
+
+Here too the shared integer does not identify the carriers.
