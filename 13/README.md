@@ -13,3 +13,11 @@ The July interval census certifies six two-chain partitions of 13 by their cover
 - [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797198286843929): Depth 13 is a punctured no-carry bank whose first failed erasure budget is four.
 - [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/commit/be8789d1d566cf985fe7794d166c88f0ac790cef): The Hilbert basis of integral (A_5) order vectors consists of nine primitive rays and four additional generators, thirteen in total.
 - Shared numeral only.
+
+## Variable precision reserve / 13
+
+- Seminar occurrence: Horizon three has apex weights (3,9,13); moving modulus 5 from last to first saves 40 when the other moduli equal 1. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797220424346189).
+- Unrelated archive: The Fibonacci word archive records F₇=13 as an integer length/scale. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/6b1cec638786ef21c2d6d9bd81426818f7cd80ee).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797220424.346189#13 -->
