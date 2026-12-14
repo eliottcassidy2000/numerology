@@ -13,3 +13,11 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797265276.308499#105 -->
+
+## 105: a forbidden-seam period and a Collatz ROOT register
+
+<!-- provenance: slack-equation:1797265296.862339#105 -->
+
+- Current: Seam heights 30 and 36 modulo 105 are locally forbidden for the marked seven-gap centered prime packet. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797265296862339).
+- Unrelated archive: the Collatz ROOT debt-cone session tracks compatible registers modulo 15 and 35 to encode the source coordinate modulo 105. [October source](https://github.com/eliottcassidy2000/math/blob/a56b4584abf06d28cf1f9f8fe1723b1ab1a31705/05-knowledge/results/debtcones_20261020_endpoint_layers_zero_heavy_cones_annulus_idoneal.md).
+- Shared numeral only. The archived register concerns the address of a Collatz source, not a prime-gap seam.
