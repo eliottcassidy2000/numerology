@@ -317,3 +317,11 @@ The physical tournament carry archive uses q=1 only as a finite-choice analogy, 
 The archived Sigma enumeration has an independent k+1: a constraint at k consecutive positions in a tournament permutation uses k+1 vertices, giving a sum of Hamilton path counts over (k+1)-subsets. [Pinned March source](https://github.com/eliottcassidy2000/math/blob/38b465337b9b8c338e918c6d250599d6152c5275/04-computation/sigma_general_formula.py).
 
 <!-- provenance: slack-equation:1797220298.584039#1 -->
+
+## Variable precision reserve / 1
+
+- Seminar occurrence: Horizon three has apex weights (3,9,13); moving modulus 5 from last to first saves 40 when the other moduli equal 1. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797220424346189).
+- Unrelated archive: Restricting the dyadic Tate Kummer class to wild inertia loses exactly one unramified bit. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/481975c026a2f2cb0acf4b40bd54b5866a958c7e).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797220424.346189#1 -->
