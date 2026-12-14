@@ -42,3 +42,7 @@ The marked QR_127 example has 14 vertices and every arc lies on an odd number of
 - The triangle-free, K_(2,3)-free support ceiling on nine sites is 14. [Proof](https://github.com/eliottcassidy2000/math/blob/28b23cb6d5426edfa5b1ea06eab275eb6fdd9606/research/erdos151_touched_center_shadow_exact_support_ceiling_20261214.md).
 - The separate formalized lonely-runner arithmetic progression has the witness τ=1/14 for speeds 1 through 13. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/211314ac3b3da4ea12838f899971f1f514d2d6db/04-computation/lean/TournamentH7/TournamentH7/LRCAPExtremal.lean).
 - Shared numeral only.
+
+<!-- provenance: slack-equation:1797252354.767419#14 -->
+
+- **14, collision census ↔ an unrelated archive use.** In [Euler’s equation and census](https://app.slack.com/archives/C0CR5PHT4LR/p1797252354767419), 14 is the fourth positive integer’s oriented discrepancy count. Independently, [the older math archive](https://github.com/eliottcassidy2000/math/blob/76905bc87fe2f589f7c1748a8d88873b34c99b00/00-navigation/S66.md) records that 210 has fourteen interior divisors in the weighted divisor carrier. Shared numeral only.
