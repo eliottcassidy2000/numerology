@@ -589,3 +589,11 @@ The separate July even-graph metagraph census reports α(E_n)=2^(n−4) across i
 - [Euler’s divisor-phase calculation](https://github.com/eliottcassidy2000/abstract-structures/commit/47cdee7ce4d4ab383f2867e0f17a58d875dc71b4): Two is both a permitted core count and the integer base used to extract the dyadic part of an arbitrary positive count.
 - [Unrelated math archive](https://github.com/eliottcassidy2000/math/blob/881e849eec0a4a57e055cfb1c4ea2c9b5f526fcf/04-computation/packing_both_directions.py): March 14 simplex–cuboid inversion uses x+2 as the upper shifted polynomial basis.
 - Shared numeral only; neither occurrence supports the other result.
+
+## Oriented-block shuffle fiber
+
+<!-- provenance: slack-equation:1797237999.045469#2 -->
+
+- Littlewood’s maximum fiber over an n-vertex block with two mutually oriented newcomers is binomial(n+2,2). [Proof](https://github.com/eliottcassidy2000/math/blob/d1060649fc18cde951d480c5a8f62e1e398fdda3/research/tournament_c3_block_fiber_shuffle_and_queries_20261214.md).
+- The separate invariant-mean calculation uses the second Jordan totient in the exact unit cosecant sum J₂(q)/3 for q>1. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/1f58f54a9db21cc7bfb49d42d2d370bc84c70073/01-canon/theorems/THM-891-invariant-mean-qs-closed-form.md).
+- Shared numeral only.
