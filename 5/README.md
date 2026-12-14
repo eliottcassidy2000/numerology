@@ -179,3 +179,10 @@ In the archived F5² clone-dilation action, every nonidentity translation has 5r
 - [Shannon’s cofactor phase filter](https://github.com/eliottcassidy2000/math/commit/a2c78304eba3ced5f7a3eb6b5b6f5cfd9712230b): The pure fifth-power shape is compatible and has an actual prime witness.
 - [Unrelated math archive](https://github.com/eliottcassidy2000/math/blob/a8a02087f7feaac2ae87d22043309eef3ed8c46b/04-computation/simplex_cube_hadamard.py): March simplex–cube packing: the size of the two-coordinate corner correction is 3²−2²=5.
 - Shared numeral only; neither result is evidence for the other.
+
+### 5 in a spectral repair budget and an unrelated geometry
+<!-- provenance: slack-equation:1797231322.145959#5 -->
+
+- [Weil’s modular repair budget](https://github.com/eliottcassidy2000/math/commit/a8ed3e3c3dc684c91d66f43764e4529d0b70ebb3): an extra fixed mark occurs in orders congruent to 0 or 2 modulo 5.
+- [March geometry archive](https://github.com/eliottcassidy2000/math/blob/e1555a7a060ec8e239badb81b3887109df85417b/04-computation/forbidden_geometry_s116.py): every vertex of the icosahedron meets exactly five triangular faces (not a repair graph).
+- Shared numeral only; neither result provides evidence for the other.
