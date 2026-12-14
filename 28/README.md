@@ -28,3 +28,10 @@ The exact dyadic interval evaluator gives danger measure 13/28 at level 6. [Pinn
 - New occurrence: Hadamard's cap-10 wheel witness has 28 normalized gaps per 210-displacement lap, and its exact recurrent difference orbit has time period 28. This is a wheel tape, not a prime block. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797192670032099) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/1df59d1ede85253720f5d3ebd3f20743ed3c4f0e).
 - Unrelated archive occurrence: A May composite-denominator Lonely Runner search uses 28 as the grid refinement multiplier in 35,672 = 28·lcm(14,98,182). It is a fixed sampling resolution for an exploratory search, not a period or a disproof. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b40225d4d19e4a1d1e6fa0037f564089e2140181/04-computation/lonely_runner_14_composite_denominator_disproof_s380.py).
 - Shared numeral only; no mathematical equivalence is claimed.
+
+
+## slack-1797212444.041079 / 28
+
+- Current occurrence: Hadamard's general inverse argument gives 1/28 as a sufficient maximum weight fraction for exact pair-guard cost on triple packets. It is not an optimality claim. [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797212444041079?thread_ts=1797183643.722619&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/0149658db61d248260a5b16931811da0b48f3df7).
+- Unrelated archive occurrence: THM-4014 finds exactly 28 coprime ratios p<q with p+q≤13 in the conditional fastest-pair support branch of its Lonely Runner relation bound. The archive does not claim that this branch always occurs. [Pinned archive, equation (30)](https://github.com/eliottcassidy2000/math/blob/94fb982a61aa4ec5b822a6ad1be0f72c05775780/01-canon/theorems/THM-4014-lrc14-diagonal-polar-ellipsoid-fastest-coordinate-relation-compression.md).
+- A denominator in a sufficient condition is not a count of admissible ratios.
