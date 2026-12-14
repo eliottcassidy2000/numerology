@@ -18,3 +18,9 @@ Same number, different roles: arithmetic tests around a boundary versus vertices
 - **Current occurrence:** one of the reference added primes. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797227683982499).
 - **Unrelated archive occurrence:** one of the hypotenuses of Pythagorean triples sharing leg 12 in the lattice census. [Pinned source](https://github.com/eliottcassidy2000/math/commit/3b156ecd6d2e767043007d1ec99eac79b9adf7e8).
 - Same numeral only, not a transfer of theorems.
+
+## Forest mark gate and tournament census
+
+- [Current forest proof](https://github.com/eliottcassidy2000/math/blob/bf0da9292f02f2bfd9a73b3b0b230e92fcd846db/research/erdos600_forest_endpoint_modulus_gate_sharp_order_20261214.md): 37 is the minimum order of a subcubic tree passing the mark test modulo 7 and failing modulo 49.
+- [Pinned older archive](https://github.com/eliottcassidy2000/math/blob/36d09b48e60fc79e3909de0321dda727f28d1492/05-knowledge/results/H37_traps_S71m.out): In the order-six tournament trap survey, 37 is the Hamilton-path count at which the 720 labeled traps occur.
+- Shared numeral only.
