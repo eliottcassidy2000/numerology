@@ -57,3 +57,10 @@
 - [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797243117478789): The cubic discriminant is −23.
 - [Unrelated mathematical archive](https://github.com/eliottcassidy2000/math/blob/9529fec650b704987d6c8a0a615d0013a25c2295/research/erdos902_tight_triangle_module_56_vertex_design_obstruction_20261213.md): The order-56 S4 obstruction concerns a directed triangle module with exactly 23 common beaters.
 - Shared numeral only. Neither occurrence is evidence for the other.
+
+## Port center 23 and a Collatz expense onset
+- Current occurrence: the exact periodic independent port density at center 23 is 4183/5390. [Original palette proof](https://github.com/eliottcassidy2000/math/blob/032027b89df05fbaa7bea078a99ff4d42a8bb9dc/research/square_sum_center23_exact_all_moduli_palette_20261214.md).
+- Unrelated archive occurrence: 23 is the first member admitted by the new mixed-tree Collatz expense test; its accelerated track is 23→35→53→5→1. [Pinned note](https://github.com/eliottcassidy2000/math/blob/961a2fca5d161a490af28da454bd0bad2bf3e15b/05-knowledge/results/collatz_expense_gap_pipeline_20261005.md).
+- Shared numeral only; no implication.
+
+<!-- provenance: slack-equation:1797245246.475779#23 -->
