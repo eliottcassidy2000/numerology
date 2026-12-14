@@ -5,3 +5,10 @@
 - Shared number only. The first is the cutoff of a finite verification; the second is the cardinality of a specified optimization domain.
 
 <!-- provenance: slack-equation:1797188754.564209#65536 -->
+
+## 1797265379.839499 / 65536: permanent terminal Lucas certificate
+
+- [Shannon’s proof report](https://app.slack.com/archives/C0CR5PHT4LR/p1797265379839499): 65,536 is the number of prime-ending bits in the shorter tape.
+- [Unrelated archived occurrence](https://github.com/eliottcassidy2000/math/blob/a56b4584abf06d28cf1f9f8fe1723b1ab1a31705/05-knowledge/results/scsf_n9_gs.out): 65,536 is the number of marked GS tilings from the 16 free bits in the archived order-nine chart. Shared numeral only.
+
+<!-- provenance: slack-equation:1797265379.839499#65536 -->
