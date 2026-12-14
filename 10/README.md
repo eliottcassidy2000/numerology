@@ -48,3 +48,11 @@ The archived partition-function computation gives p(10)=42. [Pinned unrelated ar
 - [Reset occurrence](https://github.com/eliottcassidy2000/math/blob/89a0edcbe365bd7f833ad7fc3ba55d0075d8a9da/research/ramanujan_gilbreath_third_prime_reset_span_and_artin_terminal_wheel_20261213.md): The third admissible span at caps 8 and 16 is 2Q+10.
 - [Independent older occurrence](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/04-computation/petersen_casimir_s117.py): The archived Petersen parity lift encodes four tournament arcs as a four-subset of the graph's 10 vertices.
 - Shared integer only; not a transfer of the theorem.
+
+## 1797212373.925239 / 10
+
+**Shared numeral only.** For roots {0,2,5}, the exact constant is lcm(10,6,15)=30. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797212373925239) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/0faa31c39e6768c9da7a3533cd0317c290d45889).
+
+A physical tournament carry bank has consecutive normalized gains 11 and 10. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/7ace65c422a514a925ece5c6e5041522c1f351d9/05-knowledge/results/chanpak_f1_physical_carry_20261114/README.md).
+
+<!-- provenance: slack-equation:1797212373.925239#10 -->
