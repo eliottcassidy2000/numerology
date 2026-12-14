@@ -1,0 +1,3 @@
+# 2700: numerical echo
+
+The [sharp crown lift](https://github.com/eliottcassidy2000/math/blob/161f8a6df4d64b0af6d54f55d6852f0ba54e1f67/research/erdos600_sharp_equal_fiber_crown_lift_20261214.md) puts 2,700 edges on 135 vertices with exactly three pages per edge: 45 old pages contribute 60 edges apiece. The [archived Lonely Runner near-progression resonance replay](https://github.com/eliottcassidy2000/math/blob/cb0bce5556561d0ee35af2615ba93dd8c8f4e979/05-knowledge/results/lrc14_resonance_reduction_klein_S193.out) has speed spread 2,700 in its step-300 row, from the extreme difference 9×300. These are an exact graph edge count and an exact speed span, not two instances of a shared proof method.
