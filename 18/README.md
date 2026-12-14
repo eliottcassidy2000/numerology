@@ -23,3 +23,11 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797225716.060529#18 -->
+
+## Mixed Schur-orbit routing
+
+- Seminar occurrence: 18 is the magnitude of the mixed-loss coefficient in the routing formula. [Public proof](https://github.com/eliottcassidy2000/math/commit/1ab02759b9397772385581746e1c7b3b43b4c429).
+- Unrelated archive occurrence: The archived Syracuse inverse-tree experiment uses the depth-18 distribution as the base for computing deeper seed-1 harmonic mass. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/df907c0f01ca26e9996d39a0aced0eccaa683dc6/05-knowledge/results/mazur_positive_density_20260928.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797234050.806299#18 -->
