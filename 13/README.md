@@ -27,3 +27,9 @@ The July interval census certifies six two-chain partitions of 13 by their cover
 - **New occurrence:** 13 is the sole exhausted prime modulus of one witness. [Euler’s seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797226285723469).
 - **Unrelated archive occurrence:** A cross-ratio pole chart has 13 lifted hexagons at the next 13-adic digit, before the newborn hexagons are counted. [Pinned math source](https://github.com/eliottcassidy2000/math/commit/d482e07920e6fc5e948768d31ca122e08e67e459).
 - Same numeral only; no implication between the two settings.
+
+## Euler: two-hot-gap certificate
+
+- **New occurrence:** prime factor tested for dispensability. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797226523966609).
+- **Unrelated archive occurrence:** the lattice-filter degree whose only reciprocal residual factor is 1+w after six conjugate zero pairs. [Pinned source](https://github.com/eliottcassidy2000/math/commit/fe4491cec6b0da75b21b7c4460ac794656789027).
+- Same numeral only.
