@@ -673,3 +673,11 @@ The separate July even-graph metagraph census reports α(E_n)=2^(n−4) across i
 - [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797244322435549): The denominator in the secondary-height exponent r^(3/2) is 2.
 - [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/f0fe30f4505a5396a9fb69574d231dd6897c82e9/05-knowledge/results/riemann_voltage_p5_hemicosahedron_and_pair_repair_20261210.md): In the voltage-plane construction the sector uses two distinct projective directions.
 - Shared numeral only.
+
+## 2: a dyadic star palette and a separate archive
+
+<!-- provenance: slack-equation:1797244862.179809#2 -->
+
+- [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797244862179809): The combined chart uses C≡2 mod 3.
+- [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/bc93ed6d8204a2a305c9dc163c0c6fd040748a60/05-knowledge/results/simplicial_carry_fiber_prescription_20261210.md): The single-carry ideal construction works in quotient index two.
+- Shared numeral only.
