@@ -217,3 +217,11 @@ The archived dyadic interpolation has exact average ramp slope 3/2. [Unrelated p
 The archived octahedral edit uses the norm equation X²−3Y²=52, where 3 is the norm-form coefficient. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/2787d6fc80553635d2c62f34e1f28e27cf4a88a4/05-knowledge/results/platonic_f1_fermat_independent_edits_20261205/README.md).
 
 <!-- provenance: slack-equation:1797216106.675939#3 -->
+
+## Exact short-window sieve coefficient / 3
+
+**Shared numeral only.** 3 appears in the zeta argument and the cubic-in-A factor. [Sieve proof](https://github.com/eliottcassidy2000/math/commit/8734269b7e68f391e267ad9999dbbe2d8b4d12f4).
+
+The recovered tournament fusion proof gives the renewable bank’s marked C1 packet as (h,Q,H,U,V,d,e)=(1,4,3,3,3,1,1). [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/9359d1d61003501d706a8cbd8e1af9a05ea2cd60/05-knowledge/results/session281_chanpak_20261112/receiver/PROOF.md).
+
+<!-- provenance: slack-equation:1797216688.586909#3 -->
