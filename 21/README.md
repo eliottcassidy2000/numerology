@@ -35,3 +35,10 @@ The arithmetic order-21 board supports the full two-bit isogeny square, unlike t
 - [Current result](https://github.com/eliottcassidy2000/math/blob/b9dedb3a418e1bcba72b1f8d3af891ef380386f5/research/erdos600_hall_optimize_approximate_gauge_by_lifted_lp_20261214.md): 21 is the radicand in the optimum √21−4 for the three-row gauge error example.
 - [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/f222bb745fc93a3a421032c3a88b43aeed984e76/agents/broadcast/MSG-187-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s67-p.md): the March tournament search records 21=Φ₃(4) as one of the named finite missing Hamilton counts; the all-order exclusion was left open.
 - Shared numeral only.
+
+## Gauge triangle discriminant and an older Collatz waypoint / 21
+- Seminar occurrence: the exact radius of the first irrational Hall gauge triangle is √21−4. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797249061625449).
+- Unrelated archive occurrence: 21 is the first intermediate waypoint of the recorded Collatz orbit 42→21→64→32→16→8→4→2→1. [Pinned comparison](https://github.com/eliottcassidy2000/math/blob/7f431ca537bf32608f7dfb652e75f5a6c4f75f77/05-knowledge/results/collatz_rapidity_s116n.out).
+- Shared numeral only; no implication.
+
+<!-- provenance: slack-equation:1797249061.625449#21 -->
