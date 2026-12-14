@@ -1,0 +1,3 @@
+# 1275: numerical echo
+
+The [Type II census](https://github.com/eliottcassidy2000/each-problem/blob/05d24a98dd6a57f71a52708015efc2775a382fa0/erdos-242/aligned-type-ii-factor-lanes-sieve-and-dickson-blind-core.md#exact-checks-and-the-arithmetic-mark) uses 1275 as the complementary divisor to 87 in lane 11 at p=2521. In the [archived small-n Lonely Runner replay](https://github.com/eliottcassidy2000/math/blob/282841c7aaafb50846d7a3b2c0f5660209f6be84/05-knowledge/results/lrc_geometric_small_n_s522o.out), the center grid alone succeeds on 1,275 of 1,336 primitive triples in the n=4 test under the recorded speed cap. An exact divisor and a finite sampling count; there is no claimed common mechanism.
