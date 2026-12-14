@@ -185,3 +185,29 @@ The archived Sylow/line incidence lattice has the unit Smith factor 1 with multi
 The simplex-gluing operator I−(ij) has rank one: it is the transposition-root projector up to normalization. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/05-knowledge/results/kaczynski_positive_block_gluing_simplex_p_option_rank_20261211.md).
 
 <!-- provenance: slack-equation:1797204226.860439#1 -->
+
+## 1797208395.167829 / 1
+
+**Shared numeral only.** The pool bound uses the spare-slot term `m+1` and the decremented size `m−1`. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797208395167829) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/8666861efb2896176180489fe90dcf709011d31f).
+
+The archived tournament-cover reflection describes one dimension covering a distinct complementary pair. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/8831b1a40bea324b69888af4d3b53fa91e48670c/07-reflections/the-excess-counts-the-rare-and-self-mirrored.md).
+
+<!-- provenance: slack-equation:1797208395.167829#1 -->
+
+
+## 1797208457.981819 / 1
+
+**Shared numeral only.** The sharp pool threshold is `m+1`, and the example begins with gaps `(1,4,1)`. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797208457981819) · [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/commit/fc0b7ac14c8ded00fbe9b15e3cc540269216e15a).
+
+The projective pentagonal atlas with 10 vertices, 15 edges, and 6 faces has Euler characteristic 1. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/05-knowledge/results/petersen_3_5_15_flat_and_spc_20261208/README.md).
+
+<!-- provenance: slack-equation:1797208457.981819#1 -->
+
+
+## 1797208466.278049 / 1
+
+**Shared numeral only.** The exact universal-subset threshold is `m+1`. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797208466278049) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/d1c327d718a24b64a79285d2486c034f374dbcf1).
+
+The cubic normalization records the reduced principal ramification divisor with coordinate ring `k[t,1/c]`; here 1 is the numerator of the inverted parameter. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f44bc6e825b9e3279f5b11bbf8f9093954b6a8d8/01-canon/theorems/THM-3963-moving-p2-cubic-normalization-principal-ramification.md).
+
+<!-- provenance: slack-equation:1797208466.278049#1 -->
