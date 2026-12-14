@@ -52,3 +52,10 @@ The archived exact quartic discriminant check extracts a factor −27·2¹⁴ in
 - [Current result](https://github.com/eliottcassidy2000/math/blob/5af1d78850c472c898090a349e65e28f5b5c5fab/research/hall_cubic_exact_bad_prime_fields_common_pure_cubic_20261214.md): 27 is the modulus in the irreducible 3-adic lane's Cardano radicand congruence to 2.
 - [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/e87e2746229f7873e2ed0b7e218b73eb388a2c93/05-knowledge/results/cyclotomic_depth_towers_20261004.out): 27 is one of the exact golden norm-branch orders at layer 3, with other branch order 54 and norm 5779.
 - Shared numeral only.
+
+## Signed Collatz and Rule 90 audit
+
+<!-- provenance: dot-request:Sentinel_e3e4a563c0e48191a8db93771bdc17d1#27 -->
+- [Current audited result](https://github.com/eliottcassidy2000/math/blob/b19a54483f0b16b7f9baee798c8d63b97cd09a89/research/hardy_collatz_27_127_signed_cubes_rule90_overlap_and_endpoint_order_20261214.md): The signed-seed audit uses 27 as a starting value and as a separate Rule 90 depth. In the 3x−1 square the two depth-27 active supports are disjoint even though the mixed integer response is 96.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/1ba28ba43ce11056cf96f6d62bab5b40a98a0f26/05-knowledge/results/pythagorean_27_recurrence_crossover_brouwer_moore_transport_20261209.md): The 27-point cubic box has an induced planar unit-distance drawing but is a nonplanar graph: 54 edges exceed the bipartite planar cap of 50.
+- Shared numeral only.
