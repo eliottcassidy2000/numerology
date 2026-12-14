@@ -379,3 +379,9 @@ A separate July Lonely Runner commensuration lemma fixes r=1/14 and proves exact
 - **Current occurrence:** the constant on the right of x+y=1. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797229012444279).
 - **Unrelated archive occurrence:** the binary cap in the robust Gilbreath continuation bound. [Pinned source](https://github.com/eliottcassidy2000/math/commit/0bf8ceddb4c5ab9fab1226bc4c10c45b3e9113d6).
 - Same numeral only.
+
+## Euler: auxiliary-prime companion quotients
+
+- **Current occurrence:** the intercept in the mixed collision equation. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797229404442639).
+- **Unrelated archive occurrence:** a permanently constant-one right boundary in the exact power-of-two Gilbreath strip clock. [Pinned source](https://github.com/eliottcassidy2000/abstract-structures/commit/6f11f23decd7fa2d22214185fe7856d37734c74c).
+- Same numeral only.
