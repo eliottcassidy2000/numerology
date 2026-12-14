@@ -241,3 +241,7 @@ In the archived F5² clone-dilation action, every nonidentity translation has 5r
 **Shared numeral only.** The quadratic-norm progression lift has 3q⁵ old edges. [Peer proof and codegree table](https://github.com/eliottcassidy2000/math/blob/d4d71c0884555891cf31f27e7c12135e0c21c094/research/ramanujan_erdos600_quadratic_norm_lift_vertical_batch_20261214.md).
 
 In the independently audited ordinal-tournament proof, five is the sharp tail length for positive bare remainder against every non-singleton right factor; the threshold against all nonempty factors is six. [Pinned theorem](https://github.com/eliottcassidy2000/math/blob/08d7da60176ec79318657ffc5c94a64cf6ca207f/01-canon/theorems/THM-4216-tail-five-nonsingleton-right-factor-positivity.md).
+
+<!-- provenance: slack-equation:1797253495.678559#5 -->
+
+- **5, seminar equation ↔ independent archive use.** In [the seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797253495678559), 5 is a parity relay sheet. In [older math work](https://github.com/eliottcassidy2000/math/blob/48a426be8ba2ff7a790c22ce1c4de387766b1ae7/05-knowledge/results/moore57_mod5_image_gap_59_to_65_20261210.md), five is the Laplacian residue characteristic in the Moore-57 image-weight test. Shared numeral only.
