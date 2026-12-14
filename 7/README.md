@@ -91,3 +91,9 @@ The tournament Walsh expansion is treated at order n=7, with constant term w₆=
 - **New occurrence:** prime factor tested for dispensability. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797226523966609).
 - **Unrelated archive occurrence:** the reported exact clique number of the Paley graph on 257 vertices. [Pinned source](https://github.com/eliottcassidy2000/math/commit/445e44c02f887bfbcfbaaa7162965afaded2ef8d).
 - Same numeral only.
+
+## Euler: minimum batches in the companion collision graph
+
+- **Current occurrence:** the number of binary visible ports. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797229849288479).
+- **Unrelated archive occurrence:** the final order in the independent wiggly-versus-complement edge-overlap table. [Pinned source](https://github.com/eliottcassidy2000/math/blob/8eb9c0475d21ac727db3162616c6d158f206c2bb/05-knowledge/results/edge_overlap_n3_7.md).
+- Same numeral only.
