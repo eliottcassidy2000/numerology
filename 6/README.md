@@ -173,3 +173,11 @@ The old Schläfli transition exhibit uses q=6 for the flat triangular tessellati
 - [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797244510201369): Six is the denominator in the retained root density 5/6.
 - [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/8a2658732ae15234006961e549f8f564f57b9481/05-knowledge/results/moore57_quadratic_tensors_20261125/TETRAHEDRAL-SIX-FOUR.md): There are six ordered Wilson triangle endpoint flags; they are not the tetrahedron’s six edge slots.
 - Shared numeral only.
+
+## Marked square-sum lift height
+
+<!-- provenance: slack-equation:1797245628.058539#6 -->
+
+- The original all-mark height guarantee has exponent 6+ε. [Proof](https://github.com/eliottcassidy2000/math/commit/ac75bdf6238cc0e4da396d6c297732b9562f8ca5).
+- The March simplex ledger gives six unoriented edge coordinates for four tournament vertices. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/ca1a695b90b51775a6398296c33a17b3938d1710/05-knowledge/results/polygon_tournament_s201.out).
+- Shared numeral only.
