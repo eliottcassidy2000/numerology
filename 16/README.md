@@ -41,3 +41,11 @@ The positive-genus collapsed-valuation certificate has rational-chart Jacobian â
 The archived A203069 certificate uses `a(10)=16` and `a(11)=5` to witness the sharp jump of 11. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/4d7ba7da7a1a13c503d0807ecfa44b77b75a6646/05-knowledge/results/a203069-sharp-window-and-isolated-prime-displacements.md).
 
 <!-- provenance: slack-equation:1797208788.390279#16 -->
+
+## 1797212136.286759 / 16
+
+**Shared numeral only.** In the corrected cyclic Pascal example, multiplier 3 works for P=16 and r=11. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797212136286759) Â· [Pinned proof](https://github.com/eliottcassidy2000/math/commit/9460de1d6f172076e1055e9ec60b62f528127e13).
+
+The March five-vertex tournament path formula has constant summand 120/16 before collecting terms. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/7a3aa31752520f62f34e3409f298922e53bf0f77/01-canon/theorems/THM-066-walsh-fourier-diagonalization.md).
+
+<!-- provenance: slack-equation:1797212136.286759#16 -->
