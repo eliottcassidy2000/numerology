@@ -55,3 +55,9 @@ The tournament Walsh expansion is treated at order n=7, with constant term w₆=
 - Seminar occurrence: The K5 physical cut code corrects one lie in seven adaptive reads. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797216319195819).
 - Unrelated archive occurrence: 7 is one permitted digit in the Cantor-type decimal-tail geometry. [Pinned source](https://github.com/eliottcassidy2000/math/commit/d6d9454a4a5322f0da63184b98bc19ee427d2e59).
 - Shared numeral only.
+
+## slack-1797218495.689229 / 7
+
+- Seminar occurrence: 7 is a dyadic-minus-one width where the Gilbreath two-sided charge is always even. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797218495689229).
+- Unrelated archive occurrence: 7 is the number of equal edge-count blocks after a same-order progression-host repair, giving the 7/6 factor in its fixed host. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/25e57a0d54179b07787f14b2ff739d8388315c25).
+- Shared numeral only.
