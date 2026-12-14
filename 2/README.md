@@ -649,3 +649,11 @@ The separate July even-graph metagraph census reports α(E_n)=2^(n−4) across i
 - [Seminar star calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797243644555309): The growth term uses r² and the centered moment uses 2h marks.
 - [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/a81a726d0e4d6e6afd13be46c553617ea58b2595/07-reflections/grid-invisible-pinches-are-lemniscate-nodes-kps-S107.md): The fixed Lonely Runner pinch is read as two crossing branches of a lemniscate node.
 - Shared numeral only.
+
+## 2: fixed-center offset and an unrelated occurrence
+
+<!-- provenance: slack-equation:1797243918.656369#2 -->
+
+- [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797243918656369): The marked centers are C=2s².
+- [Unrelated mathematical archive](https://github.com/eliottcassidy2000/math/blob/0bcb2f86b1a45735cfa7990d9c7039b6ea33e0d4/05-knowledge/results/hadamard_peel_restart_laplace_probe_muntz_boundary_20261212.md): The dyadic probe list starts at 2 and its reciprocal-summability permits a genuine undetected restart failure.
+- Shared numeral only.
