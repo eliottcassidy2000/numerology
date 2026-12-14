@@ -480,3 +480,11 @@ In a separate archived tournament family, the exact excess over the proposed end
 In the q=5 circulant tournament census, the connection set S=[1,2] has 15 Hamiltonian paths and three palindromic words. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/04812ce41f7627cf0cb14533c4e9c4b97ebe5616/04-computation/experiments/circulant_fractran_goldbach_20261101/circulant_sequencings.out).
 
 <!-- provenance: slack-equation:1797219548.452579#2 -->
+
+## Ordered multiscale fold banks / 2
+
+- Seminar occurrence: Shannon compares the driver blocks (2s,3s,2s) and (3s,2s,2s) at scales 1,8,64,… and finds 3·6^(k−1) versus 2·4^(k−1) zero entrances. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797219728964399).
+- Unrelated archive: The Heawood graph has exactly 2 marked three-guard bank types. [Pinned source](https://github.com/eliottcassidy2000/math/commit/fae576085beb3bab9765e610a1d743cf79f0ac0b).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797219728.964399#2 -->
