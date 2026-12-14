@@ -1,0 +1,3 @@
+# 601: pre-corridor factor and symplectic-shift coefficient
+
+**Coincidence, not a mathematical implication.** [Euler's anchor equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797286289701049) multiplies 599 and 601 to give the largest anchor in that pairing. Equation (1) of [THM-4397](https://github.com/eliottcassidy2000/math/blob/d08bc52667611d0a1b7806b07142f2aacdc87247/01-canon/theorems/THM-4397-rank-two-poisson-counterexample-symplectic-gauge-equivalence.md) uses 601 instead as the constant coefficient in the polynomial in s appearing in F=q³(63s²+318s+601)/840. Its derivatives give a momentum translation comparing two rank-two Poisson counterexample maps. An anchor's prime factor and a coefficient of a generating function arise independently.
