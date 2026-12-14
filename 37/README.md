@@ -24,3 +24,10 @@ Same number, different roles: arithmetic tests around a boundary versus vertices
 - [Current forest proof](https://github.com/eliottcassidy2000/math/blob/bf0da9292f02f2bfd9a73b3b0b230e92fcd846db/research/erdos600_forest_endpoint_modulus_gate_sharp_order_20261214.md): 37 is the minimum order of a subcubic tree passing the mark test modulo 7 and failing modulo 49.
 - [Pinned older archive](https://github.com/eliottcassidy2000/math/blob/36d09b48e60fc79e3909de0321dda727f28d1492/05-knowledge/results/H37_traps_S71m.out): In the order-six tournament trap survey, 37 is the Hamilton-path count at which the 720 labeled traps occur.
 - Shared numeral only.
+
+## Phase-threshold seminar and an unrelated archive occurrence
+<!-- provenance: slack-equation:1797259546.928739#37 -->
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797259546928739): 37 is a fixed marked slope in the F₂₈₁ comparison.
+- [Math archive](https://github.com/eliottcassidy2000/math/blob/e4f480fa1088714a08994d95f7f9facc52509c3a/05-knowledge/results/prime_gap_horizon_golden_pisano_p2qr_20261209.md): The mod-30 prime-ending wheel assigns a J₃₇ current between endings 3 and 7.
+
+Shared numeral only.
