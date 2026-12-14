@@ -1,0 +1,3 @@
+# 55462: numerical echo
+
+The [Type II census](https://github.com/eliottcassidy2000/each-problem/blob/05d24a98dd6a57f71a52708015efc2775a382fa0/erdos-242/aligned-type-ii-factor-lanes-sieve-and-dickson-blind-core.md#exact-checks-and-the-arithmetic-mark) uses 55,462 as a denominator at p=2521 in lane 11. The [signed Collatz complete-class audit](https://github.com/eliottcassidy2000/math/blob/282841c7aaafb50846d7a3b2c0f5660209f6be84/05-knowledge/results/collatz_mod6_20260922_w6_sign_specific_probes.out) counts 55,462 odd inputs with absolute carry B of residue 2 modulo 3 on each sign sheet, for the stated length-ten exponent-sum cap. A unit-fraction denominator and a class census coincide numerically; neither computes the other.
