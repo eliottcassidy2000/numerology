@@ -487,3 +487,10 @@ Shared numeral only.
 - Current occurrence: In 3a+2b=8 for the 97–113 alternating packet, 3 counts occurrences of the first half-gap. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/71b1cb8d1c74a5df4dd6afe5e96d503562a1f64a/research/hardy_shared_alternating_landmark_wheel_rank_one_inverse_20261214.md).
 - Unrelated archive occurrence: The 13-speed Lonely Runner triple assembly begins cap₁₀=1−3/7+o(1,12)+o(1,13)+o(12,13)−F(1,12,13). The coefficient 3 counts the forbidden sets in inclusion–exclusion. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/f9225a499f6304394ddace014fb5b18925eb45ce/01-canon/theorems/THM-577-symbolic-forbidden-arc-overlap-and-cap.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+<!-- provenance: slack-equation:1797282848.868639#3 -->
+### Equation context (1797282848.868639)
+
+- Current occurrence: In the fixed-chart exact-gap example the margin 3 is absent between 0 and 6. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/1ef39dd5054b26707d420ae1eb38e8f0c5729a48/abstract-concepts/gilbreath-overlap-unit-marked-rail-and-zero-cycle-torsion.md).
+- Unrelated archive occurrence: The Local Hopf source intake records the reported bound (3/10)ρ on the quadratic contribution, not a Gilbreath bound or an independent replay of the curvature proof. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e85391cdd2337901d73ebfabb95a368f02430b3a/05-knowledge/results/local_hopf_roundable_wilson_20261126/README.md).
+- Shared numeral only; no mathematical relationship is claimed.
