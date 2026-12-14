@@ -453,3 +453,7 @@ Shared numeral only.
 - [Math archive](https://github.com/eliottcassidy2000/math/blob/ab0beae0cfe5cf7af44d4ad93055df856a02cbe1/05-knowledge/results/hadamard_golay_centroid_full_linear_stabilizer_20261212.md): Weight-three corrections are an explicit part of the older Golay centroid chart.
 
 Shared numeral only.
+
+<!-- provenance: slack-equation:1797260783.286709#3 -->
+
+**Shared numeral only.** In [the seminar formula](https://app.slack.com/archives/C0CR5PHT4LR/p1797260783286709), 3 is a repeated fiber size in the (2,3,3) page-bonus type. In the unrelated [March Cayley-coordinate table](https://github.com/eliottcassidy2000/math/blob/864c31d3a1cdfb05a7ba675c71ed477d2b97a781/05-knowledge/results/special_constants_s116f.out), it is the exact output of Q(1/2)=3.
