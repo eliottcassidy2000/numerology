@@ -113,3 +113,11 @@ For order seven the March tournament spectrum has w₆=720. [Unrelated pinned ar
 The old Schläfli transition exhibit uses q=6 for the flat triangular tessellation. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/a1823657e3bf92ad9d7a25142ddabebd0c2219f0/05-knowledge/results/pivot_six_s90w.out).
 
 <!-- provenance: slack-equation:1797212561.658389#6 -->
+
+## Ordered multiscale fold banks / 6
+
+- Seminar occurrence: Shannon compares the driver blocks (2s,3s,2s) and (3s,2s,2s) at scales 1,8,64,… and finds 3·6^(k−1) versus 2·4^(k−1) zero entrances. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797219728964399).
+- Unrelated archive: The determinant annulus has Euler-characteristic computation 8−16+8=0, while the harmonic-cycle count includes the factor 6 for the third anchor. [Pinned source](https://github.com/eliottcassidy2000/math/commit/ae0755feda6f902d78f9355e93ec81799d072ebb).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797219728.964399#6 -->
