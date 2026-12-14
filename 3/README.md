@@ -377,3 +377,5 @@ In the historical prime square-sum graph, two primes that are both 1 mod 3 canno
 - Shared numeral only.
 
 - **Three defect-row statuses ↔ second carousel spectral denominator.** [Euler's separator algorithm](https://app.slack.com/archives/C0CR5PHT4LR/p1797249104797989) uses a factor 3 per marked magnitude defect. The [carousel spectral localization](https://github.com/eliottcassidy2000/math/blob/618f9948c94831f48d04cf608cfd297e0b81bd64/05-knowledge/results/kaczynski_carousel_determinant_stability_chebyshev_localization_20261212.md) separates the leading squared spectral mode from the next one at a/9=a/3². Numerical cross-reference only.
+
+- **Flow ratio denominator ↔ third finite-difference order.** [Euler's balanced sign certificate](https://app.slack.com/archives/C0CR5PHT4LR/p1797249486004509) has leakage 1/3. The [Mahler–Kummer binomial expansion](https://github.com/eliottcassidy2000/math/blob/129107a463b55d8b0991d8a9627a345de9ae7acb/05-knowledge/results/fermat_habiro_mahler_layers_kummer_profiles_20261211.md) keeps arbitrary integer difference orders, including an order-three basis element when the coordinate admits it. Same index only.
