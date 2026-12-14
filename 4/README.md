@@ -139,3 +139,9 @@ The Lonely Runner champion computation identifies 4 arcs in the stated gap set a
 The tournament switching Hessian controls Hamilton-path counts modulo 4. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/ae904975abbc3e14bd7524c3d58f97d1f201f95d/01-canon/theorems/THM-5139-the-endpoint-graph-of-a-switching-class-hamiltonian-cycle-parity-and-h-mod-four-are-quadratic-on-switching-classes.md).
 
 <!-- provenance: slack-equation:1797212120.346949#4 -->
+
+## slack-1797215923.894569 / 4
+
+- Seminar occurrence: The exceptional dyadic Kummer restriction at level 4 uses the fourth-power identity (1+i)^4=−4. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797215923894569).
+- Unrelated archive occurrence: Rank four in the A203069 XOR seam first permits a perfect parity-crossing kernel at width 16384. [Pinned source](https://github.com/eliottcassidy2000/math/commit/20b9483509f7f8b5885380e2a4ac7c7ecc29739e).
+- Shared numeral only.
