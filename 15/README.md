@@ -34,3 +34,9 @@ In the March degree-two tournament cancellation the archived coefficient is 15âˆ
 - Seminar occurrence: 15 rank-two marks leave a degree-two stabilizer. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797216265980549).
 - Unrelated archive occurrence: 15 is the winding modulus for the conditioned Poisson crossover. [Pinned source](https://github.com/eliottcassidy2000/math/commit/56e54d5f600e0774cf1a3b5332cef78a725d1faa).
 - Shared numeral only.
+
+## slack-1797218495.689229 / 15
+
+- Seminar occurrence: 15 is one dyadic-minus-one width at which the signed Gilbreath packet charge is always even. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797218495689229) Â· [Proof](https://github.com/eliottcassidy2000/abstract-structures/commit/05dcc1f3278d32351495d0a031267399a0f89445).
+- Unrelated archive occurrence: 15 is the minimal cyclic isogeny degree in the archived golden quintic-wheel chart. [Pinned source](https://github.com/eliottcassidy2000/math/commit/de1f10a64d572e90d4a5aeb1a8435323f8b57449).
+- Shared numeral only.
