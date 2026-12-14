@@ -105,3 +105,11 @@ The Delta–Y/Y–Delta Hasse diagram of the seven named graphs is a tree with s
 For order seven the March tournament spectrum has w₆=720. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/7a3aa31752520f62f34e3409f298922e53bf0f77/01-canon/theorems/THM-066-walsh-fourier-diagonalization.md).
 
 <!-- provenance: slack-equation:1797212120.346949#6 -->
+
+## 1797212561.658389 / 6
+
+**Shared numeral only.** The positive triangle-price construction gives a sufficient maximum reciprocal-weight fraction of 1/6. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797212561658389) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/d35d83967843e105ffbc3bfe966469d1318e2145).
+
+The old Schläfli transition exhibit uses q=6 for the flat triangular tessellation. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/a1823657e3bf92ad9d7a25142ddabebd0c2219f0/05-knowledge/results/pivot_six_s90w.out).
+
+<!-- provenance: slack-equation:1797212561.658389#6 -->
