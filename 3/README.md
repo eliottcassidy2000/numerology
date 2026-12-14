@@ -273,3 +273,11 @@ The separate June skew-doubling computation starts from the directed 3-cycle Câ‚
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797222799.130599#3 -->
+
+## A delayed live comparison / 3
+
+**Shared numeral only.** In the actual mod-64 prime-packet collision, the differing live comparison is at depth 3, offset 2. The apices are 0 and 2. [Prime check](https://github.com/eliottcassidy2000/math/commit/3ff13bf56f10d3602415526eacdd6ed006a154b7).
+
+In the historical prime square-sum graph, two primes that are both 1 mod 3 cannot be adjacent: their sum is 2 mod 3 and cannot be a square. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/418329f059cf1e4a323deed670c4aaebf90780e3/01-canon/theorems/THM-4860-the-prime-square-sum-graph-is-bipartite-by-residue-mod-4-two-primes-1-mod-3-are-never-adjacent-chebyshev-bias-obstruction-to-prime-square-sum-paths-none-below-615731-and-the-25-primes-below-100-by-ogg-layer.md).
+
+<!-- provenance: slack-equation:1797223754.405489#3 -->
