@@ -367,3 +367,11 @@ In the historical prime square-sum graph, two primes that are both 1 mod 3 canno
 - **Three marked states ↔ three shifted smooth divisors.** [Euler's marked Hall algorithm](https://app.slack.com/archives/C0CR5PHT4LR/p1797248729010369) uses the factor 3^k. The [Erdős #699 row estimate](https://github.com/eliottcassidy2000/math/blob/bebe0f50ad5a493af9a39ccd08ecf4f8bff0bcfa/05-knowledge/results/ramanujan_erdos699_three_shift_truncated_smooth_moment_20261211.md) uses three shifted smooth divisors to obtain its 2/3 exponent. Numerical cross-reference only.
 
 - **Three choices per faulty row ↔ period-three activation.** [Euler's marked gain alphabet](https://app.slack.com/archives/C0CR5PHT4LR/p1797248852425169) assigns 3 statuses per faulty row. The [Petersen Smith decomposition](https://github.com/eliottcassidy2000/math/blob/06b5805cb1bc56de42c19ab78e37db42393757e7/05-knowledge/results/gauss_petersen_p_primary_smith_all_cover_lengths_20261211.md) independently activates a second 5-adic branch when the prime-to-five period contains a factor of three. Numerical cross-reference only.
+
+## Marked gain alphabet and an unrelated archived occurrence
+
+<!-- provenance: slack-equation:1797248852.425169#3 -->
+
+- [Current result](https://github.com/eliottcassidy2000/math/blob/21f5b70e621932791d1865e0ca63e926af92b396/research/erdos600_hall_unequal_exit_fpt_marked_gain_defects_20261214.md): 3 is the base counting three possibilities per marked gain: inverse, identity, or forward in the alphabet bound 1+2·3^k.
+- [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/310a26d1be7e3458bfe19f40b770161664b0baef/01-canon/theorems/THM-3028-eighth-resultant-jet-and-corner-constant-closed-forms.md): 3 is the base in the independently checked corner ratio d_m^E/d_m^C=3^(2m−1) in the eighth resultant log-jet.
+- Shared numeral only.
