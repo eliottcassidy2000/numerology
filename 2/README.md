@@ -611,3 +611,9 @@ The separate July even-graph metagraph census reports α(E_n)=2^(n−4) across i
 - New occurrence: Gauss's local sufficient condition compares d with ⌈5k/2⌉+10; 2 is the denominator in its slope. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797238600231999).
 - Unrelated archive occurrence: The archived covering-margin Dedekind calculation uses two reciprocity descent steps because Φ₆≡1 modulo n. [Pinned record](https://github.com/eliottcassidy2000/math/blob/961a2fca5d161a490af28da454bd0bad2bf3e15b/07-reflections/the-barrier-residual-is-a-dedekind-sum-self-concordant-only-in-cotangent-form-kps.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797238962.239819 / 2
+
+- New occurrence: Hadamard’s shadow-free threshold charges ⌈k/2⌉ vertices above the fixed margin. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797238962239819).
+- Unrelated archive occurrence: The Petersen-edge Platonic comparison changes a free triple cover to one ramified at two points. [Pinned record](https://github.com/eliottcassidy2000/math/blob/56ce5582cf933823167c531e1e66badf088e5994/05-knowledge/results/nim39_fraction_dynamics_20261210/HOLONOMY-PLATONIC-COVERS.md).
+- Shared numeral only; no mathematical relationship is claimed.
