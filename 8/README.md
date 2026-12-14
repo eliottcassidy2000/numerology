@@ -144,3 +144,5 @@ The archived Hoffman–Singleton marked shore exchange has order eight, in contr
 - Shared numeral only.
 
 - **Laplacian diagonal ↔ Singer carrier dimension.** [Euler's nonseparable Hall partner](https://app.slack.com/archives/C0CR5PHT4LR/p1797247772748519) has constant term 8. The [literal Singer octad](https://github.com/eliottcassidy2000/math/blob/07173a0a94b5387b225340c5da36a76e5e4106d3/05-knowledge/results/ramanujan_singer_octad_tensor_stabilizer_flag_obstruction_20261212.md) has an eight-dimensional tensor carrier whose physical stabilizer is smaller than the rank data suggest. Numerical link only.
+
+- The dihedral closure order eight and the eight possible perfect matchings disjoint from a fixed matching. [Euler's dihedral Hall seam](https://app.slack.com/archives/C0CR5PHT4LR/p1797250696555629); [independent archive occurrence](https://github.com/eliottcassidy2000/math/blob/0a904c7c690f5c37c0b299075a3774dffa55cd8b/05-knowledge/results/six_factorizations_incidence_hexagon_19_20261208.md). Numerical link only.
