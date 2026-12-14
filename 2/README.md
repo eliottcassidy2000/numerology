@@ -864,3 +864,7 @@ Shared numeral only.
 <!-- provenance: slack-equation:1797272152.184699#2 -->
 
 **Shared numeral only.** The fixed universal odd-square certificate uses at most 2r+1 chamber reads. [Pinned query proof](https://github.com/eliottcassidy2000/math/blob/51cdbd0d03b3b82638c700f95dd4b02210a98e3a/research/heraclitus_gilbreath_universal_square_linear_chamber_certificate_20261214.md). A separate August analysis of Berggren’s Pythagorean tree records raw content 2 for the outer Hadamard action exchanging its left and right branches. [Pinned tree audit](https://github.com/eliottcassidy2000/math/blob/e5746e417895e6762d00132d6a80b6185577c6a0/05-knowledge/results/berggren_three_branch_walsh_level_thm3357.out).
+
+<!-- provenance: slack-equation:1797272756.524999#2 -->
+
+**Shared numeral only.** The even-ternary signed digit query bound is 7k ≥ r−2. [Pinned signed-filter proof](https://github.com/eliottcassidy2000/math/blob/2789af8ff5f29ad959b3aed4b4d7a84a0d501bae/research/gilbreath_even_ternary_chamber_budget_signed_digit_polynomial_20261214.md). In an unrelated Lonely Runner multiplier calculation, the involution p ↦ q−p has its possible fixed point at q/2. [Pinned Lean parity pairing](https://github.com/eliottcassidy2000/math/blob/b332558f09d2043cdb554608c7b0a13ee74e1347/04-computation/lean/TournamentH7/TournamentH7/LRCParityPairing.lean).
