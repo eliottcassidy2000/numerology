@@ -458,3 +458,9 @@ The older finite CM harmonic detector uses the squared central binomial factor i
 The archived Fibonacci cat-map computation verifies Q^(2n)=(-1)^n I mod F_n for n=1 through 60. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/9f5abf3a3b675219e5303b478c4c017ce6c26b77/04-computation/experiments/chessboard_weave_20261006_fib_catmap.out).
 
 <!-- provenance: slack-equation:1797216688.586909#2 -->
+
+## Gilbreath reset / 2
+
+- Seminar occurrence: Euler’s optimal freely chosen reset length is ceil(log₂(floor(d/2)+1)). [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797219200914849).
+- Unrelated archive: The balanced-split/matching Smith chart at six axes has nine invariant factors equal to 2. [Pinned source](https://github.com/eliottcassidy2000/math/commit/e42f286c93e86fb281be8674b67c64264256f5f3).
+- Shared numeral only.
