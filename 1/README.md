@@ -349,3 +349,27 @@ A separate July Lonely Runner commensuration lemma fixes r=1/14 and proves exact
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797223641.300189#1 -->
+
+## Short register forecast / 1
+
+- [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797224183251439): one success gives the linear wrapped-Gamma term L/8.
+- Unrelated archive occurrence: In 6174=2¹·3²·7³, 1 is the exponent of the prime 2. [Pinned source](https://github.com/eliottcassidy2000/math/commit/9ba59333f34bcdd3afdeb148af6455a7ba2c4902).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797224183.251439#1 -->
+
+## Short register forecast / 1
+
+- [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797224148869999): the short marked Gamma distribution has unit rate.
+- Unrelated archive occurrence: At x=1 the archived cubic transfer polynomial becomes the tribonacci polynomial. [Pinned source](https://github.com/eliottcassidy2000/math/commit/4f7305781218386182a680f7e11c0bd2b45408a9).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797224148.869999#1 -->
+
+## Short register forecast / 1
+
+- [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797224381047129): the sparse packet expansion is for the overlap 1−TV.
+- Unrelated archive occurrence: The Petersen adjacency spectrum has a top eigenspace of dimension one. [Pinned source](https://github.com/eliottcassidy2000/math/commit/63c2393c477079a2888ee62fe10928ef43b5e6ee).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797224381.047129#1 -->
