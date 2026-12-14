@@ -22,3 +22,11 @@
 <!-- provenance: slack-equation:1797252038.463099#24 -->
 
 - **24, winding padding ↔ an unrelated archive count.** In [Euler’s mixed-prime templates](https://app.slack.com/archives/C0CR5PHT4LR/p1797252038463099), 24 is the raw degree in both templates. Independently, [the older math archive](https://github.com/eliottcassidy2000/math/blob/8c626077a7544d289bc6145220a3e0192b0c98bb/05-knowledge/results/tau_and_360.out) records that 24 counts the positive divisors of 360. Shared numeral only.
+
+## Erasure-robust binary palette / quaternionic unit shell
+
+- Seminar occurrence: 24 is the exact minimum size reported for the two-bank, one-erasure palette in residue degree 7. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/d900faa7985ed788f442234a3a1856f9f466788d/research/two_bank_frobenius_palettes_one_erasure_walsh_bounds_20261214.md).
+- Unrelated archive occurrence: the unit shell of the Hurwitz order is the 24-vertex 24-cell, whose full unit configuration, unlike the separate grid portions, is a 5-design. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/a56b4584abf06d28cf1f9f8fe1723b1ab1a31705/01-canon/theorems/THM-4826-which-grid-carries-a-norm-shell-one-to-two-split-cubic-character-of-two-centred-units-complete-the-quartic-designs-four-eisenstein-fourth-powers-miss-five-mod-eight.md).
+- Shared numeral only; the unit shell is not a deletion-robust palette in the cited sense.
+
+<!-- provenance: slack-equation:1797269080.568769#24 -->
