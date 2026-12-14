@@ -435,3 +435,7 @@ An independent October unit-connector screen used house at most 3 to select 220 
 **Shared numeral only.** 3 is the coefficient of k in 3k+7 fiber sizes. [Peer proof](https://github.com/eliottcassidy2000/math/blob/17db613265c075264f14d3337a654562c1166496/research/erdos600_exact_score_fiber_alphabet_w1_hard_linear_clique_reduction_20261214.md).
 
 In the archived bounded Lonely Runner scan, ratio three reappears after excluding the solved family: for example (2,5,15) has 15=3·5. That is a finite-scan observation. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/62e08b43340be8db4919fb94b245e4db20d69744/07-reflections/lrc-n4-13q-family-next-obstruction-s553.md).
+
+<!-- provenance: slack-equation:1797256194.377509#3 -->
+
+- In [the seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797256194377509), 3 is the coefficient of k in the older palette size. In [independent archive work](https://github.com/eliottcassidy2000/math/blob/ffb97a69efdcef7b9c2e2e7e34eac05f552abed3/05-knowledge/results/session138_stability_and_actual_contexts_20261102/stability/TRIANGLE_VARIANCE.md), three variance coordinates index the Bernstein calculation. Shared numeral only.
