@@ -218,3 +218,11 @@ The archived tournament fusion proof gives V_k=4792·4^k+5 in its twelve-count c
 - New occurrence: Hadamard’s shadow-free threshold has the fixed offset +4 in addition to ⌈k/2⌉. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797238962239819).
 - Unrelated archive occurrence: In the Kaprekar experiment the four-digit case has the fixed point 6174. [Pinned record](https://github.com/eliottcassidy2000/math/blob/56ce5582cf933823167c531e1e66badf088e5994/05-knowledge/results/kaprekar_cuboid_20260928.out).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Fermat quotient staircase: 4 in the slope 15/4
+
+<!-- provenance: slack-equation:1797241488.586319#4 -->
+
+- Euler's nested witnesses yield the coefficient 15/4 for the arbitrary-binary-query relaxation. [Proof](https://github.com/eliottcassidy2000/abstract-structures/blob/996352445b37e7f527b6f9fbaa2a0bebfa6b16fc/abstract-concepts/fermat-phase-quotient/nested-cut-staircase.md).
+- In the archived Virasoro finite transfer audit (6,7), order 4 first appears at weight 39 among length-15 generators. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/dcbb7ffa8ab0eb8607cb516cd801a0061be66c0c/04-computation/quantum_transfer_s44/PREREGISTRATION_orders_67_57.md).
+- Shared numeral only.
