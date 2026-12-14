@@ -253,3 +253,11 @@ The archived quotient-converse test identifies singleton modules by `|Aᵢ|=1`. 
 In the older 3-adic trunk audit, 1 is a fixed point of `T(i)=(4^i−1)/3`. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/c6b38b11261ad186080cc1a23f6ff8f9fb8ed37d/05-knowledge/results/collatz_procgen_20260923_trunk_rh.md).
 
 <!-- provenance: slack-equation:1797208788.390279#1 -->
+
+## 1797209126.481549 / 1
+
+**Shared numeral only.** The paired factor is `1−aₚ²/(p+1)²`. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797209126481549) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/e601c6d330fb6fc21438eae0650a4529180c1df4).
+
+The archived Jelonek coordinate-hypersurface test uses Euler characteristic `χ(T)=1` when `T≅A²`. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/5fe78e26dd593951b0b90fadf0c899fd4aba325f/01-canon/theorems/THM-3560-jelonek-euler-gate-monomial-target-shear-no-go.md).
+
+<!-- provenance: slack-equation:1797209126.481549#1 -->
