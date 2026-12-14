@@ -60,3 +60,11 @@ In the March degree-two tournament cancellation the archived coefficient is 15�
 <!-- provenance: slack-equation:1797252662.855429#15 -->
 
 - **15, sheet spectrum ↔ an independent archive occurrence.** In the [seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797252662855429), 15 is the one product in the split 14|15. In [older math work](https://github.com/eliottcassidy2000/math/blob/8c626077a7544d289bc6145220a3e0192b0c98bb/05-knowledge/results/tau_and_360.out), 15 appears as a positive divisor of 360. Numerical link only.
+
+## Gilbreath seam alias / Lonely Runner deletion denominator
+
+- Current occurrence: actual consecutive-prime packets with half-gap triples (12,30,12) and (27,30,12) give first seams 0 and 15, with equal residue colors and the same comparison signs. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/fe27d770c262129673517bfcafbe2b6453785a2f/research/hardy_gilbreath_hot_rib_seam_color_collision_20261214.md).
+- Unrelated archive occurrence: removing speed 1 from the Lonely Runner test set {1,…,13} gives the maximin value 2/15; here 15 is a denominator in an angular spacing calculation. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/a56b4584abf06d28cf1f9f8fe1723b1ab1a31705/01-canon/theorems/THM-873-mu6-spine-tight-locus.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797264408.603999#15 -->
