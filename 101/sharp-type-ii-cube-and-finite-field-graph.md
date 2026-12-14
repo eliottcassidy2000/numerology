@@ -1,0 +1,4 @@
+# 101: sharp Type II cube and finite-field graph order parameter
+
+- [Neményi's cubic-cutoff example](https://github.com/eliottcassidy2000/math/blob/b2555d777f3429b445c774b3619e1b68ddc68f78/research/erdos_straus_fresh_power_cubic_cutoff_and_small_base_cubes_20261214.md) uses q=101=10²+1, m=102 and D=101³. The [equality classification](https://github.com/eliottcassidy2000/math/blob/79a9d2d7d7d9852a4b172cc96596348d8466baaa/research/erdos_straus_fresh_power_cubic_cutoff_equality_vieta_20261214.md) makes (91,111) the unique unordered compatible pair.
+- In the [archived G_q graph audit at the prime cluster 101,103,107,109](https://github.com/eliottcassidy2000/math/blob/e87e2746229f7873e2ed0b7e218b73eb388a2c93/04-computation/experiments/logic4_20261012/audit_B_gq_census_101_199.out), the q=101 graph has 10,201 vertices and a computed 2,081,004-element automorphism group. Here 101 is the field size, not a fresh valuation base.
