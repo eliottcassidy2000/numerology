@@ -97,3 +97,10 @@ The tournament Walsh expansion is treated at order n=7, with constant term w₆=
 - **Current occurrence:** the number of binary visible ports. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797229849288479).
 - **Unrelated archive occurrence:** the final order in the independent wiggly-versus-complement edge-overlap table. [Pinned source](https://github.com/eliottcassidy2000/math/blob/8eb9c0475d21ac727db3162616c6d158f206c2bb/05-knowledge/results/edge_overlap_n3_7.md).
 - Same numeral only.
+
+### 7 in a forced divisor-row count and an unrelated archive
+<!-- provenance: slack-equation:1797230399.596259#7 -->
+
+- [Euler’s divisor-phase calculation](https://github.com/eliottcassidy2000/abstract-structures/commit/47cdee7ce4d4ab383f2867e0f17a58d875dc71b4): Seven is an attained value in the single-marker exact core.
+- [Unrelated math archive](https://github.com/eliottcassidy2000/math/blob/a8a02087f7feaac2ae87d22043309eef3ed8c46b/04-computation/simplex_cube_hadamard.py): March 14 inscribed simplices: the order-eight Sylvester matrix yields a regular seven-simplex in the seven-dimensional cube after normalizing and deleting the constant column.
+- Shared numeral only; neither occurrence supports the other result.
