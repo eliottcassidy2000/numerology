@@ -1,0 +1,6 @@
+# 28: a necessary read count and a sufficient geometric patch
+
+- **Fermat phase recovery.** The [nested quotient-cut staircase](https://github.com/eliottcassidy2000/abstract-structures/blob/996352445b37e7f527b6f9fbaa2a0bebfa6b16fc/abstract-concepts/fermat-phase-quotient/nested-cut-staircase.md) requires at least **28** extra binary slots to correct nine wrong replies while retaining the original ten large-prime slots and the two named XOR slots. This is a lower bound, not a 28-slot construction.
+- **Earlier archive.** The 2026-06-07 [unit-distance result, THM-431](https://github.com/eliottcassidy2000/math/blob/149f407cda875150113576629b735e9b52a98a0d/01-canon/theorems/THM-431-u21-equals-57-and-the-3N-floor-tightens-to-25-28.md) records an explicit **28**-point planar patch in Engel's Moser lattice with 85 unit distances, one above three times the vertex count. This is an upper bound on the first such size, not a proof that 28 is minimal.
+
+**Numerical echo, not a transfer.** The first certificate sums forced separations against a per-column maximum. The second exhibits an actual configuration with enough Euclidean contacts. In particular the two appearances of 28 point in opposite directions.
