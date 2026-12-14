@@ -415,3 +415,7 @@ An independent October unit-connector screen used house at most 3 to select 220 
 <!-- provenance: slack-equation:1797253905.808179#3 -->
 
 - **3, seminar equation ↔ independent archive use.** In [the seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797253905808179), 3 is the first cube dimension without a constant horizontal mark. In [older math work](https://github.com/eliottcassidy2000/math/blob/17fec889c635afcdee6d7750133e3a2f18e07287/research/berggren-pythagorean-moore-observer-lag.md), the Berggren rail has a three-cycle before its Pythagorean read moves. Shared numeral only.
+
+<!-- provenance: slack-equation:1797255425.559879#3 -->
+
+- [Euler's center-sign decoder](https://app.slack.com/archives/C0CR5PHT4LR/p1797255425559879) uses base 3 because each center admits three signs. The [older sandpile/even-graph archive](https://github.com/eliottcassidy2000/math/blob/d4cc622a8ffbb79ca033ab3244da9fca3c805733/07-reflections/three-avenues-even-graph-cycle-sandpile-cut-zeta-spectrum-through-the-observer-opus-20260630.md) independently records 3 as the binary cycle-space dimension of K₄. Shared numeral only.
