@@ -5,3 +5,11 @@
 - Shared numeral only. The first counts graph roots, the second is a ring size.
 
 <!-- provenance: slack-linked-proof:1797189170.220449#105 -->
+
+## Seven-gap seam period / Gaussian eighth moment
+
+- New occurrence: for the specified maximal seven-gap prime packet, the forbidden seam classes are 30 and 36 modulo 105. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/832760b337e78e904895281c5f95c5a17cb62d00/research/hardy_gilbreath_seven_gap_exact_seam_spectrum_20261214.md).
+- Unrelated archive occurrence: a real standard Gaussian satisfies E[Z^8]=105. This is the scalar eighth-moment reference in the archived octavian shell comparison. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/a56b4584abf06d28cf1f9f8fe1723b1ab1a31705/05-knowledge/results/matching_105_210_octavian_shell_switch_20261130/README.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797265276.308499#105 -->
