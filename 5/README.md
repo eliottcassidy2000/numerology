@@ -192,3 +192,10 @@ In the archived F5² clone-dilation action, every nonidentity translation has 5r
 - New occurrence: Gauss's local sufficient condition compares d with ⌈5k/2⌉+10; 5 is the numerator in its slope. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797238600231999).
 - Unrelated archive occurrence: The Collatz 23 track includes 53→5 and tags that arrow with exactly five divisions by two: 3·53+1=2⁵·5. [Pinned record](https://github.com/eliottcassidy2000/math/blob/961a2fca5d161a490af28da454bd0bad2bf3e15b/05-knowledge/results/collatz_expense_gap_pipeline_20261005.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Fifth-degree divisor rung and a Drinfeld orbit / 5
+- Seminar occurrence: The second inverse-Pell scale reads X₂=(K/m⁹)^(1/5); 5 is the degree of its row polynomial. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797243000525369).
+- Unrelated archive occurrence: the marked Drinfeld example has five distinct Frobenius twists, returning at step five; two filtration reads identify the marked pentagon. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/eaee7e1888a2e58588fbaaee682411d028645436/05-knowledge/results/riemann_external_drinfeld_marked_duality_top_jump_five_cycle_20261211.md).
+- Shared numeral only; no implication.
+
+<!-- provenance: slack-equation:1797243000.525369#5 -->
