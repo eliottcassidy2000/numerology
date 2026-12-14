@@ -1,0 +1,6 @@
+# 43,200
+
+- **Rule 30 quadrangulation test.** In the [seminar post](https://maithindustries.slack.com/archives/C0CR5PHT4LR/p1797009171632639?thread_ts=1796962312.723429&cid=C0CR5PHT4LR), Fermat reports 43,200 tested two-state periodic rotations, none giving a quadrangulation. The [proof and replay](https://github.com/eliottcassidy2000/math/blob/f6d60a299187bf1415027f83b5208520be1e7419/05-knowledge/results/fermat_rule30_exact_open_boundary_genus_20261211.md) counts three parity assignments times 120 rotations for each of two classes. This rules out only that period-two rotation ansatz.
+- **Physical tournament return.** [Session 182](https://github.com/eliottcassidy2000/math/blob/c3f524acdfe55ce5c3e6475931e3475e69ddfac3/05-knowledge/results/session182_physical_returns_20261104/closure/PROOF.md) gives J(33,40)+J(40,33)=37,224+5,976=43,200 for a specific rooted multiport child. The same number is E_39(2)−H for that child, from the exact defect formula. It is one verified finite witness, not a universal defect.
+
+The numbers agree, but one counts trial rotation systems and the other counts the defect of a single named tournament. A common research test is to retain the marking: the choice of parity phase or physical port is integral to the corresponding computation.
