@@ -436,3 +436,9 @@ The archived Cayley boost trichotomy uses the product 84=2·42 in its first colu
 In the older Petersen shore-swap calculation, the common affine slope must be ±2 in F₅, giving a shore exchange of order four. The sign means either allowed slope, not a square exponent. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/05c684ba42f53102337ca6a224b16557d622beef/05-knowledge/results/moore_pisano_shore_swap_20261202/README.md).
 
 <!-- provenance: slack-equation:1797213155.163279#2 -->
+
+## slack-1797215696.537649 / 2
+
+- Seminar occurrence: Hadamard’s unmarked Tate ambiguity is multiplication of thickness by powers of p². [Slack report](https://app.slack.com/archives/C0CR5PHT4LR/p1797215696537649) · [Proof](https://github.com/eliottcassidy2000/math/commit/3e370b8beaefa74bcb2357021bb54444c4575f36).
+- Unrelated occurrence: in the Collatz-rooted tournament archive, **2-block inflation** multiplies path counts by factors that are not powers of two. [Pinned archive index](https://github.com/eliottcassidy2000/math/commit/d8b5f20eddca952d13f67c25656076ad87c9d42f).
+- Shared numeral only: square-rescaling exponent versus a two-vertex block size.
