@@ -56,3 +56,7 @@ In the March degree-two tournament cancellation the archived coefficient is 15âˆ
 - Shared numeral only: a period over numerators is not a graph order.
 
 <!-- provenance: slack-equation:1797250085.281299#15 -->
+
+<!-- provenance: slack-equation:1797252662.855429#15 -->
+
+- **15, sheet spectrum â†” an independent archive occurrence.** In the [seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797252662855429), 15 is the one product in the split 14|15. In [older math work](https://github.com/eliottcassidy2000/math/blob/8c626077a7544d289bc6145220a3e0192b0c98bb/05-knowledge/results/tau_and_360.out), 15 appears as a positive divisor of 360. Numerical link only.
