@@ -868,3 +868,7 @@ Shared numeral only.
 <!-- provenance: slack-equation:1797272756.524999#2 -->
 
 **Shared numeral only.** The even-ternary signed digit query bound is 7k ≥ r−2. [Pinned signed-filter proof](https://github.com/eliottcassidy2000/math/blob/2789af8ff5f29ad959b3aed4b4d7a84a0d501bae/research/gilbreath_even_ternary_chamber_budget_signed_digit_polynomial_20261214.md). In an unrelated Lonely Runner multiplier calculation, the involution p ↦ q−p has its possible fixed point at q/2. [Pinned Lean parity pairing](https://github.com/eliottcassidy2000/math/blob/b332558f09d2043cdb554608c7b0a13ee74e1347/04-computation/lean/TournamentH7/TournamentH7/LRCParityPairing.lean).
+
+<!-- provenance: slack-equation:1797275743.144249#2 -->
+
+**Shared numeral only.** The actual-gap wheel bound uses 2B turns to force one-period sums into the product of odd wheel primes up to B. [Pinned wheel obstruction](https://github.com/eliottcassidy2000/math/blob/ef03868fe743190a1bef092d6906d355269f5065/research/gilbreath_actual_gap_wheel_period_obstruction_and_quadratic_barrier_20261214.md). An unrelated archived ternary-ready tournament root has the two-birth Hamilton-path update h′=h+2F, where F counts marked path covers. [Pinned root classification](https://github.com/eliottcassidy2000/math/blob/4ed40bd587d0939c0c4083f5ef59ffd185cefeca/05-knowledge/results/two_entry_funnels_20261103/READY.md).
