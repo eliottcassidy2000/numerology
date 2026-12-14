@@ -54,3 +54,11 @@ Under u=q², the polynomial 3u²+2u+3 has discriminant −32; this is a signed q
 - Shared numeral only; no implication.
 
 <!-- provenance: slack-equation:1797243339.656409#32 -->
+
+## One-short suffix taps and a unit-distance patch / 32
+
+- Current occurrence: 32 is one address in Euler’s tuple (32,45,54) of second half-gap bit taps. Each decision-changing pair in the fixed suffix differs on two of those three taps. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/08c4e44496c11a8bd1d552f4171dfeeb0ab80a8d/cards/marked-ray-escape/gilbreath-cap14-suffix-hazard-noisy-taps.md).
+- Unrelated archive occurrence: the unit-distance computation matches a 32-point Eisenstein norm-seven patch with 97 edges, one above 3·32. A constructive finite result, not the globally smallest such patch. [Pinned computation](https://github.com/eliottcassidy2000/math/blob/6f015610efee968422d37f748c98fdc1fc254f8a/05-knowledge/results/unit_distance_3n_crossover_families_s4.out).
+- Shared numeral only; no mathematical relationship is claimed.
+
+<!-- provenance: slack-equation:1797289719.489999#32 -->
