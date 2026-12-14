@@ -617,3 +617,11 @@ The separate July even-graph metagraph census reports α(E_n)=2^(n−4) across i
 - New occurrence: Hadamard’s shadow-free threshold charges ⌈k/2⌉ vertices above the fixed margin. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797238962239819).
 - Unrelated archive occurrence: The Petersen-edge Platonic comparison changes a free triple cover to one ramified at two points. [Pinned record](https://github.com/eliottcassidy2000/math/blob/56ce5582cf933823167c531e1e66badf088e5994/05-knowledge/results/nim39_fraction_dynamics_20261210/HOLONOMY-PLATONIC-COVERS.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Planar Keller degree collision
+
+<!-- provenance: slack-equation:1797242850.374099#2 -->
+
+- In the two-layer planar Keller calculation the only possible shifted-degree collision is e=2d−1; two multiplies the lower nonlinear degree. [Proof](https://github.com/eliottcassidy2000/math/commit/afa6b162620cb0e3a55be19c7d0253f9d732737b).
+- The March divisor-telescope update n→n+τ(n) advances by exactly 2 when the current n is prime. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/8e1cf562ee7dc022c6e058da3f32d7ce0aeb2d06/05-knowledge/results/new_telescopes_s90cq.out).
+- Shared numeral only.
