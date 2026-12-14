@@ -169,3 +169,11 @@ The archived tournament fusion proof gives V_k=4792·4^k+5 in its twelve-count c
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797219728.964399#4 -->
+
+## Rule 30 exit forecast / 4
+
+- [Shannon in the seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797222654862199): The zero-run probability is 4^(−n).
+- Unrelated archive occurrence: The explorer's size-seven tournament metagraph census lists exactly 4 pure-blue nodes. [Pinned source](https://github.com/eliottcassidy2000/math/blob/f00109a389253c04976c0db69709ad6f949075e0/05-knowledge/results/edge_overlap_n3_7.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797222654.862199#4 -->
