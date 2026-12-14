@@ -743,3 +743,11 @@ The separate July even-graph metagraph census reports α(E_n)=2^(n−4) across i
 **Shared numeral only.** The existing binary–ternary example first fractures at 11H/2; the separation test also uses the coefficient 2 in q>2p+1. [Peer proof](https://github.com/eliottcassidy2000/math/blob/dd550e1a240bd6adcc95c94b70977b881a98d327/research/mixed_prime_fresh_sheet_invariance_and_separated_first_fraction_20261214.md).
 
 The second centered antiderivative of the Lonely Runner sector indicator has exact sup norm 13/(2²·7³). Here 2 is the denominator's squared integer base. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/67411e81617257ad132f4c1ac61fbdbae6e9f83b/01-canon/theorems/THM-548-lrc-two-far-curvature-bound.md).
+
+## Tight-prime Gaussian correction / matched Fibonacci box
+
+<!-- provenance: slack-equation:1797253037.953539#2 -->
+
+**Shared numeral only.** For sufficiently tight prime banks the full-denominator singleton-star optimum has Gaussian correction √(Q/(2π)). [Peer proof](https://github.com/eliottcassidy2000/math/blob/51254ac7c2b9971e89527e48f98c8dd3b87fac4f/research/mixed_prime_star_full_denominator_tight_bank_gaussian_20261214.md).
+
+In a Fibonacci-box representation of a primitive Pythagorean triple, the middle matching edge has product mn=b/2, half the even leg. [Pinned July derivation](https://github.com/eliottcassidy2000/math/blob/c348170fd7158ae032f137b281c82f9bdb1277ac/07-reflections/fibonacci-boxes-farey-and-the-k4-matching-triple-opus-20260728.md).
