@@ -641,3 +641,11 @@ The separate July even-graph metagraph census reports α(E_n)=2^(n−4) across i
 - The port height is quadratic in the number r of arms. [Proof](https://github.com/eliottcassidy2000/math/commit/15533ad139e1c8efeb0f210af6d5aeac7586221c).
 - In the archived taxicab tournament chart, a diamond of radius r has diameter 2r. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/169b72826a3e0bb6b42837e8a10d05933510723f/07-reflections/taxicab-geometry-and-pi.md).
 - Shared numeral only.
+
+## 2: star moments and an independent archive
+
+<!-- provenance: slack-equation:1797243644.555309#2 -->
+
+- [Seminar star calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797243644555309): The growth term uses r² and the centered moment uses 2h marks.
+- [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/a81a726d0e4d6e6afd13be46c553617ea58b2595/07-reflections/grid-invisible-pinches-are-lemniscate-nodes-kps-S107.md): The fixed Lonely Runner pinch is read as two crossing branches of a lemniscate node.
+- Shared numeral only.
