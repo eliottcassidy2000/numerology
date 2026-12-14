@@ -241,3 +241,11 @@ The recovered tournament fusion proof gives the renewable bank’s marked C1 pac
 The archived Lonely Runner connected-cascade calculation separately isolates the t=3 multiplicative box count from inherited pair deviations. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b41a1fce4a08bfeb6e3393f5f150d6a3b9436dfe/01-canon/theorems/THM-684-t3-connected-cascade.md).
 
 <!-- provenance: slack-equation:1797219751.477599#3 -->
+
+## Prime-3 marked palindrome / 3
+
+**Shared numeral only.** At the fixed start 3, interior gaps of a hypothetical palindromic prime packet must vanish mod 3. [Marked wheel proof](https://github.com/eliottcassidy2000/abstract-structures/blob/6dcca08e71434cd4275e75e8a00c17d50ac95943/abstract-concepts/gilbreath-palindromic-wheel-count-and-prime-three-anchor.md).
+
+The archived tournament skeleton theorem uses the parity of t₃, its directed 3-cycle count, as the bipartition color at odd order. [Unrelated pinned THM-059](https://github.com/eliottcassidy2000/math/blob/12965f060df81a1fc5bcf025ed010098990c4551/01-canon/theorems/THM-059-bipartite-skeleton.md).
+
+<!-- provenance: slack-equation:1797219894.917759#3 -->
