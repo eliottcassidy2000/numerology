@@ -1,0 +1,3 @@
+# 128: prolongable clock lifts and realizable cubic supports
+
+**Coincidence, not implication.** [Neményi's eight-cycle profile](https://app.slack.com/archives/C0CR5PHT4LR/p1797286981388919) starts at 128 finite lifts before prolongation narrows the retained states. [THM-4350](https://github.com/eliottcassidy2000/math/blob/98cd373e82ea4772d623b3fb30352012e4adfd44/01-canon/theorems/THM-4350-first-normal-owner-cubic-infinity-exit-planar-jacobian-extinction.md) instead counts 128 exact active supports in its cubic-corner owner-fan computation, excluding 208 additional synthetic supports. A p-adic lift census and a coupled polynomial-support count are different mechanisms.
