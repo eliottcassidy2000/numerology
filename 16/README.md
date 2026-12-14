@@ -73,3 +73,11 @@ The March five-vertex tournament path formula has constant summand 120/16 before
 - In Parmenides' exact shadow ledger the sufficient allowance is 16 exterior sites for 5 free neighbors. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/940a9148bc983ab49db263f3c8a3618557cfb822/erdos-151/marked-shadow-distinct-pairs-and-repeat-matching.md).
 - The separate Gleason-discriminant modular-form bridge has normalization factor 16. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/1a53c9c91f1a898914f1d5b7cd1af74e1b28a359/01-canon/theorems/THM-486-eta-discriminant-bridge.md).
 - Shared numeral only.
+
+## Clebsch support ceiling and Golay phase block
+
+<!-- provenance: slack-equation:1797239601.213829#16 -->
+
+- New occurrence: 16 simple parents support exactly 40 triangle-free, K_(2,3)-free edges at most; Clebsch attains it. [Seminar proof](https://github.com/eliottcassidy2000/math/commit/181e191303fadd66df465c9ae6bc76f5ca2fa27b).
+- Independent archived occurrence: the Golay octad complement carries 16 addresses that split across parallel affine three-spaces. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/1f0b14377aef44453e1610abb91c94a95929fd05/05-knowledge/results/micro_macro_descent_atlas_20261205/GOLAY-BOTT-AND-THE-PRECISION-SAFE-INFINITE-TOURNAMENT.md).
+- Shared cardinality only; the Golay marking does not provide the support-edge extremum.
