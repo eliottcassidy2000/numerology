@@ -913,3 +913,10 @@ Shared numeral only.
 - Current occurrence: The lower-total pair contributes the exponent 2 in the retained-state bound O((1+rW)²(r+1)). [Pinned proof](https://github.com/eliottcassidy2000/math/blob/004e7ca3ede890dde810b81df697f1ed88a4d374/research/gilbreath_wheel_chain_pareto_and_symbolic_radius_inverse_20261214.md).
 - Unrelated archive occurrence: In the dyadic totient fiber formula A(2^a)=2c(a)+∑_{0≤h<a}c(h), the coefficient 2 counts the two choices of the 2-part at zero exponent contribution. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/f9225a499f6304394ddace014fb5b18925eb45ce/05-knowledge/results/session219_fermat_totient_chanpak_20261107/totient/FERMAT_FIBER_TRANSFERS.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+<!-- provenance: slack-equation:1797283142.092119#2 -->
+### Equation context (1797283142.092119)
+
+- Current occurrence: The strict dyadic three-label fold reads ±(1,−2,1), with −2 on the midpoint. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/ca8c9bf0807493562979d71522b674a949ff7fa0/research/ramanujan_gilbreath_dyadic_three_label_fold_marks.md).
+- Unrelated archive occurrence: The mixed-power Lonely Runner speed row for base p/q=3/2 has maximum loneliness 2/5 at every nontrivial level, in the archived finite-prefix family. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e85391cdd2337901d73ebfabb95a368f02430b3a/01-canon/theorems/THM-3848-rational-base-prefix-atom-tree-and-lonely-runner-separation.md).
+- Shared numeral only; no mathematical relationship is claimed.
