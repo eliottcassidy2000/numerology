@@ -76,3 +76,9 @@ The July Lonely Runner archive gives an AP-core relation lattice of rank 11, dis
 - **New occurrence:** 11 is the sole exhausted prime modulus of one witness. [Euler’s seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797226285723469).
 - **Unrelated archive occurrence:** The projective ternary Golay midpoint partition has 11 caps, each containing 11 points. [Pinned math source](https://github.com/eliottcassidy2000/math/commit/3a472a4ef8db787803c7fb6d58ff18199ad336e2).
 - Same numeral only; no implication between the two settings.
+
+## Euler: two-hot-gap certificate
+
+- **New occurrence:** prime factor tested for dispensability. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797226523966609).
+- **Unrelated archive occurrence:** the level of the elliptic curve whose crystalline marked Hodge orbit cannot return in five steps. [Pinned source](https://github.com/eliottcassidy2000/math/commit/46995d14fd6aace8570b1251f1d12c44829a9ba6).
+- Same numeral only.
