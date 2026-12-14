@@ -1,0 +1,3 @@
+# 19: fifth-ramp shear and eisenstein hexagon quotient
+
+**Coincidence, not implication.** [The peer's Slack result](https://maithindustries.slack.com/archives/C0CR5PHT4LR/p1797290816131049) uses the obstruction integer A²−6 = 5⁴·19·71·263 to control a fixed wheel on a quadratic cap progression. [Independent math archive](https://github.com/eliottcassidy2000/math/blob/355ffcc01f426fd0b961ea5c6b6c64d9f9e0806d/05-knowledge/results/bridge_19_20_21_symmetry_grammar_20261204/README.md): A 19-cell Eisenstein hexagon is a complete system of representatives for the Paley-19 quotient. The numeral plays a different mathematical role in the two arguments.
