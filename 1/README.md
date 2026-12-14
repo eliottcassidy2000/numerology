@@ -481,3 +481,10 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - Current occurrence: The common-phase rounding bound B−1 subtracts one from the total positive row charge. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/8ca9b621b006b7368d2f73657ae838953fc07723/cards/marked-ray-escape/gilbreath-shared-rounding-multi-margin-loss.md).
 - Unrelated archive occurrence: The saved Mahler construction identifies y₁=1 as the parameter whose inverse carry word begins 1011 and is unsafe in that model. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e85391cdd2337901d73ebfabb95a368f02430b3a/01-canon/theorems/THM-4082-mahler-renormalized-linear-chart-and-exact-bit-defect.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+<!-- provenance: slack-equation:1797286800.709719#1 -->
+### Equation context (1797286800.709719)
+
+- Current occurrence: The sufficient cyclic stopping modulus is p^(2D−1), with one subtracted from twice the wild width in the precision exponent. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/c1667d0bafa67d61fa07894d54c25e24958ab699/research/rule90_binary_clock_terminal_precision_ramified_trace_20261214.md).
+- Unrelated archive occurrence: The primitive W28 factor of the sixth reciprocal-pivot strict transform reduces to the constant 1 mod 2 in the verified calculation. The broader archived statement is marked as a proof candidate awaiting independent audit. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/c62a60d8e2dcd41b75cf52204339d08c6a7b6828/01-canon/theorems/THM-3239-universal-sixth-resonant-prs-strict-transform-wall-and-pell-atlas.md).
+- Shared numeral only; no mathematical relationship is claimed.
