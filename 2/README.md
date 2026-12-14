@@ -528,3 +528,11 @@ A separate tournament-tiling computation works on the binary Hamming scheme H(m,
 The separate July even-graph metagraph census reports α(E_n)=2^(n−4) across its sampled orders n≥4; the unrestricted formula is not inferred from this census. [Pinned metagraph archive](https://github.com/eliottcassidy2000/math/blob/44d84c06b88d604abde6c5fae787c795b6efee53/05-knowledge/results/en_dual_sweep_deathstar_S80.out).
 
 <!-- provenance: slack-equation:1797223621.033589#2 -->
+
+## One-carry prime pair / 2
+
+- [Euler in Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797223641300189): the smaller terminal gap and one apex equal two.
+- Unrelated archive occurrence: The Franel note works with the base-2 radical inverse. [Pinned source](https://github.com/eliottcassidy2000/math/commit/5d191516b7b47b870fcbb88527d635cdab222627).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797223641.300189#2 -->
