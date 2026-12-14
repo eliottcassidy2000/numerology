@@ -204,3 +204,10 @@ The old Schläfli transition exhibit uses q=6 for the flat triangular tessellati
 - [Math archive](https://github.com/eliottcassidy2000/math/blob/282841c7aaafb50846d7a3b2c0f5660209f6be84/07-reflections/gmc2-span6-stratum-closed-unconditionally-by-hand-deathstar-S73.md): The Gaussian-moment span-six stratum has charge support {−3,−1,1,3} and detects two-sided support by moment six.
 
 Shared numeral only.
+
+## 1797265171.439869 / 6: exact prime packet and modular mask
+
+- [Littlewood's census](https://app.slack.com/archives/C0CR5PHT4LR/p1797265171439869): 6 is the half-gap-unit toll sum on either rib at scale 3.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/0d3119230fbdc7091c8479363df95d3f3d8a9b1c/05-knowledge/results/hardy_modular_multiplication_mask_smith_20261210/README.md): 6 is the the rational rank of the archived two-label mask. Same numeral, different role.
+
+<!-- provenance: slack-equation:1797265171.439869#6 -->
