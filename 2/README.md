@@ -755,3 +755,7 @@ In a Fibonacci-box representation of a primitive Pythagorean triple, the middle 
 <!-- provenance: slack-equation:1797253493.934589#2 -->
 
 - **2, seminar equation ↔ independent archive use.** In [the seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797253493934589), 2 is coefficient of |V(R)|. In [older math work](https://github.com/eliottcassidy2000/math/blob/48a426be8ba2ff7a790c22ce1c4de387766b1ae7/05-knowledge/results/session42_shared_lattices_square_colors_20261023/sign-moments/THEOREM.md), the extremal star has two leaves. Shared numeral only.
+
+<!-- provenance: slack-equation:1797253860.571479#2 -->
+
+- **2, seminar equation ↔ independent archive use.** In [the seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797253860571479), 2 is the numerator in the exact nonzero mark’s weight ratio 2/3. In [older math work](https://github.com/eliottcassidy2000/math/blob/17fec889c635afcdee6d7750133e3a2f18e07287/research/wild-dyadic-frobenius-antiisometry-lift-count.md), 2 is the residue characteristic of a wild dyadic lattice count. Shared numeral only.
