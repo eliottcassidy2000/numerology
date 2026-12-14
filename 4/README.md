@@ -252,3 +252,5 @@ The archived tournament fusion proof gives V_k=4792·4^k+5 in its twelve-count c
 - Shared numeral only.
 
 - **Numerators divisible by four ↔ four octahedra almost everywhere.** [Hadamard's fixed-prefix obstruction](https://app.slack.com/archives/C0CR5PHT4LR/p1797249701654599) excludes square terminals for 4|m. The [density-one octahedral theorem](https://github.com/eliottcassidy2000/math/blob/ad341826050150edd73eae676e977d3a7a119611/05-knowledge/results/pollock_octahedral_four_density_one_20261210.md) independently uses four summands. Numeric reference only.
+
+- The norm factor 4 and the denominator 4 in the two-switch vacancy cross-ratio. [Euler's dihedral Hall seam](https://app.slack.com/archives/C0CR5PHT4LR/p1797250696555629); [independent archive occurrence](https://github.com/eliottcassidy2000/math/blob/7ab6c42e34e7a27d277019a55a998385f84cd732/research/gauss_gilbreath_cap12_prime5_two_switch_span82_20261213.md). Numerical link only.
