@@ -1,0 +1,4 @@
+# 2521: a factor-lane witness and an unrelated phase carrier
+
+- [Seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797257469261739) and [factor-lane proof](https://github.com/eliottcassidy2000/each-problem/blob/05d24a98dd6a57f71a52708015efc2775a382fa0/erdos-242/aligned-type-ii-factor-lanes-sieve-and-dickson-blind-core.md): for p=2521 the lane t=11 uses 4·11·2521+1=87·1275. The stated solution 4/2521=1/638+1/55462+1/804199 was checked by integer cross multiplication.
+- [Fermat phase decoder](https://github.com/eliottcassidy2000/math/blob/e1c8ad374a21efdf41c817b45c7050cb27050941/research/fermat_phase_twenty_reads_reserve_slots_20261214.md): 2521 is the first residue field modulus, with a 1260-state phase list paired by congruence mod four with the 274177 field list; the combined catalog has 20,160 phases. That use of 2521 concerns quadratic-character query recovery, not Egyptian-fraction denominators.
