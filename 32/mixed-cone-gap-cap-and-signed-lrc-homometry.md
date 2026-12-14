@@ -1,0 +1,3 @@
+# 32: a physical gap cap and a signed-LRC cut count
+
+In the [mixed-template barrier](https://github.com/eliottcassidy2000/math/commit/3ef94c37754856940cbe47bd076395451f822c4a), the test on prime gaps ≤32 is a height constraint that precludes a second marked triangle. The separate [signed-LRC homometry archive](https://github.com/eliottcassidy2000/math/blob/main/07-reflections/signed-lrc-the-3-adic-tower-of-homometry-classes-s710.md) records 32 cuts with H₃ and H₁₅ both silent, and also 32 cuts with H₃ and H₂₁ both silent. The first number bounds an individual step; the second counts finite cuts satisfying paired silence constraints. This is a shared-number entry, not an implication.
