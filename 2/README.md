@@ -705,3 +705,11 @@ The separate July even-graph metagraph census reports α(E_n)=2^(n−4) across i
 - **Boundary ratio numerator ↔ two-node phase threshold.** [Euler's frustrated triangle](https://app.slack.com/archives/C0CR5PHT4LR/p1797248451585789) has unfrustrated comparison 2/3. The [prime-layer clock gluing theorem](https://github.com/eliottcassidy2000/math/blob/9f052ff5326c397f2ad4acab752b682d805f5923/05-knowledge/results/shannon_multiclock_phase_gluing_prime_layer_cut_code_20261211.md) prices edge connectivity only when at least two clocks survive at that level. Numerical cross-reference only.
 
 - **Sign multiplicity ↔ odd-cycle polynomial weight.** [Euler's marked gain alphabet](https://app.slack.com/archives/C0CR5PHT4LR/p1797248852425169) doubles nonzero magnitudes for signs. The [Chan–Pak selector](https://github.com/eliottcassidy2000/math/blob/015fc36769fc65da140e26a3abe5afc052518f1c/05-knowledge/results/chan_pak_half_exterior_odd_cycle_profile_probe_20261210.md) gives each chosen directed odd cycle a factor 2 in a path-cover specialization. Shared number, not equivalence.
+
+## Marked gain alphabet and an unrelated archived occurrence
+
+<!-- provenance: slack-equation:1797248852.425169#2 -->
+
+- [Current result](https://github.com/eliottcassidy2000/math/blob/21f5b70e621932791d1865e0ca63e926af92b396/research/erdos600_hall_unequal_exit_fpt_marked_gain_defects_20261214.md): 2 is the factor counting both signs for each positive candidate magnitude in the alphabet bound 1+2·3^k.
+- [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/bc149587c984f2bd1d514835a07fe62aa6989801/05-knowledge/results/moore_fixed_order_spectra_20261124/PENTAGON-PORT-ATLAS.md): 2 is the pentagon distance at which two different root-color port banks have an equivariant perfect matching in the conditional degree-57 atlas.
+- Shared numeral only.
