@@ -83,3 +83,11 @@ July's separate Lonely Runner argument has a terminal rank 12 target for bounded
 - The triangle-free, K_(2,3)-free support ceiling on eight sites is 12. [Proof](https://github.com/eliottcassidy2000/math/blob/28b23cb6d5426edfa5b1ea06eab275eb6fdd9606/research/erdos151_touched_center_shadow_exact_support_ceiling_20261214.md).
 - The July lonely-runner computation records c(181)=12 in its residue-class control batch. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/c84d469aac6d64a1cdb946154caf6a31f077e50a/04-computation/lrc14_extinction_analysis_kps_S128c91.py).
 - Shared numeral only.
+
+## 12: modular port palettes and a separate construction
+
+<!-- provenance: slack-equation:1797244510.201369#12 -->
+
+- [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797244510201369): The initial local optimality certificate was modulo 12.
+- [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/ca89d3486b7c584db33b621841360726f6fafd50/05-knowledge/results/nemenyi_apex_36_mask_bias_and_weight_profiles_20261212.md): At common mean 1/6 the 34-contact reader has 12 rows of weight 19.
+- Shared numeral only.
