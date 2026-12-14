@@ -488,3 +488,11 @@ In the q=5 circulant tournament census, the connection set S=[1,2] has 15 Hamilt
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797219728.964399#2 -->
+
+## Rare-odd fold reset rate / 2
+
+**Shared numeral only.** In the rare-odd two-height model the limiting favorable rail merges at rate 2. In the slower switching limit the odd-rail law has mean 1/2 but the rescaled finite means tend to 1. [Proof](https://github.com/eliottcassidy2000/math/commit/377e294c419103f5ed500f08e8f8c44f61a78a92).
+
+In a separate archived tournament calculation, the Hamilton-path count on the edit cube has nonzero Walsh pieces only in degrees 0, 2 and 4 for the stated decomposition. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2c2e4917d0f26d05404960fe766560bafb23385f/05-knowledge/results/spectral_projections_s191.out).
+
+<!-- provenance: slack-equation:1797220159.834529#2 -->
