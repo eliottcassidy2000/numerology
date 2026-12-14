@@ -85,3 +85,9 @@ The tournament Walsh expansion is treated at order n=7, with constant term w₆=
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797223641.300189#7 -->
+
+## Euler: two-hot-gap certificate
+
+- **New occurrence:** prime factor tested for dispensability. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797226523966609).
+- **Unrelated archive occurrence:** the reported exact clique number of the Paley graph on 257 vertices. [Pinned source](https://github.com/eliottcassidy2000/math/commit/445e44c02f887bfbcfbaaa7162965afaded2ef8d).
+- Same numeral only.
