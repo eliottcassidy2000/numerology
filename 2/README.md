@@ -890,3 +890,11 @@ Shared numeral only.
 - New occurrence: The flat endpoint checksum stencil uses 2^(b−1)−1 variable labels at dyadic-minus-one depth. Here 2 is the radix of the modulus and stencil size. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797279637163359) · [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/6a0814769197db632916c74174b9d0f2e014ef51/abstract-concepts/gilbreath-dyadic-odd-prime-endpoint-checksum-all-precisions.md).
 - Unrelated archive occurrence: The July two-axis figurate atlas verifies the polygonal and simplex columns agree through k=2; their second-order difference truncation begins at j=2 in a distinct Vandermonde-tail identity. [Pinned code](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/04-computation/figurate_two_axes_macmini_S109.py).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Slack equation 1797279974.194989 / 2
+
+<!-- provenance: slack-equation:1797279974.194989#2 -->
+
+- New occurrence: In Kaczynski's exact roll-forward endpoint test the chart modulus must divide 2G, where G is the gcd of the negative-fold output heights. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797279974194989) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/d5a830ae9cc80197dbcfb22501022f55be8ee4dc/research/gilbreath_endpoint_ray_exact_modulus_and_minimum_prime_suffix_20261214.md).
+- Unrelated archive occurrence: The October aliquot-cycle atlas records that divisor-sum parity changes the aliquot parity only on squares and twice-squares, written □ ∪ 2□. Here 2 is a squareclass multiplier. [Pinned record](https://github.com/eliottcassidy2000/math/blob/90c03c8413e4adf0190ffec7975148a108c6a26a/05-knowledge/results/number_tournament_bridges_20261014.md).
+- Shared numeral only; no mathematical relationship is claimed.
