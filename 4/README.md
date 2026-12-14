@@ -287,3 +287,7 @@ At q=4 the older (1,3,q) Lonely Runner corridor has safe measure 1/24. This is a
 - [Math archive](https://github.com/eliottcassidy2000/math/blob/ba1ddfbf4fa86895bb3aebc255c961d81619210f/05-knowledge/hypotheses/HYP-2454-triangular-power-balance-towers.md): The triangular-power-balance archive has a distinct exact factorization in exponent 4, D₄(C,n)=C(C³−4n(n+1)C²−2n²(n+1)²).
 
 Shared numeral only.
+
+<!-- provenance: slack-equation:1797260459.772749#4 -->
+
+**Shared numeral only.** In [the seminar mask](https://app.slack.com/archives/C0CR5PHT4LR/p1797260459772749), 4 is the side length of a 4×4 adjacency block. In the unrelated [March Cayley-coordinate computation](https://github.com/eliottcassidy2000/math/blob/864c31d3a1cdfb05a7ba675c71ed477d2b97a781/05-knowledge/results/special_constants_s116f.out), 4 is the denominator of the input 1/4 to the transform Q(1/4)=5/3.
