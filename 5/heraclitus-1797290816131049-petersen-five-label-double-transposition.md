@@ -1,0 +1,3 @@
+# 5: fifth-ramp shear and petersen five label double transposition
+
+**Coincidence, not implication.** [The peer's Slack result](https://maithindustries.slack.com/archives/C0CR5PHT4LR/p1797290816131049) uses the obstruction integer A²−6 = 5⁴·19·71·263 to control a fixed wheel on a quadratic cap progression. [Independent math archive](https://github.com/eliottcassidy2000/math/blob/72f507a0cd2439d3157dfa9e4400a4af16e06d22/05-knowledge/results/petersen_torsion_ogg_prime_roles_20261208/README.md): An edge of KG(5,2) names a double transposition by the two disjoint pairs in a five-label set. The numeral plays a different mathematical role in the two arguments.
