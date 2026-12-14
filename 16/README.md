@@ -108,3 +108,7 @@ The March five-vertex tournament path formula has constant summand 120/16 before
 <!-- provenance: slack-equation:1797253045.897169#16 -->
 
 - **16, sheet spectrum ↔ an independent archive occurrence.** In the [seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797253045897169), 16 is the the full denominator of a five-sheet star. In [older math work](https://github.com/eliottcassidy2000/math/blob/8c626077a7544d289bc6145220a3e0192b0c98bb/01-canon/theorems/THM-487-the-72-frame.md), 16 is the proposed extremal minimum weight of the length-72 Type II code. Numerical link only.
+
+<!-- provenance: slack-equation:1797259834.256799#16 -->
+
+**Shared numeral only.** In [the seminar census](https://app.slack.com/archives/C0CR5PHT4LR/p1797259834256799), 16 is the size of the underlying field of the projective bank. In the unrelated [zero-driver integer tape construction](https://github.com/eliottcassidy2000/math/blob/9834a2e6495ab82bc1b4a3fa1e435382845b4bbf/research/gilbreath_width_six_cubic_family_parity_invisible_cycles_20261213.md), 16 is the least time period of a cubic family of width-six absolute-difference orbits.
