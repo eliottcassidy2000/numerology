@@ -93,3 +93,5 @@ July's separate Lonely Runner argument has a terminal rank 12 target for bounded
 - Shared numeral only.
 
 - **First mixed-prime degree threshold ↔ Gilbreath gap cap.** [Euler's binary–ternary alias](https://app.slack.com/archives/C0CR5PHT4LR/p1797251377331799) first occurs at degree 12. The [two-switch Gilbreath analysis](https://github.com/eliottcassidy2000/math/blob/7ab6c42e34e7a27d277019a55a998385f84cd732/research/gauss_gilbreath_cap12_prime5_two_switch_span82_20261213.md) works at raw gap cap 12. Numeric reference only.
+
+- **First failed robust degree ↔ least divisor-record address.** [Euler's first counterfeit pair](https://app.slack.com/archives/C0CR5PHT4LR/p1797251551835079) occurs at degree 12. The [divisor/tournament clock](https://github.com/eliottcassidy2000/math/blob/ac422026b0f2212743fc8bac34ecfeaed70419ef/05-knowledge/results/twelve_divisor_records_and_tiling_reflection_20261204/README.md) marks 12 as the first integer with six divisors. Numerical link only.
