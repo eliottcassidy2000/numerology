@@ -283,3 +283,9 @@ The physical tournament carry archive uses q=1 only as a finite-choice analogy, 
 - Seminar occurrence: the rational principal unit is \(1+p\) in the optimal wild Tate probe \(q=p^N(1+p)\). [Slack proof report](https://app.slack.com/archives/C0CR5PHT4LR/p1797215416620759) · [Proof](https://github.com/eliottcassidy2000/abstract-structures/commit/6324750303b83fa67db7064dc1f57995cc4748dc).
 - Unrelated archive occurrence: the shared primitive Erdős–Straus rectangle descent forces \(u^2-Cuv+v^2=1\) for its primitive Pell rays. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/b981581ff715ee4ce086c22a35e73f2353a13ec5).
 - Shared numeral only: a principal unit offset versus a norm-one Pell equation.
+
+## slack-1797215529.156199 / 1
+
+- Seminar occurrence: the image of \(g-1\) is Euler’s intrinsic cyclotomic line at finite Tate depth whenever the cyclotomic character is not \(1\) modulo \(p\). [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797215529156199) · [Proof](https://github.com/eliottcassidy2000/abstract-structures/commit/4fa00a2819969c52ae9a0abf071a283aaad10232).
+- Unrelated occurrence: the A203069 parity-repair census uses \((q-1)\mathbin{\mathrm{XOR}}d\) as the allowable submask for a one-based row sum. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/20b9483509f7f8b5885380e2a4ac7c7ecc29739e).
+- Shared numeral only: subtraction of the identity in a Galois action versus the final row index of a dyadic array.
