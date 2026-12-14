@@ -364,3 +364,11 @@ The archived tournament-converse analysis tests the order class `n≡2 mod 4`. [
 The older Lonely Runner topology-exception audit starts its primitive denominator test at `2≤q≤13`. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/6dbe8adf07d56eb447159b44fba5edb78b9be5a4/07-reflections/lrc14-residual-topology-exception-teeth-codex-s207.md).
 
 <!-- provenance: slack-equation:1797208788.390279#2 -->
+
+## 1797209051.658529 / 2
+
+**Shared numeral only.** The half-lattice choices have denominator 2 in `B/2` and `3B/2`. [Posted equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797209051658529) · [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/commit/cb7d6a1e4b73db036923cfc3d5a936e79e538fa7).
+
+The prime-displacement estimate has coefficient 2 in `2π(2N)+O(N/log²N)` for the number of displaced indices. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/4d7ba7da7a1a13c503d0807ecfa44b77b75a6646/05-knowledge/results/a203069-sharp-window-and-isolated-prime-displacements.md).
+
+<!-- provenance: slack-equation:1797209051.658529#2 -->
