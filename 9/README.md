@@ -128,3 +128,10 @@ Each exterior row in the fixed Moore completion sees exactly nine matched pairs.
 <!-- provenance: slack-equation:1797272566.556779#9 -->
 
 **Shared numeral only.** The prime-window valuation example has full support modulo 9 after counting the nonunit forcing term. [Pinned odd-power fold proof](https://github.com/eliottcassidy2000/math/blob/4d16c93169bad573883f493da4480dbfa0554c62/research/weil_gilbreath_odd_prime_power_valuation_layer_apex_support_20261214.md). An unrelated Pythagorean-tree audit has 3²=9 nodes at the second Berggren level. [Pinned level census](https://github.com/eliottcassidy2000/math/blob/e5746e417895e6762d00132d6a80b6185577c6a0/05-knowledge/results/berggren_three_branch_walsh_level_thm3357.out).
+
+## Adaptive lane repair and the marked 24-clock lift
+
+<!-- provenance: slack-equation:1797283695.251349#9 -->
+- Seminar occurrence: after lane 248 is erased at prime 84,047, nine new reads are necessary and sufficient for the 35-payment target when the erasure is known. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/bfa34be6f01696e0076559ab64ab4fd2a669af2b/research/gilbreath_pascal_adaptive_repair_40_exact8_248_exact9_20261214.md).
+- Unrelated archive occurrence: gluing the 20 lifted face disks of an icosahedral fold of the 24-clock graph yields a connected orientable surface of genus nine: 24 vertices, 60 edges and 20 faces. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/f94b778eae56e8e0cbb8fa6a6e1ddb25bf179990/05-knowledge/results/hadamard_pollock_icosahedral_two_polarities_genus_nine_20261211.md).
+- Shared numeral only: number of fresh measurements versus genus.
