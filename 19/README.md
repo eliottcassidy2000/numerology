@@ -10,3 +10,9 @@ One quantity is a length of a marked return; the other is a minimum multiplicity
 - Seminar occurrence: The Paley one-digit decision-tree instance at coefficient prime 19 has depth 4. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797215882611799).
 - Unrelated archive occurrence: A primitive traveling wave of width 19 first occurs on a 95-site ring. [Pinned source](https://github.com/eliottcassidy2000/math/commit/6bacd8d735dad8450f5cc3f52fc669f972c665a0).
 - Shared numeral only.
+
+## Euler: sole-exhaustion depth-46 witnesses
+
+- **New occurrence:** 19 is the sole exhausted prime modulus of one witness. [Euler’s seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797226285723469).
+- **Unrelated archive occurrence:** The cubic-map iteration experiment uses characteristic 19 for a reported cycle of length 47. [Pinned math source](https://github.com/eliottcassidy2000/math/commit/71d54bd8fc1150df722babf9250f7c039d99db98).
+- Same numeral only; no implication between the two settings.
