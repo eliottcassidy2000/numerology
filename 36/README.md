@@ -42,3 +42,9 @@ In the November order-cover problem for exponential forms, Selfridge’s coverin
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797224183.251439#36 -->
+
+## First mixed CRT bridge and Baer incidence
+<!-- provenance: slack-equation:1797227316.202859#36 -->
+- **Current occurrence:** 36 is the first physical gap cap allowing a bridge between the mixed depth-37 Gilbreath templates on the wheel through 23. [Pinned bridge graph](https://github.com/eliottcassidy2000/math/commit/9f7cc0c02b52ae440f9221f2bed73ff1e2381f10).
+- **Unrelated archived occurrence:** Each pair of points of PG(2,F₄) lies on 36 Baer subplanes PG(2,F₂), giving the incidence design 2-(21,7,36). [Pinned March incidence census](https://github.com/eliottcassidy2000/math/blob/fced6d308c931220502c9d95ad89383e403a5b24/05-knowledge/results/baer_subplanes_88.out).
+- Shared numeral only.
