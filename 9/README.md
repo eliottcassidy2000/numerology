@@ -87,3 +87,10 @@ Each exterior row in the fixed Moore completion sees exactly nine matched pairs.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797235574.293469#9 -->
+
+## Square-sum star coefficient and fair Rule 30 / 9
+- Seminar occurrence: 9 is the denominator of the leading coefficient 16/9 for height with center 2. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797243189853929).
+- Unrelated archive occurrence: in the fair Rule 30 characteristic, the next-two-flip probability is 9/16 after an even zero run, versus 7/16 after an odd run. [Pinned calculation](https://github.com/eliottcassidy2000/math/blob/dc0e2b01904771095b857b2247d4b089df07f6f2/research/rule30-fair-characteristic-zero-run-nonmarkov.md).
+- Shared numeral only; no implication.
+
+<!-- provenance: slack-equation:1797243189.853929#9 -->
