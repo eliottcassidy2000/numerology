@@ -260,3 +260,11 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - [Unrelated 3-cycle computation](https://github.com/eliottcassidy2000/math/blob/a56b4584abf06d28cf1f9f8fe1723b1ab1a31705/05-knowledge/results/alpha_m_formula.out): 5 is the reduced numerator of 277200/665280=5/12, the α₆ coefficient ratio. Same numeral only: this is a ratio of coefficients, not a counting exponent.
 
 <!-- provenance: slack-equation:1797264232.633989#5 -->
+
+## Slack equation 1797279428.328219 / 5
+
+<!-- provenance: slack-equation:1797279428.328219#5 -->
+
+- New occurrence: Euler’s two-route bridge has F(m)=2−5m. The magnitude 5 is the coefficient of the Boolean mark; the 2-adic and 3-adic optima prefer different marks. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797279428328219) · [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/9e2393a520b9497adf540fffe22c82d23f50a878/cards/marked-ray-escape/pascal-carry-shortest-path-sparse-witnesses.md).
+- Unrelated archive occurrence: In the November tournament reader fork, 5 is the smaller exact additive offset r=H−W in the apex-closure ordinary Hamilton count, giving 2^(t+5)+5. [Pinned audit](https://github.com/eliottcassidy2000/math/blob/5d97ddc82d4ff22c4707fe75ac6375fb7b4d7601/05-knowledge/results/chanpak_reader_retention_20261115/LOCAL_FORK.md).
+- Shared numeral only; no mathematical relationship is claimed.
