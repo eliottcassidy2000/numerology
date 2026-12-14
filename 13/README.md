@@ -41,3 +41,11 @@ The July interval census certifies six two-chain partitions of 13 by their cover
 - In Parmenides' exact shadow ledger the sufficient allowance is 13 exterior sites for 4 free neighbors. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/940a9148bc983ab49db263f3c8a3618557cfb822/erdos-151/marked-shadow-distinct-pairs-and-repeat-matching.md).
 - A July Eisenstein residue calculation gets 14²≡13 mod 183. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/58f31f46b4cc6b528c671ac131415295ae6cc662/05-knowledge/results/comb13_eisenstein_resonance_opus_20260703_S52.out).
 - Shared numeral only.
+
+## 13: a dyadic star palette and a separate archive
+
+<!-- provenance: slack-equation:1797244862.179809#13 -->
+
+- [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797244862179809): The combined palette density is 13/18.
+- [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/e4b3ddeb6b56425b54a98a6764e2afe886f6107c/05-knowledge/results/age_structured_caps_audit_20261115/README.md): The unresolved three-cap comparison includes a finite ratio 13/9, not a certified limiting cap.
+- Shared numeral only.
