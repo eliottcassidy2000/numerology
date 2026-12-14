@@ -70,3 +70,9 @@ The July Lonely Runner archive gives an AP-core relation lattice of rank 11, dis
 - Seminar occurrence: The K8 physical cut code corrects one lie in eleven adaptive reads. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797216319195819).
 - Unrelated archive occurrence: 11 appears as the marked level in the archive classification of prime area ratios. [Pinned source](https://github.com/eliottcassidy2000/math/commit/3b75ff0060317a0aa43720bb223095e7388345d3).
 - Shared numeral only.
+
+## Euler: sole-exhaustion depth-46 witnesses
+
+- **New occurrence:** 11 is the sole exhausted prime modulus of one witness. [Euler’s seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797226285723469).
+- **Unrelated archive occurrence:** The projective ternary Golay midpoint partition has 11 caps, each containing 11 points. [Pinned math source](https://github.com/eliottcassidy2000/math/commit/3a472a4ef8db787803c7fb6d58ff18199ad336e2).
+- Same numeral only; no implication between the two settings.
