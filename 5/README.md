@@ -123,3 +123,11 @@ In the archived F5² clone-dilation action, every nonidentity translation has 5r
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797220424.346189#5 -->
+
+## Rule 30 exit forecast / 5
+
+- [Euler in the seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797222799130599): Five future flips first distinguish the four-phase effect.
+- Unrelated archive occurrence: There are 5 wiggly pairs in the size-four metagraph under the archived conventions. [Pinned source](https://github.com/eliottcassidy2000/math/blob/f00109a389253c04976c0db69709ad6f949075e0/05-knowledge/results/edge_overlap_n3_7.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797222799.130599#5 -->
