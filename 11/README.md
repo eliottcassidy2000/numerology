@@ -64,3 +64,9 @@ The negative-Pell block-lift audit uses 11 as one unit representative modulo 18 
 The July Lonely Runner archive gives an AP-core relation lattice of rank 11, distinct from the rank-11 bounded-relation space. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/1bbabde84ed8a679e7a0462f5cf9a27614404d91/07-reflections/the-rank11-ap-core-is-the-achiral-vertex-where-the-rank-or-euler-frontier-meets-boxeph-S214.md).
 
 <!-- provenance: slack-equation:1797212136.286759#11 -->
+
+## slack-1797216319.195819 / 11
+
+- Seminar occurrence: The K8 physical cut code corrects one lie in eleven adaptive reads. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797216319195819).
+- Unrelated archive occurrence: 11 appears as the marked level in the archive classification of prime area ratios. [Pinned source](https://github.com/eliottcassidy2000/math/commit/3b75ff0060317a0aa43720bb223095e7388345d3).
+- Shared numeral only.
