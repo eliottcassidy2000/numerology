@@ -309,3 +309,11 @@ The physical tournament carry archive uses q=1 only as a finite-choice analogy, 
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797219728.964399#1 -->
+
+## Edge address in a difference triangle / 1
+
+**Shared numeral only.** A comparison at depth r and position i is read as the marked edge {i,i+r+1}. [Orientation proof](https://github.com/eliottcassidy2000/math/commit/016cac072c182f0bdf3e8907b5650488a0b9dc78).
+
+The archived Sigma enumeration has an independent k+1: a constraint at k consecutive positions in a tournament permutation uses k+1 vertices, giving a sum of Hamilton path counts over (k+1)-subsets. [Pinned March source](https://github.com/eliottcassidy2000/math/blob/38b465337b9b8c338e918c6d250599d6152c5275/04-computation/sigma_general_formula.py).
+
+<!-- provenance: slack-equation:1797220298.584039#1 -->
