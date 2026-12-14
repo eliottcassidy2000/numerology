@@ -359,3 +359,5 @@ In the historical prime square-sum graph, two primes that are both 1 mod 3 canno
 - Shared numeral only.
 
 - **Denominator 3 in the Hall query exponent ↔ a finite independent box of side 3.** [Shannon's adaptive Hall bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797247266628469) uses exponent 2/3. Independently, the [finite Ramsey box theorem](https://github.com/eliottcassidy2000/math/blob/cbc3510c635ea1565ed559793ecec2e9f34e65fc/05-knowledge/results/heraclitus_erdos592_no_strong_specker_by_ramsey_boxes_20261212.md) forces an independent Cartesian box of side 3 in every sufficiently large finite grid in a triangle-free graph. The shared 3 links unrelated mechanisms.
+
+- **Hall entropy cubic root ↔ a three-phase seam.** [Shannon's Hall entropy](https://app.slack.com/archives/C0CR5PHT4LR/p1797247372703469) contains ζ(3) and a cube root. Independently, the [fixed-phase ternary seam](https://github.com/eliottcassidy2000/math/blob/92a6a0d27479ced3ffa8c2f64de239359c0c9074/05-knowledge/results/ramanujan_erdos151_ternary_plane_phase_seam_hamming_dictionary_20261212.md) reads the starting position in exactly 3 phases. No claimed transfer.
