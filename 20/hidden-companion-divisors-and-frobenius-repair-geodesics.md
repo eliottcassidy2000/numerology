@@ -1,0 +1,4 @@
+# 20: hidden cofactor divisors and packet-lattice geodesics
+
+- In the [hard 263 companion row](https://github.com/eliottcassidy2000/math/commit/1e4f777987aaeaac6f957d693d54312f480686ab), an actual prime input attains 20 cofactor divisors while the row has only three decompositions.
+- In the [Frobenius seam repair packet model](https://github.com/eliottcassidy2000/math/blob/cfcc2cc550c421d6f594604a7038bac238ac4e8a/05-knowledge/results/frobenius_seam_repair_geodesics_erdos_20261212.md), two disjoint maximal repairs on four triangles have 20 shortest paths; 16 keep the cyclic action faithful at every interior step. Here 20 is a geodesic count on a specified lattice, not a divisor count or an absolute-descent result.
