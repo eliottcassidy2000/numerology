@@ -1,0 +1,3 @@
+# 59: endpoint of a chamber fixture and prime divisor of the Monster
+
+In the [first dyadic square split fixture](https://github.com/eliottcassidy2000/math/blob/7e310d5f114c124a89a9b17c48f21807244b3130/research/gilbreath_first_dyadic_square_split_exact_chamber_mass_20261214.md), the five consecutive primes 41, 43, 47, 53, 59 give the sharp 48-to-16 symbolic split. Independently, the [sporadic group prime-support ledger](https://github.com/eliottcassidy2000/math/blob/1773362d497869c027f80a6214a43b77cbfa077c/05-knowledge/results/monster_levels_square_sum_7_21_20261022.md) identifies 59 as a prime dividing the Monster order, but not the Baby Monster order. This is an archive cross-reference, not an explanation of the split.
