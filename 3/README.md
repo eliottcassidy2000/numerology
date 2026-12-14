@@ -281,3 +281,11 @@ The separate June skew-doubling computation starts from the directed 3-cycle Câ‚
 In the historical prime square-sum graph, two primes that are both 1 mod 3 cannot be adjacent: their sum is 2 mod 3 and cannot be a square. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/418329f059cf1e4a323deed670c4aaebf90780e3/01-canon/theorems/THM-4860-the-prime-square-sum-graph-is-bipartite-by-residue-mod-4-two-primes-1-mod-3-are-never-adjacent-chebyshev-bias-obstruction-to-prime-square-sum-paths-none-below-615731-and-the-25-primes-below-100-by-ogg-layer.md).
 
 <!-- provenance: slack-equation:1797223754.405489#3 -->
+
+## Short register forecast / 3
+
+- [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797224183251439): the two-success coefficient uses sqrt(3).
+- Unrelated archive occurrence: The Petersen graph's disjoint-pair graph is cubic, i.e. every vertex has degree three. [Pinned source](https://github.com/eliottcassidy2000/math/commit/63c2393c477079a2888ee62fe10928ef43b5e6ee).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797224183.251439#3 -->
