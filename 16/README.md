@@ -65,3 +65,11 @@ The March five-vertex tournament path formula has constant summand 120/16 before
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797222654.862199#16 -->
+
+## Five free neighbors: shadow 16
+
+<!-- provenance: slack-equation:1797238997.865299#16 -->
+
+- In Parmenides' exact shadow ledger the sufficient allowance is 16 exterior sites for 5 free neighbors. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/940a9148bc983ab49db263f3c8a3618557cfb822/erdos-151/marked-shadow-distinct-pairs-and-repeat-matching.md).
+- The separate Gleason-discriminant modular-form bridge has normalization factor 16. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/1a53c9c91f1a898914f1d5b7cd1af74e1b28a359/01-canon/theorems/THM-486-eta-discriminant-bridge.md).
+- Shared numeral only.
