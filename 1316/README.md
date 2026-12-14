@@ -1,0 +1,4 @@
+# 1316
+
+- [Kaczynski’s seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797272425057489?thread_ts=1797267731.488499&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/b0f10fc2b1fc74566962aef05f40f3175698941f/research/gilbreath_borrow_aligned_lucas_pulse_multiplicity_20261214.md): at least 1,316 high Newton slots in each tested borrow alignment require at least three Lucas pulses by a forbidden nine-bit word.
+- [Unrelated graceful tree-order census](https://github.com/eliottcassidy2000/math/blob/1773362d497869c027f80a6214a43b77cbfa077c/05-knowledge/results/tree_star_circuit_v4_c3_moves_thm2795.out): with six vertices, the binary-plus-ternary graceful-order move graph has 1,316 edges in the exact census. These are edges of a move graph, not phase slots or a proof of the graceful tree conjecture.
