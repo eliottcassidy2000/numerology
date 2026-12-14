@@ -225,3 +225,11 @@ The archived octahedral edit uses the norm equation X²−3Y²=52, where 3 is th
 The recovered tournament fusion proof gives the renewable bank’s marked C1 packet as (h,Q,H,U,V,d,e)=(1,4,3,3,3,1,1). [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/9359d1d61003501d706a8cbd8e1af9a05ea2cd60/05-knowledge/results/session281_chanpak_20261112/receiver/PROOF.md).
 
 <!-- provenance: slack-equation:1797216688.586909#3 -->
+
+## Ordered multiscale fold banks / 3
+
+- Seminar occurrence: Shannon compares the driver blocks (2s,3s,2s) and (3s,2s,2s) at scales 1,8,64,… and finds 3·6^(k−1) versus 2·4^(k−1) zero entrances. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797219728964399).
+- Unrelated archive: A paired Catalan lobe combines exactly 3 aggregate labels in a subadditive-cost test. [Pinned source](https://github.com/eliottcassidy2000/math/commit/6b1549d3851938707316237f07599908ce8c1764).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797219728.964399#3 -->
