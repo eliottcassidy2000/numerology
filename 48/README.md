@@ -9,3 +9,9 @@
 <!-- provenance: slack-equation:1797252038.463099#48 -->
 
 - **48, winding padding ↔ an unrelated archive count.** In [Euler’s mixed-prime templates](https://app.slack.com/archives/C0CR5PHT4LR/p1797252038463099), 48 is the first legal degree of the first template. Independently, [the older math archive](https://github.com/eliottcassidy2000/math/blob/8c626077a7544d289bc6145220a3e0192b0c98bb/01-canon/theorems/THM-487-the-72-frame.md) records that 48 is the length of an extremal extended quadratic-residue code in the archived ladder. Shared numeral only.
+
+## 48: Roth donor conductor and rooted tournament perspectives
+
+- **Roth occurrence.** The stable uniform head-degree cutoff for the graded donor torsion of the quintic at p=11 is 11(5−1)+5−1=48, reached from donor degree 5. At donor degree 1 that cutoff is 44. [Pinned calculation](https://github.com/eliottcassidy2000/absolute-shtuka/blob/688dca0f9ef68d0fdcc8bc8a066a07ed02605c9e/notes/roth-nonlinear-donor-torsion-exact-stable-conductor.md).
+- **Independent archive occurrence.** There are 48 five-vertex tournament perspectives, i.e. isomorphism types with a distinguished vertex, not the 56 ordinary six-vertex classes. Replaying all 1,024 labeled orientations under the 24 permutations fixing one vertex gives 48 orbits. [Archived perspective census](https://github.com/eliottcassidy2000/math/commit/ec22f2c30bef2f4733957226953e60af3669a2f6).
+- Shared numeral only: a polynomial conductor threshold is not a rooted graph count.
