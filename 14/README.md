@@ -46,3 +46,9 @@ The marked QR_127 example has 14 vertices and every arc lies on an odd number of
 <!-- provenance: slack-equation:1797252354.767419#14 -->
 
 - **14, collision census ↔ an unrelated archive use.** In [Euler’s equation and census](https://app.slack.com/archives/C0CR5PHT4LR/p1797252354767419), 14 is the fourth positive integer’s oriented discrepancy count. Independently, [the older math archive](https://github.com/eliottcassidy2000/math/blob/76905bc87fe2f589f7c1748a8d88873b34c99b00/00-navigation/S66.md) records that 210 has fourteen interior divisors in the weighted divisor carrier. Shared numeral only.
+
+## slack-1797335988.897099 / 14
+
+- Seminar occurrence: fourteen is the optimal number of peak-two native histogram read addresses at nine names and distance three. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797335988897099) · [Checked census](https://github.com/eliottcassidy2000/math/blob/32232493c706269b896bcf870bc6fd7d8d7ed504/research/project04-distance-three-native-peak-two-all-orders.md).
+- Unrelated occurrence: depth 14 has multiplicity four in the ternary unequal complete-wing Smith example. [Pinned calculation](https://github.com/eliottcassidy2000/math/blob/98776aab2115a1cf4e724c10fe5f17d0bbbd4e59/05-knowledge/results/euler_unequal_complete_wings_unbounded_smith_depth_20261212.md).
+- Scope: address count versus valuation exponent; no equivalence claimed.
