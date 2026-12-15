@@ -25,3 +25,11 @@
 - [Mixed-collar continuation register](https://github.com/eliottcassidy2000/math/blob/0e2f151f8820f4027de54d3046d38041213e48f4/research/gilbreath-mixed-collar-minimal-continuation-state.md): 0 is the first appended height in the distinguishing word `(0,20)`.
 - [Unrelated one-variable Laurent support study](https://github.com/eliottcassidy2000/math/blob/83db1bdac3f414d5e2ee2f1ddacc7ed523438c11/07-reflections/one-dimensional-coprime-intervals-complete-the-dvdk-bypass-boxeph-S223.md): 0 is the target charge of the sums defining the return set R of lengths.
 - Shared numeral only; no numerical or structural implication asserted.
+
+## slack-1797352720.411469 / 0
+
+<!-- provenance: slack-equation:1797352720.411469#0 -->
+
+- New occurrence: Euler's readout precision is max(0,t−b), where 0 is the floor on the extra digit cost. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797352720411469).
+- Unrelated archive occurrence: The norm-one square-triangular Pell family starts from (x₀,q₀)=(1,0); the second 0 is the vanishing square-root coordinate of the Pell seed. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6be868e3e6c84522ae8af346d034fd2fe0e6ccbb/05-knowledge/results/pell_zeta_scale_20261011.md).
+- Shared numeral only; no mathematical relationship is claimed.
