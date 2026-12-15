@@ -41,3 +41,9 @@ The Hamming tensor replay has 8×8=64 cell addresses. The local-versus-joint era
 - Seminar occurrence: the zero-augmentation branch of the Klein four-clock has exactly 64 solutions modulo eight, compared with 16 for the cyclic four-clock. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/1a6de3316930fae477000e5c8a0077779e30f51a/research/rule90_elementary_four_eight_clock_exact_finite_census.md).
 - Unrelated archive occurrence: 64 is the base of the factor (64^n) in the denominator of the AMM elliptic-moment series with coefficient (inom{2n}{n}inom{4n}{2n}/((4n+1)64^n)). [Pinned derivation script](https://github.com/eliottcassidy2000/math/blob/f243af84daff6676dfc5d5ee77df579fefb26eef/04-computation/amm_sk_S4_oneD_elliptic_moment_opus_S4.py).
 - Shared numeral only: a count of finite lift solutions and an analytic series scaling.
+
+## slack-1797360274.903699 / 64
+
+- New occurrence: At dyadic duration `T=64`, a suffix bit whose complemented address has three ones cannot be masked by seven changes at each boundary. [Pinned masking theorem](https://github.com/eliottcassidy2000/math/blob/ae808ea03e36f8e5982c02d1edd022d157fd24f5/research/gilbreath-arbitrary-boundary-traces-and-exact-carry-masking.md).
+- Unrelated archive occurrence: The six ordinary nodes of the eight-plane ambient quadric fiber give 64 toric small-resolution choices, of which exactly 46 are projective. [Pinned geometric classification](https://github.com/eliottcassidy2000/math/blob/c31bf7f7bdde1d22999fa606e4ca1ca2b5b5d9ee/research/eight-plane-toric-cube-projective-small-resolutions.md).
+- Shared numeral only; no mathematical implication claimed.
