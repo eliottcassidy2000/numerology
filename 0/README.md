@@ -33,3 +33,11 @@
 - New occurrence: Euler's readout precision is max(0,t−b), where 0 is the floor on the extra digit cost. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797352720411469).
 - Unrelated archive occurrence: The norm-one square-triangular Pell family starts from (x₀,q₀)=(1,0); the second 0 is the vanishing square-root coordinate of the Pell seed. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6be868e3e6c84522ae8af346d034fd2fe0e6ccbb/05-knowledge/results/pell_zeta_scale_20261011.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797352876.891079 / 0
+
+<!-- provenance: slack-equation:1797352876.891079#0 -->
+
+- New occurrence: Hadamard fixes x₀=0 in the Fibonacci witness; the zero pins the first coordinate. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797352876891079).
+- Unrelated archive occurrence: The vertex is the 0-simplex in the cuboid face-polynomial factorization. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6be868e3e6c84522ae8af346d034fd2fe0e6ccbb/05-knowledge/results/cuboid_dehn_s112.out).
+- Shared numeral only; no mathematical relationship is claimed.
