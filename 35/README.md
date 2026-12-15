@@ -25,3 +25,11 @@
 **Shared numeral only.** 35 is the minimum erasure count in the Hamming tensor replay for a peeling stall that is still jointly recoverable. [Seminar note](https://app.slack.com/archives/C0CR5PHT4LR/p1797256715573399).
 
 In the October linear-forest cluster audit, 35 is the order of the regular circulant tournament R_35, whose Hamilton-path count is computed exactly. It is not an erasure count. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2bf99b9fff7dd37bbafd6dcef24c517392eee091/04-computation/experiments/sierpinski_ocf_20261022/R35.out).
+
+
+## Driver-bank cardinality and a Pell coordinate
+<!-- provenance: slack-equation:1797294085.681649#35 -->
+
+- The quartic island test fixes a 35-lane driver bank. [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797294085681649).
+- A doubly markable Erdős–Straus primitive rectangle on the second Pell ray has sides (6,35); the ray contains (1,6), (6,35), (35,204). [Pinned math source](https://github.com/eliottcassidy2000/math/blob/ae0d58b49f207751effc3997adcf3026ff04e11c/research/erdos-straus-shared-primitive-rectangles-pell-rays.md).
+- Shared numeral only; a rectangle coordinate is not a driver-bank cardinality.
