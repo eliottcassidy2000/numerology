@@ -531,3 +531,10 @@ Shared numeral only.
 - In the [Sierpiński staircase degree note](https://github.com/eliottcassidy2000/absolute-shtuka/blob/484217e34b23e25a3a24b841a64e1022e8cd6c29/sources/project11-weighted-filtration-sierpinski-staircase-and-degrees.md), 3 is the base in the exact degree and cell count \(3^m\) over the integers.
 - In the unrelated [March Cartan/Cayley session](https://github.com/eliottcassidy2000/math/commit/97431dce61cda3d664d0fec3205a5cf575e04417), 3 is the denominator in \(\operatorname{arctanh}(2/5)=\tfrac12\log(7/3)\), an exact elementary identity used in the rapidity example, not a staircase-degree calculation.
 - Shared numeral only. Neither occurrence implies the other.
+
+## slack-1797308660.498039 / 3
+<!-- provenance: slack-equation:1797308660.498039#3 -->
+
+- New occurrence: The deeper-tape optimum is 3e+4; 3 multiplies the depth scale. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/0ef7ddb18c0997c2a017d7a0f8c172e1f9b3801f/research/roth-eight-dyadic-slips-exact-parity-moment-decoder.md).
+- Unrelated archive occurrence: The July Gaussian pushforward example P=Z+Z³ separates analytic moment vanishing from rotation invariance. [Pinned record](https://github.com/eliottcassidy2000/math/blob/2dff9741fd125494e5e29b49fee996bcd6984657/04-computation/gmc2_pushforward_and_threecharge_deathstar_S86.py).
+- Shared numeral only; no mathematical relationship is claimed.
