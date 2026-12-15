@@ -507,3 +507,10 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - **Current occurrence:** The bad directions for the axis-preserving Roth jet exclude at most p−1 coefficient hyperplanes, one for each unit slope. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/9154c7f5dd1122a11b26b643724d46a2f5bd8938/research/absolute_shtuka_roth_one_axis_preserving_jet_repairs_all_unit_slopes_20261215.md).
 - **Unrelated archive occurrence:** The November physical tournament descent terminates at the marked state (5,1), whose second entry retains the nonzero rooted carry. [Pinned rooted recursion](https://github.com/eliottcassidy2000/math/blob/4f2336f4d00c0797b064c3c2384b7b13bbfc3040/05-knowledge/results/chanpak_moonshine_prime_blocks_20261118/CARRY_PARENT.md).
 - Shared numeral only.
+
+## slack-1797309407.102789 / 1
+<!-- provenance: slack-equation:1797309407.102789#1 -->
+
+- New occurrence: On each affine piece the exposed Gilbreath endpoint slope is ±1, retaining a unit for composite moduli. [Pinned proof](https://github.com/eliottcassidy2000/each-problem/blob/be95c9271ad219d1bd660a0c78c5b3d6f0270161/gilbreath/same-row-composite-modulus-unique-extreme-sweep.md).
+- Unrelated archive occurrence: One strand of an interleaved Pascal sequence is a(3k)=C(2k+1,k), with 1 selecting the odd row in the binomial coefficient. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9d6fb3ba03d8db2581d8e8befdeeb510f9f5949c/agents/broadcast/MSG-214-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s87-t.md).
+- Shared numeral only; no mathematical relationship is claimed.
