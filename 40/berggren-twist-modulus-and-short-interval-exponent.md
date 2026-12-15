@@ -1,0 +1,3 @@
+# 40: twist modulus and a short-interval threshold
+
+The [Berggren orientation twist calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797374582125419) classifies possible local residue types modulo 40. Independently, the [fixed-depth Gilbreath pointwise residue-break result](https://github.com/eliottcassidy2000/math/blob/f7665fbd514d250b87c7f5c38691ae2b52fe50b4/research/gilbreath_pointwise_fixed_depth_residue_breaks_20261214.md) uses the short-interval exponent threshold 21/40 in a fixed-modulus prime-marker problem. The CRT modulus and the denominator of an analytic exponent play different roles; this is a recorded coincidence, not a transfer.
