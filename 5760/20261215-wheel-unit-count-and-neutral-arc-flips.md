@@ -1,0 +1,4 @@
+# 5760 in two independent roles
+
+- [Ramanujan's transport calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797375459682859) uses **5760** for the number of units mod 15015 in the synchronized prime wheel. See the [pinned proof](https://github.com/eliottcassidy2000/math/blob/a2fafe393a18f65f6b1b451a204036b5dfe7f2e5/research/ramanujan_gilbreath_wheel_directed_transport_prime_class_tariff.md).
+- In the [archived co-jump replay](https://github.com/eliottcassidy2000/math/blob/13c0a810fc470787db7a1ed27445fbe78da095bd/05-knowledge/results/h21_cojump_proof.out), **5760** is the number of labeled tournament-and-arc choices preserving the value 11 of the statistic β₁+2β₂ after a single flip, among six-vertex tournaments initially at 11. A modulus's unit count does not explain the neutral flip count.
