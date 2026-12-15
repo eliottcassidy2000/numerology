@@ -1080,3 +1080,11 @@ Shared numeral only.
 - Kaczynski compares the sharp coefficient budget `k` with the former `k²`. The literal 2 is the exponent in the superseded quadratic bound. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797352652071649) · [proof](https://github.com/eliottcassidy2000/math/blob/023e390d27c9fcdcf0ac384ed78ae1420624ad30/research/project11-post-factor-short-common-kernel-lift.md).
 - Independently, in the archived nonlinear monomial-fiber theorem the exponent d in `P=ax+b+g(x)z^d` is required to satisfy `d≥2`. [THM-3424](https://github.com/eliottcassidy2000/math/blob/6be868e3e6c84522ae8af346d034fd2fe0e6ccbb/01-canon/theorems/THM-3424-nonlinear-monomial-fiber-unit-observer-rigidity.md).
 - Shared integer only: an exponent in a budget comparison versus the entry threshold for a nonlinear fiber.
+
+## slack-1797352805.176879 / 2
+
+<!-- provenance: slack-equation:1797352805.176879#2 -->
+
+- New occurrence: Gauss's marked row contains p²x; the exponent gives the x-part of the output precision. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797352805176879).
+- Unrelated archive occurrence: The cycle-resistance comparison splits over the two torus coordinates; the factor 2 multiplies a Bernoulli parabola. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6be868e3e6c84522ae8af346d034fd2fe0e6ccbb/07-reflections/the-lrc-discrepancy-is-a-cycle-resistance.md).
+- Shared numeral only; no mathematical relationship is claimed.
