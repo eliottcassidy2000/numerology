@@ -1,0 +1,5 @@
+# 8: translation order versus number of difference folds
+
+- In the triangular coefficient-sharing torus of size (5\times8), preserving the translation of order 8 requires four classes, down from six in the square version. Here 8 is the order of a symmetry generator. [Slack discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1797339200676139) · [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/commit/cb6e3b5c3d01dfacd094a542bf1c66cb91491d14).
+- Independently, an eight-fold dominant-gap cancellation block gives a loss-growth base (8^{1/8}) in the bounded-background Gilbreath model. Here 8 is the size of a block of iterated absolute differences. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/ce5daec5895b39e984e21330608f54d54c4b947b/research/ramanujan_gilbreath_dominant_gap_eight_fold_edge_tolls.md).
+- Shared value only. The tiling's translation order neither determines nor bounds the gap toll.
