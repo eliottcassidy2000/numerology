@@ -639,3 +639,9 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - New occurrence: 1 is the increment from the last good exponent 2e to the first failure 2e+1. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797371230472989?thread_ts=1797299067.437509&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/6a34819a61e89605810bec2c9c1f6886eaea7338/sources/hardy-projective-symplectic-ramified-sign-gate-and-counts.md).
 - Unrelated archive occurrence: The checkerboard Gauss-circle inversion sums its scale terms starting at j=1. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b651bd5ea0f7183952696c4fa8e56cc338948714/05-knowledge/results/gauss_circle_odd_star_20261207/ODD-TWIST.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797378250.807089 / 1
+
+- New occurrence: 1 is the numerator of both score fractions 1/4 and 1/16. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/257b6c2e3964a7b6315d0d8a13341dcb82be99a5/marked-matching-walk/noisy-port-fourth-power-information.md).
+- Unrelated archive occurrence: In the Zeckendorf comparison, the independence polynomial for the nonconsecutive representation is evaluated at x=1. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/bf43e53e41a80db15bc8dc49950ab2098aaefad5/07-reflections/zeckendorf-non-consecutivity-pairing.md).
+- Shared numeral only; no mathematical relationship is claimed.
