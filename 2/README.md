@@ -1126,3 +1126,9 @@ Shared numeral only.
 - New occurrence: 2 is the multiplier of e in the last-good exponent 2e. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797371230472989?thread_ts=1797299067.437509&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/6a34819a61e89605810bec2c9c1f6886eaea7338/sources/hardy-projective-symplectic-ramified-sign-gate-and-counts.md).
 - Unrelated archive occurrence: The finite-zeta two-read determinant starts from entries 2^(−3) and 2^(−5). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b651bd5ea0f7183952696c4fa8e56cc338948714/05-knowledge/results/finite_zeta_and_moore_pentagon_boards_20261128/README.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797378258.774749 / 2
+
+- New occurrence: The exponent 2 squares the expected retained fraction for independent random banks. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/8ece98298f0d85028c2db2236fb9668a82c6e5f4/research/reconnection-rotating-pools-projector-overlap.md).
+- Unrelated archive occurrence: The archived tournament determinant question has coefficient 2 in det(I+2A). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/92901c5f2c595fb3a4ee179df9895bb6a3ad3a7d/04-computation/perfect_square_det.py).
+- Shared numeral only; no mathematical relationship is claimed.
