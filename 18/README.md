@@ -57,3 +57,9 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797340298.318189#18 -->
+
+## slack-1797349920.178759 / 18
+
+- Neményi's eventual weighted ternary table retains the phase modulo 18, distinct from its endpoint reads modulo 9. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797349920178759) · [proof](https://github.com/eliottcassidy2000/each-problem/blob/a5e658bd410807b72e65c0fda9a300498c1cf7a0/gilbreath/ramified-weighted-wheel-mod-nine-six-channel-transfer.md).
+- Independently, the finite exact automorphism census for the 6×6 knight torus gives `|Aut(G_6)|=2^18·144`. [THM-4552, part (iv)](https://github.com/eliottcassidy2000/math/blob/9da898f637e9c48c726105b7de2331c3130c596f/01-canon/theorems/THM-4552-exceptional-knight-tori-six-is-a-two-place-product-seven-is-a-paley-torus.md).
+- Shared numeral only: a phase modulus and an exponent in a graph symmetry count.
