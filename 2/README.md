@@ -942,3 +942,10 @@ Shared numeral only.
 - In the [reciprocal guard phase model](https://github.com/eliottcassidy2000/math/blob/4c420889419fd45ed0b4f7556a5b2188a68766c3/research/absolute_shtuka_reciprocal_margin_base_four_phase_20261215.md), 2 is the numerator of the small starting margin (x=2/(N+\theta)).
 - In the unrelated [March three-strand Pascal session](https://github.com/eliottcassidy2000/math/commit/9d6fb3ba03d8db2581d8e8befdeeb510f9f5949c), the ratio \(\binom{2k+2}{k+1}/\binom{2k+1}{k}\) is exactly 2. This is a fixed ratio of binomial coefficients, not a shrink guard.
 - Shared numeral only.
+
+<!-- provenance: slack-equation:1797301865.648509#2 -->
+## Guarded-collar completion and a square-avoidance identity
+
+- In the [ordered Gilbreath collar test](https://github.com/eliottcassidy2000/math/blob/0e58acda8eeaf408d38e0a9072b458727010740b/research/gilbreath_ordered_collar_sharp_unique_prime_completion_20261215.md), 2 multiplies the exit-plus-driver sum in the candidate-next-prime formula. The uniqueness is conditional on the ordered collar regime; it does not establish that the candidate is the actual next prime.
+- In the unrelated [August centered-binomial parity note](https://github.com/eliottcassidy2000/math/blob/ceedbd89566afe55a02d94059bedb982d598cf59/01-canon/theorems/THM-4037-centered-binomial-parity-and-singular-fibres.md), 2 is the coefficient of w in the perfect square (2w−1)² = 8 binom(w,2)+1, used as a square-avoidance coordinate. It is not a prime-gap conversion.
+- Shared numeral only.
