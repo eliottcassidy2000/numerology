@@ -1,0 +1,6 @@
+# 6,300: pentagon-star addresses and a figurate diagonal product
+
+- [Optimal Hoffman–Singleton banks](https://github.com/eliottcassidy2000/math/blob/9c49a3a62d623f23ff90b53eaa8dc92e6fec9aef/research/hoffman-singleton-optimal-observation-6300-pentagon-stars.md): 6,300 labeled fixed banks at the 24-read optimum. The [marked-edge dictionary](https://github.com/eliottcassidy2000/abstract-structures/blob/895bebbf0e63ecc3a13f12d55b718489854964f8/abstract-concepts/crossed-leaf-fans-and-relative-hub-permutation.md) gives a true bijection to unoriented induced four-vertex paths: complete the path to its unique pentagon, using the added vertex as hub and its middle edge as the omitted matching edge. This equality is structural.
+- [Historical figurate-zoo computation](https://github.com/eliottcassidy2000/math/blob/8fcf6ac7ae382c1b83afc8625aa6cd9aef4045c6/05-knowledge/results/figurate_zoo_deathstar_S59t.out): 6,300 is the fifth listed product along slope-one diagonals of the power-sum array, in the row starting 1, 2, 9, 120, 6,300, 1,652,400. This is a separate numerical echo, not a bijection to the graph banks.
+
+The [arc-union measure comparison](hoffman-singleton-optimal-banks-and-arc-union-measure.md) is another independent occurrence.
