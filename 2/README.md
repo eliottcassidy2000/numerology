@@ -955,3 +955,9 @@ Shared numeral only.
 - **Current occurrence:** In the short-tail finite disclosure model the optimal randomized equivariant report retains log₂(q)−1 bits per lane; 2 is the base of the entropy logarithm. [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/f00cd8562915c6a750138eda1a7f1e8da4ecf798/notes/translation-equivariant-safe-carry-disclosure-exact-tax-20261215.md).
 - **Unrelated archived occurrence:** In the March fractional simplicial row, a=1/2 gives the series (1−x)^(−1/2), with 2 in the denominator of the exponent. [Pinned tape](https://github.com/eliottcassidy2000/math/blob/8391737ca96e0211ef6cb74f803c3c4e3f252ce6/05-knowledge/results/fractional_simplicial_s177.out).
 - Shared numeral only.
+
+## Mixed-jet cutoff and a triangle-wrapped Hamilton path
+<!-- provenance: slack-equation:1797305825.927449#2 -->
+- **Current occurrence:** 2 is the denominator in the order cutoff J≤floor(p/2) for the mixed head-jet clearing statement in the polynomial ring. [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/0bb0c594c4a0e96132eb0d11e9e1c0e93a355e01/notes/roth-mixed-head-jets-tail-clearance-without-inverting-axes.md).
+- **Unrelated archive occurrence:** 2 indexes the ordered two-path cover count c₂ in the exact November triangle-wrapper identity H(F(T))=3c₁(T)+c₂(T). [Pinned derivation](https://github.com/eliottcassidy2000/math/blob/5ab41b1aa5e672f641aaa3b2945a488cde8b23c2/05-knowledge/results/session150_hamiltonian_spectrum_20261103/transfer/TRANSFER.md).
+- Shared numeral only.
