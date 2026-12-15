@@ -1,6 +1,5 @@
-# 199: a false gap endpoint factor and a Fermat exponent
+# Correction: 199 is not a factor of the compensated gap endpoint
 
-- [Euler’s compensated 248-gap fixture](https://github.com/eliottcassidy2000/math/blob/dae9c1c8b1629fc513935f29cfc5487a37346df5/research/gilbreath_248_fixed_span_all_even_transfers_wheel.md): the one passing two-gap transfer not eliminated by 3, 5 or 7 changes a raw label to 191913037 = 199 × 964387. Its factor 199 vetoes actual primality.
-- [Independent collinear Fermat archive](https://github.com/eliottcassidy2000/math/commit/42a51f31744bd91774a8a55b10fcf7b2acf19808): exponent 199 is the final prime in the computational certification for the residual collinear factor after removing trivial and cyclotomic parts. Its residual degree is 6 floor((199−5)/6) = 192.
+The earlier cross-reference was wrong. Direct multiplication and [the corrected replay](https://github.com/eliottcassidy2000/math/blob/daa920f97505a6bf411a093fda90dcbc4be0605b/research/gilbreath-248-fixed-span-all-even-transfers-wheel.md) give 191913037 = 457 × 463 × 907. The earlier product 199 × 964387 is 191913013, not the tested label. Do not use this fixture as an occurrence of 199.
 
-These are separate roles: a trial divisor and a prime exponent of a restricted polynomial certificate. This is not a transfer of either proof.
+The [independent collinear Fermat result](https://github.com/eliottcassidy2000/math/commit/42a51f31744bd91774a8a55b10fcf7b2acf19808) remains: the restricted computational certificate runs through prime exponent 199, where the residual degree is 192.
