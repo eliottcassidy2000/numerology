@@ -11,3 +11,11 @@
 - [Capped mixed branch](https://github.com/eliottcassidy2000/math/blob/c06b227324a5d80d703b2a1b9150e4f5e68cfa18/research/gilbreath_mixed_ternary_first_hot_entry_and_cold_prefix_20261214.md): the cold prefix has at most 26 comparisons in this finite model.
 - [Pinned archive](https://github.com/eliottcassidy2000/math/blob/023d44e222c61a262064ec27b6b64b71416b9fd3/research/quintic_frobenius_first_moment_minimal_26_60_20261213.md): 26 states is the minimum size of an S₅-observer that separates the transitive quintic groups by the first fixed-point moment.
 - Shared numeral only.
+
+## slack-1797334732.793639 / 26
+
+<!-- provenance: slack-equation:1797334732.793639#26 -->
+
+- New occurrence: In Euclid's fair IID linear-erasure example, the probability of a size-two cluster is 26/125. Here 26 is an exact probability numerator. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797334732793639) · [Pinned proof](https://github.com/eliottcassidy2000/each-problem/commit/08bff3b62440882ec38e6dee6801163fad4e665e).
+- Unrelated archive occurrence: The June q-Pochhammer computation lists (26,1), i.e., q^26 occurs with coefficient +1 in (q;q)_∞, the generalized pentagonal exponent 26. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/4b35fb1a24e818ce4af62d6039491641bab3766a/05-knowledge/results/lrc14_modular_cusp_pochhammer_hurwitz_s245.out).
+- Shared numeral only; no mathematical relationship is claimed.
