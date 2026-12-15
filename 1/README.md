@@ -597,3 +597,11 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - [Shifted-grid scale budget](https://github.com/eliottcassidy2000/absolute-shtuka/blob/1835a893a518b5d62279697d951d4031ec9f1bbc/sources/project11-torus-rank-curve-fixed-and-adaptive-scale-budget.md): 1 is the upper width in the supplied endpoint `F(1)` and the normalized upper endpoint of the distance interval.
 - [Unrelated tournament-quotient computation](https://github.com/eliottcassidy2000/math/blob/1b2a517c54fe18c3628caa4e90813b43ec5e3ea4/04-computation/waggly_scheme_s20ft.py): 1 is subtracted from the tournament order in the Hamming-cube dimension `binom(n−1,2)` used for the rooted tiling model. The archive separately tests rather than assumes inherited association-scheme structure.
 - Shared numeral only; no structural implication asserted.
+
+## slack-1797332012.743529 / 1
+
+<!-- provenance: slack-equation:1797332012.743529#1 -->
+
+- New occurrence: In Hadamard’s active-field examples, the gates 1±(−1)^n use 1 as the offset and −1 as the alternating base. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797332012743529) · [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/eecdb5533050d6cbd12b103bc4535763bb6e7441/notes/project03-first-distinct-active-residue-fields.md).
+- Unrelated archive occurrence: In the June modular-cusp computation, the principal part of 1/Δ is q^(−1). The signed exponent −1 is the order-one cusp pole and the term has coefficient 1. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/4b35fb1a24e818ce4af62d6039491641bab3766a/05-knowledge/results/lrc14_modular_cusp_pochhammer_hurwitz_s245.out).
+- Shared numeral only; no mathematical relationship is claimed.
