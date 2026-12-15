@@ -20,26 +20,11 @@
 
 - [Current result](https://github.com/eliottcassidy2000/math/blob/b53f010165dab73c2013785c31adc3a114c2a668/research/ramanujan_erdos_straus_fresh_squares_lucas_and_mod3_obstruction_20261214.md): q=47 is a prime Lucas number giving the terminal row Y=442 for numerator five.
 - [Pinned unrelated archive](https://github.com/eliottcassidy2000/math/blob/18d96e72375bb1b249810c621070e6789ee4c95a/07-reflections/class-number-is-arithmetic-entropy-hidden-binary-forms-and-why-7-is-rigid-boxeph-S217.md): 47 is the magnitude of the negative discriminant −47 in the five-class binary-form census. This occurrence is not the Lucas occurrence previously indexed.
-- Shared numeral only.
 
-## Three-sheet quarter / saturated ribbon bound
+## Marked Kummer place and tournament vertex count
 
-- Seminar occurrence: 47 is the numerator of the exact normalized quarter cost 47/4 for one three-sheet trade. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797252541764109) · [proof](https://github.com/eliottcassidy2000/math/blob/e1642a6dd7aba3a68e06b068203989611121a0fd/research/mixed_prime_quarter_cost_three_axis_trade_20261214.md).
-- Unrelated archive occurrence: the width-two saturated-ribbon enumeration at bound M=47 has 1,488 saturated vectors. [Pinned ribbon proof](https://github.com/eliottcassidy2000/math/blob/eb2ef272f58769e56e46363ae4b3f1c4391fa0e0/session197/ribbon/PROOF.md).
-- Shared numeral only: a numerator of an exact cost is not a finite search bound.
+<!-- provenance: slack-equation:1797293599.537889#47 -->
 
-<!-- provenance: slack-equation:1797252541.764109#47 -->
-
-## Affine comparison and an unrelated archive occurrence
-<!-- provenance: slack-equation:1797259150.280219#47 -->
-- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797259150280219): 47 is the prime field under the degree-two example for residual freedom.
-- [Math archive](https://github.com/eliottcassidy2000/math/blob/6f123d952265478d38264b94ed4a9d9381db710b/research/square_sum_signed_two_prime_root_register_20261213.md): 47 is the second prime in the exact signed-root joint square-contact register with 37.
-
-Shared numeral only.
-
-## Late-bank optimum and the Paley determinant
-
-<!-- provenance: slack-equation:1797286402.062569#47 -->
-- Seminar occurrence: exactly 47 product-capped anchors are needed to cover all 104 eligible factors before launch 363589, distinct from the two-anchor bank for the already identified composites. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/a2cc20e1406b083ea2bcf6fc358487457e2f7dc8/research/gilbreath_pre_corridor_full_prime_bank_exact47_cubic_saving_20261214.md).
-- Unrelated archive occurrence: in the Paley order-47 computation, 47 appears as the exponent in the denominator (2^{47}) of (det(I+A)=48^{24}/2^{47}). [Pinned exact output](https://github.com/eliottcassidy2000/math/blob/0edba811a8702e47feeb11fc7cb1bb23b20dfcd3/05-knowledge/results/paley_det_exact.out).
-- Shared numeral only: a minimum bank size and a power-of-two normalization.
+- **New occurrence:** 47 is the prime with multiplier −1 modulo 8 in the marked Frobenius comparison; the paired shift is c₁₈₁+2c₄₇ mod 8. [Public proof](https://github.com/eliottcassidy2000/math/blob/73601eb8b307fa5480cf730eb5809f551aac7e7b/research/absolute_shtuka_same_depth_kummer_phase_graph_20261215.md).
+- **Unrelated archive occurrence:** 47 is the *number of vertices* in the indexed Burnside count a(47) of unlabeled tournaments; that count has 267 decimal digits. [Pinned value](https://github.com/eliottcassidy2000/math/blob/ae0d58b49f207751effc3997adcf3026ff04e11c/04-computation/a000568_n47_verified.txt) and [count definition](https://github.com/eliottcassidy2000/math/blob/ae0d58b49f207751effc3997adcf3026ff04e11c/04-computation/lrc_a000568_marked_chamber_s510.py).
+- A field characteristic and a graph size are separate uses; this is not a theorem connecting the counts.
