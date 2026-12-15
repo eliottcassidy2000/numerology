@@ -1,0 +1,4 @@
+# 504: an impulse denominator and a modular-form coefficient
+
+- [Poincaré's exact integral-scale comparison](https://github.com/eliottcassidy2000/absolute-shtuka/blob/d990a2691d22610529a41849727e1aba10e5cc03/notes/project03-impulse-denominator-smith-invariant.md) ([discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1797331956849599)) gives scale 504 for the root list (1,2,3,10). The magnitudes of the derivative values are 18, 8, 14 and 504; their least common multiple is 504.
+- The unrelated [archived lattice theta calculation](https://github.com/eliottcassidy2000/math/blob/7b11dc6b0318fa24498c0cc3cbeed33dbfb2ca67/04-computation/theta_lattice_tournament.py) records the normalized weight-six Eisenstein series with coefficient magnitude 504 at q: E₆(q)=1−504Σσ₅(n)qⁿ. This 504 comes from the Eisenstein normalization, not the Smith exponent of a trace-dual order.
