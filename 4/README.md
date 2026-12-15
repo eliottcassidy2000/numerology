@@ -431,3 +431,9 @@ Shared numeral only.
 - New occurrence: In the adaptive complete mixing problem, 4 is the smallest even order in the exact-bound hypothesis n≥4. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797367315942539?thread_ts=1797357017.758069&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/513a8afba8de2c57606ed194ee5a6d3dd7df9927/research/bott-complete-mixing-graph-adaptive-one-error-exact-even.md).
 - Unrelated archive occurrence: The October Cayley–Dickson audit uses 4 as the coefficient of Delta in det(L_x)=N^4(N²−4Delta)^2 for the sedenion left multiplication operator. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b651bd5ea0f7183952696c4fa8e56cc338948714/05-knowledge/results/session116_dimension_owner_towers_20261030/audit_tower/AUDIT.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797367626.795029 / 4
+
+- New occurrence: 4 is the denominator in the balanced-cut saving floor(n²/4) at distance 3k+1. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797367626795029?thread_ts=1797357017.758069&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/f42df07c2043b63265c2237230fd85f3b2d02838/research/bott-complete-mixing-fixed-multiread-distance-all-orders.md).
+- Unrelated archive occurrence: The checkerboard circle note uses 4 in Hardy’s targeted squared-radius power 1/4+ε. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b651bd5ea0f7183952696c4fa8e56cc338948714/05-knowledge/results/gauss_circle_odd_star_20261207/ODD-TWIST.md).
+- Shared numeral only; no mathematical relationship is claimed.
