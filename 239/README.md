@@ -5,3 +5,9 @@
 - Shared numeral only: an exact price numerator is not a sampled frequency count.
 
 <!-- provenance: slack-equation:1797252662.855429#239 -->
+
+## slack-1797334495.398449 / 239
+
+- New occurrence: the two bad mod-192 placements differ by 239, and their shared residue mod 239 contains no passing placement in the finite strip. This is a trusted aggregate, not a free label read. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797334495398449) · [Proof](https://github.com/eliottcassidy2000/math/blob/ded49b2049dcdf502b44c16fbe2dc762816ed8b8/research/gilbreath_288_mod192_trusted_checksum_entire_frontier.md).
+- Unrelated archive occurrence: 239 is a Paley tournament order at which the archived Beatty-order scan did not beat the natural order, within the scanned family only. [Pinned record](https://github.com/eliottcassidy2000/math/commit/89339029752a7163e950aa6b87359946695ef5b5).
+- Shared numeral only.
