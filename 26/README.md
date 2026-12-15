@@ -25,3 +25,11 @@
 - In the sharp mod-five Gilbreath tent, 26 is the span cost of one unit of half-gap translation: it adds two to each of thirteen actual gaps, so total span is `2sT+26m`. [Pinned two-slope law](https://github.com/eliottcassidy2000/math/blob/52f5588b54dda9aa81c4d32a224a393ca96c7d61/research/gilbreath-mod-five-sharp-width-eventual-all-scale-span-law.md).
 - An unrelated archive census records **26 size-ten orbits** in its Paley(11) cycle-orbit table. [Pinned archive output](https://github.com/eliottcassidy2000/math/blob/896a066682307bef8a94ff9d77d971ba0f4315be/05-knowledge/results/dihedral_tournament.out).
 - Shared numeral only: a span coefficient and the multiplicity of an orbit size are different quantities.
+
+## Width-thirteen translation and Leech deep-hole vertex counts
+
+- [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797341617158539): the sharp-width mod-five admissible span has translation correction 26m(s). The factor 26 counts twice the 13 half-gaps.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/896a066682307bef8a94ff9d77d971ba0f4315be/05-knowledge/results/leech_deep_hole_swap_theorem_20261022.md): the Leech deep-hole calculation includes a 26-vertex case in its 24+k vertex-count formula. This is a lattice contact-shell cardinality, not a scale slope.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797341617.158539#26 -->
