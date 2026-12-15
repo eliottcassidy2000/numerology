@@ -219,3 +219,11 @@ Shared numeral only.
 - Current: for two-unit loss at the anchored prime wall, Hardy obtains the necessary congruence H≡4 mod 6 for an even arrival. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797268610872129).
 - Unrelated archive: the triangular lattice has an order-6 rotation taking every nonzero vector to an equilateral companion, giving a triangle in the corresponding unit-distance graph. [THM-418](https://github.com/eliottcassidy2000/math/blob/a56b4584abf06d28cf1f9f8fe1723b1ab1a31705/01-canon/theorems/THM-418-lattice-chromatic-dichotomy-of-the-plane.md).
 - Shared numeral only; it is a modulus in the first result and a rotation's group order in the second.
+
+## slack-1797317027.834669 / 6
+
+<!-- provenance: slack-equation:1797317027.834669#6 -->
+
+- New occurrence: the last full-recovery price in (3,4,6). [Pinned proof](https://github.com/eliottcassidy2000/math/commit/90da392af6cd83392b9976e715a9c99f0e4942c2).
+- Unrelated archive occurrence: the arithmetic-fence discussion displays 6 as a coefficient in 5²−6·2²=1. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/cdd1d59640afc802a0ba9ae0ab3351b04564ea4f/01-canon/theorems/THM-4505-small-graphs-encoding-arithmetic-square-sum-zigzag-fences-collatz-alphabet.md).
+- Shared numeral only; no mathematical implication is claimed.
