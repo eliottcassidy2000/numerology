@@ -23,3 +23,9 @@
 - [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797282549087459) and [pinned proof](https://github.com/eliottcassidy2000/math/blob/004e7ca3ede890dde810b81df697f1ed88a4d374/research/gilbreath_wheel_chain_pareto_and_symbolic_radius_inverse_20261214.md): 1024 is the count of exact positive-composition checks of the one-span inverse at top-phase radii, including impossible classes.
 - [Unrelated Pell–Pollock archive](https://github.com/eliottcassidy2000/math/blob/f9225a499f6304394ddace014fb5b18925eb45ce/05-knowledge/results/pollock_pell_square_letters_20261128/README.md): at translation t=9, 1024 is the second of four five-tetrahedron heights (1015, 1024, 1031, 1040), the first height plus 3². The two gains 3² and 4² close at 5².
 - Shared numeral only: sample count versus exact figural height.
+
+## slack-1797371051.237109 / 1024
+
+- New occurrence: 1024 is the width of the two-bank four-clock certificate. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797371051237109?thread_ts=1797200239.324729&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/7b91db1d873c19e6c5bbdbe8ad2d8fda3ddb64ff/research/gilbreath-four-clock-two-trailing-blocks-exact-certificate.md).
+- Unrelated archive occurrence: The archived Collatz precision residual table records D(7)=113/1024. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/3649167a5808803a39d7bdef0c399379861f0b3a/05-knowledge/results/collatz_precision_residual_20260926.md).
+- Shared numeral only; no mathematical relationship is claimed.
