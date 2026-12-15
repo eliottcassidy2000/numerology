@@ -1,0 +1,5 @@
+# 11: fresh verdict cost and figurate index
+
+- **Current occurrence:** For the Project 11 hinge at known separation, the worst-case number of fresh adaptive reads for three lies and no erasures is exactly 11. The strategy collects two agreeing replies per noncentral phase; 8 successful reports plus up to 3 discrepancies gives the budget. [Pinned public proof](https://github.com/eliottcassidy2000/math/blob/bc5ac563869d2e17deaa56c5b15804e69189949e/research/project11_hinge_fresh_two_three_lies_no_surcharge.md).
+- **Unrelated archival occurrence:** The earlier figurate atlas compares the quadratic pentagonal and cubic tetrahedral sequences. At index 11 the entries are 176 and 286, respectively. [Pinned archive, lines 41–56](https://github.com/eliottcassidy2000/math/blob/8b2915c1de061ca56e0ee8a654711f7668d22f32/05-knowledge/results/lrc14_ph_j37_pentagonal_minorant_codex.out#L41-L56).
+- **Boundary:** One 11 is an optimal adversarial query cost; the other is an input index. This is a numeral match, not a transfer of the hinge argument.
