@@ -1,0 +1,3 @@
+# 7: a thickened-coset counterexample and a Pell inert class
+
+The [published coset-jet note](https://github.com/eliottcassidy2000/absolute-shtuka/blob/d35a860f32c248e746300f53feeca49eb6c080ca/notes/first-roth-carry-thickened-coset-jets.md) includes a depth-two failure over F₇. In the [independent Pell seam note](https://github.com/eliottcassidy2000/math/blob/a7714e9cf5e3f938716d09729420cd029253e1ae/05-knowledge/results/nemenyi_erdos151_seam_pell_gap_spectrum_20261212.md), 7 is an inert residue class modulo 12 for the norm over Z[√3]. These are unrelated uses of 7, not a deduction from one to the other.
