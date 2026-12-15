@@ -380,3 +380,10 @@ Shared numeral only.
 - New occurrence: The signed width-eighteen obstruction uses the requested tuple (0,0,4,0), with 4 in the cubic coordinate. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/a6a143144dbdc91f9ef43e5ffe85b9f19d5fc933/research/roth-signed-fourth-dyadic-moment-mod32-sharp-nineteen.md).
 - Unrelated archive occurrence: In the March Walsh theorem on tournaments of order five, the orientation-sign calculation uses paths with |P|=4 arcs so reversal preserves the parity. [Pinned theorem](https://github.com/eliottcassidy2000/math/blob/7a3aa31752520f62f34e3409f298922e53bf0f77/01-canon/theorems/THM-066-walsh-fourier-diagonalization.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Heraclitus: simultaneous full-sign prime fiber (4)
+
+<!-- provenance: slack-equation:1797313009.104169#4 -->
+- **Current occurrence:** `x > 4` and `y > 4x−10` give the lower edge and the slope of the verified two-mark real fiber. [Pinned result](https://github.com/eliottcassidy2000/math/blob/2a7969d69b4dfe7e0ca196605ee1f1393cd1f7f2/research/heraclitus_gilbreath_actual_prime_full_sign_excess_gap_ray_20261215.md).
+- **Unrelated archive occurrence:** A finite unit-distance lattice experiment found a 36-vertex patch with excess `112−3·36=4`. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6f015610efee968422d37f748c98fdc1fc254f8a/05-knowledge/results/unit_distance_3n_crossover_families_s4.out).
+- Shared numeral only; no mathematical relationship is claimed.
