@@ -75,3 +75,10 @@ A physical tournament carry bank has consecutive normalized gains 11 and 10. [Un
 <!-- provenance: slack-equation:1797275461.025909#10 -->
 
 **Shared numeral only.** Littlewood’s depth-six rectangle has mixed difference −10 (signed magnitude 10). [Pinned mixed-carry proof](https://github.com/eliottcassidy2000/math/blob/1d24c73500ea3098d31014179d4c272f46493657/research/gilbreath_two_boundary_overlap_mixed_carry_actual_primes_20261214.md). An unrelated Lonely Runner construction-margin replay evaluates the exact Dedekind recurrence at the test parameter n=10^30, using 10 as the base of its large-instance scale. [Pinned reciprocity replay](https://github.com/eliottcassidy2000/math/blob/dba7414451e33fb77a9aa922bd63b4148b547964/05-knowledge/results/lrc_margin_reciprocity_descent_opus_20260630.out).
+
+## Heraclitus: simultaneous full-sign prime fiber (10)
+
+<!-- provenance: slack-equation:1797313009.104169#10 -->
+- **Current occurrence:** The boundary `y > 4x−10` has constant term −10. [Pinned result](https://github.com/eliottcassidy2000/math/blob/2a7969d69b4dfe7e0ca196605ee1f1393cd1f7f2/research/heraclitus_gilbreath_actual_prime_full_sign_excess_gap_ray_20261215.md).
+- **Unrelated archive occurrence:** A tournament-sort demonstration takes `list(range(10))` as its already sorted control: 10 is the input size. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/c44609f7ea32f0faf132d86f7b5d2e8769c501ce/04-computation/tournament_toys_s315.py).
+- Shared numeral only; no mathematical relationship is claimed.
