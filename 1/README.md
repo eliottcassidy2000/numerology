@@ -567,3 +567,11 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - New occurrence: the first named-phase price in (1,3,5), with no erasures. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/90da392af6cd83392b9976e715a9c99f0e4942c2).
 - Unrelated archive occurrence: the old coupled-torus projection bound is M(U)≥1/13. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/187d676446e2093661ca39a2268df66ad144b2e0/04-computation/lean/TournamentH7/TournamentH7/LRCTorusProjection.lean).
 - Shared numeral only; no mathematical implication is claimed.
+
+## slack-1797317332.548339 / 1
+
+<!-- provenance: slack-equation:1797317332.548339#1 -->
+
+- New occurrence: Weil compares the number of certified heights ≤1. [Pinned result](https://github.com/eliottcassidy2000/math/commit/51ff3256ca8f457192ee02717ef6f5c2f2180b66).
+- Unrelated archive occurrence: The older Lonely Runner cap-face uses intervals I_r=[r/n,(r+1)/n); 1 is the endpoint increment. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/02f9ca106b1e531144deffa43b17f84982e01ea0/07-reflections/lrc-dual-pigeonhole-cap-face-s593.md).
+- Shared numeral only.
