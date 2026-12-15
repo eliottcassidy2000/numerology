@@ -39,3 +39,9 @@
 - [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797243228244299): The first golden Pell modulus is 72²−17².
 - [Unrelated mathematical archive](https://github.com/eliottcassidy2000/math/blob/dcab83186888bf2b51d1fd0b923c998bba60f585/05-knowledge/results/seventeen_octahedral_sieved_simplex_and_tournaments_20261203/README.md): Seventeen is the directed Hamilton-path count of two six-vertex strong cores.
 - Shared numeral only. Neither occurrence is evidence for the other.
+
+## slack-1797349727.685719 / 17
+
+- Shannon’s exact weighted reset table has a cutoff/prime pair `(K,p)=(17,17)`. The wheel modulus and the minimum joint length agree in this row. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797349727685719) · [proof](https://github.com/eliottcassidy2000/each-problem/blob/ecb97cc81d2816b84278bab0fa290549506d3936/gilbreath/weighted-wheel-one-layer-bootstrap-and-square-root-gluing.md).
+- In the archived Berggren-spine collision analysis, the exact Gaussian factorization is `17=(4+i)(4−i)`. [THM-3334, equation (49)](https://github.com/eliottcassidy2000/math/blob/9da898f637e9c48c726105b7de2331c3130c596f/01-canon/theorems/THM-3334-berggren-parabolic-spine-gaussian-collision-torsor.md).
+- Shared integer only: a reset length versus a Gaussian norm.
