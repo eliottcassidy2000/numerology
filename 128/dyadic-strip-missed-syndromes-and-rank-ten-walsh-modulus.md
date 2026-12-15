@@ -1,0 +1,6 @@
+# 128: missed strip syndromes and a Walsh modulus
+
+- **Current occurrence.** In the [dyadic strip-loss proof](https://github.com/eliottcassidy2000/math/blob/fc1ecc430177c3e2dfc54974be2b54daaf546013/research/nemenyi_gilbreath_dyadic_strip_exact_lost_syndromes_and_memory_20261215.md), depth 127 on the half-gap parity row corresponds to a stride of 128 on odd-prime labels. Pinning the first and last 128 labels produces 128 independent equations, all invisible to width-128 contiguous projections. This is a count/stride in a binary difference system, not a bound on prime cooling.
+- **Independent archive occurrence.** The [rank-ten Walsh repair census](https://github.com/eliottcassidy2000/math/blob/090dd62f99233427b040bca909cc6e4ce01db62d/05-knowledge/results/rank10_three_hamming_block_walsh_optima_erdos_20261211.md) solves for the integer half-weight correction modulo 128 after the next-digit shell test. There 128 is the modulus of the full *lift* system after dividing a 256-divisibility condition by two, not the number of missing equations. The census concerns Hamming-block-symmetric repairs.
+
+Numerical echo only: neither the number of dyadic syndromes nor the modulus of a Walsh lift predicts the other.
