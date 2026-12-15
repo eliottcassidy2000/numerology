@@ -1,0 +1,6 @@
+# 2080: output alphabet versus comparison cone
+
+- **Hardy, tournament report alphabet.** For the five-vertex triangle-parity bank on independent labeled orientations, equality at nine bits of report entropy needs at least 2,080 possible output values. The equality cells have probabilities at successive allowable indices, giving the exact alphabet count. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/289b3bc2fcdd89f0ad2d9c3df92e4fe1256b1e11/research/tournament-triangle-parity-entropy-switching-gilbreath-circuit.md) · [discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1797356639101369).
+- **Independent occurrence, positive Pascal transport.** Before filtering for the modulus, a depth-64 absolute-difference apex has 64·65/2=2,080 potentially marked parent-minimum sites. These count positions of a triangular array, not report values. The actual formula retains 729 sites mod 4 and 1,134 mod 8. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/688ae9b19774450a91d7990daf4bacfcd92139c7/research/gilbreath-positive-pascal-carry-cones.md).
+
+The shared number gives no transfer: one count is a lower bound on a finite alphabet at entropy equality, the other is the number of sites before any residue filtering.
