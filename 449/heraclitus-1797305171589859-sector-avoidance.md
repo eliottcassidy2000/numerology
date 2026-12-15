@@ -1,0 +1,3 @@
+# 449: guard occupancy and sector avoidance
+
+[Riemann's two-exit guard threshold](https://maithindustries.slack.com/archives/C0CR5PHT4LR/p1797305171589859) is ceil((449R+2)/15) for the specified capacity scheme. [Unrelated archived angle-A calculation](https://github.com/eliottcassidy2000/math/blob/cb4ccee34e6fd82320d2355786a0bb6d4211db84/05-knowledge/results/lrc14_angleA_p0_and_S1.out): for consecutive k=9, 449/1960 is the exact per-sector avoidance value in positions 1 and 5 of the listed six sectors. Coincidence only: a sector avoidance fraction is not the fractional matching certificate for sieve guard capacity.
