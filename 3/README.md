@@ -576,3 +576,9 @@ Shared numeral only.
 - [Actual fourth-face residual](https://github.com/eliottcassidy2000/absolute-shtuka/blob/501f2e27fc900f18feb3be54ecd210b6177cc7c7/notes/project11-actual-fourth-residual-second-digit.md): 3 is the exponent in the term `10Y^3` modulo 25 for the unshifted donor.
 - [Unrelated additive square of multiplication-table counts](https://github.com/eliottcassidy2000/math/blob/48b8a901460a95312afa998932aacd361600f078/04-computation/experiments/s92_prime_powers_20261111/bridges_exact.out): 3 is the exponent of the modulus in the factor `m^3` multiplying `L_m(c)` in the archived additive convolution of table counts.
 - Shared numeral only; no mathematical transfer asserted.
+
+## slack-1797346391.633169 / 3
+
+- **Current occurrence:** Kaczynski sets `p=3` in the projective moment erasure ladder, with thresholds `(8,9,9,11,12,12,13,13)`. [Slack report](https://app.slack.com/archives/C0CR5PHT4LR/p1797346391633169) · [Proof](https://github.com/eliottcassidy2000/math/blob/4877587742153e5067f3f1fc180703c489e1c175/research/scalar-angular-projective-moments-exact-erasure-hierarchy.md).
+- **Unrelated archive occurrence:** June’s tournament Ising identity counts `3·C(n,3)` couplings: on each triple, one pair of incident arcs per possible center. [THM-559, statement (2)](https://github.com/eliottcassidy2000/math/blob/028c7767c79ef213d2483cfdbf076c2c4109b686/01-canon/theorems/THM-559-c3-is-a-line-graph-ising-energy.md#statement-proved).
+- The former is a field characteristic; the latter counts possible centers in a labeled triple. Shared integer only.
