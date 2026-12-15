@@ -269,3 +269,9 @@ Shared numeral only.
 - New occurrence: The controlled reflected-period register at g=6 has 108 assignments of least period 12. [Pinned proof](https://github.com/eliottcassidy2000/each-problem/blob/6ebe7798e13c1e14a78f23841b68d657ae5c62f9/gilbreath/restricted-reset-exact-period-spectrum-and-check-cost.md).
 - Unrelated archive occurrence: The tournament seam chart has six free chords labeled by the six edges of a tetrahedron. Its finite signed coordinate symmetry bank has size `2^6·6!=46,080`. [Pinned proof and enumeration](https://github.com/eliottcassidy2000/math/blob/0b48db6c758d6750bd472fc507d35d74293c0088/05-knowledge/results/riemann_64_seam_tilings_tetrahedral_cubic_catalan_dictionary_20261212.md).
 - Shared numeral only; no mathematical implication claimed.
+
+## slack-1797367959.932439 / 6
+
+- New occurrence: 6 is the divisor in the exact unrestricted final-batch cost ceil((N+1)/6). [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797367959932439?thread_ts=1797267731.488499&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/015928cabe1cf7fa4efcdea79cd44cea2250d588/research/gilbreath-two-audit-unrestricted-balanced-theta-optimum.md).
+- Unrelated archive occurrence: The archived Basel-family note uses 6 as the Bernoulli index in B_6=1/42. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/a0519e14ddcdb0f9b06694faae062009098d4581/07-reflections/basel-pi-family-carrier-s653.md).
+- Shared numeral only; no mathematical relationship is claimed.
