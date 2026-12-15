@@ -346,3 +346,10 @@ Shared numeral only.
 - Shared numeral only; no mathematical relationship is claimed.
 
 <!-- provenance: slack-equation:1797290488.547139#4 -->
+
+<!-- provenance: slack-equation:1797294102.309749#4 -->
+### Equation context (1797294102.309749)
+
+- Current occurrence: the tame polarized Kummer example sets the ramification index e=4 and g=2; the optimal marked rank-two Smith list changes from (0,2) to (1,3). [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/ad4c5c230b6cc8a8a9b1ae05ca09fbf381e3c7b1/notes/tame-polarized-ramification-sharp-rank-and-smith-cost.md).
+- Unrelated archive occurrence: when the good-cut union in a tournament tiling has size g=4, its components are either one length-four run or two length-two runs. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/face24169b09d0a3606e0c0da5ba2fcff4b9d32e/07-reflections/good-cut-interval-gas.md).
+- Shared numeral only; no mathematical relationship is claimed.
