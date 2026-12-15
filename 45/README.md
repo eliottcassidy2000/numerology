@@ -1,0 +1,7 @@
+# 45
+
+<!-- provenance: slack-equation:1797324051.065219#45 -->
+
+- **Gilbreath wall query cost.** In [Nemenyi's eight-million-prime result](https://app.slack.com/archives/C0CR5PHT4LR/p1797324051065219), 45 is the exact number of fixed normalized interval counts needed to tolerate one erasure when cap and parity are supplied. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/4666df378116d07ce7163d47ec753044e1604b10/research/nemenyi_gilbreath_interval_counts_exact_fault_endpoint_budget.md).
+- **An unrelated archived role.** In the March binary-image codec, 45° is the direction associated with the diagonal neighbor offsets (±1,±1), an extra predictor relative to row and column. [Pinned source](https://github.com/eliottcassidy2000/math/blob/86fbe7d7483f5fcc2433ace08250a43173c8d8c9/04-computation/triple_axis_codec_s330.py).
+- Shared numeral only: the angle does not control the fault budget.
