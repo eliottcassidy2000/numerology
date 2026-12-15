@@ -443,3 +443,9 @@ Shared numeral only.
 - New occurrence: 4 is the divisor in the older overlapping-audit repair budget N/4. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797367959932439?thread_ts=1797267731.488499&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/015928cabe1cf7fa4efcdea79cd44cea2250d588/research/gilbreath-two-audit-unrestricted-balanced-theta-optimum.md).
 - Unrelated archive occurrence: The independent Pollock local tail law has 4 as the denominator of the upper moment-strip endpoint 9/4. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/a0519e14ddcdb0f9b06694faae062009098d4581/05-knowledge/results/pollock_independent_euler_tail_law_20261210.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797370927.746789 / 4
+
+- New occurrence: 4 is the modulus in the sharp binary comparison gate. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797370927746789?thread_ts=1797299067.437509&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/06e6ea0ce2b6e4e569b9029e5fe0baa0845c88aa/sources/heraclitus-witt-frame-marked-frobenius-overlap-digit-gate-20261215.md).
+- Unrelated archive occurrence: The two-grid note distinguishes the ideal-class case by d≡1 (mod 4). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/01689ee7015c60827a340f47f0202246a3a251ba/05-knowledge/results/two_grids_ring_or_ideal_class_13_37_20261027.md).
+- Shared numeral only; no mathematical relationship is claimed.
