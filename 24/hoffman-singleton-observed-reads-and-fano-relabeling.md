@@ -1,0 +1,6 @@
+# 24
+
+- **Hoffman–Singleton observed repair.** The hidden-color guard takes exactly 24 worst-case reads, even adaptively. Oracle answers could all be unchanged, so a smaller read bank would leave 27 sites; the [exhaustive shore census](https://github.com/eliottcassidy2000/math/blob/70f635af1a69c298b63dafaa00754fa5495deca8/research/hoffman-singleton-ferrers-observer-exact-twenty-four.md) and [parallel replay](https://github.com/eliottcassidy2000/math/blob/62251a5dee350f563cc9ea2818bce1aaa83332f1/research/ramanujan_hoffman_singleton_exact_twenty_four_observed_reads.md) exclude all such remainders.
+- **Unrelated occurrence: Fano relabeling.** In the seven-label Fano action, a board with 7p Hamiltonian paths (odd prime p≠3) needs at least 24 relabeling states. The C₇ stabilizer gives 168/7=24, while the 21-element stabilizer would force 21 to divide the path count. See the [sharp example at p=827](https://github.com/eliottcassidy2000/math/blob/90c2b42593a2df71b16a733bfb624a697dc3d1d4/research/chan-pak-sevenfold-counts-refine-eight-board-orbit.md).
+
+These are distinct mechanisms: a forbidden-cycle transversal versus an orbit–stabilizer quotient. Equal budgets do not identify the read spaces.
