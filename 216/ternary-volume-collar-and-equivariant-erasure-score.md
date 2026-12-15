@@ -1,0 +1,3 @@
+# 216: ternary volume and a decoder score
+
+In [Hardy's joint orientation/volume calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797374654558189), the joint probability of −3 orientation splitting and nonzero determinant mod 81 is 41/216. Separately, in the [degree-eight equivariant erasure census](https://github.com/eliottcassidy2000/math/blob/f7665fbd514d250b87c7f5c38691ae2b52fe50b4/05-knowledge/results/nim39_fraction_dynamics_20261210/PALETTE-8-KNIGHT.md), the palette with noncore representatives 17,51,119,1,7,23 retains exactly 216 decodable digits after the last listed orbit is erased. The probability denominator and finite decoder count are unrelated numerical occurrences, not evidence of an implication.
