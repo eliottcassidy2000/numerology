@@ -9,3 +9,7 @@
 - [Older tournament archive](https://github.com/eliottcassidy2000/math/blob/9f80e754ded6c63b4ecaf569dac90d565cfb2f8d/07-reflections/spectral-blindness-and-kurtosis.md#the-number-19): The real commutant of the 23-vertex Paley tournament's skew adjacency has dimension 1 + 2·11² = 243. There is a one-dimensional zero eigenspace and a complex-linear endomorphism algebra on the remaining eleven complex dimensions.
 
 These are independent occurrences; the dimension does not control the decoder.
+
+## Binary cyclotomic tower
+
+- In the [pinned cyclotomic depth calculation](https://github.com/eliottcassidy2000/math/blob/9f80e754ded6c63b4ecaf569dac90d565cfb2f8d/05-knowledge/results/cyclotomic_depth_towers_20261004.md), the sixth field in the ternary tower has size `2^486` and contains a binary subfield of size `2^243`. Here 243 is an extension degree, not a denominator or commutant dimension. Shared numeral only.
