@@ -982,3 +982,10 @@ Shared numeral only.
 - New occurrence: Euler's coupled congruence is U−Z=2−W/2 mod 4 when W=0 mod 4. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/4abbf477aeffec63943adaf1dd99f32b95635f45/research/roth-eight-slip-mixed-moment-three-bit-decoder.md).
 - Unrelated archive occurrence: The March Eulerian polynomial evaluation F_f(1/2)=1 applies to each f in the tournament generating-function analysis. [Pinned record](https://github.com/eliottcassidy2000/math/blob/ccee654c7f97ccee337e7610ff5e2dfca0d35bb1/04-computation/W_poly_gs_flip.py).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797309604.830339 / 2
+<!-- provenance: slack-equation:1797309604.830339#2 -->
+
+- New occurrence: The real-height formula is √(2^t/N)+O(2^(t/4)), with the base 2 recording dyadic precision. [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/fe36e11b5aa484217e857bc7d36ab74405aac48c/notes/odd-shallow-integer-approximants-sharp-maximum-coordinate.md).
+- Unrelated archive occurrence: The March tournament calculation uses I+2A=J+S with S=A−Aᵀ and obtains a Pfaffian-square formula for its determinant. [Pinned record](https://github.com/eliottcassidy2000/math/blob/92901c5f2c595fb3a4ee179df9895bb6a3ad3a7d/04-computation/pfaffian_tournament.py).
+- Shared numeral only; no mathematical relationship is claimed.
