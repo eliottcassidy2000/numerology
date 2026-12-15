@@ -610,3 +610,9 @@ Shared numeral only.
 - New occurrence: At `p=3`, the optimal two-symbol read for the indicated two-digit cyclic fiber splits a residue class. [Pinned result](https://github.com/eliottcassidy2000/abstract-structures/blob/39097efb5d176b52c96dd9c3e1204c2ba8cfd8ec/abstract-concepts/two-symbol-mixed-precision-frontier.md).
 - Unrelated archive occurrence: In the September Collatz word model the clock denominator is `2^A−3^p`. Here 3 is the base from the odd Collatz multiplier, and the archive realizes the carry obstruction as a class in the cyclic group with that denominator. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/0b48db6c758d6750bd472fc507d35d74293c0088/05-knowledge/results/collatz_pentagon_operator_coherence_20260930.md).
 - Shared numeral only; no mathematical implication claimed.
+
+## slack-1797367626.795029 / 3
+
+- New occurrence: 3 is the modulus of the cost formula's cases 3k, 3k+1 and 3k+2. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797367626795029?thread_ts=1797357017.758069&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/f42df07c2043b63265c2237230fd85f3b2d02838/research/bott-complete-mixing-fixed-multiread-distance-all-orders.md).
+- Unrelated archive occurrence: The two-grid note uses 3 in d=3, where the centered union is the Eisenstein integer ring. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b651bd5ea0f7183952696c4fa8e56cc338948714/05-knowledge/results/two_grids_ring_or_ideal_class_13_37_20261027.md).
+- Shared numeral only; no mathematical relationship is claimed.
