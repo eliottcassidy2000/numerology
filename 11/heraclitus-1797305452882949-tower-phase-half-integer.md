@@ -1,0 +1,3 @@
+# 11: a Smith prime and a phase approximation
+
+[Littlewood's binomial Roth board](https://maithindustries.slack.com/archives/C0CR5PHT4LR/p1797305452882949) has the normalized profile (−4,0,0,0,4) at p=11 for degree five. [The tower-crossing archive](https://github.com/eliottcassidy2000/math/blob/a7714e9cf5e3f938716d09729420cd029253e1ae/07-reflections/tower-crossings-synthesis.md) independently compares 8 log 2≈5.545 to the half-integer 11/2 in a transfer-matrix phase observation next to Tr(M^8)=131. The approximation is not an identity and does not enter the valuation calculation. Coincidence only.
