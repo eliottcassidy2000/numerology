@@ -275,3 +275,11 @@ Shared numeral only.
 - New occurrence: 6 is the divisor in the exact unrestricted final-batch cost ceil((N+1)/6). [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797367959932439?thread_ts=1797267731.488499&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/015928cabe1cf7fa4efcdea79cd44cea2250d588/research/gilbreath-two-audit-unrestricted-balanced-theta-optimum.md).
 - Unrelated archive occurrence: The archived Basel-family note uses 6 as the Bernoulli index in B_6=1/42. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/a0519e14ddcdb0f9b06694faae062009098d4581/07-reflections/basel-pi-family-carrier-s653.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## 1797378258.774749: marked and pooled reads
+
+- [Current occurrence](https://github.com/eliottcassidy2000/math/blob/8ece98298f0d85028c2db2236fb9668a82c6e5f4/research/reconnection-rotating-pools-projector-overlap.md): The rotating-pool example has six uniform labels; parity and residues mod 3 give orthogonal centered read spaces.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/af9644e07a980408b07f17424d4e72b55ebaa7ed/research/gilbreath-guard-six-residue-fault-proof.md): A widened Gilbreath guard envelope needs an alphabet of at least six residues at the optimal fault-tolerant linear-report cost.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797378258.774749#6 -->
