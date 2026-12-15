@@ -613,3 +613,11 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - New occurrence: Hadamard marks x₁ and tests output 1, whose unique Fibonacci-chain witness is large. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797352876891079).
 - Unrelated archive occurrence: P(1,b)=b is the boundary axis of the separately concave 9/4 profile. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6be868e3e6c84522ae8af346d034fd2fe0e6ccbb/01-canon/theorems/THM-4568-the-nine-fourths-growth-lemma-is-exactly-sharp.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797353344.661759 / 1
+
+<!-- provenance: slack-equation:1797353344.661759#1 -->
+
+- New occurrence: Euler: The earlier cutoff is exactly 1 for the named spill. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797353344661759).
+- Unrelated archive occurrence: The finite Collatz bank records the distinct affine state 3ᵏy+e; the absorbing identity has multiplicative scale 1. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/51e26d2cdaddf78825035afa23d8b5e73a7845e4/05-knowledge/results/collatz_finite_bank_certificate_20261007.md).
+- Shared numeral only; no mathematical relationship is claimed.
