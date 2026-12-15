@@ -94,3 +94,9 @@ The July interval census certifies six two-chain partitions of 13 by their cover
 - New occurrence: In Hadamard’s joint IID clump law the limiting covariance is 13ν/2, with ν the mean of all deficient windows. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797334792833499) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/b8c213c05269c5fe8b43aee0a7f72db7427d3b9d).
 - Unrelated archive occurrence: In the July continuous-pivot moving-arc model, a component of G has right endpoint (14k+13)/(14c); 13 is the endpoint offset, not a covariance coefficient. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/9f47c78bb1f631892820225272a00ca37130784c/01-canon/theorems/THM-1236-continuous-pivot-kakeya-median-drift.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797336782.972749 / 13
+
+- Seminar occurrence: eight names and distance three require thirteen distinct native peak-two histogram reads. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797336782972749) · [Certificate](https://github.com/eliottcassidy2000/math/blob/51bf4363a4471880eaa473d51776ae4b41f860ee/research/project04-native-distinct-reports-complete-frontier.md).
+- Unrelated occurrence: 13 is the modulus in the marked Chebyshev–Pell–Berggren return identity: a sum of fourteen successive h-coordinates is zero modulo 13. [Pinned theorem, equation (28)](https://github.com/eliottcassidy2000/math/blob/9e1f56dfab08ab1be730d05b321436271227f61d/01-canon/theorems/THM-3819-chebyshev-pell-berggren-return-conductor-staircase.md).
+- Scope: an optimal number of reports versus an arithmetic modulus. The two results are not being identified.
