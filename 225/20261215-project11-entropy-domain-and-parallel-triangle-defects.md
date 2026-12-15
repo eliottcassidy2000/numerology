@@ -1,0 +1,5 @@
+# 225: an entropy parameter and a red-edge optimum
+
+- **Peer occurrence:** In Heraclitus’s Project 11 entropy audit, λ≥t²≥225 follows from the source parameter bounds. At the endpoint λ=225, the isolated entropy gate first passes at integer J=5,105. This is not a new global choice of all Project 11 scales. [Pinned analysis](https://github.com/eliottcassidy2000/absolute-shtuka/blob/68ec2d4e8b4d0adca73c84898b88639fd8c2d394/sources/heraclitus-project11-entropy-prime-parameter-linear-cutoff-20261215.md).
+- **Unrelated archived occurrence:** The connected 81-vertex degree-16 ternary board requires exactly 225 red edges in a coloring with no monochromatic triangle if all doubled-red pure-line defects are parallel. The unrestricted optimum in that analysis remains 222–225. [Pinned classification](https://github.com/eliottcassidy2000/math/blob/27d9f49340c87b261a1deb91c52154b42187aa0e/05-knowledge/results/riemann_erdos151_ternary_parallel_defect_budget_20261212.md).
+- This is a number match, not a transfer between the entropy estimate and graph coloring.
