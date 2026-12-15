@@ -1026,3 +1026,11 @@ Shared numeral only.
 - New occurrence: the common fixed-field degree is at least r−2 for different retained directions; 2 is the offset. [Proof](https://github.com/eliottcassidy2000/math/commit/635c2136ac695a03946d71690f463a5c416d8292).
 - Unrelated archival occurrence: the C7×C13 root-shear pencil identifies λ=2 as the fixed-absolute-root line. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/dfc9403f67be7db8e055238c91159efbeedfcd87/07-reflections/lrc14-stage2-root-shear-contrast-and-two-coordinate-modes-codex-20260816.md).
 - Shared numeral only; no mathematical implication is claimed.
+
+## slack-1797317027.834669 / 2
+
+<!-- provenance: slack-equation:1797317027.834669#2 -->
+
+- New occurrence: the short axis in the 2-by-3 grid. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/90da392af6cd83392b9976e715a9c99f0e4942c2).
+- Unrelated archive occurrence: the partial-bit audit takes P(i>j)=1/2 for a fair pair. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/4c8081701ca00fdb8a348b26015263736a04f915/04-computation/partial_bit_applications_s116g.py).
+- Shared numeral only; no mathematical implication is claimed.
