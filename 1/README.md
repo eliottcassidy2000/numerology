@@ -495,3 +495,9 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - Current occurrence: The unfiltered Hart transition defines L=1 plus the number of extra allowed centers. One includes the first tested center. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/35fa0bd93e38ad0e5e085aa8ea87a286ee1fff53/research/gilbreath_hart_near_diagonal_exact_multiplier_transition_20261214.md).
 - Unrelated archive occurrence: The tournament lower-bound formula B*(m)=1+2⌊(m−1)²/4⌋ has an initial contribution of one. It is a lower bound for the minimum Hamilton count, not a factoring budget. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/af093952a4685dd06362b8536a220ceb92c7cc20/05-knowledge/results/camion_busch_gaps_polyhedra_collatz_20261002.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Logarithmic prime-panel count and the minimal order-four tournament tiling
+<!-- provenance: slack-equation:1797305016.065279#1 -->
+- **Current occurrence:** The panel lower bound has exponent 1−η in X^(1−η) for any fixed η>0, at fixed target core length. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/610b3291d6daae8a838e898e18333e20d8e5a948/research/gilbreath_many_logarithmic_actual_composite_exit_panels_20261215.md).
+- **Unrelated archival occurrence:** In the March Gray-code audit of order-four tournament tilings, H=1 occurs for exactly one of eight tilings. [Pinned finite audit](https://github.com/eliottcassidy2000/math/blob/84399ca7f478fa08fea1efb82ac9f5355b3ba5b1/05-knowledge/results/gray_code_test_s20fw.out#L6-L12).
+- Shared numeral only.
