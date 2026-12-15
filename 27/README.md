@@ -67,3 +67,11 @@ The archived exact quartic discriminant check extracts a factor −27·2¹⁴ in
 The [older McKay exploration](https://github.com/eliottcassidy2000/math/blob/c06b227324a5d80d703b2a1b9150e4f5e68cfa18/05-knowledge/results/fifty_six_mckay.out) counts the 27 lines on a smooth cubic surface over an algebraically closed field and identifies the Weyl group W(E₆) of their incidence configuration. Here the objects are algebraic lines, not affine supports in the six-bit cube. No incidence-preserving correspondence is asserted.
 
 <!-- provenance: public-proof:gilbreath-quartic-obstruction-affine-four-flat-dual#27 -->
+
+## 27: binary spike debt and square-sum graph order
+
+- [Seminar occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797340782352269): 27 is the maximum negative apex intercept in the depth-nine binary chart census.
+- [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/02ea324b4f86f7433aefd4c5515cba0f6a4daa8c/05-knowledge/results/session316_hinge_and_signed_repairs_20261113/SQUARE_SUM_HINGE.md): At graph order 27, the square-sum Hamiltonian **cycle** test eliminates all 26 candidate second endpoints after removing the forced leaf (18 by degree and eight by a forced cycle). The archive treats the graph order and not a height budget.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797340782.352269#27 -->
