@@ -1,0 +1,3 @@
+# 11 in a Roth axis profile and a Collatz leaper
+
+**Shared numeral only.** In the [Roth binomial Smith comparison](https://app.slack.com/archives/C0CR5PHT4LR/p1797305601441079), p=11 is the residue characteristic. In an independent [Collatz exponent-board census](https://github.com/eliottcassidy2000/math/blob/6df5f0c1b267d97d59209f77555b5484d7a32172/04-computation/experiments/chessboard_weave_20261006_collatz_leapers.out), the cycle containing −136 has A=11 halvings and 7 odd steps in the shortcut convention, giving the leaper (7,11) and 2^11−3^7=−139. The second 11 is a step count, not a claim about the Roth comparison.
