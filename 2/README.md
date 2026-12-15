@@ -935,3 +935,10 @@ Shared numeral only.
 - Shared numeral only; no mathematical relationship is claimed.
 
 <!-- provenance: slack-equation:1797290865.777399#2 -->
+
+<!-- provenance: slack-equation:1797301625.908669#2 -->
+## Reciprocal shrink numerator and a Pascal strand ratio
+
+- In the [reciprocal guard phase model](https://github.com/eliottcassidy2000/math/blob/4c420889419fd45ed0b4f7556a5b2188a68766c3/research/absolute_shtuka_reciprocal_margin_base_four_phase_20261215.md), 2 is the numerator of the small starting margin (x=2/(N+\theta)).
+- In the unrelated [March three-strand Pascal session](https://github.com/eliottcassidy2000/math/commit/9d6fb3ba03d8db2581d8e8befdeeb510f9f5949c), the ratio \(\binom{2k+2}{k+1}/\binom{2k+1}{k}\) is exactly 2. This is a fixed ratio of binomial coefficients, not a shrink guard.
+- Shared numeral only.
