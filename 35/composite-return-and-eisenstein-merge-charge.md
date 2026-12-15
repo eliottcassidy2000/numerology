@@ -1,0 +1,3 @@
+# 35: a composite return and a merge charge
+
+In the [composite Witt return bank](https://github.com/eliottcassidy2000/math/blob/6dd96dc162a0c601b5315ad5512937b1adb8a7c2/research/ramanujan_witt_return_exact_hidden_ghost_modulus_20261215.md), the return at 35 contributes no precision at ghost 6. Independently, [archived Eisenstein merging](https://github.com/eliottcassidy2000/math/blob/933acccbf6d585d1077526f6eebe72df2109dc18/01-canon/theorems/THM-4820-eisenstein-merge-debt-floor-q-over-three-free-neutral-catalysts-and-the-eleven-forty-one-threshold.md) verifies the exact optimal cost f(46,35,35)=42 for a binary merge tree of unit charges. A return multiplier is not a charge count; this is a coincidence only.
