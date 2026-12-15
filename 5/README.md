@@ -307,3 +307,11 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - New occurrence: Parmenides’s two-comparison norm-bank optimum is ceil(3r/5) for rank r. The 5 is the denominator of the budget ratio. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797335016846499) · [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/7ef5fd956ec09d0bb0e233a14a5ea4ac3a15beff/notes/project04-overlapping-norm-bank.md).
 - Unrelated archive occurrence: The June q-Pochhammer coefficient table has (5,1), i.e., q^5 occurs with coefficient +1 in (q;q)_∞. Here 5 is a generalized pentagonal exponent. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/4b35fb1a24e818ce4af62d6039491641bab3766a/05-knowledge/results/lrc14_modular_cusp_pochhammer_hurwitz_s245.out).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797352805.176879 / 5
+
+<!-- provenance: slack-equation:1797352805.176879#5 -->
+
+- New occurrence: Gauss's input row is p⁵x, where 5 is the equation valuation. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797352805176879).
+- Unrelated archive occurrence: The archived dihedral stabilizer statement starts at primes P≥5, a domain restriction for the symmetry calculation. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6be868e3e6c84522ae8af346d034fd2fe0e6ccbb/07-reflections/the-lrc-discrepancy-is-a-cycle-resistance.md).
+- Shared numeral only; no mathematical relationship is claimed.
