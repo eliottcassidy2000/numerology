@@ -77,3 +77,12 @@ The July interval census certifies six two-chain partitions of 13 by their cover
 - **Current occurrence:** `k=13` is the width parameter of the explicit wider-band witness. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/0a638af6e21fd38736305fab64693d2f5628a588/research/gilbreath_near_dyadic_two_edge_wide_band_exact_repair_20261215.md).
 - **Unrelated archive occurrence:** In the equioscillating speed family `V_m={1,…,12} ∪ {13m}`, 13 is the multiplier of the variable speed. [Pinned record](https://github.com/eliottcassidy2000/math/blob/edf704f2a2241f045264b06090cde4d00a2ba139/07-reflections/why-the-covering-minimum-is-14-over-183.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+
+## True-zero arm tags and an order-13 tournament determinant witness
+
+<!-- provenance: slack-equation:1797319915.239719#13 -->
+
+- **Seminar occurrence:** Thirteen distinct tags are required to preserve the named zero-middle branch in the centered-screen window at primes 91,257,889–91,258,051. [Heraclitus’s message](https://app.slack.com/archives/C0CR5PHT4LR/p1797319915239719). This is not the cost of preserving the union across branches.
+- **Unrelated archive occurrence:** A June tournament-determinant search found an order-13 tournament with \(\det(I+S)=5{,}971{,}968=2\cdot12^6\), and skew spectrum encoded by \(X(X^2+11)^5(X^2+23)\). [Pinned HYP-2389 record](https://github.com/eliottcassidy2000/math/commit/1bc7f29d8283fea62f0c9c4bc4c3ea63cb4c1fdc). This is an attained witness, not proof of the conjectured upper bound.
+- Shared numeral only; the two settings make no claim about each other.
