@@ -1,0 +1,7 @@
+# 112: paid incidences, prime-residue prefixes, and a tournament census
+
+- **Equivariant pair-only Newton rank.** For 21 names and distance 5, under a rotation of order 7, a pair-only bank uses 56 addresses and native rank 112d, whereas the bank with a singleton orbit uses the same 56 addresses and rank 105d. The 112 counts native blocks, two per pair. [Edge-cover frontier](https://github.com/eliottcassidy2000/math/blob/72992a4850503c7fbe86892ae6a8c8a939442d6e/research/project04-rotation-equivariant-edge-cover-and-named-singletons.md).
+- **Gilbreath sign packet.** At modulus 13, the longest nonzero input prefix in the exact mixed period-13 residue model is 112 terms (110 first-fold signs). It need not occur among consecutive primes. [Phase-turn proof and replay](https://github.com/eliottcassidy2000/math/blob/6ed2c81f7364de9b8feb41f52bd8106b99be0246/research/gilbreath-mixed-periodic-sign-phase-turn-bound.md).
+- **Unrelated archive occurrence.** Exactly 112 of the 128 labeled tournaments invariant under a specified 15-cycle are prime for modular decomposition. This is neither an arithmetic primality test nor a rank count. [Archived 15–112–113 audit](https://github.com/eliottcassidy2000/math/blob/74c00086eddc27a5de2a803fadc5d9e222c96823/05-knowledge/results/triple_15_112_113_20261201/README.md#individual-counts-and-their-limits).
+
+The three uses share a number but have no known count-preserving equivalence.
