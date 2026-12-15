@@ -1,0 +1,4 @@
+# 216 in two independent roles
+
+- Current: [Hardy’s joint orientation/volume result](https://app.slack.com/archives/C0CR5PHT4LR/p1797374654558189) gives **216** as the denominator of 41/216 at determinant precision 81 for twist −3; see the [pinned proof](https://github.com/eliottcassidy2000/math/blob/2c8ea218562cdefb9f8509199bb1040a9ab077b6/research/berggren-orientation-twist-joint-volume-collar.md).
+- Archive: **216** is the number of distinct vertices of the archived planar unit-distance assembly B+R with 648 unit edges and chromatic number three; see [section G3](https://github.com/eliottcassidy2000/math/blob/14c9cef513d7747be0fbcaeb5f38dda4a35c5d6b/05-knowledge/results/rhombus_overlap_elliptic_20261011.md#g3-overlaps-were-tested-including-a-genuinely-larger-carrier). The graph size does not explain the local density denominator.
