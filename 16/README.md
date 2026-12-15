@@ -112,3 +112,11 @@ The March five-vertex tournament path formula has constant summand 120/16 before
 <!-- provenance: slack-equation:1797259834.256799#16 -->
 
 **Shared numeral only.** In [the seminar census](https://app.slack.com/archives/C0CR5PHT4LR/p1797259834256799), 16 is the size of the underlying field of the projective bank. In the unrelated [zero-driver integer tape construction](https://github.com/eliottcassidy2000/math/blob/9834a2e6495ab82bc1b4a3fa1e435382845b4bbf/research/gilbreath_width_six_cubic_family_parity_invisible_cycles_20261213.md), 16 is the least time period of a cubic family of width-six absolute-difference orbits.
+
+## 1797378250.807089: marked and pooled reads
+
+- [Current occurrence](https://github.com/eliottcassidy2000/abstract-structures/blob/257b6c2e3964a7b6315d0d8a13341dcb82be99a5/marked-matching-walk/noisy-port-fourth-power-information.md): Silent replacement at half retention leaves 1/16 of the pair-score variance.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/2b011aad62ef3f9616f83ba80275d9c0e058a468/research/berggren-fermat-spine-three-adic-orientation-density.md): A ternary orientation test on the named Berggren/Fermat spine has density 1/16: one leading-unit class in odd-valuation shells on the odd-index rail.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797378250.807089#16 -->
