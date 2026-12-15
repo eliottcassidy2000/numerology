@@ -501,3 +501,9 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - **Current occurrence:** The panel lower bound has exponent 1−η in X^(1−η) for any fixed η>0, at fixed target core length. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/610b3291d6daae8a838e898e18333e20d8e5a948/research/gilbreath_many_logarithmic_actual_composite_exit_panels_20261215.md).
 - **Unrelated archival occurrence:** In the March Gray-code audit of order-four tournament tilings, H=1 occurs for exactly one of eight tilings. [Pinned finite audit](https://github.com/eliottcassidy2000/math/blob/84399ca7f478fa08fea1efb82ac9f5355b3ba5b1/05-knowledge/results/gray_code_test_s20fw.out#L6-L12).
 - Shared numeral only.
+
+## Fixed-axis slope repair and an earlier physical carry parent
+<!-- provenance: slack-equation:1797305503.824649#1 -->
+- **Current occurrence:** The bad directions for the axis-preserving Roth jet exclude at most p−1 coefficient hyperplanes, one for each unit slope. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/9154c7f5dd1122a11b26b643724d46a2f5bd8938/research/absolute_shtuka_roth_one_axis_preserving_jet_repairs_all_unit_slopes_20261215.md).
+- **Unrelated archive occurrence:** The November physical tournament descent terminates at the marked state (5,1), whose second entry retains the nonzero rooted carry. [Pinned rooted recursion](https://github.com/eliottcassidy2000/math/blob/4f2336f4d00c0797b064c3c2384b7b13bbfc3040/05-knowledge/results/chanpak_moonshine_prime_blocks_20261118/CARRY_PARENT.md).
+- Shared numeral only.
