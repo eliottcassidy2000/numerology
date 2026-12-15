@@ -551,3 +551,11 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - New occurrence: the common fixed-field degree is at least r−1 when the two pairs return the same direction; 1 is the offset. [Proof](https://github.com/eliottcassidy2000/math/commit/635c2136ac695a03946d71690f463a5c416d8292).
 - Unrelated archival occurrence: the Lonely Runner pressure replay marks private clearance exactly when the active-owner set has size 1. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/5f8768621ee47cf49a70b9e5bba8e5f7b47fa438/04-computation/lrc_pressure_private_overlap_s504.py).
 - Shared numeral only; no mathematical implication is claimed.
+
+## slack-1797316809.797989 / 1
+
+<!-- provenance: slack-equation:1797316809.797989#1 -->
+
+- New occurrence: Hardy’s sharp false-descent example over an extension of degree e gives e−1 apparent directions after one slot is hidden. [Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/88c483dd26beebeda02f5a39212a2b8f741ed7e1/notes/project11-projecting-before-frobenius-core-sharp-false-descent.md).
+- Unrelated archive occurrence: The square-sum graph degree law classifies vertices satisfying deg≤1. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/cdd1d59640afc802a0ba9ae0ab3351b04564ea4f/01-canon/theorems/THM-4505-small-graphs-encoding-arithmetic-square-sum-zigzag-fences-collatz-alphabet.md).
+- Shared numeral only; no mathematical implication is claimed.
