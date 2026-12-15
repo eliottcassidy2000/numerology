@@ -124,3 +124,11 @@ July's separate Lonely Runner argument has a terminal rank 12 target for bounded
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797340173.161559#12 -->
+
+## slack-1797354170.496479 / 12
+
+<!-- provenance: slack-equation:1797354170.496479#12 -->
+
+- New occurrence: The first read misses the moment of order 12. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797354170496479).
+- Unrelated archive occurrence: The old Niemeier comparison has folded ranks precisely the divisors of 12, with 12 the rank of the widest folded component. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6be868e3e6c84522ae8af346d034fd2fe0e6ccbb/05-knowledge/results/monster_baby_zsigmondy_leech_13_seam_20261209.md).
+- Shared numeral only; no mathematical relationship is claimed.
