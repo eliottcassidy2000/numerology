@@ -19,3 +19,9 @@
 - New occurrence: The zero middle difference d=0 is the fiber where matching the arm heights is essential in the named join. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/c73df7d50f17b7edf1ae1071c1f9fae2c48f697f/research/gilbreath-zero-middle-one-bit-certificate-389-431.md).
 - Unrelated archive occurrence: The archived square-sum contact lemma requires the new petal spread to satisfy 0<f_U<η. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e0d07ab7d54bbbcd884f38d9a74421beccfcf058/05-knowledge/results/square_sum_growing_chain_bit_bound_20261019.md).
 - Shared numeral only; no mathematical implication is claimed.
+
+<!-- provenance: slack-equation:1797326977.974159#0 -->
+
+- [Mixed-collar continuation register](https://github.com/eliottcassidy2000/math/blob/0e2f151f8820f4027de54d3046d38041213e48f4/research/gilbreath-mixed-collar-minimal-continuation-state.md): 0 is the first appended height in the distinguishing word `(0,20)`.
+- [Unrelated one-variable Laurent support study](https://github.com/eliottcassidy2000/math/blob/83db1bdac3f414d5e2ee2f1ddacc7ed523438c11/07-reflections/one-dimensional-coprime-intervals-complete-the-dvdk-bypass-boxeph-S223.md): 0 is the target charge of the sums defining the return set R of lengths.
+- Shared numeral only; no numerical or structural implication asserted.
