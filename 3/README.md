@@ -562,3 +562,11 @@ Shared numeral only.
 - New occurrence: Weil's more tightly screened depth window has support {1,3}. [Pinned result](https://github.com/eliottcassidy2000/math/commit/51ff3256ca8f457192ee02717ef6f5c2f2180b66).
 - Unrelated archive occurrence: The archived knight-tour census tests the literal 3×10 board and counts 16 undirected closed tours. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/0fba6c30eeeec05e4c6f3ec5002349c8f9fa1bc3/04-computation/experiments/chessboard_weave_20261006_knight_6x6.out).
 - Shared numeral only.
+
+## slack-1797319708.205829 / 3
+
+<!-- provenance: slack-equation:1797319708.205829#3 -->
+
+- New occurrence: The upper member of the allowed interior set x,y∈{1,3} is 3. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/c73df7d50f17b7edf1ae1071c1f9fae2c48f697f/research/gilbreath-zero-middle-one-bit-certificate-389-431.md).
+- Unrelated archive occurrence: The older tournament interval-chain proof treats the three-vertex blocks as the explicit size 3 case in {2,3,4}, with a separate check for the directed 3-cycle holding the common vertex. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e0d07ab7d54bbbcd884f38d9a74421beccfcf058/01-canon/theorems/THM-4745-exact-gluings-of-interval-chains-and-the-reduction-of-busch-equality-to-a-one-way-lemma.md).
+- Shared numeral only; no mathematical implication is claimed.
