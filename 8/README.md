@@ -169,3 +169,11 @@ The archived Hoffman–Singleton marked shore exchange has order eight, in contr
 - Current occurrence: The published crossed-triple benchmark sets the cutoff at X=10⁸. Eight is the exponent, not the count of anchors. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/1d92073f51419f6d5c48ca9ad80ca5b5f2d71b34/research/gilbreath_anchor_bank_cubic_scale_offline_savings_20261214.md).
 - Unrelated archive occurrence: The ramified tournament-bank two-level orbit polynomial at p=5 includes 16Q⁸, with eight an exponent of the color count variable. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/5b210080cb0ae1d466639cc54b71a2c7faa6cbe4/05-knowledge/results/session111_scale_connections_20261030/README.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797323803.093119 / 8
+
+<!-- provenance: slack-equation:1797323803.093119#8 -->
+
+- New occurrence: The three unknown slots can each be raised by 8 without changing their residues modulo 8. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/8a6ee67c18357de7cf7a47b64f2492aee9653314/research/nemenyi_gilbreath_first_cap_break_dyadic_three_way_mask.md).
+- Unrelated archive occurrence: The older Pythagorean recurrence x↦2+1/x has quadratic fixed-point discriminant 8. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/3b97e015e0cc52f235f3c67c9b4807acf3ca46e1/05-knowledge/results/gold_budget_golden_golay_20261019.md).
+- Shared numeral only; no mathematical implication is claimed.
