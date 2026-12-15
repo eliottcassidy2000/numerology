@@ -1,0 +1,6 @@
+# 30,250: exact-alphabet pilot words and one strong tournament's ternary count
+
+* In the [exact pilot alphabet census](https://github.com/eliottcassidy2000/math/blob/a46e2a23bbbe33e83108b3cd4ec322df6218e8fb/research/reconnection-pilot-exact-alphabet-occupancy-window.md), 30,250 of the 10^5 five-draw words on ten labels have exactly two occupied *count levels*, including zero. Two report values suffice for each such realized pilot to encode its crossing collision contribution exactly.
+* In the [November ternary metagraph census](https://github.com/eliottcassidy2000/math/blob/649f633f9283fd49540fd0e4f53c3d393ae5497d/05-knowledge/results/ternary_metagraph_20261109/README.md), 30,250 is an attained H_3=I(Ω(T),3) for a single strong tournament of order ten. The stored [witness row](https://github.com/eliottcassidy2000/math/blob/649f633f9283fd49540fd0e4f53c3d393ae5497d/05-knowledge/results/ternary_metagraph_20261109/witnesses_order10.txt) is `30250 25194583317809`; the archive reports independent rechecks of its full witness bank.
+
+**Numerical echo.** The first count classifies ordered samples by occupancy, not by tournament paths or cycle-packings. In the second it is a single tournament polynomial evaluation, not the number of tournaments needing two reports. Shared cardinality supplies no bijection.
