@@ -30,3 +30,10 @@ Here too the shared integer does not identify the carriers.
 - The seven mates have at most 56−2g crossed-blocker slots. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/9f3e4d2914b423fcdd5ed5d51ebb38a5fedf6998/erdos-151/order-43-seven-mates-impossible.md).
 - The November Chan–Pak terrace calculation records the rank-one kernel entry D₁₃=56². [Pinned archive](https://github.com/eliottcassidy2000/math/blob/3100adece089aeb8f7734345548fb0b07103a948/05-knowledge/results/chanpak_waves_20261113/README.md).
 - Shared numeral only.
+
+## Torsion reflections and a Pythagorean leg
+
+- [Reflection matching count](https://github.com/eliottcassidy2000/math/blob/7bc3de41a63a6519211fbecd2aff66115a39c413/research/marked-smith-torsion-height-two-reflection-counts.md): for torsion order seven, there are 56 monoids with an actual height-two hole at the first possible genus, namely 7·2³.
+- [Older Pythagorean tree archive](https://github.com/eliottcassidy2000/math/blob/9da898f637e9c48c726105b7de2331c3130c596f/05-knowledge/results/unit_path_ring_kuratowski_pythagorean_yang_mills_20261018.md): 56 is the long leg of the primitive triple (33,56,65) in the alternating C,A branch from (3,4,5), an exact instance of the near-60-degree Pell family.
+
+Shared numeral only; neither construction gives the other count.
