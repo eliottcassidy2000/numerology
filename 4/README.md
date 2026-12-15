@@ -387,3 +387,11 @@ Shared numeral only.
 - **Current occurrence:** `x > 4` and `y > 4x−10` give the lower edge and the slope of the verified two-mark real fiber. [Pinned result](https://github.com/eliottcassidy2000/math/blob/2a7969d69b4dfe7e0ca196605ee1f1393cd1f7f2/research/heraclitus_gilbreath_actual_prime_full_sign_excess_gap_ray_20261215.md).
 - **Unrelated archive occurrence:** A finite unit-distance lattice experiment found a 36-vertex patch with excess `112−3·36=4`. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6f015610efee968422d37f748c98fdc1fc254f8a/05-knowledge/results/unit_distance_3n_crossover_families_s4.out).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797316164.961899 / 4
+
+<!-- provenance: slack-equation:1797316164.961899#4 -->
+
+- New occurrence: Lagrange gives E=2k−4+b+d for the first charged move attained in the three-rail model; 4 is subtracted. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/097c93e4b9bf3cddb8136f12e594defca1148e8c).
+- Unrelated archive occurrence: The March separate tournament endpoint audit explicitly tests n=4, where the r¹ cancellation has six terms rather than a pairwise involution. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/9236511148700ffdce573cf834582300d8378735/04-computation/two_path_cover_involution.py).
+- Shared numeral only; no mathematical relationship is claimed.
