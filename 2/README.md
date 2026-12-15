@@ -1120,3 +1120,9 @@ Shared numeral only.
 - New occurrence: 2 is the coefficient prime in the exceptional binary overlap test p=2. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797370927746789?thread_ts=1797299067.437509&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/06e6ea0ce2b6e4e569b9029e5fe0baa0845c88aa/sources/heraclitus-witt-frame-marked-frobenius-overlap-digit-gate-20261215.md).
 - Unrelated archive occurrence: The checkerboard Gauss-circle inversion uses 2 in A(R)=2B(R/√2)−B(R). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/01689ee7015c60827a340f47f0202246a3a251ba/05-knowledge/results/gauss_circle_odd_star_20261207/ODD-TWIST.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797371230.472989 / 2
+
+- New occurrence: 2 is the multiplier of e in the last-good exponent 2e. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797371230472989?thread_ts=1797299067.437509&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/6a34819a61e89605810bec2c9c1f6886eaea7338/sources/hardy-projective-symplectic-ramified-sign-gate-and-counts.md).
+- Unrelated archive occurrence: The finite-zeta two-read determinant starts from entries 2^(−3) and 2^(−5). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b651bd5ea0f7183952696c4fa8e56cc338948714/05-knowledge/results/finite_zeta_and_moore_pentagon_boards_20261128/README.md).
+- Shared numeral only; no mathematical relationship is claimed.
