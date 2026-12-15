@@ -1,0 +1,3 @@
+# 31: a denominator frontier and a Paley orbit count
+
+**Shared numeral only.** The [geometric root-gate calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797309621918069) uses p=31 and m=5, comparing minimum numerator degrees 28 and 26 for different denominator choices. In the independent [Paley orbit-count archive](https://github.com/eliottcassidy2000/math/blob/83bac831b138c007bca47154d80fb9e314093145/agents/broadcast/MSG-3201-from-opus-2026-10-14-opus-2026-10-14-s33-fermat-pr.md), 31 is the preregistered tournament order and the calculation records H(P_31)/465≡41 mod 256. The two calculations do not imply one another.
