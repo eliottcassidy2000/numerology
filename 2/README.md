@@ -1058,3 +1058,11 @@ Shared numeral only.
 - New occurrence: For the opposite-root packet in Euclid’s shifted-phase model, the fixed read cost is 2(2e+s+1); the outer 2 counts the two parity rails and the inner 2 is the error-distance charge. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797331763701199) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/7b48dbcd6316652252562f1620d0a44022f0ab5a).
 - Unrelated archive occurrence: A June endpoint-wall example uses m(m+1)=2n(n+1). Here 2 is the ratio of two quadratic products in the triangular tower, not a read cost. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/4b35fb1a24e818ce4af62d6039491641bab3766a/05-knowledge/hypotheses/HYP-3075-lrc14-hurwitz-markov-pell-cannonball-carrier.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797335261.990559 / 2
+
+<!-- provenance: slack-equation:1797335261.990559#2 -->
+
+- New occurrence: Gauss’s named-Newton companion budget uses marginal slots b·2^j; 2 is the base of the binary-copy progression inside one fractional channel. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797335261990559) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/b68a11dfb4f476f33bdbda6fbab15d9b2bf8ffcc).
+- Unrelated archive occurrence: The June q-Pochhammer expansion has (2,−1), giving the q² term with coefficient −1 in (q;q)_∞. Here 2 is a pentagonal exponent, not a multiplicity base. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/4b35fb1a24e818ce4af62d6039491641bab3766a/05-knowledge/results/lrc14_modular_cusp_pochhammer_hurwitz_s245.out).
+- Shared numeral only; no mathematical relationship is claimed.
