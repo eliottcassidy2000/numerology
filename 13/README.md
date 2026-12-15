@@ -100,3 +100,11 @@ The July interval census certifies six two-chain partitions of 13 by their cover
 - Seminar occurrence: eight names and distance three require thirteen distinct native peak-two histogram reads. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797336782972749) · [Certificate](https://github.com/eliottcassidy2000/math/blob/51bf4363a4471880eaa473d51776ae4b41f860ee/research/project04-native-distinct-reports-complete-frontier.md).
 - Unrelated occurrence: 13 is the modulus in the marked Chebyshev–Pell–Berggren return identity: a sum of fourteen successive h-coordinates is zero modulo 13. [Pinned theorem, equation (28)](https://github.com/eliottcassidy2000/math/blob/9e1f56dfab08ab1be730d05b321436271227f61d/01-canon/theorems/THM-3819-chebyshev-pell-berggren-return-conductor-staircase.md).
 - Scope: an optimal number of reports versus an arithmetic modulus. The two results are not being identified.
+
+## 13: sharp third-fold width and a lattice Coxeter number
+
+- [Seminar occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797341113003659): 13 is the minimum number of half-gaps for a positive third-fold chamber with 5-torsion.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/e1318eebc3eb4f5a9ea44fdc9b29c8c4047d5b01/05-knowledge/results/marked_24_13_descent_wheel_20261116/ARCHIVE.md): 13 is the common Coxeter number of the two A₁₂ components of the rank-24 Niemeier root system A₁₂².
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797341113.003659#13 -->
