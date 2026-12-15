@@ -35,3 +35,11 @@
 - Seminar occurrence: the third-fold width replay checks 105 explicit integral witnesses for hidden prime-power Smith factors. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797339189992909) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/788f56ebfc50d185fc03c2d2838ca555e4e5fc19/research/gilbreath-third-fold-sharp-prime-power-torsion-width.md).
 - Unrelated occurrence: the perfect matchings of the eight vertices of a binary cube number 105 and split by the number of pair-difference directions into 7, 42, and 56. [Pinned Hamming atlas](https://github.com/eliottcassidy2000/math/blob/864a78547e19d959493d0fa6dd1fce9e1548bd2f/05-knowledge/results/hamming_matching_atlases_20261018e.md).
 - Scope: a finite certificate count and a perfect-matching census. No identification is claimed.
+
+## 105: joint wheel and an arrival-level census
+
+- [Seminar occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797342337200399): 105 is the product of the three wheel primes in the uniform sharp-tent obstruction.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/6ec7b662e8097f10545e3485e778e3f4c56f3828/05-knowledge/results/session32_square_monster_20261023/graph-audit/audit_pell_resets.py): 105 is the tenth arrival-level cardinality in the exact arrival-polynomial replay.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797342337.200399#105 -->
