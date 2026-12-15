@@ -621,3 +621,9 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - New occurrence: Euler: The earlier cutoff is exactly 1 for the named spill. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797353344661759).
 - Unrelated archive occurrence: The finite Collatz bank records the distinct affine state 3ᵏy+e; the absorbing identity has multiplicative scale 1. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/51e26d2cdaddf78825035afa23d8b5e73a7845e4/05-knowledge/results/collatz_finite_bank_certificate_20261007.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797367626.795029 / 1
+
+- New occurrence: 1 is the constant term in the required fixed-probe distance d=2e+u+1. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797367626795029?thread_ts=1797357017.758069&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/f42df07c2043b63265c2237230fd85f3b2d02838/research/bott-complete-mixing-fixed-multiread-distance-all-orders.md).
+- Unrelated archive occurrence: The archived prime-sign criterion uses 1 in the transform statistic F(X)=Σ μ(n)/n·((X/n)/(exp(X/n)−1)−1). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b651bd5ea0f7183952696c4fa8e56cc338948714/05-knowledge/results/kaczynski_rh_bernoulli_one_sign_prime_bursts_20261211.md).
+- Shared numeral only; no mathematical relationship is claimed.
