@@ -13,3 +13,9 @@ An exact July dyadic danger cover at level 7 has 49 intervals. [Pinned evaluator
 - [Current forest proof](https://github.com/eliottcassidy2000/math/blob/bf0da9292f02f2bfd9a73b3b0b230e92fcd846db/research/erdos600_forest_endpoint_modulus_gate_sharp_order_20261214.md): 49 is the modulus that fails in the smallest 7-versus-49 example and passes in the 49-versus-343 example.
 - [Pinned older archive](https://github.com/eliottcassidy2000/math/blob/36d09b48e60fc79e3909de0321dda727f28d1492/05-knowledge/results/apex_tile_H49_75_kps.out): In the order-seven apex tile census, Hamilton-path count 49 is realized by 343 tilings, of which 231 leave the apex unflipped.
 - Shared numeral only.
+
+## Eisenstein norm and a Paley minor
+
+- [Marked Smith examples](https://github.com/eliottcassidy2000/math/blob/5d6ae6b5cfe6c86e4cdd8a65b0701b1ba613bde3/research/marked-smith-clock-minimal-rank-sixth-and-smaller-delays.md): the different centered triples use the common Eisenstein norm 49 = 7² = 3² + 3·5 + 5², matching second moments without matching sixth moments.
+- [Pinned tournament archive](https://github.com/eliottcassidy2000/math/blob/9f80e754ded6c63b4ecaf569dac90d565cfb2f8d/01-canon/theorems/THM-472-tournament-hadamard-ceiling.md): each of the seven principal six-vertex minors of the Paley tournament QR_7 has squared Pfaffian 49.
+- Shared numeral only; the two equalities have different mechanisms.
