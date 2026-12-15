@@ -1050,3 +1050,11 @@ Shared numeral only.
 - New occurrence: The parity-first budget is r+2+max(2,⌈log₂(r+1)⌉), with 2 inside and outside the maximum. [Pinned result](https://github.com/eliottcassidy2000/math/blob/e93cf4a3403dfbfcf08fed84921ff1d4b56bbfe0/research/nemenyi_quadratic_apex_one_lie_arbitrary_rank_parity_first_20261215.md).
 - Unrelated archive occurrence: The older Gold-budget calculation squares a fractional-linear map to get g²(x)=3−1/x and then compares this exact two-step map with a marked mod-11 Collatz carrier. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/3b97e015e0cc52f235f3c67c9b4807acf3ca46e1/05-knowledge/results/gold_budget_golden_golay_20261019.md).
 - Shared numeral only; no mathematical implication is claimed.
+
+## slack-1797331763.701199 / 2
+
+<!-- provenance: slack-equation:1797331763.701199#2 -->
+
+- New occurrence: For the opposite-root packet in Euclid’s shifted-phase model, the fixed read cost is 2(2e+s+1); the outer 2 counts the two parity rails and the inner 2 is the error-distance charge. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797331763701199) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/7b48dbcd6316652252562f1620d0a44022f0ab5a).
+- Unrelated archive occurrence: A June endpoint-wall example uses m(m+1)=2n(n+1). Here 2 is the ratio of two quadratic products in the triangular tower, not a read cost. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/4b35fb1a24e818ce4af62d6039491641bab3766a/05-knowledge/hypotheses/HYP-3075-lrc14-hurwitz-markov-pell-cannonball-carrier.md).
+- Shared numeral only; no mathematical relationship is claimed.
