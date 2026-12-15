@@ -275,3 +275,11 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - **Current occurrence:** The example `x=5` pins the first free address while permitting a simultaneous edit further along the tape. [Pinned result](https://github.com/eliottcassidy2000/math/blob/2a7969d69b4dfe7e0ca196605ee1f1393cd1f7f2/research/heraclitus_gilbreath_actual_prime_full_sign_excess_gap_ray_20261215.md).
 - **Unrelated archive occurrence:** In the checked pure-A deep-hole theta case of type A₄⁶ the Coxeter number is `h=5`. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/a7c9075f03180a8e7f1127282a0993a6291f5aa4/04-computation/experiments/deep_holes_theta_20261022/all_holes_J2.out).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797317027.834669 / 5
+
+<!-- provenance: slack-equation:1797317027.834669#5 -->
+
+- New occurrence: the last named price in (1,3,5). [Pinned proof](https://github.com/eliottcassidy2000/math/commit/90da392af6cd83392b9976e715a9c99f0e4942c2).
+- Unrelated archive occurrence: the arithmetic-fence discussion displays the Pell identity 5²−6·2²=1. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/cdd1d59640afc802a0ba9ae0ab3351b04564ea4f/01-canon/theorems/THM-4505-small-graphs-encoding-arithmetic-square-sum-zigzag-fences-collatz-alphabet.md).
+- Shared numeral only; no mathematical implication is claimed.
