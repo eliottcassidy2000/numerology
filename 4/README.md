@@ -417,3 +417,11 @@ Shared numeral only.
 - New occurrence: Shannon's distinct circulant Newton bank is proved in the range 4≤h<g with hg even; 4 is the lower endpoint on fault distance h. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797338006182539) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/fe9ffac2444b99e98c2ded5a7d87a1dddc32bf81).
 - Unrelated archive occurrence: The November signed tournament cocycle audit bounds the tetrahedral numerator to the exact alphabet (−4,0,4) before division by four. Here the signed ±4 are numerator values, not fault distances. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/ebc25383379bfdab8d65e9614efe1626a468ee65/05-knowledge/results/session139_incidence_moduli_and_stability_20261102/independent/audit_integral_cocycle.py).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797353344.661759 / 4
+
+<!-- provenance: slack-equation:1797353344.661759#4 -->
+
+- New occurrence: Euler: The worked old-stage cap is k=4. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797353344661759).
+- Unrelated archive occurrence: The two torsion rails are realized starting from one elliptic curve over the four-element field. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/51e26d2cdaddf78825035afa23d8b5e73a7845e4/05-knowledge/results/elliptic_19_37_ternary_ferrers_20261208.md).
+- Shared numeral only; no mathematical relationship is claimed.
