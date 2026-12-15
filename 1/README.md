@@ -514,3 +514,10 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - New occurrence: On each affine piece the exposed Gilbreath endpoint slope is ±1, retaining a unit for composite moduli. [Pinned proof](https://github.com/eliottcassidy2000/each-problem/blob/be95c9271ad219d1bd660a0c78c5b3d6f0270161/gilbreath/same-row-composite-modulus-unique-extreme-sweep.md).
 - Unrelated archive occurrence: One strand of an interleaved Pascal sequence is a(3k)=C(2k+1,k), with 1 selecting the odd row in the binomial coefficient. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9d6fb3ba03d8db2581d8e8befdeeb510f9f5949c/agents/broadcast/MSG-214-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s87-t.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Euler: prime-square returns and hidden squarefree ghosts (1)
+
+<!-- provenance: slack-equation:1797312410.759349#1 -->
+- **Current occurrence:** Euler’s congruence `2G(s)+1 ≡ 0` uses 1 as the additive constant; the hidden squarefree index also satisfies `s>1`. [Slack result](https://app.slack.com/archives/C0CR5PHT4LR/p1797312410759349).
+- **Unrelated archive occurrence:** The marked-packing coefficient vector `[1,6,6,2]` begins with 1, counting the empty packing. [Pinned receipt](https://github.com/eliottcassidy2000/math/blob/6538887a2941c3c61a3c093c414eaf9680d3b229/05-knowledge/results/tournament_marked_gluing_language_20261129/receipt.txt).
+- Shared numeral only; no mathematical relationship is claimed.
