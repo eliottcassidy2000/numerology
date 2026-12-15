@@ -1,0 +1,3 @@
+# 84: forbidden fourth moment and exact probe count
+
+[Dyadic moment refinement](https://github.com/eliottcassidy2000/math/blob/b03a520aefe7f4a50c067d6e9d1a132c49fbe980/research/heraclitus_roth_unrestricted_fourth_moment_25_sharp_mod64_20261215.md) has a rejected 24-slot target with fourth moment R=84 (the obstruction already works mod 64); at 25 it lifts. Independently, the [order-15 all-pentagon fixed bank](https://github.com/eliottcassidy2000/math/blob/66abe305821e5bd6ee6f773b6e75d3af2580945f/05-knowledge/results/riemann_tournament_unrestricted_rooted_quartets_orders13_14_20261212.md) uses exactly 84 zero-noise probes: 105 comparisons form 21 pentagon components, and the count is 105−21. These are unrelated mathematical occurrences, not an implication.
