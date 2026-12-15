@@ -1042,3 +1042,11 @@ Shared numeral only.
 - New occurrence: The middle difference |x−y|=2 occurs when the two candidate heights differ. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/c73df7d50f17b7edf1ae1071c1f9fae2c48f697f/research/gilbreath-zero-middle-one-bit-certificate-389-431.md).
 - Unrelated archive occurrence: The old Pythagorean contact construction produces 2k+3 positive labels after common square scaling; 2 is the number of labels gained at a step. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e0d07ab7d54bbbcd884f38d9a74421beccfcf058/05-knowledge/results/square_sum_growing_chain_bit_bound_20261019.md).
 - Shared numeral only; no mathematical implication is claimed.
+
+## slack-1797320302.189719 / 2
+
+<!-- provenance: slack-equation:1797320302.189719#2 -->
+
+- New occurrence: The parity-first budget is r+2+max(2,⌈log₂(r+1)⌉), with 2 inside and outside the maximum. [Pinned result](https://github.com/eliottcassidy2000/math/blob/e93cf4a3403dfbfcf08fed84921ff1d4b56bbfe0/research/nemenyi_quadratic_apex_one_lie_arbitrary_rank_parity_first_20261215.md).
+- Unrelated archive occurrence: The older Gold-budget calculation squares a fractional-linear map to get g²(x)=3−1/x and then compares this exact two-step map with a marked mod-11 Collatz carrier. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/3b97e015e0cc52f235f3c67c9b4807acf3ca46e1/05-knowledge/results/gold_budget_golden_golay_20261019.md).
+- Shared numeral only; no mathematical implication is claimed.
