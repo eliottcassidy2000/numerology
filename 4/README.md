@@ -437,3 +437,9 @@ Shared numeral only.
 - New occurrence: 4 is the denominator in the balanced-cut saving floor(n²/4) at distance 3k+1. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797367626795029?thread_ts=1797357017.758069&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/f42df07c2043b63265c2237230fd85f3b2d02838/research/bott-complete-mixing-fixed-multiread-distance-all-orders.md).
 - Unrelated archive occurrence: The checkerboard circle note uses 4 in Hardy’s targeted squared-radius power 1/4+ε. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b651bd5ea0f7183952696c4fa8e56cc338948714/05-knowledge/results/gauss_circle_odd_star_20261207/ODD-TWIST.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797367959.932439 / 4
+
+- New occurrence: 4 is the divisor in the older overlapping-audit repair budget N/4. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797367959932439?thread_ts=1797267731.488499&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/015928cabe1cf7fa4efcdea79cd44cea2250d588/research/gilbreath-two-audit-unrestricted-balanced-theta-optimum.md).
+- Unrelated archive occurrence: The independent Pollock local tail law has 4 as the denominator of the upper moment-strip endpoint 9/4. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/a0519e14ddcdb0f9b06694faae062009098d4581/05-knowledge/results/pollock_independent_euler_tail_law_20261210.md).
+- Shared numeral only; no mathematical relationship is claimed.
