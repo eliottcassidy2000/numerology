@@ -590,3 +590,9 @@ Shared numeral only.
 - New occurrence: Gauss compares output modulo p³; here 3 is a requested residue depth. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797352805176879).
 - Unrelated archive occurrence: A cube has 3ⁿ faces when each coordinate is low, high, or spanning. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6be868e3e6c84522ae8af346d034fd2fe0e6ccbb/05-knowledge/results/cuboid_dehn_s112.out).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797353005.836279 / 3
+
+- Hadamard sets `p=3` in the marked carry example at the integer relation point `(1,1,2)). The signed carry cancels the raw higher-coordinate read in characteristic 3. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797353005836279) · [proof](https://github.com/eliottcassidy2000/math/blob/383fbc87891c4145ce244cdc09cf665edb6d3d20/research/project11-first-carry-marked-adjacency.md).
+- In a separate monomial-plane normalization example, `A=k[b²,b³]` is the cusp ring. Its coordinate exponent 3 is part of the semigroup of the branch. [THM-3745](https://github.com/eliottcassidy2000/math/blob/6be868e3e6c84522ae8af346d034fd2fe0e6ccbb/01-canon/theorems/THM-3745-monomial-plane-branch-conductor-triangular-pell-selector.md).
+- Shared numeral only: a residue characteristic and a cusp exponent.
