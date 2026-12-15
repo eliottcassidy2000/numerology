@@ -11,3 +11,11 @@
 - New occurrence: Erdős’s residue pattern (1,1,2,2,3,3,0) contains 0 as the singleton representative. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797108625724809) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/b0215e80dd1f7876ab434e7079edad44a9a71495).
 - Unrelated archive occurrence: A finite aliquot sieve to 10⁸ records zero mixed-parity cycles among its scanned cycles; this is not an unbounded exclusion. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/05-knowledge/results/aliquot_parity_squares_20261014.out).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797319708.205829 / 0
+
+<!-- provenance: slack-equation:1797319708.205829#0 -->
+
+- New occurrence: The zero middle difference d=0 is the fiber where matching the arm heights is essential in the named join. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/c73df7d50f17b7edf1ae1071c1f9fae2c48f697f/research/gilbreath-zero-middle-one-bit-certificate-389-431.md).
+- Unrelated archive occurrence: The archived square-sum contact lemma requires the new petal spread to satisfy 0<f_U<η. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e0d07ab7d54bbbcd884f38d9a74421beccfcf058/05-knowledge/results/square_sum_growing_chain_bit_bound_20261019.md).
+- Shared numeral only; no mathematical implication is claimed.
