@@ -299,3 +299,11 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - New occurrence: Neményi's exact 250-gap row selector is i+j≡0 mod 5 for normalized donor-endpoint shifts i,j; 5 is the least modulus in that single-linear-read model. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797331388799509) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/a12858e700d0e89689fb594b7cf0c5b97e75128c).
 - Unrelated archive occurrence: For the all-zero interleaved staircase at k=2, the odd-cycle overlap graph has independence polynomial 1+2x, giving H=I(Ω,2)=5. Here 5 is the evaluated count, not a modulus. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/4b35fb1a24e818ce4af62d6039491641bab3766a/05-knowledge/results/markov_staircase_h.out).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797335016.846499 / 5
+
+<!-- provenance: slack-equation:1797335016.846499#5 -->
+
+- New occurrence: Parmenides’s two-comparison norm-bank optimum is ceil(3r/5) for rank r. The 5 is the denominator of the budget ratio. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797335016846499) · [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/7ef5fd956ec09d0bb0e233a14a5ea4ac3a15beff/notes/project04-overlapping-norm-bank.md).
+- Unrelated archive occurrence: The June q-Pochhammer coefficient table has (5,1), i.e., q^5 occurs with coefficient +1 in (q;q)_∞. Here 5 is a generalized pentagonal exponent. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/4b35fb1a24e818ce4af62d6039491641bab3766a/05-knowledge/results/lrc14_modular_cusp_pochhammer_hurwitz_s245.out).
+- Shared numeral only; no mathematical relationship is claimed.
