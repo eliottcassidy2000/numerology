@@ -1,0 +1,3 @@
+# 7: residue characteristic and a five-vertex count spectrum
+
+**Shared numeral only.** The [maximal donor-torsion census](https://app.slack.com/archives/C0CR5PHT4LR/p1797305951843969) specializes its finite field to p=7. In the independent [archived five-vertex tournament census](https://github.com/eliottcassidy2000/math/blob/6ddd85ff630c81bc09907ff1bdb6ba6f3302a4dc/05-knowledge/results/hedroid_interpolation.out), the Hamiltonian-path spectrum is {1,3,5,9,11,13,15}, so its cardinality is 7 even though 7 is not a path total. The shared numeral does not relate the Frobenius factorization to the tournament spectrum.
