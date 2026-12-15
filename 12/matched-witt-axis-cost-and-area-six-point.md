@@ -1,0 +1,6 @@
+# 12: first matched-pair cost and an elliptic abscissa
+
+- [Hadamard’s first matched-pair calculation](https://github.com/eliottcassidy2000/absolute-shtuka/blob/2653ea020acbc646739b973a8bf38a7a7c2f30ec/research/roth-depth-two-matched-pair-axis-cancellation-cost.md): for degree three, p=5 and weight c=2, the exact minimum raw weight in the stated linear sector producing first-axis cancellation is 12. This beats the literal cancellation cost 15 but still exceeds the cost of writing the axis factor itself.
+- [Area-six curve archive](https://github.com/eliottcassidy2000/math/blob/00b1fa7d90307f9777e96e8f40a960c7fc76205d/05-knowledge/results/micro_macro_descent_atlas_20261205/FIXED-POINT-THREE-CYCLE-GOLDEN-TORSION.md#the-three-cycle-labels-are-the-three-2-torsion-points-of-an-area-six-curve): 12 is the abscissa of the rational nontorsion point (12,36) on y²=t³−36t. The result follows from the point counts at the good primes 5 and 11 and the known rational two-torsion.
+
+No mathematical transfer. Entry key 1797305608.106669 / 12.
