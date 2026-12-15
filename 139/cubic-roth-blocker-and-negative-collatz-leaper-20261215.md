@@ -1,0 +1,3 @@
+# 139: a selector obstruction and a negative-Collatz exponent gap
+
+**Shared numeral only.** In the [cubic fixed-axis analysis](https://app.slack.com/archives/C0CR5PHT4LR/p1797309296818329), the largest prime factor of the displayed Bézout determinant is 139. Independently, the [negative Collatz exponent-board census](https://github.com/eliottcassidy2000/math/blob/6df5f0c1b267d97d59209f77555b5484d7a32172/04-computation/experiments/chessboard_weave_20261006_collatz_leapers.out) records seven odd steps and eleven halvings on the cycle containing −136, with exponent gap 2^11−3^7=−139. This indexes the common magnitude, not a map from the cycle to the Roth selector.
