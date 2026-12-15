@@ -1,0 +1,3 @@
+# 43: prime-field lifting and a centered triple support threshold
+
+**Shared numeral only.** The [Roth moment-packet report](https://app.slack.com/archives/C0CR5PHT4LR/p1797309496820579) uses characteristic p=43 for a split-seed repair. In an independent [Moore-reader computation](https://github.com/eliottcassidy2000/math/blob/33fc1dbf65caf3ace9af410488793377a7403046/04-computation/experiments/moore57_reader_43_and_220_budget_20261210.js), 43 is the support cutoff for the centered three-subset reader on eight letters: the enumerated repeated-letter equality patterns with at least 13 zero positions are checked to leave just one line. The arithmetic characteristic and the support size are distinct; this does not assert existence of a degree-57 Moore graph.
