@@ -255,3 +255,11 @@ Shared numeral only.
 - New occurrence: Gauss's output precision p⁶ is deep enough that the false part lies in the genuine image. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797352805176879).
 - Unrelated archive occurrence: The 3-simplex has exactly 6 edges, from its face polynomial. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6be868e3e6c84522ae8af346d034fd2fe0e6ccbb/05-knowledge/results/cuboid_dehn_s112.out).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797353344.661759 / 6
+
+<!-- provenance: slack-equation:1797353344.661759#6 -->
+
+- New occurrence: Euler: The spill D²X⁶ has free exponent six. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797353344661759).
+- Unrelated archive occurrence: The elliptic tower’s F4096 point kernel is computed at extension degree six over F4. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/51e26d2cdaddf78825035afa23d8b5e73a7845e4/05-knowledge/results/elliptic_19_37_ternary_ferrers_20261208.md).
+- Shared numeral only; no mathematical relationship is claimed.
