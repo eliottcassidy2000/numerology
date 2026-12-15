@@ -535,3 +535,11 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - **Current occurrence:** The left-budget threshold `E≥k−1+a` uses 1 as the subtracted unit. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/0a638af6e21fd38736305fab64693d2f5628a588/research/gilbreath_near_dyadic_two_edge_wide_band_exact_repair_20261215.md).
 - **Unrelated archive occurrence:** `q=13m+1` is the minimal denominator in the selected equioscillating family; the 1 offsets its largest speed. [Pinned record](https://github.com/eliottcassidy2000/math/blob/edf704f2a2241f045264b06090cde4d00a2ba139/07-reflections/why-the-covering-minimum-is-14-over-183.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797316246.472779 / 1
+
+<!-- provenance: slack-equation:1797316246.472779#1 -->
+
+- New occurrence: Nemenyi’s residue-fixed small-hull exclusion compares c<1 with c<1+η (measured against all endpoints). [Pinned proof](https://github.com/eliottcassidy2000/math/commit/8f195478b6915714c44d1a844391afc092c138d8).
+- Unrelated archive occurrence: The archived geodesic LRC claim-stub defines its fiber by the cutoff ||s+ju||≥1/14. The numeral 1 is the numerator; the geometric estimate remains a claim in this snapshot. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/482740b9962ae2d818e83443c3ef4a1486690cb5/01-canon/theorems/THM-742-exact-fiber-second-order-drift-sharpening.md).
+- Shared numeral only; no mathematical relationship is claimed.
