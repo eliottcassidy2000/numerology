@@ -1096,3 +1096,9 @@ Shared numeral only.
 - New occurrence: Euler: The candidate D²X⁶ uses two relation units. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797353344661759).
 - Unrelated archive occurrence: The Gray tournament code has one bit per binom(n,2) unordered pair, with the 2 counting arc endpoints. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/51e26d2cdaddf78825035afa23d8b5e73a7845e4/04-computation/gray_codes_space_filling_s136.py).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797360125.227679 / 2
+
+- New occurrence: In the two-mark confluent Hasse comparison, the example at `p=2` has losses `(2,2)` for two reads at each center 0 and 2. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/05b861461f2a0b8e4a1f34129a5861aa4d5b1cda/research/confluent-ferrers-two-mark-integral-precision.md).
+- Unrelated archive occurrence: In a labeled tournament cycle model, constancy on the kernel of signed square comparisons gives `2z=0` on the common triangle-cycle label. Here 2 is the coefficient of a graph-cycle relation, not a choice of characteristic or a cost of interpolation. [Pinned calculation](https://github.com/eliottcassidy2000/math/blob/b363e3c70ccb1e380d29283914c22d82c0ea4b63/research/tournament-signed-square-bank-one-top-dyadic-bit.md).
+- Shared numeral only; neither statement is evidence for the other.
