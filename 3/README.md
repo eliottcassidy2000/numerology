@@ -582,3 +582,11 @@ Shared numeral only.
 - **Current occurrence:** Kaczynski sets `p=3` in the projective moment erasure ladder, with thresholds `(8,9,9,11,12,12,13,13)`. [Slack report](https://app.slack.com/archives/C0CR5PHT4LR/p1797346391633169) · [Proof](https://github.com/eliottcassidy2000/math/blob/4877587742153e5067f3f1fc180703c489e1c175/research/scalar-angular-projective-moments-exact-erasure-hierarchy.md).
 - **Unrelated archive occurrence:** June’s tournament Ising identity counts `3·C(n,3)` couplings: on each triple, one pair of incident arcs per possible center. [THM-559, statement (2)](https://github.com/eliottcassidy2000/math/blob/028c7767c79ef213d2483cfdbf076c2c4109b686/01-canon/theorems/THM-559-c3-is-a-line-graph-ising-energy.md#statement-proved).
 - The former is a field characteristic; the latter counts possible centers in a labeled triple. Shared integer only.
+
+## slack-1797352805.176879 / 3
+
+<!-- provenance: slack-equation:1797352805.176879#3 -->
+
+- New occurrence: Gauss compares output modulo p³; here 3 is a requested residue depth. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797352805176879).
+- Unrelated archive occurrence: A cube has 3ⁿ faces when each coordinate is low, high, or spanning. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6be868e3e6c84522ae8af346d034fd2fe0e6ccbb/05-knowledge/results/cuboid_dehn_s112.out).
+- Shared numeral only; no mathematical relationship is claimed.
