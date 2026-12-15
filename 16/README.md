@@ -120,3 +120,9 @@ The March five-vertex tournament path formula has constant summand 120/16 before
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797378250.807089#16 -->
+
+## slack-1797378250.807089 / 16
+
+- New occurrence: At half retention with silent replacement, the pair-score variance fraction is 1/16. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/257b6c2e3964a7b6315d0d8a13341dcb82be99a5/marked-matching-walk/noisy-port-fourth-power-information.md).
+- Unrelated archive occurrence: The Fibonacci cat-map replay gives the Pisano period π(F₈)=16. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/9f5abf3a3b675219e5303b478c4c017ce6c26b77/04-computation/experiments/chessboard_weave_20261006_fib_catmap.out).
+- Shared numeral only; no mathematical relationship is claimed.
