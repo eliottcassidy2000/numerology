@@ -315,3 +315,11 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - New occurrence: Gauss's input row is p⁵x, where 5 is the equation valuation. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797352805176879).
 - Unrelated archive occurrence: The archived dihedral stabilizer statement starts at primes P≥5, a domain restriction for the symmetry calculation. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6be868e3e6c84522ae8af346d034fd2fe0e6ccbb/07-reflections/the-lrc-discrepancy-is-a-cycle-resistance.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797360714.718319 / 5
+
+<!-- provenance: slack-equation:1797360714.718319#5 -->
+
+- New occurrence: Fermat's width `L=5M/8` sets a binary read-code erasure regime. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797360714718319) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/3beb08e018643616c5e606d30755aeaaacf18d8b/research/gilbreath-terminal-erasure-all-dyadic-width-fractions.md).
+- Unrelated archive occurrence: `n=5` is the first tested tournament order at which the score sequence ceases to determine the skew characteristic polynomial; here five counts vertices. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/3ede41e9c5c51161f08ec61bb7e76fc39ff26a11/01-canon/theorems/THM-1935-the-universal-decoupling-threshold-is-n5.md).
+- Shared numeral only; no mathematical relationship is claimed.
