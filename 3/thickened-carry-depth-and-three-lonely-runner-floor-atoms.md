@@ -1,0 +1,3 @@
+# 3: jet thickening depth and Lonely Runner floor atoms
+
+The [Roth carry jet test](https://github.com/eliottcassidy2000/absolute-shtuka/blob/d35a860f32c248e746300f53feeca49eb6c080ca/notes/first-roth-carry-thickened-coset-jets.md) needs one-sided thickening of order three in the worst case. In an unrelated [Lonely Runner audit](https://github.com/eliottcassidy2000/math/blob/9ca354b21d2ede8c47791283af163097ed86c908/07-reflections/lrc14-lebesgue-wall-certificate-s676.md), three marked normalized floor atoms (AP, Vstar, 2AP) have zero Lebesgue safe measure and still have explicit endpoint witnesses. The shared number is an index; it makes no mathematical implication.
