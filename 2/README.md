@@ -949,3 +949,9 @@ Shared numeral only.
 - In the [ordered Gilbreath collar test](https://github.com/eliottcassidy2000/math/blob/0e58acda8eeaf408d38e0a9072b458727010740b/research/gilbreath_ordered_collar_sharp_unique_prime_completion_20261215.md), 2 multiplies the exit-plus-driver sum in the candidate-next-prime formula. The uniqueness is conditional on the ordered collar regime; it does not establish that the candidate is the actual next prime.
 - In the unrelated [August centered-binomial parity note](https://github.com/eliottcassidy2000/math/blob/ceedbd89566afe55a02d94059bedb982d598cf59/01-canon/theorems/THM-4037-centered-binomial-parity-and-singular-fibres.md), 2 is the coefficient of w in the perfect square (2w−1)² = 8 binom(w,2)+1, used as a square-avoidance coordinate. It is not a prime-gap conversion.
 - Shared numeral only.
+
+## Binary pooling characteristic and the fractional simplicial generating series
+<!-- provenance: slack-equation:1797305242.871489#2 -->
+- **Current occurrence:** Characteristic 2 is the whole-symbol Hamming boundary for binary inputs in the pooled carry test. [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/4d7a123a1c9301f74c4550c1a9406520ec6fc280/notes/binary-carry-hamming-optimality-exact-characteristic-boundary-20261215.md).
+- **Unrelated archived occurrence:** In the March fractional simplicial row, a=1/2 gives the series (1−x)^(−1/2), with 2 in the denominator of the exponent. [Pinned tape](https://github.com/eliottcassidy2000/math/blob/8391737ca96e0211ef6cb74f803c3c4e3f252ce6/05-knowledge/results/fractional_simplicial_s177.out).
+- Shared numeral only.
