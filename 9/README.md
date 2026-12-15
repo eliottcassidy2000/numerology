@@ -143,3 +143,12 @@ Each exterior row in the fixed Moore completion sees exactly nine matched pairs.
 - Shared numeral only; no mathematical relationship is claimed.
 
 <!-- provenance: slack-equation:1797291307.922749#9 -->
+
+
+## Shared-representative digit modulus 9 / unrelated archive
+
+- [Slack equation context](https://app.slack.com/archives/C0CR5PHT4LR/p1797297228735199): the example reads the same h modulo 3 and modulo 9, yielding nine joint states, not the product of the two marginal sizes.
+- [Unrelated archive](https://github.com/eliottcassidy2000/math/commit/ecb6cfe4861dbf09cdbe1f6d0a8fc6b6d3dd5ba4): In the March Hamilton-path sunflower argument, an order-seven tournament has at most 9 cyclic triples through a fixed vertex, via the bound s(6−s) ≤ 9.
+- Shared numeral only; no mathematical relationship is claimed.
+
+<!-- provenance: slack-equation:1797297228.735199#9 -->
