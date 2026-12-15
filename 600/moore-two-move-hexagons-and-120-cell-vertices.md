@@ -1,0 +1,3 @@
+# 600: residual hexagons and vertices of the 120-cell
+
+The [Hoffman–Singleton guard calculation](https://github.com/eliottcassidy2000/math/blob/4395e030d2fc659c5190bf8a02b946d8abfb22e2/research/moore-seven-hoffman-singleton-ferrers-exact-six-pin-repair.md), reported in the [seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797363714162779), leaves exactly 600 hexagons after two legal moved pins. In the unrelated [regular-polytope table](https://github.com/eliottcassidy2000/math/blob/b66cd5768d69e30f64059c0805d75e10eb4cb87d/04-computation/sixth_platonic_s20bi.py), 600 is the vertex count of the regular 120-cell, dual to the tetrahedral-cell count of the 600-cell. These count different objects; no identification is asserted.
