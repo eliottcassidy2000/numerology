@@ -1,0 +1,6 @@
+# 84: prime-twin span and a spectral coefficient
+
+- **Prime spans.** [Tate’s Slack result](https://app.slack.com/archives/C0CR5PHT4LR/p1797334720969529) ([pinned proof](https://github.com/eliottcassidy2000/math/blob/031e4e17b96703315e6a7dfeff0e868e9bd6525d/research/gilbreath_four_gap_full_sign_chambers_mod10_sharp_84_20261215.md)) shows sharp span 84 for the stated ordered-residue and full-sign twin over actual consecutive primes modulo 10. The [previous entry](four-gap-prime-twin-span-and-seven-adic-square-palettes.md) pairs the same span with another occurrence.
+- **Unrelated archive occurrence.** For the interval tournament on Z/13 with step set {1,…,6}, 84 is the third elementary symmetric coefficient of the six squared Fourier magnitudes for frequencies 1,…,6. [Archived computation](https://github.com/eliottcassidy2000/math/blob/a92c9a600d11d46ad13e3d27cebbcd29db43ac86/04-computation/esf_identification.py). Exact check: expand the products of three distinct squared magnitudes as powers of a thirteenth root of unity and collect exponents modulo 13; subtracting the coefficient of exponent 12 from every class gives (84,0,…,0), using 1+ζ+⋯+ζ¹²=0.
+
+The same integer indexes an additive gap span and a spectral polynomial coefficient. It gives no implication between the constructions.
