@@ -227,3 +227,9 @@ Shared numeral only.
 - New occurrence: the last full-recovery price in (3,4,6). [Pinned proof](https://github.com/eliottcassidy2000/math/commit/90da392af6cd83392b9976e715a9c99f0e4942c2).
 - Unrelated archive occurrence: the arithmetic-fence discussion displays 6 as a coefficient in 5²−6·2²=1. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/cdd1d59640afc802a0ba9ae0ab3351b04564ea4f/01-canon/theorems/THM-4505-small-graphs-encoding-arithmetic-square-sum-zigzag-fences-collatz-alphabet.md).
 - Shared numeral only; no mathematical implication is claimed.
+
+<!-- provenance: slack-equation:1797328163.485399#6 -->
+
+- [Quinary guard fault frontier](https://github.com/eliottcassidy2000/math/blob/8c69f7e814bbc78d0e46e9093e98d5ca38f14d72/research/gilbreath-248-combined-guard-quinary-all-fault-budgets.md): 6 is the numerator coefficient in the exact fixed binary/quinary bound `ceil(6D/5)` for reference distance D. The formula concerns that restricted menu.
+- [Unrelated tournament residue-coordinate archive](https://github.com/eliottcassidy2000/math/blob/a757bfbbfd7762b3a52615bde414203d767aeb23/05-knowledge/results/three_chains_s116n.out): 6 is the integer whose binary, ternary and septenary coordinates in the mod-42 table are `(0,0,6)`.
+- Shared numeral only; no structural implication asserted.
