@@ -1,0 +1,3 @@
+# 1024: a moment threshold and a Collatz–Pollock identity
+
+**Coincidence, not an implication.** For actual odd 2-adic slips with no deeper inputs, [the sharp sixth-order zero-moment tape](https://github.com/eliottcassidy2000/math/blob/e56c1725347b1f571b495233d895b88dabeb487f/research/ramanujan_roth_all_order_odd_shallow_zero_moments_factorial_chart_20261215.md) has 1,024 positions. The older [Collatz–Pollock archive](https://github.com/eliottcassidy2000/math/commit/fd19c608c597ccddd4aa51786f5af5a8a87ee5fc) uses 1,024 as the integer 10³+3·2³ associated with the arrow 3→10. The former is a divisibility threshold for a multiplicity, the latter a radix identity for particular values.
