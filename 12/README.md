@@ -110,3 +110,9 @@ July's separate Lonely Runner argument has a terminal rank 12 target for bounded
 - [Unrelated 3-cycle computation](https://github.com/eliottcassidy2000/math/blob/a56b4584abf06d28cf1f9f8fe1723b1ab1a31705/05-knowledge/results/alpha_m_formula.out): 12 is the reduced denominator of 277200/665280=5/12, the α₆ coefficient ratio. Same numeral only: this is a ratio of coefficients, not a counting exponent.
 
 <!-- provenance: slack-equation:1797264232.633989#12 -->
+
+## slack-1797331912.537429 / 12
+
+- Fermat's sharp uniform ultimate zero-set period for integer recurrences of order at most three is 12: the allowed torsion orders divide 12, and zero sets 3ℤ and 4ℤ force both factors. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797331912537429) · [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/0647aeaef3c3baa122546b1db44acf451885cbd3/sources/fermat-project03-order-three-sharp-uniform-period-12.md).
+- Unrelated archive occurrence: 12 is the sharp **vertex count** of the archived A₅ switching frame, not an order or an eventual period. [Pinned record](https://github.com/eliottcassidy2000/math/commit/32d83987990be57eb4816d2ae17ea1a70977bb2a).
+- Shared numeral only.
