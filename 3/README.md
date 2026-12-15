@@ -604,3 +604,9 @@ Shared numeral only.
 - New occurrence: Euler: The old divisor DX³ uses three free units. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797353344661759).
 - Unrelated archive occurrence: The elliptic automorphism rho has exact order three and satisfies rho²+rho+1=0. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/51e26d2cdaddf78825035afa23d8b5e73a7845e4/05-knowledge/results/elliptic_19_37_ternary_ferrers_20261208.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797356581.721749 / 3
+
+- New occurrence: At `p=3`, the optimal two-symbol read for the indicated two-digit cyclic fiber splits a residue class. [Pinned result](https://github.com/eliottcassidy2000/abstract-structures/blob/39097efb5d176b52c96dd9c3e1204c2ba8cfd8ec/abstract-concepts/two-symbol-mixed-precision-frontier.md).
+- Unrelated archive occurrence: In the September Collatz word model the clock denominator is `2^A−3^p`. Here 3 is the base from the odd Collatz multiplier, and the archive realizes the carry obstruction as a class in the cyclic group with that denominator. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/0b48db6c758d6750bd472fc507d35d74293c0088/05-knowledge/results/collatz_pentagon_operator_coherence_20260930.md).
+- Shared numeral only; no mathematical implication claimed.
