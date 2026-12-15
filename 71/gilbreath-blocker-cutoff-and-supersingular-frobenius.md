@@ -1,0 +1,6 @@
+# 71: blocker cutoff and supersingular characteristic
+
+- **Composite-cover cutoff.** For the exact width-thirteen mod-five Gilbreath shape at span 236, 71 is the least prime ceiling for a CRT progression that covers every skipped label without spoiling any of the fourteen marked labels. Four of ten smaller-wheel entrances extend to a cover at that ceiling. See the [exact replay](https://github.com/eliottcassidy2000/each-problem/blob/3ff45178f110dd15bb8a93e813bccfac1ccefce6/gilbreath/mod-five-span-236-exact-blocker-wheel-and-ten-trillion-scan.md).
+- **Frobenius fixed set.** In the archived [Pollock/Monster comparison](https://github.com/eliottcassidy2000/math/blob/6ec7b662e8097f10545e3485e778e3f4c56f3828/05-knowledge/results/pollock_95_79_monster_frobenius_20261208/README.md), characteristic 71 gives seven supersingular j-invariants, each fixed by Frobenius. Characteristic 79 also gives seven, but only five are fixed; the other two form a conjugate pair. The two characteristics illustrate why the count alone does not recover the action.
+
+This is a shared prime in unrelated roles. Neither computation supplies a transfer to the other.
