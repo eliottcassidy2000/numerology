@@ -1,0 +1,3 @@
+# 2: cubic carry residue class and torus-band independence
+
+[The cubic first higher carry](https://github.com/eliottcassidy2000/absolute-shtuka/blob/e374c1642b83d050d2ffb8fafd626f404e875922/research/roth-first-higher-witt-graph-exact-binary-carry-rank.md) reaches rank p−1 for X³−2Y³ on nonzero prime-field addresses when p is 2 modulo 3. An unrelated [Lonely Runner torus-band result](https://github.com/eliottcassidy2000/math/blob/d4b4e240fdd6d160192e7f0cb6ebec08042e110d/01-canon/theorems/THM-599-torus-band-theorem.md) has exact independence for any two distinct bands when both phase and target are averaged; larger groups require relation lattices. This is only a numerical cross-index.
