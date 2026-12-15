@@ -546,3 +546,11 @@ Shared numeral only.
 - New occurrence: the two-copy heavy-line result assumes r≥3, where r is base coefficient rank. [Proof](https://github.com/eliottcassidy2000/math/commit/635c2136ac695a03946d71690f463a5c416d8292).
 - Unrelated archival occurrence: the square-sum graph note contrasts the Pell and Catalan witnesses using 3²−2·2²=1. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/cdd1d59640afc802a0ba9ae0ab3351b04564ea4f/01-canon/theorems/THM-4505-small-graphs-encoding-arithmetic-square-sum-zigzag-fences-collatz-alphabet.md).
 - Shared numeral only; no mathematical implication is claimed.
+
+## slack-1797317027.834669 / 3
+
+<!-- provenance: slack-equation:1797317027.834669#3 -->
+
+- New occurrence: the middle named price in (1,3,5), also the long axis of the 2-by-3 grid. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/90da392af6cd83392b9976e715a9c99f0e4942c2).
+- Unrelated archive occurrence: the matching resolvent observes exactly |M|=3. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b2c757a9dec8310017cc640f09099029b93433cf/01-canon/theorems/THM-2753-six-edge-parity-erasure-and-three-matching-resolvent-restoration.md).
+- Shared numeral only; no mathematical implication is claimed.
