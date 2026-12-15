@@ -373,3 +373,10 @@ Shared numeral only.
 - New occurrence: For W=0 mod 4, Euler isolates U−Z=2−W/2 mod 4. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/4abbf477aeffec63943adaf1dd99f32b95635f45/research/roth-eight-slip-mixed-moment-three-bit-decoder.md).
 - Unrelated archive occurrence: The March n=7 odd-cycle expansion has sw(2)=2t5+4p33, with 4 weighting each disjoint pair of directed triangles. [Pinned record](https://github.com/eliottcassidy2000/math/blob/2aa77678ce5d69c110a983ac28cc6c4fb0b3f029/04-computation/h21_gap_n7_mechanism.py).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797309050.550349 / 4
+<!-- provenance: slack-equation:1797309050.550349#4 -->
+
+- New occurrence: The signed width-eighteen obstruction uses the requested tuple (0,0,4,0), with 4 in the cubic coordinate. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/a6a143144dbdc91f9ef43e5ffe85b9f19d5fc933/research/roth-signed-fourth-dyadic-moment-mod32-sharp-nineteen.md).
+- Unrelated archive occurrence: In the March Walsh theorem on tournaments of order five, the orientation-sign calculation uses paths with |P|=4 arcs so reversal preserves the parity. [Pinned theorem](https://github.com/eliottcassidy2000/math/blob/7a3aa31752520f62f34e3409f298922e53bf0f77/01-canon/theorems/THM-066-walsh-fourier-diagonalization.md).
+- Shared numeral only; no mathematical relationship is claimed.
