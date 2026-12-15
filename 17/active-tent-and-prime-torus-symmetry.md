@@ -1,0 +1,5 @@
+# 17: tent torsion versus translation order
+
+- In the sharp-tent sieve, the mod-17 tent has a sharp active-wheel slope of 1,914 with both wheels 3 and 5 active. Here 17 indexes the torsion tent, not either active wheel. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797342181403539) · [proof](https://github.com/eliottcassidy2000/math/blob/d0765595daf3ba5d2241a7cd658ae6ea42f84a57/research/gilbreath-sharp-tent-active-wheel-min-plus.md).
+- In the prime-square torus coefficient-sharing model take (p=17). An ordinary diagonal translation has order 17 and requires 17 classes. Oblique slope 2 has that same group order but needs only five classes. [Archive proof](https://github.com/eliottcassidy2000/math/blob/38ab2ca11af1459eb2fef38793336eab6e2cf4c6/research/ramanujan_project11_prime_torus_diagonal_symmetry.md).
+- Same prime, different test: an integral equality defect on the tent versus a group action and a coloring quotient on the torus.
