@@ -559,3 +559,11 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - New occurrence: Hardy’s sharp false-descent example over an extension of degree e gives e−1 apparent directions after one slot is hidden. [Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/88c483dd26beebeda02f5a39212a2b8f741ed7e1/notes/project11-projecting-before-frobenius-core-sharp-false-descent.md).
 - Unrelated archive occurrence: The square-sum graph degree law classifies vertices satisfying deg≤1. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/cdd1d59640afc802a0ba9ae0ab3351b04564ea4f/01-canon/theorems/THM-4505-small-graphs-encoding-arithmetic-square-sum-zigzag-fences-collatz-alphabet.md).
 - Shared numeral only; no mathematical implication is claimed.
+
+## slack-1797317027.834669 / 1
+
+<!-- provenance: slack-equation:1797317027.834669#1 -->
+
+- New occurrence: the first named-phase price in (1,3,5), with no erasures. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/90da392af6cd83392b9976e715a9c99f0e4942c2).
+- Unrelated archive occurrence: the old coupled-torus projection bound is M(U)≥1/13. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/187d676446e2093661ca39a2268df66ad144b2e0/04-computation/lean/TournamentH7/TournamentH7/LRCTorusProjection.lean).
+- Shared numeral only; no mathematical implication is claimed.
