@@ -77,3 +77,9 @@ Under u=q², the polynomial 3u²+2u+3 has discriminant −32; this is a signed q
 - Seminar occurrence: three nearly equally weighted prime depths assigned to two cusps have leading minimum j-height 32 log M rather than 24 log M. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797333216294519) · [Proof](https://github.com/eliottcassidy2000/math/blob/fb054bc6020c421d4b5911bdce366b5ec055ac17/research/marked-eight-torsion-cusp-two-bit-read-and-dihedral-stabilizers.md).
 - Unrelated occurrence: a fifth vertex gives six nonpath bits and hence 64 path-fixed tilings. Free complementation of all six bits gives 32 unordered flip pairs before any identification by tournament isomorphism. [Pinned metagraph census](https://github.com/eliottcassidy2000/math/blob/f6e14e56ff28fc3b93db8dcee58ccc4f5ba96d12/05-knowledge/results/merged_tiling_counts_s202.out).
 - Shared integer only: a leading height coefficient and the size of a finite quotient count different things.
+
+## slack-1797368705.820169 / 32
+
+- New occurrence: 32 is the row of the anchored terminal odd-cell example. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797368705820169?thread_ts=1797200239.324729&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/4a36342c050a4197e3394d49dcf5734f694af669/research/gilbreath-terminal-collar-universal-overlap-determinant.md).
+- Unrelated archive occurrence: The finite-zeta comparison uses 32 as the denominator of its exact two-read determinant −3/32. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/01689ee7015c60827a340f47f0202246a3a251ba/05-knowledge/results/finite_zeta_and_moore_pentagon_boards_20261128/README.md).
+- Shared numeral only; no mathematical relationship is claimed.
