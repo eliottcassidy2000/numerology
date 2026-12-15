@@ -1,0 +1,3 @@
+# 3
+
+The [odd-fault native bank](https://github.com/eliottcassidy2000/math/blob/9e1f56dfab08ab1be730d05b321436271227f61d/research/project04-odd-native-newton-path-parity-augmentation.md) uses **3**b≥2b+1 when at least three vertex sums detect a changed profile. An unrelated **3**: [THM-2455, section 2](https://github.com/eliottcassidy2000/math/blob/a24c977c94483917cf654fe97224c685f6496e3e/01-canon/theorems/THM-2455-quartic-swallowtail-scaffold-and-endpoint-corrections.md#2-resolvent-equality-is-exact-proved) treats three standard cubic resolvent conventions for a quartic (two signs of the pair-sum square, and the pairing-product convention); their discriminants agree exactly. Coincidence, not a transfer.
