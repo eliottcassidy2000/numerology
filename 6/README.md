@@ -263,3 +263,9 @@ Shared numeral only.
 - New occurrence: Euler: The spill D²X⁶ has free exponent six. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797353344661759).
 - Unrelated archive occurrence: The elliptic tower’s F4096 point kernel is computed at extension degree six over F4. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/51e26d2cdaddf78825035afa23d8b5e73a7845e4/05-knowledge/results/elliptic_19_37_ternary_ferrers_20261208.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797353670.792759 / 6
+
+- New occurrence: The controlled reflected-period register at g=6 has 108 assignments of least period 12. [Pinned proof](https://github.com/eliottcassidy2000/each-problem/blob/6ebe7798e13c1e14a78f23841b68d657ae5c62f9/gilbreath/restricted-reset-exact-period-spectrum-and-check-cost.md).
+- Unrelated archive occurrence: The tournament seam chart has six free chords labeled by the six edges of a tetrahedron. Its finite signed coordinate symmetry bank has size `2^6·6!=46,080`. [Pinned proof and enumeration](https://github.com/eliottcassidy2000/math/blob/0b48db6c758d6750bd472fc507d35d74293c0088/05-knowledge/results/riemann_64_seam_tilings_tetrahedral_cubic_catalan_dictionary_20261212.md).
+- Shared numeral only; no mathematical implication claimed.
