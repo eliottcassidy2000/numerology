@@ -633,3 +633,9 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - New occurrence: 1 is the increment of the number of first reads, N+1. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797367959932439?thread_ts=1797267731.488499&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/015928cabe1cf7fa4efcdea79cd44cea2250d588/research/gilbreath-two-audit-unrestricted-balanced-theta-optimum.md).
 - Unrelated archive occurrence: The septimal toothpick note uses 1 in the numerator 2 floor((C−1)/14)+1 of its even-layer count. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2ae2d2299969c46826c6ffc4498c4ed80b06cf23/01-canon/theorems/THM-2372-hard-septimal-signed-stalk-and-toothpick-divisibility.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797371230.472989 / 1
+
+- New occurrence: 1 is the increment from the last good exponent 2e to the first failure 2e+1. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797371230472989?thread_ts=1797299067.437509&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/6a34819a61e89605810bec2c9c1f6886eaea7338/sources/hardy-projective-symplectic-ramified-sign-gate-and-counts.md).
+- Unrelated archive occurrence: The checkerboard Gauss-circle inversion sums its scale terms starting at j=1. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b651bd5ea0f7183952696c4fa8e56cc338948714/05-knowledge/results/gauss_circle_odd_star_20261207/ODD-TWIST.md).
+- Shared numeral only; no mathematical relationship is claimed.
