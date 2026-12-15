@@ -48,3 +48,10 @@ The exact dyadic interval evaluator gives danger measure 13/28 at level 6. [Pinn
 - [Math archive](https://github.com/eliottcassidy2000/math/blob/282841c7aaafb50846d7a3b2c0f5660209f6be84/04-computation/twentyeight_octonion_heegner_macmini_20260629.py): An older LRC/Forcade investigation uses 28 as the number of arcs of the order-eight tournament, and as the second even perfect number.
 
 Shared numeral only.
+
+
+## Order-13 orientation reads and cubic graph covers
+
+- The fixed order-13 orientation gauge needs 28 individual pins to correct one wrong pin after trusted cube reads. [Seminar note](https://app.slack.com/archives/C0CR5PHT4LR/p1797297354742179).
+- Unrelated archive occurrence: exactly 28 connected covers of the named Ogg graph component have full S₃ monodromy, up to isomorphism over the fixed base. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/ae0d58b49f207751effc3997adcf3026ff04e11c/05-knowledge/results/cubic_ogg_cycle_ports_20261130/OGG.md).
+- Shared numeral only.
