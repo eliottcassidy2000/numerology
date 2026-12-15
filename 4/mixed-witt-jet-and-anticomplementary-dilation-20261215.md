@@ -1,0 +1,3 @@
+# 4: mixed jet order and the anticomplementary dilation
+
+**Shared numeral only.** In the [mixed Roth head-jet result](https://app.slack.com/archives/C0CR5PHT4LR/p1797306125294329), the two derivative orders are (4,4) in characteristic 5, and the exhibited discount loss is four output factors. In the independent [seven-point-sphere construction](https://github.com/eliottcassidy2000/math/blob/14d7c1157758b0a82178a40b5518ff058469cdab/01-canon/theorems/THM-4910-the-seven-point-sphere-holds-with-the-anticomplementary-vertex-eight-points-on-a-skew-quadrilateral.md), the tetrahedral specialization of C*=(n+1)G−nV0 is C*=V0+4(G−V0). The second four is the dilation on a centroid median, not a derivative order or a Witt identity.
