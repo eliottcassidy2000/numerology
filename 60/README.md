@@ -12,3 +12,12 @@
 - [Depth-eight seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797275226134559): 60 is the modulus for all prime-label comparisons.
 - [Unrelated pinned math session](https://github.com/eliottcassidy2000/math/blob/54028212c24a62295a1c58a2b8fada81020d2b52/05-knowledge/results/tau_and_360.out): 60 is a divisor of 360 in the archive’s divisor and factorial-order decomposition computation.
 - Shared numeral only.
+
+
+## Degree-sixty Frobenius packet and the decimal Fibonacci clock
+
+<!-- provenance: slack-equation:1797316986.617029#60 -->
+
+- **Seminar occurrence:** The fixed degrees 6, 10 and 15 are tested together in ambient degree 30; the follow-up realizes dependent outputs together with a mixed affine line at exact period 60. [Fermat's period-60 follow-up](https://app.slack.com/archives/C0CR5PHT4LR/p1797317304781939).
+- **Separate earlier occurrence:** The July HYP-8230 audit records the least Fibonacci pair period modulo 10 as 60, the lcm of the periods 3 and 20 modulo 2 and 5. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/b3c361005f69d57ec19a78a7d2d2c341ba72ddd3). Direct recurrence from (0,1) also returns first at step 60.
+- Same numeral, different mechanisms; the broader equivalences proposed in the July chain were not established.
