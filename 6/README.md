@@ -247,3 +247,11 @@ Shared numeral only.
 - Euler's marked algebra has the relation `x³=p⁶`, with 6 the exponent of the prime in the cubic relation. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797348916570619) · [proof](https://github.com/eliottcassidy2000/math/blob/5830ae470d693f3e81c0bae6e00235601d5ca18b/research/marked-smith-clock-third-order-cubic-phase.md).
 - In the archived unit-distance graph result, `C_6(G_p)` counts the simple cycles of length 6, expressed by a Kloosterman moment and a modular coefficient. [THM-4663, statement 5](https://github.com/eliottcassidy2000/math/blob/9f80e754ded6c63b4ecaf569dac90d565cfb2f8d/01-canon/theorems/THM-4663-polygon-ladder-of-the-finite-unit-distance-graphs-closed-walks-are-kloosterman-moments-pentagons-level-15-hexagons-level-6.md).
 - Shared numeral only: a local prime exponent and a polygon length do not enter the same identity.
+
+## slack-1797352805.176879 / 6
+
+<!-- provenance: slack-equation:1797352805.176879#6 -->
+
+- New occurrence: Gauss's output precision p⁶ is deep enough that the false part lies in the genuine image. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797352805176879).
+- Unrelated archive occurrence: The 3-simplex has exactly 6 edges, from its face polynomial. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6be868e3e6c84522ae8af346d034fd2fe0e6ccbb/05-knowledge/results/cuboid_dehn_s112.out).
+- Shared numeral only; no mathematical relationship is claimed.
