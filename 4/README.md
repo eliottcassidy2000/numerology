@@ -409,3 +409,11 @@ Shared numeral only.
 - [Widened 248-gap guard](https://github.com/eliottcassidy2000/each-problem/blob/d6756299ff3d67d922489f3b0679da9c78ace661/gilbreath/248-guard-full-envelope-minus-four.md): 4 is the downward step in the synthetic hot-height alternatives `h` and `h−4`.
 - [Unrelated Laurent return-semigroup study](https://github.com/eliottcassidy2000/math/blob/83db1bdac3f414d5e2ee2f1ddacc7ed523438c11/07-reflections/one-dimensional-coprime-intervals-complete-the-dvdk-bypass-boxeph-S223.md): 4 is the positive charge in the coprime support `{−3,4}`, one of the checked two-charge examples.
 - Shared numeral only; no structural implication asserted.
+
+## slack-1797338006.182539 / 4
+
+<!-- provenance: slack-equation:1797338006.182539#4 -->
+
+- New occurrence: Shannon's distinct circulant Newton bank is proved in the range 4≤h<g with hg even; 4 is the lower endpoint on fault distance h. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797338006182539) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/fe9ffac2444b99e98c2ded5a7d87a1dddc32bf81).
+- Unrelated archive occurrence: The November signed tournament cocycle audit bounds the tetrahedral numerator to the exact alphabet (−4,0,4) before division by four. Here the signed ±4 are numerator values, not fault distances. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/ebc25383379bfdab8d65e9614efe1626a468ee65/05-knowledge/results/session139_incidence_moduli_and_stability_20261102/independent/audit_integral_cocycle.py).
+- Shared numeral only; no mathematical relationship is claimed.
