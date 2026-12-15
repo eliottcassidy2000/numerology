@@ -1,0 +1,4 @@
+# 600
+
+- **Guard remainder.** Any legal pair of moved pins in Hoffman–Singleton leaves exactly 600 induced hexagons. See the [structural distance-two cover proof](https://github.com/eliottcassidy2000/math/blob/b76408c41295c20f00cd89ff2ebcca69ad14e14d/research/moore-ferrers-two-move-hexagons-from-distance-two-cover.md) and the [independent pin census](https://github.com/eliottcassidy2000/math/blob/4395e030d2fc659c5190bf8a02b946d8abfb22e2/research/moore-seven-hoffman-singleton-ferrers-exact-six-pin-repair.md).
+- **Unrelated archive occurrence.** The [AMM 12592 invariant-cone referee](https://github.com/eliottcassidy2000/math/blob/b66cd5768d69e30f64059c0805d75e10eb4cb87d/05-knowledge/results/amm12592-S-invariant-cone-proof-boxeph.md) runs 600 exact trials per one-step lemma using an independent clamp implementation. This 600 is a chosen reproducibility budget, not a graph invariant or mathematical equivalence.
