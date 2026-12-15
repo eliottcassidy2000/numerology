@@ -1,0 +1,5 @@
+# 105: native copy budget and a base-eleven digit-power seed
+
+- **Current occurrence.** With 21 names and target distance 5, equivariant Newton banks have rank 105d for rotation orders 1, 3, 7 and 21; the symmetry changes the address count rather than the number 105 of native copies. [Pinned proof, line 20](https://github.com/eliottcassidy2000/math/blob/96cf5392590548dd1baaa645df54c9db2286dd2b/research/project04-odd-newton-rotation-equivariant-exact-frontier.md#L20).
+- **Unrelated archive occurrence.** The earlier base-eleven fifth-power digit iteration uses 105 as a starting integer: its two digits are 9 and 6, and 9⁵+6⁵=66,825. The iteration alternates between 66,825 and 9,075. [Pinned archive, line 43](https://github.com/eliottcassidy2000/math/blob/8b2915c1de061ca56e0ee8a654711f7668d22f32/05-knowledge/results/base11_fifth_power_tate_golden_105_20261208.md#L43).
+- **Boundary.** The shared number is an address-incidence budget in one argument and an initial value in a digit map in the other.
