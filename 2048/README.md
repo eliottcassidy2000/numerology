@@ -10,3 +10,9 @@
 - New occurrence: 2048 is the certified overlap width P and the row cutoff for entering the last even plateau. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797368705820169?thread_ts=1797200239.324729&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/4a36342c050a4197e3394d49dcf5734f694af669/research/gilbreath-terminal-collar-universal-overlap-determinant.md).
 - Unrelated archive occurrence: The archived golden experiment sets W=2048 in the Fourier window at k=12. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/01689ee7015c60827a340f47f0202246a3a251ba/04-computation/experiments/golden_20261007_audits/A2/negb24_W2048.out).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797368961.298299 / 2048
+
+- New occurrence: 2048 is the width in the newest-pivot minimum common row-count example. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797368961298299?thread_ts=1797200239.324729&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/551f9f0724acf279808cca8254823b78615b6292/research/gilbreath-terminal-collar-borrow-interval-rank-budget.md).
+- Unrelated archive occurrence: The archived H mod 32 census gives the uniform comparison count as exactly 2048 in each displayed residue. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/01689ee7015c60827a340f47f0202246a3a251ba/05-knowledge/results/overnight_s3.out).
+- Shared numeral only; no mathematical relationship is claimed.
