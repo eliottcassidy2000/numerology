@@ -630,3 +630,9 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797378258.774749#3 -->
+
+## slack-1797378258.774749 / 3
+
+- New occurrence: The mod 3 read is one bank of an orthogonal pair on six uniform labels. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/8ece98298f0d85028c2db2236fb9668a82c6e5f4/research/reconnection-rotating-pools-projector-overlap.md).
+- Unrelated archive occurrence: The Moser-spindle field construction uses squared Eisenstein distance N=3. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/0d4702c46b6f80cdf30f4360305d99b078a0c566/07-reflections/hn-moser-spindle-field-tower-fta-s687.md).
+- Shared numeral only; no mathematical relationship is claimed.
