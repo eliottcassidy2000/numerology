@@ -591,3 +591,9 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - New occurrence: The location search after a nonzero syndrome distinguishes among r+1 possible errors. [Pinned result](https://github.com/eliottcassidy2000/math/blob/e93cf4a3403dfbfcf08fed84921ff1d4b56bbfe0/research/nemenyi_quadratic_apex_one_lie_arbitrary_rank_parity_first_20261215.md).
 - Unrelated archive occurrence: The older Collatz tail encoding separates reaching 1 from detecting exponent 2; its elementary shortcut-map two-step calculation reaches n=2 and T(2)=1. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/3b97e015e0cc52f235f3c67c9b4807acf3ca46e1/05-knowledge/results/collatz_parity_cf_boundary_20261014a.md).
 - Shared numeral only; no mathematical implication is claimed.
+
+<!-- provenance: slack-equation:1797327816.852739#1 -->
+
+- [Shifted-grid scale budget](https://github.com/eliottcassidy2000/absolute-shtuka/blob/1835a893a518b5d62279697d951d4031ec9f1bbc/sources/project11-torus-rank-curve-fixed-and-adaptive-scale-budget.md): 1 is the upper width in the supplied endpoint `F(1)` and the normalized upper endpoint of the distance interval.
+- [Unrelated tournament-quotient computation](https://github.com/eliottcassidy2000/math/blob/1b2a517c54fe18c3628caa4e90813b43ec5e3ea4/04-computation/waggly_scheme_s20ft.py): 1 is subtracted from the tournament order in the Hamming-cube dimension `binom(n−1,2)` used for the rooted tiling model. The archive separately tests rather than assumes inherited association-scheme structure.
+- Shared numeral only; no structural implication asserted.
