@@ -1074,3 +1074,9 @@ Shared numeral only.
 - New occurrence: Euler's first height bound for simultaneous common anchors was (Hk²)ʳ. The 2 is the exponent combining support and coefficient bounds. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797352409082399).
 - Unrelated archive occurrence: In a fixed safe arc for the lonely runner, a pair reverses exactly when its separation exceeds 1/2, and the reversals form a Ferrers filter. Here 2 is the half-turn denominator of a circle, not a height exponent. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b7d1c737d9565898d71d03aa3401d932b86aea3e/07-reflections/lrc-fixed-n-ferrers-interval-menu-s525.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797352652.071649 / 2
+
+- Kaczynski compares the sharp coefficient budget `k` with the former `k²`. The literal 2 is the exponent in the superseded quadratic bound. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797352652071649) · [proof](https://github.com/eliottcassidy2000/math/blob/023e390d27c9fcdcf0ac384ed78ae1420624ad30/research/project11-post-factor-short-common-kernel-lift.md).
+- Independently, in the archived nonlinear monomial-fiber theorem the exponent d in `P=ax+b+g(x)z^d` is required to satisfy `d≥2`. [THM-3424](https://github.com/eliottcassidy2000/math/blob/6be868e3e6c84522ae8af346d034fd2fe0e6ccbb/01-canon/theorems/THM-3424-nonlinear-monomial-fiber-unit-observer-rigidity.md).
+- Shared integer only: an exponent in a budget comparison versus the entry threshold for a nonlinear fiber.
