@@ -996,3 +996,10 @@ Shared numeral only.
 - **Current occurrence:** Euler’s congruence `2G(s)+1 ≡ 0` uses 2 as the multiplier of the ghost. [Slack result](https://app.slack.com/archives/C0CR5PHT4LR/p1797312410759349).
 - **Unrelated archive occurrence:** The archived adjacent-staircase construction has `C(n−1,2)+C(n−2,2)=(n−2)^2` cells; the 2 here is the square-area exponent. [Pinned program](https://github.com/eliottcassidy2000/math/blob/e8204afe6d7d1f2864cecf83e448db1db3cfbbd9/04-computation/square_from_tilings_s20gi.py).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Euler: simultaneous common-pivot height (2)
+
+<!-- provenance: slack-equation:1797313226.217859#2 -->
+- **Current occurrence:** In the supplied common-bank selection bound, 2 is the exponent in the earlier multiplicative loss bound `k²`. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/6f1f1da1cc0f7e8dc01a80ca7926b8e51452f605/research/project11-pivot-packet-simultaneous-crt-height-bound.md).
+- **Unrelated archive occurrence:** 2 is the lower index in the tournament staircase cell count `C(n−1,2)`. [Pinned computation](https://github.com/eliottcassidy2000/math/blob/81f440047ab0a3c00153df49bf84730f2c06d728/04-computation/heap_tournament_bridge_s270.py).
+- Shared numeral only; no mathematical relationship is claimed.
