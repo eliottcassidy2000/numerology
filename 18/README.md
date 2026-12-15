@@ -49,3 +49,11 @@
 - [Seminar occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797261333819409): Size 18 is missing at jet precision two and becomes attainable at three; 18 is also the precision-four edit budget.
 - [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/21795640ae5bd110d20c41f793994075268398d0/research/erdos600_sixteen_fiber_two_ternary_crowns_thinning_345_edges.md): 18 is the number of sites per shore of the doubly ternary crown parent before twin thinning.
 - Shared numeral only.
+
+## 18: Boolean-code target and the knight torus
+
+- [Seminar occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797340298318189): 18 is the unresolved number of Boolean marks in the characteristic-13 rank-five quotient.
+- [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/650d3b2f70e88ecfce85380bd6adb1b8dda5e2ee/04-computation/experiments/chessboard_weave_20261006_knight_torus.py): Each color shore of the archived 6-by-6 toroidal knight graph has 18 vertices, by parity of the coordinate sum. The archive uses that bipartition for the Hall comparison.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797340298.318189#18 -->
