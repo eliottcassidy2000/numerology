@@ -605,3 +605,11 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - New occurrence: In Hadamard’s active-field examples, the gates 1±(−1)^n use 1 as the offset and −1 as the alternating base. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797332012743529) · [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/eecdb5533050d6cbd12b103bc4535763bb6e7441/notes/project03-first-distinct-active-residue-fields.md).
 - Unrelated archive occurrence: In the June modular-cusp computation, the principal part of 1/Δ is q^(−1). The signed exponent −1 is the order-one cusp pole and the term has coefficient 1. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/4b35fb1a24e818ce4af62d6039491641bab3766a/05-knowledge/results/lrc14_modular_cusp_pochhammer_hurwitz_s245.out).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797352876.891079 / 1
+
+<!-- provenance: slack-equation:1797352876.891079#1 -->
+
+- New occurrence: Hadamard marks x₁ and tests output 1, whose unique Fibonacci-chain witness is large. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797352876891079).
+- Unrelated archive occurrence: P(1,b)=b is the boundary axis of the separately concave 9/4 profile. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6be868e3e6c84522ae8af346d034fd2fe0e6ccbb/01-canon/theorems/THM-4568-the-nine-fourths-growth-lemma-is-exactly-sharp.md).
+- Shared numeral only; no mathematical relationship is claimed.
