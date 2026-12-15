@@ -32,3 +32,9 @@ Shared numeral only.
 - In the fixed-prime quadratic-resultant construction, H≥29 suffices for both monic polynomials to be irreducible. [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797293895970649).
 - In the unrelated lonely runner partition calculation, the exact value for speeds (1,2,3) is 29/42. [Archived exact validation](https://github.com/eliottcassidy2000/math/blob/ae0d58b49f207751effc3997adcf3026ff04e11c/05-knowledge/results/lrc14_asano_loneliness_partition_kpswf15.out).
 - Shared numeral only; no structural equivalence is asserted.
+
+## slack-1797349244.733019 / 29
+
+- In Nemenyi’s sharp one-error example, `1/3` and `14/29` are the first competing coordinates with positive-exponent prime-power denominators. The literal 29 is the second denominator. [Slack report](https://app.slack.com/archives/C0CR5PHT4LR/p1797349244733019) · [proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/a1c82685c380935f5e807f31b73e873a55612a3e/sources/project11-packet-split-unique-reconstruction.md).
+- Independently, THM-475 explicitly checks `n=29` in the tournament determinant table: its flag uses the Paley doubly regular tournament on the 27-element field. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/d434f55f30b02e994b9f59c6612f16a5bbcc4056/01-canon/theorems/THM-475-drt-flag-attains-tournament-barba.md).
+- Shared numeral only: denominator height versus tournament vertex count.
