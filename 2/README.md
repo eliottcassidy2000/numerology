@@ -968,3 +968,17 @@ Shared numeral only.
 - New occurrence: In Ramanujan’s mixed-precision Roth coset calculation, a center with r Taylor coefficients contributes max(0,r−2) zeros to one bounded numerator. [Pinned note](https://github.com/eliottcassidy2000/math/blob/6bfe83477462fef5c37c3ca45e4e9737983b878c/research/ramanujan_roth_coset_jet_mixed_precision_exact_reduction_20261215.md).
 - Unrelated archive occurrence: The July Hermite formalization proves the three-term recurrence He_(n+2)=X He_(n+1)−(n+1) He_n; 2 is the index offset of the new polynomial. [Pinned Lean file](https://github.com/eliottcassidy2000/math/blob/ba320ad46115d14c5f1b3708ddbc477a54c76a39/04-computation/lean/TournamentH7/TournamentH7/HermiteThreeTerm.lean).
 - Shared numeral only; no theorem is transferred.
+
+## slack-1797308660.498039 / 2
+<!-- provenance: slack-equation:1797308660.498039#2 -->
+
+- New occurrence: The strict comparison 3e+4<4e+3 applies on the specified deeper tape for e≥2. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/0ef7ddb18c0997c2a017d7a0f8c172e1f9b3801f/research/roth-eight-dyadic-slips-exact-parity-moment-decoder.md).
+- Unrelated archive occurrence: In the November fixed-core binary carry formula, a_j=bit_j(x+y)+2c_(j+1)−c_j; 2 multiplies the outgoing carry. [Pinned record](https://github.com/eliottcassidy2000/math/blob/bbbc62ce87beaa5f52147fcba3ca444b021c4d2a/05-knowledge/results/chanpak_target_carry_20261115/CARRY_CUT_LAW.md).
+- Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797308718.393119 / 2
+<!-- provenance: slack-equation:1797308718.393119#2 -->
+
+- New occurrence: Euler's coupled congruence is U−Z=2−W/2 mod 4 when W=0 mod 4. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/4abbf477aeffec63943adaf1dd99f32b95635f45/research/roth-eight-slip-mixed-moment-three-bit-decoder.md).
+- Unrelated archive occurrence: The March Eulerian polynomial evaluation F_f(1/2)=1 applies to each f in the tournament generating-function analysis. [Pinned record](https://github.com/eliottcassidy2000/math/blob/ccee654c7f97ccee337e7610ff5e2dfca0d35bb1/04-computation/W_poly_gs_flip.py).
+- Shared numeral only; no mathematical relationship is claimed.
