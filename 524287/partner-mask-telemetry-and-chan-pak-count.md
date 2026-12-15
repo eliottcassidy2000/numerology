@@ -1,0 +1,6 @@
+# 524,287: binary telemetry partitions and a Hamilton-path count
+
+* In the [one-bit telemetry calculation](https://github.com/eliottcassidy2000/math/blob/d9c387fea7bd98d192bb14053efc7c24de526c6f/research/heraclitus_correlated_partner_read_masks_and_exact_one_bit_telemetry_20261215.md), exactly three of six mask positions survive, so there are 20 possible hidden masks. The 524,287 objects examined are the nontrivial subsets of this 20-element mask set, modulo complement: (2^20−2)/2. Only the six individual survival flags attain the optimal retained score of 3/50.
+* In the older [Chan–Pak deterministic replay](https://github.com/eliottcassidy2000/math/blob/0cf3f058fee3b563ad6c6928f419df490963e04b/05-knowledge/results/chanpak_waves_20261113/scripts/w56_receipts.txt), the same integer is a Hamilton-path count of an explicit 17-vertex tournament. Its construction counts 1407+2^6·8170=524287, independently checked by path DP.
+
+**Numerical echo.** The first occurrence is a quotient by interchanging the names of two reports; the second is an actual path count, not a quotient by complement. The recurrence-of-value suggests testing whether any particular path construction admits a useful binary read, not that this tournament implements the optimal mask partition.
