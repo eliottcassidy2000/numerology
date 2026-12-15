@@ -538,3 +538,11 @@ Shared numeral only.
 - New occurrence: The deeper-tape optimum is 3e+4; 3 multiplies the depth scale. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/0ef7ddb18c0997c2a017d7a0f8c172e1f9b3801f/research/roth-eight-dyadic-slips-exact-parity-moment-decoder.md).
 - Unrelated archive occurrence: The July Gaussian pushforward example P=Z+Z³ separates analytic moment vanishing from rotation invariance. [Pinned record](https://github.com/eliottcassidy2000/math/blob/2dff9741fd125494e5e29b49fee996bcd6984657/04-computation/gmc2_pushforward_and_threecharge_deathstar_S86.py).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797316517.170739 / 3
+
+<!-- provenance: slack-equation:1797316517.170739#3 -->
+
+- New occurrence: the two-copy heavy-line result assumes r≥3, where r is base coefficient rank. [Proof](https://github.com/eliottcassidy2000/math/commit/635c2136ac695a03946d71690f463a5c416d8292).
+- Unrelated archival occurrence: the square-sum graph note contrasts the Pell and Catalan witnesses using 3²−2·2²=1. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/cdd1d59640afc802a0ba9ae0ab3351b04564ea4f/01-canon/theorems/THM-4505-small-graphs-encoding-arithmetic-square-sum-zigzag-fences-collatz-alphabet.md).
+- Shared numeral only; no mathematical implication is claimed.
