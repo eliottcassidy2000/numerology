@@ -1,0 +1,6 @@
+# 15068: an open-wheel excess and a Collatz current magnitude
+
+- **Wheel excess.** In Gauss's [open-wheel endpoint calculation](https://github.com/eliottcassidy2000/math/blob/31d5d65ce0a7b695272b355f0d3b9244a3170ac8/research/gilbreath-open-wheel-exact-endpoint-imbalance-tariff.md), changing the marked count from K₀ to K₀−1 raises the minimum quotient total to 259308668576, which is 15068 above the fixed cap 259308653508. [Slack discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1797378917552259).
+- **Unrelated Collatz magnitude.** The [terminal-mesh output](https://github.com/eliottcassidy2000/math/blob/53c470a64fad861eb1fa5226153534c1c73cd1f4/05-knowledge/results/collatz_terminal_mesh_20261015a.json) for k=16, depth 256, j=0 and 256 blocks has the zero-based block-48 receipt (−15068,0). The coordinates are the doubled known signed current contribution and the residual L1 weight, as defined in the [coarse-mean certificate](https://github.com/eliottcassidy2000/math/blob/0f12a42472eff38b0d63bc27ba072ad4a24b2863/05-knowledge/results/collatz_terminal_mesh_20261015a.md#1-keep-the-mean-as-a-weighted-source-observable). Thus 15068 is an exact absolute current contribution on that block.
+
+The two computations do not identify a Collatz current with a prime-gap quotient.
