@@ -1,0 +1,6 @@
+# 302: a blocker rewrite barrier and a tournament inventory
+
+- **Gilbreath blocker:** physical offset 302 is a possible singleton hole at the ceiling-149 span-498 chart. It lies outside the 1,160-state one-hole rewrite component of the published assignment, so a path from that assignment to 302 needs a second simultaneous hole at some step. [Radius-five witness](https://github.com/eliottcassidy2000/math/blob/fc7b9b6f4cf9e8297ce678b10c238c526bb659e4/research/gilbreath-span-498-ceiling-149-holes-radius-five.md) · [Littlewood's component proof](https://github.com/eliottcassidy2000/math/blob/c2cd918a68debabba53573a02c86dc9c5a4ebf5b/research/gilbreath-span-498-ceiling-149-one-hole-component.md).
+- **Tournament compiler:** the all-order start-two normal form finds 302 attained start-two bases through 997. Here the root must have exactly two root-starting Hamilton paths; the inventory is about the corresponding `Gamma(B)` source model, not the ordinary Hamilton-path spectrum. [Pinned compiler report](https://github.com/eliottcassidy2000/math/blob/877ea21d7eda40e68b046ec22bf1e75362fef343/session203/start-two-gates/README.md).
+
+A physical offset and the cardinality of a rooted-tournament inventory coincide numerically, not structurally.
