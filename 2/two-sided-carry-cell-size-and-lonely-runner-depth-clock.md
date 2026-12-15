@@ -1,0 +1,3 @@
+# 2: balanced carry cells and an unrelated ratio-tree clock
+
+[Exclusive carry disclosure](https://github.com/eliottcassidy2000/absolute-shtuka/blob/7569dfce1954c3e95c797be5fe088a5d0d329bf2/notes/exclusive-carry-colors-exact-joint-disclosure-entropy.md) has a balanced four-cell example with sizes (2,2,3,3). In the [mandatory Lonely Runner wedge audit](https://github.com/eliottcassidy2000/math/blob/591367f9208f9f96b0f9be997124a0e7e5e08108/05-knowledge/results/continuing15_20260909_lrc_mandatory_wedges.md), clock 2 produces a depth mismatch: edge ratios 1/4 and 3/2 force primitive speeds (1,4,6), whose margin vector (1,2,2) is different from the requested (1,2,1). The shared number is a cross-index, not an implication.
