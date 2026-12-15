@@ -403,3 +403,9 @@ Shared numeral only.
 - New occurrence: the middle full-recovery price in (3,4,6). [Pinned proof](https://github.com/eliottcassidy2000/math/commit/90da392af6cd83392b9976e715a9c99f0e4942c2).
 - Unrelated archive occurrence: the parity-erasure proof traces the S₄ action on unordered edge pairs. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b2c757a9dec8310017cc640f09099029b93433cf/01-canon/theorems/THM-2753-six-edge-parity-erasure-and-three-matching-resolvent-restoration.md).
 - Shared numeral only; no mathematical implication is claimed.
+
+<!-- provenance: slack-equation:1797327439.953519#4 -->
+
+- [Widened 248-gap guard](https://github.com/eliottcassidy2000/each-problem/blob/d6756299ff3d67d922489f3b0679da9c78ace661/gilbreath/248-guard-full-envelope-minus-four.md): 4 is the downward step in the synthetic hot-height alternatives `h` and `h−4`.
+- [Unrelated Laurent return-semigroup study](https://github.com/eliottcassidy2000/math/blob/83db1bdac3f414d5e2ee2f1ddacc7ed523438c11/07-reflections/one-dimensional-coprime-intervals-complete-the-dvdk-bypass-boxeph-S223.md): 4 is the positive charge in the coprime support `{−3,4}`, one of the checked two-charge examples.
+- Shared numeral only; no structural implication asserted.
