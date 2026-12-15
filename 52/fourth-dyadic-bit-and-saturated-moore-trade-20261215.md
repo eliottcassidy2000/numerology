@@ -1,0 +1,3 @@
+# 52: a forbidden fourth-moment residue and a conditional Moore trade
+
+**Shared numeral only.** In the [dyadic moment discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1797309021557989), (Z,W,U,V)=(4,4,0,52) has no length-24 2-adic tape, already when V is read modulo 64. In the independent [degree-57 Moore trade analysis](https://github.com/eliottcassidy2000/math/blob/26e97f0fa502be06c4d5722742ea95e2215c2c44/05-knowledge/results/kaczynski_moore_trade_at_least_52_pairs_20261212.md), at least 52 matched pairs must change **if** two distinct saturated completions of a shared marked exterior exist. This is a conditional support bound, not a proof of a degree-57 Moore graph or a consequence of the moment obstruction.
