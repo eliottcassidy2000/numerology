@@ -1,0 +1,5 @@
+# 512: a parity tape and a converse-permutation fiber
+
+- **Seminar occurrence.** At \(N=512\) sites, the fully aligned Gray tripod bank in the [Slack result](https://app.slack.com/archives/C0CR5PHT4LR/p1797368153690839) uses 532 distinct reads in the stated two-batch design. The 512 indexes the sign tape. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/e41de358e4ac5b5d66ee14ca2c8d4f062507c08c/research/gilbreath-gray-tripod-sharp-without-rereads.md).
+- **Unrelated archive occurrence.** The [corrected converse Burnside formula](https://github.com/eliottcassidy2000/math/blob/a0519e14ddcdb0f9b06694faae062009098d4581/01-canon/theorems/THM-283-sc-burnside-formula.md) gives c(2,2,2)=3+3·2=9. Exactly 2⁹=512 labeled tournaments have a specified product of three disjoint transpositions carrying the tournament to its converse.
+- **Distinction.** One counts physical sites before observations. The other counts orientations after imposing a particular reversing permutation; it is not a count of tournament isomorphism classes or a probe lower bound.
