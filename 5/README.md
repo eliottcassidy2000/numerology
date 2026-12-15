@@ -323,3 +323,9 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - New occurrence: Fermat's width `L=5M/8` sets a binary read-code erasure regime. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797360714718319) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/3beb08e018643616c5e606d30755aeaaacf18d8b/research/gilbreath-terminal-erasure-all-dyadic-width-fractions.md).
 - Unrelated archive occurrence: `n=5` is the first tested tournament order at which the score sequence ceases to determine the skew characteristic polynomial; here five counts vertices. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/3ede41e9c5c51161f08ec61bb7e76fc39ff26a11/01-canon/theorems/THM-1935-the-universal-decoupling-threshold-is-n5.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797371230.472989 / 5
+
+- New occurrence: 5 is the first failing exponent π⁵ in that example. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797371230472989?thread_ts=1797299067.437509&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/6a34819a61e89605810bec2c9c1f6886eaea7338/sources/hardy-projective-symplectic-ramified-sign-gate-and-counts.md).
+- Unrelated archive occurrence: The two-grid class-number criterion has d=5 among its exact cases d=5,13,37. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b651bd5ea0f7183952696c4fa8e56cc338948714/05-knowledge/results/two_grids_ring_or_ideal_class_13_37_20261027.md).
+- Shared numeral only; no mathematical relationship is claimed.
