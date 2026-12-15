@@ -1,0 +1,6 @@
+# 151: a prime blocker ceiling and a Hamiltonian-path count
+
+* **Sharp mod-seven tent.** For the span-498 wheel-admissible tent, 151 is the smallest allowed largest prime in a simultaneous CRT cover of all skipped labels that misses all 18 marked labels. An exact integer-weight certificate rules out 149, the preceding prime. This is not a prime-tuple occurrence. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/325e13eb8ae728d9b26f46172abe645a76da492e/research/gilbreath-mod-seven-span-498-exact-blocker-ceiling-151.md).
+* **Circular tournament.** The [archived half-turn census](https://github.com/eliottcassidy2000/math/blob/30987e3687b6b1cabaf5e7e0ebd356f5ab01c9c9/05-knowledge/results/lrc_tournament_model_isoclasses_s518.out) includes a seven-vertex tournament with 151 directed Hamiltonian paths. A direct witness puts vertices at residues 0,1,3,5,6,10,12 on a 16-point circle; put an arc i→j when the forward displacement is in {1,…,7}. There are no antipodal pairs. The usual subset recurrence D[S∪{j},j]+=D[S,i] along arcs, seeded at singletons, gives the sum 151 on the full set.
+
+These are independent uses of 151; no inference between the blocker wheel and the tournament is intended.
