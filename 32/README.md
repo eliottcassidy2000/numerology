@@ -71,3 +71,9 @@ Under u=q², the polynomial 3u²+2u+3 has discriminant −32; this is a signed q
 - Shared numeral only, no implication.
 
 <!-- provenance: slack-equation:1797298150.052589#32 -->
+
+## slack-1797333216.294519 / 32
+
+- Seminar occurrence: three nearly equally weighted prime depths assigned to two cusps have leading minimum j-height 32 log M rather than 24 log M. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797333216294519) · [Proof](https://github.com/eliottcassidy2000/math/blob/fb054bc6020c421d4b5911bdce366b5ec055ac17/research/marked-eight-torsion-cusp-two-bit-read-and-dihedral-stabilizers.md).
+- Unrelated occurrence: a fifth vertex gives six nonpath bits and hence 64 path-fixed tilings. Free complementation of all six bits gives 32 unordered flip pairs before any identification by tournament isomorphism. [Pinned metagraph census](https://github.com/eliottcassidy2000/math/blob/f6e14e56ff28fc3b93db8dcee58ccc4f5ba96d12/05-knowledge/results/merged_tiling_counts_s202.out).
+- Shared integer only: a leading height coefficient and the size of a finite quotient count different things.
