@@ -19,3 +19,9 @@
 - New occurrence: In Euclid's fair IID linear-erasure example, the probability of a size-two cluster is 26/125. Here 26 is an exact probability numerator. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797334732793639) · [Pinned proof](https://github.com/eliottcassidy2000/each-problem/commit/08bff3b62440882ec38e6dee6801163fad4e665e).
 - Unrelated archive occurrence: The June q-Pochhammer computation lists (26,1), i.e., q^26 occurs with coefficient +1 in (q;q)_∞, the generalized pentagonal exponent 26. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/4b35fb1a24e818ce4af62d6039491641bab3766a/05-knowledge/results/lrc14_modular_cusp_pochhammer_hurwitz_s245.out).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Gilbreath span translation and a Paley orbit census
+
+- In the sharp mod-five Gilbreath tent, 26 is the span cost of one unit of half-gap translation: it adds two to each of thirteen actual gaps, so total span is `2sT+26m`. [Pinned two-slope law](https://github.com/eliottcassidy2000/math/blob/52f5588b54dda9aa81c4d32a224a393ca96c7d61/research/gilbreath-mod-five-sharp-width-eventual-all-scale-span-law.md).
+- An unrelated archive census records **26 size-ten orbits** in its Paley(11) cycle-orbit table. [Pinned archive output](https://github.com/eliottcassidy2000/math/blob/896a066682307bef8a94ff9d77d971ba0f4315be/05-knowledge/results/dihedral_tournament.out).
+- Shared numeral only: a span coefficient and the multiplicity of an orbit size are different quantities.
