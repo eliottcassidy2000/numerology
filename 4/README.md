@@ -463,3 +463,9 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797378250.807089#4 -->
+
+## slack-1797378250.807089 / 4
+
+- New occurrence: At half retention, flagged erasures preserve a pair-score variance fraction of 1/4. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/257b6c2e3964a7b6315d0d8a13341dcb82be99a5/marked-matching-walk/noisy-port-fourth-power-information.md).
+- Unrelated archive occurrence: The chessboard weave census gives ring k size 4(2k+1). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6df5f0c1b267d97d59209f77555b5484d7a32172/04-computation/experiments/chessboard_weave_20261006_census.out).
+- Shared numeral only; no mathematical relationship is claimed.
