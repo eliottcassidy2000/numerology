@@ -1,0 +1,5 @@
+# 156: minimum erasure words and seven-vertex tournament profiles
+
+- In the [rank-three ternary character-erasure code](https://github.com/eliottcassidy2000/math/blob/8a3c1b01e796c3a1b9a28d5e3bf0db015684a912/research/ramanujan_project_zeros_rank_three_character_erasure_code.md), 156 is the number of minimum nonzero words, of weight six.
+- In the [November tournament census, THM-5153](https://github.com/eliottcassidy2000/math/blob/10f8bd797e6d0563567f4b952144a842c557c861/01-canon/theorems/THM-5153-exact-slot-pairings-of-merged-tournament-classes-and-self-converse-structure-to-order-nine.md), the 272 seven-vertex tournament classes up to converse fall into 156 full slot-polynomial classes. Of these, 69 contain multiple classes. The slot profile provides the exterior observer, whereas the character code concerns which integer character data survive missing marks.
+- These counts are independent. The shared question is whether distinct inputs can have the same observer; the equality of the counts does not identify the observers or their fibers.
