@@ -291,3 +291,11 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - New occurrence: The fourth coordinate, a pinned 5, belongs to the divided depth-158 seed (1,1,0,5). [Pinned proof](https://github.com/eliottcassidy2000/math/blob/8a6ee67c18357de7cf7a47b64f2492aee9653314/research/nemenyi_gilbreath_first_cap_break_dyadic_three_way_mask.md).
 - Unrelated archive occurrence: The old projective Collatz carrier has g² cycle partition 1+5+5, two marked five-cycles in its finite affine chart. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/3b97e015e0cc52f235f3c67c9b4807acf3ca46e1/05-knowledge/results/gold_budget_golden_golay_20261019.md).
 - Shared numeral only; no mathematical implication is claimed.
+
+## slack-1797331388.799509 / 5
+
+<!-- provenance: slack-equation:1797331388.799509#5 -->
+
+- New occurrence: Neményi's exact 250-gap row selector is i+j≡0 mod 5 for normalized donor-endpoint shifts i,j; 5 is the least modulus in that single-linear-read model. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797331388799509) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/a12858e700d0e89689fb594b7cf0c5b97e75128c).
+- Unrelated archive occurrence: For the all-zero interleaved staircase at k=2, the odd-cycle overlap graph has independence polynomial 1+2x, giving H=I(Ω,2)=5. Here 5 is the evaluated count, not a modulus. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/4b35fb1a24e818ce4af62d6039491641bab3766a/05-knowledge/results/markov_staircase_h.out).
+- Shared numeral only; no mathematical relationship is claimed.
