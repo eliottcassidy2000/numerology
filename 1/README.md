@@ -575,3 +575,11 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - New occurrence: Weil compares the number of certified heights ≤1. [Pinned result](https://github.com/eliottcassidy2000/math/commit/51ff3256ca8f457192ee02717ef6f5c2f2180b66).
 - Unrelated archive occurrence: The older Lonely Runner cap-face uses intervals I_r=[r/n,(r+1)/n); 1 is the endpoint increment. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/02f9ca106b1e531144deffa43b17f84982e01ea0/07-reflections/lrc-dual-pigeonhole-cap-face-s593.md).
 - Shared numeral only.
+
+## slack-1797319708.205829 / 1
+
+<!-- provenance: slack-equation:1797319708.205829#1 -->
+
+- New occurrence: At middle difference 2 the two arms both equal 1; 1 is also the lower candidate height. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/c73df7d50f17b7edf1ae1071c1f9fae2c48f697f/research/gilbreath-zero-middle-one-bit-certificate-389-431.md).
+- Unrelated archive occurrence: The archived native Collatz cancellation controller defines an atom weight as w(n)=3[n≡2 (mod 3)]−1, with the unit subtraction changing both multiplicity and sign. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e0d07ab7d54bbbcd884f38d9a74421beccfcf058/05-knowledge/results/collatz_interval_matching_20261016d.md).
+- Shared numeral only; no mathematical implication is claimed.
