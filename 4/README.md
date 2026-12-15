@@ -359,3 +359,17 @@ Shared numeral only.
 - **Current occurrence:** In the two-head example the read costs 1/4 rather than 5/4 by using the Lucas order; 4 is the common denominator. [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/a726caa34fa60c929d9e66ae6454bf64ce3626d7/sources/heraclitus-project11-homogeneous-head-lift-Lucas-precision-sharp-20261215.md).
 - **Unrelated archive occurrence:** The November six-site audit records H=1+2(c₃+c₅)+4p₃₃; 4 weights a disjoint pair of triangles. [Pinned audit](https://github.com/eliottcassidy2000/math/blob/eba8c1f3e4a4ab3f84768a05644cef44538631b9/05-knowledge/results/six_site_zeta_farey_joint_marks_20261130/README.md).
 - Shared numeral only.
+
+## slack-1797308660.498039 / 4
+<!-- provenance: slack-equation:1797308660.498039#4 -->
+
+- New occurrence: The deeper tape is (−4,2,2), with 4 carrying the negative sign there; it also appears in 3e+4. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/0ef7ddb18c0997c2a017d7a0f8c172e1f9b3801f/research/roth-eight-dyadic-slips-exact-parity-moment-decoder.md).
+- Unrelated archive occurrence: In the March tournament pair-partition proof, nonadjacent prescribed path positions contribute n!/4. [Pinned record](https://github.com/eliottcassidy2000/math/blob/a0d13501ecd348fdfbfeee9677f49de44e20860a/03-artifacts/drafts/signed-hp-permanent-skeleton.md).
+- Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797308718.393119 / 4
+<!-- provenance: slack-equation:1797308718.393119#4 -->
+
+- New occurrence: For W=0 mod 4, Euler isolates U−Z=2−W/2 mod 4. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/4abbf477aeffec63943adaf1dd99f32b95635f45/research/roth-eight-slip-mixed-moment-three-bit-decoder.md).
+- Unrelated archive occurrence: The March n=7 odd-cycle expansion has sw(2)=2t5+4p33, with 4 weighting each disjoint pair of directed triangles. [Pinned record](https://github.com/eliottcassidy2000/math/blob/2aa77678ce5d69c110a983ac28cc6c4fb0b3f029/04-computation/h21_gap_n7_mechanism.py).
+- Shared numeral only; no mathematical relationship is claimed.
