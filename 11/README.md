@@ -118,3 +118,10 @@ The July Lonely Runner archive gives an AP-core relation lattice of rank 11, dis
 **Shared numeral only.** The mixed-prime normalized defect has numerator 11 in 11H/2. [Peer proof](https://github.com/eliottcassidy2000/math/blob/dd550e1a240bd6adcc95c94b70977b881a98d327/research/mixed_prime_fresh_sheet_invariance_and_separated_first_fraction_20261214.md).
 
 The determinant-gap stability project certifies the sharp coefficient at vertex order 11 by a separate triangle reserve. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/fc2d85f9a81c4bf9a2b22eecc8b2fc562922c1ad/05-knowledge/results/eleven_wedge_honeycomb_20261102/PROOF.md).
+
+## Heraclitus: simultaneous full-sign prime fiber (11)
+
+<!-- provenance: slack-equation:1797313009.104169#11 -->
+- **Current occurrence:** Primality and the marked congruence `y≡0 (mod 11)` pin the checked fiber to the actual integer tape. [Pinned result](https://github.com/eliottcassidy2000/math/blob/2a7969d69b4dfe7e0ca196605ee1f1393cd1f7f2/research/heraclitus_gilbreath_actual_prime_full_sign_excess_gap_ray_20261215.md).
+- **Unrelated archive occurrence:** A finite unit-distance lattice experiment found a 44-vertex patch with excess `143−3·44=11`. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6f015610efee968422d37f748c98fdc1fc254f8a/05-knowledge/results/unit_distance_3n_crossover_families_s4.out).
+- Shared numeral only; no mathematical relationship is claimed.
