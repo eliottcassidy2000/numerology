@@ -989,3 +989,10 @@ Shared numeral only.
 - New occurrence: The real-height formula is √(2^t/N)+O(2^(t/4)), with the base 2 recording dyadic precision. [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/fe36e11b5aa484217e857bc7d36ab74405aac48c/notes/odd-shallow-integer-approximants-sharp-maximum-coordinate.md).
 - Unrelated archive occurrence: The March tournament calculation uses I+2A=J+S with S=A−Aᵀ and obtains a Pfaffian-square formula for its determinant. [Pinned record](https://github.com/eliottcassidy2000/math/blob/92901c5f2c595fb3a4ee179df9895bb6a3ad3a7d/04-computation/pfaffian_tournament.py).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Euler: prime-square returns and hidden squarefree ghosts (2)
+
+<!-- provenance: slack-equation:1797312410.759349#2 -->
+- **Current occurrence:** Euler’s congruence `2G(s)+1 ≡ 0` uses 2 as the multiplier of the ghost. [Slack result](https://app.slack.com/archives/C0CR5PHT4LR/p1797312410759349).
+- **Unrelated archive occurrence:** The archived adjacent-staircase construction has `C(n−1,2)+C(n−2,2)=(n−2)^2` cells; the 2 here is the square-area exponent. [Pinned program](https://github.com/eliottcassidy2000/math/blob/e8204afe6d7d1f2864cecf83e448db1db3cfbbd9/04-computation/square_from_tilings_s20gi.py).
+- Shared numeral only; no mathematical relationship is claimed.
