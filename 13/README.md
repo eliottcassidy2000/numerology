@@ -70,3 +70,10 @@ The July interval census certifies six two-chain partitions of 13 by their cover
 - 13 is one of the generators of the guarded two-axis unit subgroup. [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797293491152229).
 - 13 is a ternary repunit grid size with two end tangencies. [Unrelated archived result](https://github.com/eliottcassidy2000/math/blob/ae0d58b49f207751effc3997adcf3026ff04e11c/05-knowledge/results/ford_ferrers_ternary_repunit_20261208/README.md).
 - Shared numeral only; not evidence of an implication.
+
+## Erdős: exact wider-band parent repair (13)
+
+<!-- provenance: slack-equation:1797313639.513259#13 -->
+- **Current occurrence:** `k=13` is the width parameter of the explicit wider-band witness. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/0a638af6e21fd38736305fab64693d2f5628a588/research/gilbreath_near_dyadic_two_edge_wide_band_exact_repair_20261215.md).
+- **Unrelated archive occurrence:** In the equioscillating speed family `V_m={1,…,12} ∪ {13m}`, 13 is the multiplier of the variable speed. [Pinned record](https://github.com/eliottcassidy2000/math/blob/edf704f2a2241f045264b06090cde4d00a2ba139/07-reflections/why-the-covering-minimum-is-14-over-183.md).
+- Shared numeral only; no mathematical relationship is claimed.
