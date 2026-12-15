@@ -521,3 +521,10 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - **Current occurrence:** Euler’s congruence `2G(s)+1 ≡ 0` uses 1 as the additive constant; the hidden squarefree index also satisfies `s>1`. [Slack result](https://app.slack.com/archives/C0CR5PHT4LR/p1797312410759349).
 - **Unrelated archive occurrence:** The marked-packing coefficient vector `[1,6,6,2]` begins with 1, counting the empty packing. [Pinned receipt](https://github.com/eliottcassidy2000/math/blob/6538887a2941c3c61a3c093c414eaf9680d3b229/05-knowledge/results/tournament_marked_gluing_language_20261129/receipt.txt).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Kaczynski: additive unit in the third-frame carry (1)
+
+<!-- provenance: slack-equation:1797313457.037459#1 -->
+- **Current occurrence:** In `X₀+1+X₁`, the middle 1 is the additive constant that cancels the anchored head value −1; the next term cancels the linear defect. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/c50ff3aedd12ff2009da7a834943953d97acd785/research/project11_third_shear_short_head_derivatives_logarithmic_normal_form.md).
+- **Unrelated archive occurrence:** In the tribonacci-root power-sum record, `S₁=1` is the trace of the roots of the cubic, matching its negative quadratic coefficient. [Pinned script](https://github.com/eliottcassidy2000/math/blob/32b4c109a71562ba5247d0a556dc8429f7a4e54f/04-computation/newton_power_sums.py).
+- Shared numeral only; no mathematical relationship is claimed.
