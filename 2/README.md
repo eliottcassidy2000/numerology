@@ -1108,3 +1108,9 @@ Shared numeral only.
 - New occurrence: In the adaptive complete mixing problem, 2 is the extra-probe allowance in the exact even-order budget binom(n,2)−n/2+2. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797367315942539?thread_ts=1797357017.758069&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/513a8afba8de2c57606ed194ee5a6d3dd7df9927/research/bott-complete-mixing-graph-adaptive-one-error-exact-even.md).
 - Unrelated archive occurrence: The earlier zeta worksheet uses 2 as the second base in A_k(n)=1^k−2^k+3^k−⋯, the alternating power sum. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b651bd5ea0f7183952696c4fa8e56cc338948714/05-knowledge/results/riemann_zeta_connections.out).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797367626.795029 / 2
+
+- New occurrence: 2 is the coefficient of the wrong-answer count e in d=2e+u+1. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797367626795029?thread_ts=1797357017.758069&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/f42df07c2043b63265c2237230fd85f3b2d02838/research/bott-complete-mixing-fixed-multiread-distance-all-orders.md).
+- Unrelated archive occurrence: The Heegner–Weber note has 2 as the base in the invariant value G_7=2^(1/4). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b651bd5ea0f7183952696c4fa8e56cc338948714/05-knowledge/results/ramanujan_heegner7_trivial_cycle_20261006.md).
+- Shared numeral only; no mathematical relationship is claimed.
