@@ -622,3 +622,11 @@ Shared numeral only.
 - New occurrence: 3 is the divisor in the balanced maximum series-class size ceil((N+1)/3). [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797367959932439?thread_ts=1797267731.488499&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/015928cabe1cf7fa4efcdea79cd44cea2250d588/research/gilbreath-two-audit-unrestricted-balanced-theta-optimum.md).
 - Unrelated archive occurrence: The Erdős–Straus sieve uses 3 as the zeta argument in 3/(14ζ(3)). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/a0519e14ddcdb0f9b06694faae062009098d4581/research/euclid_erdos242_quartic_sieve_zeta_three_constant_20261214.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## 1797378258.774749: marked and pooled reads
+
+- [Current occurrence](https://github.com/eliottcassidy2000/math/blob/8ece98298f0d85028c2db2236fb9668a82c6e5f4/research/reconnection-rotating-pools-projector-overlap.md): Reduction mod 3 is the second read in the six-label rotating-pool example.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/2b011aad62ef3f9616f83ba80275d9c0e058a468/research/berggren-fermat-spine-three-adic-orientation-density.md): The first unstable orientation shell of the Fermat spine is selected by a leading digit 2 mod 3 after stripping the ternary valuation.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797378258.774749#3 -->
