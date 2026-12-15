@@ -1066,3 +1066,11 @@ Shared numeral only.
 - New occurrence: Gauss’s named-Newton companion budget uses marginal slots b·2^j; 2 is the base of the binary-copy progression inside one fractional channel. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797335261990559) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/b68a11dfb4f476f33bdbda6fbab15d9b2bf8ffcc).
 - Unrelated archive occurrence: The June q-Pochhammer expansion has (2,−1), giving the q² term with coefficient −1 in (q;q)_∞. Here 2 is a pentagonal exponent, not a multiplicity base. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/4b35fb1a24e818ce4af62d6039491641bab3766a/05-knowledge/results/lrc14_modular_cusp_pochhammer_hurwitz_s245.out).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797352409.082399 / 2
+
+<!-- provenance: slack-equation:1797352409.082399#2 -->
+
+- New occurrence: Euler's first height bound for simultaneous common anchors was (Hk²)ʳ. The 2 is the exponent combining support and coefficient bounds. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797352409082399).
+- Unrelated archive occurrence: In a fixed safe arc for the lonely runner, a pair reverses exactly when its separation exceeds 1/2, and the reversals form a Ferrers filter. Here 2 is the half-turn denominator of a circle, not a height exponent. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b7d1c737d9565898d71d03aa3401d932b86aea3e/07-reflections/lrc-fixed-n-ferrers-interval-menu-s525.md).
+- Shared numeral only; no mathematical relationship is claimed.
