@@ -1,0 +1,7 @@
+# 4,992: compiled modules and edges of a unit-distance graph
+
+- **Lean reading edition.** The [pinned README](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/380a2195bb2447f0e92392874a715a2e7744c80b/README.md#L21) reports 4,992 library modules compiled with their renamed imports. This is the edition-wide count cited in the Project 04 coefficient-descent discussion, not a new build count or evidence that the shtuka definition has been recovered.
+- **Independent Hadwiger–Nelson occurrence.** The older [October rotation sweep](https://github.com/eliottcassidy2000/math/blob/a92c9a600d11d46ad13e3d27cebbcd29db43ac86/04-computation/experiments/hn_records_20261014/rotation_scan_1.out#L18) records 4,992 edges in its 919-vertex candidate with t=4, A=V49+V37, B=V25+V25. The same run reports that candidate as four-colorable; it is not one of the adjacent five-chromatic rows.
+- **Another older occurrence.** An exhaustive [eight-address panel-registration count](https://github.com/eliottcassidy2000/math/blob/a92c9a600d11d46ad13e3d27cebbcd29db43ac86/research/panel_safe_registration_exact_count_20261213.md#L18-L20) gives 4,992 permutations preserving all admissible panel pairings, from 4,608 plus 384. Here coordinate relabeling actually is the object being counted, unlike the build count, which counts modules that passed after renaming.
+
+The shared integer is a numerical echo. Neither the graph edge count nor the panel count computes the size of the verified Lean edition.
