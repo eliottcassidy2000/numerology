@@ -25,3 +25,10 @@ Shared numeral only.
 - [Depth-eight seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797275226134559): 29 is the higher apex in the depth-eight reflected carry.
 - [Unrelated pinned math session](https://github.com/eliottcassidy2000/math/blob/54028212c24a62295a1c58a2b8fada81020d2b52/05-knowledge/results/collatz_necklace_20260929_audit.md): 29 is the least element of one of the audited primitive positive cycles of the shortcut 13x+343 variant.
 - Shared numeral only.
+
+
+## Two quadratic jets and a loneliness partition
+
+- In the fixed-prime quadratic-resultant construction, H≥29 suffices for both monic polynomials to be irreducible. [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797293895970649).
+- In the unrelated lonely runner partition calculation, the exact value for speeds (1,2,3) is 29/42. [Archived exact validation](https://github.com/eliottcassidy2000/math/blob/ae0d58b49f207751effc3997adcf3026ff04e11c/05-knowledge/results/lrc14_asano_loneliness_partition_kpswf15.out).
+- Shared numeral only; no structural equivalence is asserted.
