@@ -268,3 +268,10 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - New occurrence: Euler’s two-route bridge has F(m)=2−5m. The magnitude 5 is the coefficient of the Boolean mark; the 2-adic and 3-adic optima prefer different marks. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797279428328219) · [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/9e2393a520b9497adf540fffe22c82d23f50a878/cards/marked-ray-escape/pascal-carry-shortest-path-sparse-witnesses.md).
 - Unrelated archive occurrence: In the November tournament reader fork, 5 is the smaller exact additive offset r=H−W in the apex-closure ordinary Hamilton count, giving 2^(t+5)+5. [Pinned audit](https://github.com/eliottcassidy2000/math/blob/5d97ddc82d4ff22c4707fe75ac6375fb7b4d7601/05-knowledge/results/chanpak_reader_retention_20261115/LOCAL_FORK.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Heraclitus: simultaneous full-sign prime fiber (5)
+
+<!-- provenance: slack-equation:1797313009.104169#5 -->
+- **Current occurrence:** The example `x=5` pins the first free address while permitting a simultaneous edit further along the tape. [Pinned result](https://github.com/eliottcassidy2000/math/blob/2a7969d69b4dfe7e0ca196605ee1f1393cd1f7f2/research/heraclitus_gilbreath_actual_prime_full_sign_excess_gap_ray_20261215.md).
+- **Unrelated archive occurrence:** In the checked pure-A deep-hole theta case of type A₄⁶ the Coxeter number is `h=5`. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/a7c9075f03180a8e7f1127282a0993a6291f5aa4/04-computation/experiments/deep_holes_theta_20261022/all_holes_J2.out).
+- Shared numeral only; no mathematical relationship is claimed.
