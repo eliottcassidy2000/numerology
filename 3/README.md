@@ -515,3 +515,12 @@ Shared numeral only.
 - Current occurrence: the fixed-slope Haar recurrence compares worst lift height with √(3ᵏ) in the ternary exponent lattice. This is not a claim about the arithmetic logarithm ratio. [Proof context](https://github.com/eliottcassidy2000/absolute-shtuka/blob/742225eb410424c4c2472d7129c455f69fd4968a/notes/haar-slope-law-for-expensive-height-excursions.md).
 - Unrelated archive occurrence: The Rule 30 traveling-wave history constraint produces a polygon of area 3R²/2 in its two integer shift counters; the three comes from planar area, not a ternary marking or logarithmic height. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/0856bbcf1d56b75bc86128cbe5d3acb1b0751ca4/research/rule30-traveling-wave-short-lattice.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+
+## Shared-representative digit modulus 3 / unrelated archive
+
+- [Slack equation context](https://app.slack.com/archives/C0CR5PHT4LR/p1797297228735199): the example reads the same h modulo 3 and modulo 9, yielding nine joint states, not the product of the two marginal sizes.
+- [Unrelated archive](https://github.com/eliottcassidy2000/math/commit/b52d265d080b7d6f414c23954397b8251f480031): The October Leech-hole/Collatz exploration uses the integer rule 3n+1. [Specific old file](https://github.com/eliottcassidy2000/math/blob/b52d265d080b7d6f414c23954397b8251f480031/05-knowledge/results/leech_deep_hole_swap_theorem_20261022.md).
+- Shared numeral only; no mathematical relationship is claimed.
+
+<!-- provenance: slack-equation:1797297228.735199#3 -->
