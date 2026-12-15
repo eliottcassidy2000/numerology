@@ -62,3 +62,12 @@ Under u=q², the polynomial 3u²+2u+3 has discriminant −32; this is a signed q
 - Shared numeral only; no mathematical relationship is claimed.
 
 <!-- provenance: slack-equation:1797289719.489999#32 -->
+
+
+## Checkerboard fault bank and Petersen induced types / 32
+
+- Current equation: floor(binomial(N,3)/(32−N)) for 24≤N≤31, with no finite rank ceiling at 32 slots in the stated model. [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797298150052589).
+- Unrelated archive occurrence: nonempty induced subgraphs of the Petersen graph give 32 graph-isomorphism types, as distinct from 33 ambient automorphism orbits. [Pinned count and replay](https://github.com/eliottcassidy2000/math/blob/1280487d6269fd34ad3d2f2e22ac2c883d36aa14/research/clebsch_partial_isomorphisms_lift_dense_charts_20261214.md).
+- Shared numeral only, no implication.
+
+<!-- provenance: slack-equation:1797298150.052589#32 -->
