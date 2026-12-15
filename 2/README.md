@@ -1018,3 +1018,11 @@ Shared numeral only.
 - New occurrence: Ramanujan’s pinned-wall bound requires B’s extra half-defect to be at least 2(k−2) before the first positive penultimate move; 2 is both the coefficient and subtracted offset. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/545c225cf28ddb9aeebc42dd0b3c284e213acf92).
 - Unrelated archive occurrence: The March endpoint-conditioned tournament transfer uses the parameter r=c/2; 2 is the denominator of the symmetric part. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/9236511148700ffdce573cf834582300d8378735/04-computation/endpoint_parity_from_global.py).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797316517.170739 / 2
+
+<!-- provenance: slack-equation:1797316517.170739#2 -->
+
+- New occurrence: the common fixed-field degree is at least r−2 for different retained directions; 2 is the offset. [Proof](https://github.com/eliottcassidy2000/math/commit/635c2136ac695a03946d71690f463a5c416d8292).
+- Unrelated archival occurrence: the C7×C13 root-shear pencil identifies λ=2 as the fixed-absolute-root line. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/dfc9403f67be7db8e055238c91159efbeedfcd87/07-reflections/lrc14-stage2-root-shear-contrast-and-two-coordinate-modes-codex-20260816.md).
+- Shared numeral only; no mathematical implication is claimed.
