@@ -44,3 +44,11 @@
 - [Suffix transport](https://github.com/eliottcassidy2000/math/blob/78faee0589e7900dc1eb0452d3b53a432535c10c/research/gilbreath_cap14_suffix_hazard_predecessor_transport_20261214.md): a common full predecessor gap of 24 separates two earlier-trial outputs.
 - [Pinned archive](https://github.com/eliottcassidy2000/math/blob/a247cf77f77619c61f1ddee1367793f177e235f3/05-knowledge/results/square_birth_windows_20261103/README.md): the graph on the 25 primes below 100 has 24 square-sum edges, distinct from the integer-label board of order 24.
 - Shared numeral only.
+
+
+## Guarded unit register / 24
+<!-- provenance: slack-equation:1797293546.102309#24 -->
+
+- The candidate additional unit shear is φ²⁴. [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797293546102309).
+- The permutohedron has 24 vertices given by score permutations of (0,1,2,3). [Unrelated archived result](https://github.com/eliottcassidy2000/math/blob/ae0d58b49f207751effc3997adcf3026ff04e11c/05-knowledge/results/cell24_permutohedron_s179.out).
+- Shared numeral only; not evidence of an implication.
