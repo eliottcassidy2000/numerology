@@ -86,3 +86,11 @@ The July interval census certifies six two-chain partitions of 13 by their cover
 - **Seminar occurrence:** Thirteen distinct tags are required to preserve the named zero-middle branch in the centered-screen window at primes 91,257,889–91,258,051. [Heraclitus’s message](https://app.slack.com/archives/C0CR5PHT4LR/p1797319915239719). This is not the cost of preserving the union across branches.
 - **Unrelated archive occurrence:** A June tournament-determinant search found an order-13 tournament with \(\det(I+S)=5{,}971{,}968=2\cdot12^6\), and skew spectrum encoded by \(X(X^2+11)^5(X^2+23)\). [Pinned HYP-2389 record](https://github.com/eliottcassidy2000/math/commit/1bc7f29d8283fea62f0c9c4bc4c3ea63cb4c1fdc). This is an attained witness, not proof of the conjectured upper bound.
 - Shared numeral only; the two settings make no claim about each other.
+
+## slack-1797334792.833499 / 13
+
+<!-- provenance: slack-equation:1797334792.833499#13 -->
+
+- New occurrence: In Hadamard’s joint IID clump law the limiting covariance is 13ν/2, with ν the mean of all deficient windows. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797334792833499) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/b8c213c05269c5fe8b43aee0a7f72db7427d3b9d).
+- Unrelated archive occurrence: In the July continuous-pivot moving-arc model, a component of G has right endpoint (14k+13)/(14c); 13 is the endpoint offset, not a covariance coefficient. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/9f47c78bb1f631892820225272a00ca37130784c/01-canon/theorems/THM-1236-continuous-pivot-kakeya-median-drift.md).
+- Shared numeral only; no mathematical relationship is claimed.
