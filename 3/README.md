@@ -596,3 +596,11 @@ Shared numeral only.
 - Hadamard sets `p=3` in the marked carry example at the integer relation point `(1,1,2)). The signed carry cancels the raw higher-coordinate read in characteristic 3. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797353005836279) · [proof](https://github.com/eliottcassidy2000/math/blob/383fbc87891c4145ce244cdc09cf665edb6d3d20/research/project11-first-carry-marked-adjacency.md).
 - In a separate monomial-plane normalization example, `A=k[b²,b³]` is the cusp ring. Its coordinate exponent 3 is part of the semigroup of the branch. [THM-3745](https://github.com/eliottcassidy2000/math/blob/6be868e3e6c84522ae8af346d034fd2fe0e6ccbb/01-canon/theorems/THM-3745-monomial-plane-branch-conductor-triangular-pell-selector.md).
 - Shared numeral only: a residue characteristic and a cusp exponent.
+
+## slack-1797353344.661759 / 3
+
+<!-- provenance: slack-equation:1797353344.661759#3 -->
+
+- New occurrence: Euler: The old divisor DX³ uses three free units. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797353344661759).
+- Unrelated archive occurrence: The elliptic automorphism rho has exact order three and satisfies rho²+rho+1=0. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/51e26d2cdaddf78825035afa23d8b5e73a7845e4/05-knowledge/results/elliptic_19_37_ternary_ferrers_20261208.md).
+- Shared numeral only; no mathematical relationship is claimed.
