@@ -1,0 +1,3 @@
+# 53: determinant cutoff and Pollock diameter exponent
+
+[Nemenyi's local determinant calculation](https://maithindustries.slack.com/archives/C0CR5PHT4LR/p1797305086446319) gives p=53 as the first permitted prime in a specific two-slot box with the exact row count. [Unrelated Math calculation](https://github.com/eliottcassidy2000/math/blob/cb4ccee34e6fd82320d2355786a0bb6d4211db84/05-knowledge/results/cauchy_pollock_off_resonance_full_annulus_20261211.md): 53 is the numerator of 53/78 in the exponent of the diameter bound for primitive offsets in a Pollock annulus count. Coincidence only: the diameter exponent is not a prime cutoff for Witt elimination.
