@@ -1,0 +1,5 @@
+# 1729: a cubic secant register and a rotational-tiling count
+
+- [Eight-cycle witness](https://github.com/eliottcassidy2000/math/blob/3fdaf7b525c87dac23825be770df8b0f8277795f/research/chowla_eisenstein_secant_first_switching_obstruction_20261215.md#global-sharp-support-eight-edges-never-six): the register 1729 is shared by edges {15,32} and {23,25}, since each pair has i²+ij+j²=1729. That repetition participates in a minimal-support switching-invariant identity.
+- [Earlier Paley census](https://github.com/eliottcassidy2000/math/blob/f10992d5920fa95028d2d74dba64a5f9fd5a3891/01-canon/theorems/THM-2454-pure-blue-alphabet-and-center-law.md): the eleven-vertex Paley tournament has 95,095 Hamilton paths and 55 automorphisms, giving a rotational tiling count of 1,729. The blue multiplicity in that census is 37, not 1,729.
+- **Numerical echo only.** One is the value of a quadratic form on two edge addresses; the other counts marked Hamilton orders modulo automorphisms. No correspondence between the collision and the tilings is asserted.
