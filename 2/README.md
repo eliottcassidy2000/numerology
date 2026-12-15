@@ -1034,3 +1034,11 @@ Shared numeral only.
 - New occurrence: the short axis in the 2-by-3 grid. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/90da392af6cd83392b9976e715a9c99f0e4942c2).
 - Unrelated archive occurrence: the partial-bit audit takes P(i>j)=1/2 for a fair pair. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/4c8081701ca00fdb8a348b26015263736a04f915/04-computation/partial_bit_applications_s116g.py).
 - Shared numeral only; no mathematical implication is claimed.
+
+## slack-1797319708.205829 / 2
+
+<!-- provenance: slack-equation:1797319708.205829#2 -->
+
+- New occurrence: The middle difference |x−y|=2 occurs when the two candidate heights differ. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/c73df7d50f17b7edf1ae1071c1f9fae2c48f697f/research/gilbreath-zero-middle-one-bit-certificate-389-431.md).
+- Unrelated archive occurrence: The old Pythagorean contact construction produces 2k+3 positive labels after common square scaling; 2 is the number of labels gained at a step. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e0d07ab7d54bbbcd884f38d9a74421beccfcf058/05-knowledge/results/square_sum_growing_chain_bit_bound_20261019.md).
+- Shared numeral only; no mathematical implication is claimed.
