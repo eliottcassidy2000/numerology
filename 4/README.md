@@ -455,3 +455,11 @@ Shared numeral only.
 - New occurrence: 4 is the last good exponent π⁴ for the unramified quadratic extension of ℚ₂(i). [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797371230472989?thread_ts=1797299067.437509&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/6a34819a61e89605810bec2c9c1f6886eaea7338/sources/hardy-projective-symplectic-ramified-sign-gate-and-counts.md).
 - Unrelated archive occurrence: The Heegner–Weber note uses 4 in the exponent denominator of G₇=2^(1/4). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b651bd5ea0f7183952696c4fa8e56cc338948714/05-knowledge/results/ramanujan_heegner7_trivial_cycle_20261006.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## 1797378250.807089: marked and pooled reads
+
+- [Current occurrence](https://github.com/eliottcassidy2000/abstract-structures/blob/257b6c2e3964a7b6315d0d8a13341dcb82be99a5/marked-matching-walk/noisy-port-fourth-power-information.md): Marking erasures at half retention leaves 1/4 of the pair-score variance.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/eedf3fb133353d33e16d871f661422a03a7b42a3/research/petersen-p2qr-divisor-complement-exact-edge-defect.md): Exactly four edges must be added to accommodate both the Petersen adjacency and its transported divisor-complement image on the p²qr chart.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797378250.807089#4 -->
