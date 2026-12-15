@@ -1,0 +1,5 @@
+# 2048: a prime-collar width and an exceptional binomial row
+
+- In the [three-view prime-collar replay](https://github.com/eliottcassidy2000/math/blob/a6414019d59d5f08d479f325b62995c25a47e18d/research/heraclitus_gilbreath_three_view_rank_2048_and_projective_missing_row_budget_20261215.md), width 2048 is the rank tested simultaneously along the two pure views and their XOR.
+- In the unrelated [archived Erdős #699 work](https://github.com/eliottcassidy2000/math/blob/a29e61270815a7a373fbfcefefbc2dfa3055aff8/05-knowledge/results/ramanujan_erdos699_small_smooth_denominator_modular_root_sieve_20261211.md), the Erdős–Szekeres reference cites row n=2048 and columns 2 and 713. Their binomial coefficients have gcd 1024 exactly, so there is no common prime strictly greater than 2. [Original paper, p. 98](https://users.renyi.hu/~p_erdos/1978-46.pdf#page=2). The gcd was also checked directly in integer arithmetic.
+- **Archive key:** erdos-szekeres-binomial-paper-1978-46:row-2048-columns-2-713. Coinciding integer, not a rank or divisibility equivalence.
