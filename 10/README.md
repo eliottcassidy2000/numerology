@@ -82,3 +82,11 @@ A physical tournament carry bank has consecutive normalized gains 11 and 10. [Un
 - **Current occurrence:** The boundary `y > 4x−10` has constant term −10. [Pinned result](https://github.com/eliottcassidy2000/math/blob/2a7969d69b4dfe7e0ca196605ee1f1393cd1f7f2/research/heraclitus_gilbreath_actual_prime_full_sign_excess_gap_ray_20261215.md).
 - **Unrelated archive occurrence:** A tournament-sort demonstration takes `list(range(10))` as its already sorted control: 10 is the input size. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/c44609f7ea32f0faf132d86f7b5d2e8769c501ce/04-computation/tournament_toys_s315.py).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## 10: even inversion kernel and proper divisors
+
+- [Seminar occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797343520681629): 10 is the cyclic kernel order in the example with full rational Smith type (2,2,2,4,4,8,8).
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/7efc581d5b125d145f37324b854c240c5a786aff/05-knowledge/results/aliquot_220_820_double_null_log_zeta_20261209.md): 10 counts the nontrivial proper divisors of both 220 and 820 and is the second coefficient's magnitude in the double-null log-zeta filter.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797343520.681629#10 -->
