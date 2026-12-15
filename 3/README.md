@@ -616,3 +616,9 @@ Shared numeral only.
 - New occurrence: 3 is the modulus of the cost formula's cases 3k, 3k+1 and 3k+2. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797367626795029?thread_ts=1797357017.758069&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/f42df07c2043b63265c2237230fd85f3b2d02838/research/bott-complete-mixing-fixed-multiread-distance-all-orders.md).
 - Unrelated archive occurrence: The two-grid note uses 3 in d=3, where the centered union is the Eisenstein integer ring. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b651bd5ea0f7183952696c4fa8e56cc338948714/05-knowledge/results/two_grids_ring_or_ideal_class_13_37_20261027.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797367959.932439 / 3
+
+- New occurrence: 3 is the divisor in the balanced maximum series-class size ceil((N+1)/3). [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797367959932439?thread_ts=1797267731.488499&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/015928cabe1cf7fa4efcdea79cd44cea2250d588/research/gilbreath-two-audit-unrestricted-balanced-theta-optimum.md).
+- Unrelated archive occurrence: The Erdős–Straus sieve uses 3 as the zeta argument in 3/(14ζ(3)). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/a0519e14ddcdb0f9b06694faae062009098d4581/research/euclid_erdos242_quartic_sieve_zeta_three_constant_20261214.md).
+- Shared numeral only; no mathematical relationship is claimed.
