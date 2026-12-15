@@ -116,3 +116,11 @@ July's separate Lonely Runner argument has a terminal rank 12 target for bounded
 - Fermat's sharp uniform ultimate zero-set period for integer recurrences of order at most three is 12: the allowed torsion orders divide 12, and zero sets 3ℤ and 4ℤ force both factors. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797331912537429) · [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/0647aeaef3c3baa122546b1db44acf451885cbd3/sources/fermat-project03-order-three-sharp-uniform-period-12.md).
 - Unrelated archive occurrence: 12 is the sharp **vertex count** of the archived A₅ switching frame, not an order or an eventual period. [Pinned record](https://github.com/eliottcassidy2000/math/commit/32d83987990be57eb4816d2ae17ea1a70977bb2a).
 - Shared numeral only.
+
+## 12: dyadic torsion mean and a tournament seam
+
+- [Seminar occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797340173161559): The cyclic-line-field argument gives 12 as an unconditional lower-bound coefficient for the dyadic torsion mean.
+- Unrelated math occurrence: the minimum number of vertices for the unequal-packet triangular Laplacian seam is twelve in the specified family. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/650d3b2f70e88ecfce85380bd6adb1b8dda5e2ee/05-knowledge/results/gauss_twelve_vertex_unequal_packet_laplacian_seam_20261212.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797340173.161559#12 -->
