@@ -1102,3 +1102,9 @@ Shared numeral only.
 - New occurrence: In the two-mark confluent Hasse comparison, the example at `p=2` has losses `(2,2)` for two reads at each center 0 and 2. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/05b861461f2a0b8e4a1f34129a5861aa4d5b1cda/research/confluent-ferrers-two-mark-integral-precision.md).
 - Unrelated archive occurrence: In a labeled tournament cycle model, constancy on the kernel of signed square comparisons gives `2z=0` on the common triangle-cycle label. Here 2 is the coefficient of a graph-cycle relation, not a choice of characteristic or a cost of interpolation. [Pinned calculation](https://github.com/eliottcassidy2000/math/blob/b363e3c70ccb1e380d29283914c22d82c0ea4b63/research/tournament-signed-square-bank-one-top-dyadic-bit.md).
 - Shared numeral only; neither statement is evidence for the other.
+
+## slack-1797367315.942539 / 2
+
+- New occurrence: In the adaptive complete mixing problem, 2 is the extra-probe allowance in the exact even-order budget binom(n,2)−n/2+2. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797367315942539?thread_ts=1797357017.758069&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/513a8afba8de2c57606ed194ee5a6d3dd7df9927/research/bott-complete-mixing-graph-adaptive-one-error-exact-even.md).
+- Unrelated archive occurrence: The earlier zeta worksheet uses 2 as the second base in A_k(n)=1^k−2^k+3^k−⋯, the alternating power sum. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b651bd5ea0f7183952696c4fa8e56cc338948714/05-knowledge/results/riemann_zeta_connections.out).
+- Shared numeral only; no mathematical relationship is claimed.
