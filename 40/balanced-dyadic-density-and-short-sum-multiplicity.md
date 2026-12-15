@@ -1,0 +1,4 @@
+# 40: dyadic balanced-density denominator, and Erdős problem index
+
+- [Seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797339560473889), [proof](https://github.com/eliottcassidy2000/math/blob/13f62ffda2e7c2716159336756243ee2aa343ee1/research/connell-dujella-joint-smith-prime-law-and-no-dyadic-mean.md): 40 is the denominator of the density 1/40 for equal dyadic Smith exponents on the Connell–Dujella curve. It is a residue-matrix count, (1/16)(6/15).
+- Independent older occurrence: [Erdős #40 and exceptional short sums](https://github.com/eliottcassidy2000/math/blob/83ed775365de145381ff3cbfa6e39495f17f36e4/05-knowledge/results/lagrange_erdos40_local_high_sum_multiplicity_exceptional_count_20261212.md). Here 40 is the catalogue index of an additive-basis problem; this result counts exceptional short representations under a bounded multiplicity hypothesis. It is not the source of the arithmetic denominator.
