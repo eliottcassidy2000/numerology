@@ -395,3 +395,11 @@ Shared numeral only.
 - New occurrence: Lagrange gives E=2k−4+b+d for the first charged move attained in the three-rail model; 4 is subtracted. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/097c93e4b9bf3cddb8136f12e594defca1148e8c).
 - Unrelated archive occurrence: The March separate tournament endpoint audit explicitly tests n=4, where the r¹ cancellation has six terms rather than a pairwise involution. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/9236511148700ffdce573cf834582300d8378735/04-computation/two_path_cover_involution.py).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797317027.834669 / 4
+
+<!-- provenance: slack-equation:1797317027.834669#4 -->
+
+- New occurrence: the middle full-recovery price in (3,4,6). [Pinned proof](https://github.com/eliottcassidy2000/math/commit/90da392af6cd83392b9976e715a9c99f0e4942c2).
+- Unrelated archive occurrence: the parity-erasure proof traces the S₄ action on unordered edge pairs. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b2c757a9dec8310017cc640f09099029b93433cf/01-canon/theorems/THM-2753-six-edge-parity-erasure-and-three-matching-resolvent-restoration.md).
+- Shared numeral only; no mathematical implication is claimed.
