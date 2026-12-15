@@ -1,0 +1,3 @@
+# 4: positive Witt depth and marked tournament guards
+
+The [whole-symbol Witt counterexample](https://github.com/eliottcassidy2000/absolute-shtuka/blob/a977618e3e0a0ba625558b221f0485ffb951e4b1/notes/witt-carry-whole-symbol-hamming-residue-rank-and-hidden-bit.md) already occurs modulo 4. The [November endpoint-steering archive](https://github.com/eliottcassidy2000/math/blob/9f49011b8b94db291d3a4cca830c3b39dfc05ad6/05-knowledge/results/moore_fixed_order_spectra_20261124/ENDPOINT-AND-SIGNED-DECK.md) instead uses exactly four named tournament guard coordinates h,Q,R,J that agree across a one-arc move while the endpoint response changes. These count unrelated objects; the cross-index asserts no implication.
