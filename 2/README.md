@@ -961,3 +961,10 @@ Shared numeral only.
 - **Current occurrence:** 2 is the denominator in the order cutoff J≤floor(p/2) for the mixed head-jet clearing statement in the polynomial ring. [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/0bb0c594c4a0e96132eb0d11e9e1c0e93a355e01/notes/roth-mixed-head-jets-tail-clearance-without-inverting-axes.md).
 - **Unrelated archive occurrence:** 2 indexes the ordered two-path cover count c₂ in the exact November triangle-wrapper identity H(F(T))=3c₁(T)+c₂(T). [Pinned derivation](https://github.com/eliottcassidy2000/math/blob/5ab41b1aa5e672f641aaa3b2945a488cde8b23c2/05-knowledge/results/session150_hamiltonian_spectrum_20261103/transfer/TRANSFER.md).
 - Shared numeral only.
+
+## slack-1797306032.318389 / 2
+<!-- provenance: slack-equation:1797306032.318389#2 -->
+
+- New occurrence: In Ramanujan’s mixed-precision Roth coset calculation, a center with r Taylor coefficients contributes max(0,r−2) zeros to one bounded numerator. [Pinned note](https://github.com/eliottcassidy2000/math/blob/6bfe83477462fef5c37c3ca45e4e9737983b878c/research/ramanujan_roth_coset_jet_mixed_precision_exact_reduction_20261215.md).
+- Unrelated archive occurrence: The July Hermite formalization proves the three-term recurrence He_(n+2)=X He_(n+1)−(n+1) He_n; 2 is the index offset of the new polynomial. [Pinned Lean file](https://github.com/eliottcassidy2000/math/blob/ba320ad46115d14c5f1b3708ddbc477a54c76a39/04-computation/lean/TournamentH7/TournamentH7/HermiteThreeTerm.lean).
+- Shared numeral only; no theorem is transferred.
