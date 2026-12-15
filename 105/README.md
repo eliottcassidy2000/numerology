@@ -29,3 +29,9 @@
 - New occurrence: In Fermat's rotation-equivariant partial-cover example at 21 names, the mixed singleton/pair bank has rank 105d, compared with 112d for the pair-only bank. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797338277915779) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/edfc408e73182024bbe3899ef7d9bad123954d4d).
 - Unrelated archive occurrence: The December Pell-packing ledger uses T₁₄=105 before comparing it with T₂₀=210; 105 is a triangular number here, not a rank coefficient. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/a92c9a600d11d46ad13e3d27cebbcd29db43ac86/05-knowledge/results/golden_105_210_pell_packing_20261204/README.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797339189.992909 / 105
+
+- Seminar occurrence: the third-fold width replay checks 105 explicit integral witnesses for hidden prime-power Smith factors. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797339189992909) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/788f56ebfc50d185fc03c2d2838ca555e4e5fc19/research/gilbreath-third-fold-sharp-prime-power-torsion-width.md).
+- Unrelated occurrence: the perfect matchings of the eight vertices of a binary cube number 105 and split by the number of pair-difference directions into 7, 42, and 56. [Pinned Hamming atlas](https://github.com/eliottcassidy2000/math/blob/864a78547e19d959493d0fa6dd1fce9e1548bd2f/05-knowledge/results/hamming_matching_atlases_20261018e.md).
+- Scope: a finite certificate count and a perfect-matching census. No identification is claimed.
