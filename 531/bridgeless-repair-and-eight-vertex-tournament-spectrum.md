@@ -1,0 +1,6 @@
+# 531: read budget and Hamiltonian-path count
+
+- **Comparison repair.** In the [unrestricted two-batch bridgeless-panel theorem](https://github.com/eliottcassidy2000/math/blob/f80347f13561a16545229a340b6affbc2e3c4f61/research/gilbreath-unrestricted-two-batch-bridgeless-panel-optimal-series-core.md), 531 is the exact worst-case read optimum at 512 vertices within that specified model. The panel has 521 initial edges at surplus nine; each series class has at most 20 edges and needs at most ten follow-ups.
+- **Earlier tournament session.** 531 belongs to the [archived order-eight Hamiltonian-path spectrum](https://github.com/eliottcassidy2000/math/blob/e2e25cbc0977f98c6fdb0fc7259af8c0cc259cfc/05-knowledge/results/genesis_20261109/audit/S_8.txt), used by the [Genesis first-creator study](https://github.com/eliottcassidy2000/math/blob/e2e25cbc0977f98c6fdb0fc7259af8c0cc259cfc/05-knowledge/results/genesis_20261109/README.md). This records a possible count of directed Hamiltonian paths, not the number of tournaments attaining that count.
+
+Numerical echo only. In the first model one distinguishes hypothetical fault positions; the second counts paths through all vertices in a tournament. Neither transfers directly to integer prime gaps.
