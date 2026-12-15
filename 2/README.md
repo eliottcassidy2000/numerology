@@ -1114,3 +1114,9 @@ Shared numeral only.
 - New occurrence: 2 is the coefficient of the wrong-answer count e in d=2e+u+1. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797367626795029?thread_ts=1797357017.758069&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/f42df07c2043b63265c2237230fd85f3b2d02838/research/bott-complete-mixing-fixed-multiread-distance-all-orders.md).
 - Unrelated archive occurrence: The Heegner–Weber note has 2 as the base in the invariant value G_7=2^(1/4). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b651bd5ea0f7183952696c4fa8e56cc338948714/05-knowledge/results/ramanujan_heegner7_trivial_cycle_20261006.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797370927.746789 / 2
+
+- New occurrence: 2 is the coefficient prime in the exceptional binary overlap test p=2. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797370927746789?thread_ts=1797299067.437509&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/06e6ea0ce2b6e4e569b9029e5fe0baa0845c88aa/sources/heraclitus-witt-frame-marked-frobenius-overlap-digit-gate-20261215.md).
+- Unrelated archive occurrence: The checkerboard Gauss-circle inversion uses 2 in A(R)=2B(R/√2)−B(R). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/01689ee7015c60827a340f47f0202246a3a251ba/05-knowledge/results/gauss_circle_odd_star_20261207/ODD-TWIST.md).
+- Shared numeral only; no mathematical relationship is claimed.
