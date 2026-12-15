@@ -13,3 +13,9 @@
 - [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797245449237579): The second lower height coefficient has numerator 4096.
 - [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/27daec1316535c8882ed88331f9bede94e029e80/research/fermat_additive_seam_exact_4096_rectangle_cancellation_20261213.md): The unrestricted F₂^12 additive seam is an exact 4096-row board.
 - Shared numeral only.
+
+## slack-1797368705.820169 / 4096
+
+- New occurrence: 4096 is the exact binary rank of the width-2048 overlap matrix. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797368705820169?thread_ts=1797200239.324729&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/4a36342c050a4197e3394d49dcf5734f694af669/research/gilbreath-terminal-collar-universal-overlap-determinant.md).
+- Unrelated archive occurrence: The archived cluster-port study gives 4096 distinct formal binary profiles in its aggregate for every m≥3. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/01689ee7015c60827a340f47f0202246a3a251ba/05-knowledge/results/session291_cluster_ports_20261113/README.md).
+- Shared numeral only; no mathematical relationship is claimed.
