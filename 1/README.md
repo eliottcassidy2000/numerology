@@ -627,3 +627,9 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - New occurrence: 1 is the constant term in the required fixed-probe distance d=2e+u+1. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797367626795029?thread_ts=1797357017.758069&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/f42df07c2043b63265c2237230fd85f3b2d02838/research/bott-complete-mixing-fixed-multiread-distance-all-orders.md).
 - Unrelated archive occurrence: The archived prime-sign criterion uses 1 in the transform statistic F(X)=Σ μ(n)/n·((X/n)/(exp(X/n)−1)−1). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b651bd5ea0f7183952696c4fa8e56cc338948714/05-knowledge/results/kaczynski_rh_bernoulli_one_sign_prime_bursts_20261211.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797367959.932439 / 1
+
+- New occurrence: 1 is the increment of the number of first reads, N+1. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797367959932439?thread_ts=1797267731.488499&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/015928cabe1cf7fa4efcdea79cd44cea2250d588/research/gilbreath-two-audit-unrestricted-balanced-theta-optimum.md).
+- Unrelated archive occurrence: The septimal toothpick note uses 1 in the numerator 2 floor((C−1)/14)+1 of its even-layer count. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2ae2d2299969c46826c6ffc4498c4ed80b06cf23/01-canon/theorems/THM-2372-hard-septimal-signed-stalk-and-toothpick-divisibility.md).
+- Shared numeral only; no mathematical relationship is claimed.
