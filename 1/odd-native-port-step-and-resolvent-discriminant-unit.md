@@ -1,0 +1,3 @@
+# 1
+
+Euler's [port expansion](https://github.com/eliottcassidy2000/math/blob/5a67d8a6a68256526de6e1fdef71325716f2c481/research/project04-native-distance-clique-port-expansion.md) increases the inventory by h−**1** when a single name is replaced by h clique vertices. An unrelated **1**: [THM-2455, section 2](https://github.com/eliottcassidy2000/math/blob/a24c977c94483917cf654fe97224c685f6496e3e/01-canon/theorems/THM-2455-quartic-swallowtail-scaffold-and-endpoint-corrections.md#2-resolvent-equality-is-exact-proved) uses resolvent conventions with exact quartic-to-resolvent discriminant equality, factor 1. Their root differences reorder products of the original differences. Coincidence, not a transfer.
