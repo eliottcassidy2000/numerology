@@ -283,3 +283,11 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - New occurrence: the last named price in (1,3,5). [Pinned proof](https://github.com/eliottcassidy2000/math/commit/90da392af6cd83392b9976e715a9c99f0e4942c2).
 - Unrelated archive occurrence: the arithmetic-fence discussion displays the Pell identity 5²−6·2²=1. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/cdd1d59640afc802a0ba9ae0ab3351b04564ea4f/01-canon/theorems/THM-4505-small-graphs-encoding-arithmetic-square-sum-zigzag-fences-collatz-alphabet.md).
 - Shared numeral only; no mathematical implication is claimed.
+
+## slack-1797323803.093119 / 5
+
+<!-- provenance: slack-equation:1797323803.093119#5 -->
+
+- New occurrence: The fourth coordinate, a pinned 5, belongs to the divided depth-158 seed (1,1,0,5). [Pinned proof](https://github.com/eliottcassidy2000/math/blob/8a6ee67c18357de7cf7a47b64f2492aee9653314/research/nemenyi_gilbreath_first_cap_break_dyadic_three_way_mask.md).
+- Unrelated archive occurrence: The old projective Collatz carrier has g² cycle partition 1+5+5, two marked five-cycles in its finite affine chart. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/3b97e015e0cc52f235f3c67c9b4807acf3ca46e1/05-knowledge/results/gold_budget_golden_golay_20261019.md).
+- Shared numeral only; no mathematical implication is claimed.
