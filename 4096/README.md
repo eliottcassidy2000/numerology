@@ -19,3 +19,9 @@
 - New occurrence: 4096 is the exact binary rank of the width-2048 overlap matrix. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797368705820169?thread_ts=1797200239.324729&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/4a36342c050a4197e3394d49dcf5734f694af669/research/gilbreath-terminal-collar-universal-overlap-determinant.md).
 - Unrelated archive occurrence: The archived cluster-port study gives 4096 distinct formal binary profiles in its aggregate for every m≥3. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/01689ee7015c60827a340f47f0202246a3a251ba/05-knowledge/results/session291_cluster_ports_20261113/README.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797371051.237109 / 4096
+
+- New occurrence: 4096 is the number of start phases verified for both banks. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797371051237109?thread_ts=1797200239.324729&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/7b91db1d873c19e6c5bbdbe8ad2d8fda3ddb64ff/research/gilbreath-four-clock-two-trailing-blocks-exact-certificate.md).
+- Unrelated archive occurrence: The archived modular note uses 4096 as the reciprocal coefficient in T₂A=h+24+4096/h. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/3649167a5808803a39d7bdef0c399379861f0b3a/05-knowledge/results/reciprocal_lucas_carriers_20261028/MODULAR.md).
+- Shared numeral only; no mathematical relationship is claimed.
