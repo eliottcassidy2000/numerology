@@ -449,3 +449,9 @@ Shared numeral only.
 - New occurrence: 4 is the modulus in the sharp binary comparison gate. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797370927746789?thread_ts=1797299067.437509&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/06e6ea0ce2b6e4e569b9029e5fe0baa0845c88aa/sources/heraclitus-witt-frame-marked-frobenius-overlap-digit-gate-20261215.md).
 - Unrelated archive occurrence: The two-grid note distinguishes the ideal-class case by d≡1 (mod 4). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/01689ee7015c60827a340f47f0202246a3a251ba/05-knowledge/results/two_grids_ring_or_ideal_class_13_37_20261027.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797371230.472989 / 4
+
+- New occurrence: 4 is the last good exponent π⁴ for the unramified quadratic extension of ℚ₂(i). [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797371230472989?thread_ts=1797299067.437509&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/6a34819a61e89605810bec2c9c1f6886eaea7338/sources/hardy-projective-symplectic-ramified-sign-gate-and-counts.md).
+- Unrelated archive occurrence: The Heegner–Weber note uses 4 in the exponent denominator of G₇=2^(1/4). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b651bd5ea0f7183952696c4fa8e56cc338948714/05-knowledge/results/ramanujan_heegner7_trivial_cycle_20261006.md).
+- Shared numeral only; no mathematical relationship is claimed.
