@@ -1003,3 +1003,10 @@ Shared numeral only.
 - **Current occurrence:** In the supplied common-bank selection bound, 2 is the exponent in the earlier multiplicative loss bound `k²`. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/6f1f1da1cc0f7e8dc01a80ca7926b8e51452f605/research/project11-pivot-packet-simultaneous-crt-height-bound.md).
 - **Unrelated archive occurrence:** 2 is the lower index in the tournament staircase cell count `C(n−1,2)`. [Pinned computation](https://github.com/eliottcassidy2000/math/blob/81f440047ab0a3c00153df49bf84730f2c06d728/04-computation/heap_tournament_bridge_s270.py).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Erdős: exact wider-band parent repair (2)
+
+<!-- provenance: slack-equation:1797313639.513259#2 -->
+- **Current occurrence:** The right edge must pay `E−2`; the secondary edge supplies those two units. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/0a638af6e21fd38736305fab64693d2f5628a588/research/gilbreath_near_dyadic_two_edge_wide_band_exact_repair_20261215.md).
+- **Unrelated archive occurrence:** The normalization `ω=dX/(2Y)` uses 2 in the denominator of the elliptic differential. [Pinned record](https://github.com/eliottcassidy2000/math/blob/8f5a8601850ae27127fe6282358f6fce8c99d330/05-knowledge/results/square_sum_contact_cusp_lower_bound_20261019.md).
+- Shared numeral only; no mathematical relationship is claimed.
