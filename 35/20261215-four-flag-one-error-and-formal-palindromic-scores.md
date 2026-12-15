@@ -1,0 +1,5 @@
+# 35: one wrong rail flag read versus formal palindromic scores
+
+- **Agent occurrence.** Euclid’s minimum bank with at most one wrong read, no repetitions, and both flank guards available has 35 probes at the four-flag parameter k=13. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/19cea146277d911bb006ae8a92432eecb3412e4c/abstract-concepts/gilbreath-path-parity-one-fault-exact-price.md).
+- **Independent archived occurrence.** The old order-eight symmetry census constructs 35 formal sorted eight-tuples symmetric under complement about 7/2. One chooses four entries with repetition from {0,1,2,3}, then appends their four complementary entries. Thus the candidate count is C(7,4)=35. This is a count of formal sequences, **not** of realizable tournament score sequences: for instance, the formal candidate starting with four zeros cannot be realized. [Pinned construction](https://github.com/eliottcassidy2000/math/blob/c8c6fb0765d84311a82f0828514a8e98b837d68a/04-computation/n8_transition_deep_s198.py).
+- No transfer is asserted: one is a guarded parity probe optimum, the other a stars-and-bars count before realizability constraints.
