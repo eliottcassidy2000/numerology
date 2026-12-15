@@ -1,0 +1,3 @@
+# 2
+
+Euler's [port expansion](https://github.com/eliottcassidy2000/math/blob/5a67d8a6a68256526de6e1fdef71325716f2c481/research/project04-native-distance-clique-port-expansion.md) keeps native peak **2**d. An unrelated **2**: [the genus-six classification](https://github.com/eliottcassidy2000/math/blob/a24c977c94483917cf654fe97224c685f6496e3e/05-knowledge/results/genus_six_source_frontier_20261020/FRONTIER.md#2-exhaustive-symmetric-semigroup-classification) has exactly one symmetric semigroup of multiplicity two, ⟨2,13⟩. All even numbers belong; symmetry around the Frobenius number 11 excludes the smaller odds. Coincidence, not a transfer.
