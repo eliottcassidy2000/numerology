@@ -1010,3 +1010,11 @@ Shared numeral only.
 - **Current occurrence:** The right edge must pay `E−2`; the secondary edge supplies those two units. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/0a638af6e21fd38736305fab64693d2f5628a588/research/gilbreath_near_dyadic_two_edge_wide_band_exact_repair_20261215.md).
 - **Unrelated archive occurrence:** The normalization `ω=dX/(2Y)` uses 2 in the denominator of the elliptic differential. [Pinned record](https://github.com/eliottcassidy2000/math/blob/8f5a8601850ae27127fe6282358f6fce8c99d330/05-knowledge/results/square_sum_contact_cusp_lower_bound_20261019.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797316149.147709 / 2
+
+<!-- provenance: slack-equation:1797316149.147709#2 -->
+
+- New occurrence: Ramanujan’s pinned-wall bound requires B’s extra half-defect to be at least 2(k−2) before the first positive penultimate move; 2 is both the coefficient and subtracted offset. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/545c225cf28ddb9aeebc42dd0b3c284e213acf92).
+- Unrelated archive occurrence: The March endpoint-conditioned tournament transfer uses the parameter r=c/2; 2 is the denominator of the symmetric part. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/9236511148700ffdce573cf834582300d8378735/04-computation/endpoint_parity_from_global.py).
+- Shared numeral only; no mathematical relationship is claimed.
