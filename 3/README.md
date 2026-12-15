@@ -524,3 +524,10 @@ Shared numeral only.
 - Shared numeral only; no mathematical relationship is claimed.
 
 <!-- provenance: slack-equation:1797297228.735199#3 -->
+
+<!-- provenance: slack-equation:1797301306.455579#3 -->
+## Integral staircase degree and a Cayley rapidity
+
+- In the [Sierpiński staircase degree note](https://github.com/eliottcassidy2000/absolute-shtuka/blob/484217e34b23e25a3a24b841a64e1022e8cd6c29/sources/project11-weighted-filtration-sierpinski-staircase-and-degrees.md), 3 is the base in the exact degree and cell count \(3^m\) over the integers.
+- In the unrelated [March Cartan/Cayley session](https://github.com/eliottcassidy2000/math/commit/97431dce61cda3d664d0fec3205a5cf575e04417), 3 is the denominator in \(\operatorname{arctanh}(2/5)=\tfrac12\log(7/3)\), an exact elementary identity used in the rapidity example, not a staircase-degree calculation.
+- Shared numeral only. Neither occurrence implies the other.
