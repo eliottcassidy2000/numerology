@@ -1,0 +1,6 @@
+# 30: a local prime-gap repair and the order-five flip metagraph
+
+- **Prime differences.** On the checked consecutive-prime band around the gap 282, the optimal stepped local return template above depth 235 has 30 positive-depth cells: 2+4+5+19 across its four plateaus. This is a finite optimum at that collar, not a global cap. [Prime replay and exact guard](https://github.com/eliottcassidy2000/math/blob/21b2dafc8fe6e33ab618a61ee18dfd10a0b3b284/research/gilbreath_282_gap_exact_local_guard_and_two_marks.md).
+- **Independent tournament occurrence.** The simple graph of isomorphism classes of five-vertex tournaments has 30 edges, joining two distinct classes whenever one arc reversal changes one into the other. These are not edges of the complement quotient, which has 21. Canonicalizing the 1,024 labeled tournaments under all 120 relabelings gives 12 classes; reversing each arc and collapsing repeated class pairs gives the 30 unordered edges. [Archived metagraph table](https://github.com/eliottcassidy2000/math/blob/4b35fb1a24e818ce4af62d6039491641bab3766a/07-reflections/merged-metagraph-invariants.md).
+
+The first number counts cells in an optimized time-depth collar; the second counts edges in a finite quotient. No common mechanism is asserted.
