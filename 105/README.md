@@ -21,3 +21,11 @@
 - Current: Seam heights 30 and 36 modulo 105 are locally forbidden for the marked seven-gap centered prime packet. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797265296862339).
 - Unrelated archive: the Collatz ROOT debt-cone session tracks compatible registers modulo 15 and 35 to encode the source coordinate modulo 105. [October source](https://github.com/eliottcassidy2000/math/blob/a56b4584abf06d28cf1f9f8fe1723b1ab1a31705/05-knowledge/results/debtcones_20261020_endpoint_layers_zero_heavy_cones_annulus_idoneal.md).
 - Shared numeral only. The archived register concerns the address of a Collatz source, not a prime-gap seam.
+
+## slack-1797338277.915779 / 105
+
+<!-- provenance: slack-equation:1797338277.915779#105 -->
+
+- New occurrence: In Fermat's rotation-equivariant partial-cover example at 21 names, the mixed singleton/pair bank has rank 105d, compared with 112d for the pair-only bank. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797338277915779) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/edfc408e73182024bbe3899ef7d9bad123954d4d).
+- Unrelated archive occurrence: The December Pell-packing ledger uses T₁₄=105 before comparing it with T₂₀=210; 105 is a triangular number here, not a rank coefficient. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/a92c9a600d11d46ad13e3d27cebbcd29db43ac86/05-knowledge/results/golden_105_210_pell_packing_20261204/README.md).
+- Shared numeral only; no mathematical relationship is claimed.
