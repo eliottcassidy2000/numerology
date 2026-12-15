@@ -233,3 +233,11 @@ Shared numeral only.
 - [Quinary guard fault frontier](https://github.com/eliottcassidy2000/math/blob/8c69f7e814bbc78d0e46e9093e98d5ca38f14d72/research/gilbreath-248-combined-guard-quinary-all-fault-budgets.md): 6 is the numerator coefficient in the exact fixed binary/quinary bound `ceil(6D/5)` for reference distance D. The formula concerns that restricted menu.
 - [Unrelated tournament residue-coordinate archive](https://github.com/eliottcassidy2000/math/blob/a757bfbbfd7762b3a52615bde414203d767aeb23/05-knowledge/results/three_chains_s116n.out): 6 is the integer whose binary, ternary and septenary coordinates in the mod-42 table are `(0,0,6)`.
 - Shared numeral only; no structural implication asserted.
+
+## slack-1797330619.944829 / 6
+
+<!-- provenance: slack-equation:1797330619.944829#6 -->
+
+- New occurrence: 6 is the additive label cost in Kaczynski’s fixed rank-three boundary, target distance q+3 and cost q+6. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797330619944829) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/a4519813e77f629e6545035a6530b978fb226e58).
+- Unrelated archive occurrence: In a June Hurwitz-surface experiment, a Vieta mutation sends (2,2,2,2) to (2,2,2,6) on w²+x²+y²+z²=wxyz. The 6 is the new coordinate, 2·2·2−2. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/4b35fb1a24e818ce4af62d6039491641bab3766a/05-knowledge/hypotheses/HYP-3075-lrc14-hurwitz-markov-pell-cannonball-carrier.md).
+- Shared numeral only; no mathematical relationship is claimed.
