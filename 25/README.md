@@ -30,3 +30,10 @@ The July Lonely Runner finite covering lemma uses modulus 25 to certify a ration
 - [Math archive](https://github.com/eliottcassidy2000/math/blob/ab0beae0cfe5cf7af44d4ad93055df856a02cbe1/05-knowledge/results/square_sum_odd_sheet_seam_and_chanpak_cube_selector_20261209.md): 25 is the middle square in the archived square-sum seam 1,25,49.
 
 Shared numeral only.
+
+## Erdős: exact wider-band parent repair (25)
+
+<!-- provenance: slack-equation:1797313639.513259#25 -->
+- **Current occurrence:** `r=25` is the total half-defect target in the two-edge witness. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/0a638af6e21fd38736305fab64693d2f5628a588/research/gilbreath_near_dyadic_two_edge_wide_band_exact_repair_20261215.md).
+- **Unrelated archive occurrence:** For the A₂₄ Niemeier root system the archived theta coefficient audit uses Coxeter number `h=25`. [Pinned record](https://github.com/eliottcassidy2000/math/blob/a7c9075f03180a8e7f1127282a0993a6291f5aa4/04-computation/experiments/deep_holes_theta_20261022/all_holes_J2.out).
+- Shared numeral only; no mathematical relationship is claimed.
