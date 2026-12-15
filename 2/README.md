@@ -1088,3 +1088,11 @@ Shared numeral only.
 - New occurrence: Gauss's marked row contains p²x; the exponent gives the x-part of the output precision. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797352805176879).
 - Unrelated archive occurrence: The cycle-resistance comparison splits over the two torus coordinates; the factor 2 multiplies a Bernoulli parabola. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6be868e3e6c84522ae8af346d034fd2fe0e6ccbb/07-reflections/the-lrc-discrepancy-is-a-cycle-resistance.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797353344.661759 / 2
+
+<!-- provenance: slack-equation:1797353344.661759#2 -->
+
+- New occurrence: Euler: The candidate D²X⁶ uses two relation units. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797353344661759).
+- Unrelated archive occurrence: The Gray tournament code has one bit per binom(n,2) unordered pair, with the 2 counting arc endpoints. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/51e26d2cdaddf78825035afa23d8b5e73a7845e4/04-computation/gray_codes_space_filling_s136.py).
+- Shared numeral only; no mathematical relationship is claimed.
