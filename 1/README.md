@@ -583,3 +583,11 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - New occurrence: At middle difference 2 the two arms both equal 1; 1 is also the lower candidate height. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/c73df7d50f17b7edf1ae1071c1f9fae2c48f697f/research/gilbreath-zero-middle-one-bit-certificate-389-431.md).
 - Unrelated archive occurrence: The archived native Collatz cancellation controller defines an atom weight as w(n)=3[n≡2 (mod 3)]−1, with the unit subtraction changing both multiplicity and sign. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e0d07ab7d54bbbcd884f38d9a74421beccfcf058/05-knowledge/results/collatz_interval_matching_20261016d.md).
 - Shared numeral only; no mathematical implication is claimed.
+
+## slack-1797320302.189719 / 1
+
+<!-- provenance: slack-equation:1797320302.189719#1 -->
+
+- New occurrence: The location search after a nonzero syndrome distinguishes among r+1 possible errors. [Pinned result](https://github.com/eliottcassidy2000/math/blob/e93cf4a3403dfbfcf08fed84921ff1d4b56bbfe0/research/nemenyi_quadratic_apex_one_lie_arbitrary_rank_parity_first_20261215.md).
+- Unrelated archive occurrence: The older Collatz tail encoding separates reaching 1 from detecting exponent 2; its elementary shortcut-map two-step calculation reaches n=2 and T(2)=1. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/3b97e015e0cc52f235f3c67c9b4807acf3ca46e1/05-knowledge/results/collatz_parity_cf_boundary_20261014a.md).
+- Shared numeral only; no mathematical implication is claimed.
