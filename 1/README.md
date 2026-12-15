@@ -543,3 +543,11 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - New occurrence: Nemenyi’s residue-fixed small-hull exclusion compares c<1 with c<1+η (measured against all endpoints). [Pinned proof](https://github.com/eliottcassidy2000/math/commit/8f195478b6915714c44d1a844391afc092c138d8).
 - Unrelated archive occurrence: The archived geodesic LRC claim-stub defines its fiber by the cutoff ||s+ju||≥1/14. The numeral 1 is the numerator; the geometric estimate remains a claim in this snapshot. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/482740b9962ae2d818e83443c3ef4a1486690cb5/01-canon/theorems/THM-742-exact-fiber-second-order-drift-sharpening.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797316517.170739 / 1
+
+<!-- provenance: slack-equation:1797316517.170739#1 -->
+
+- New occurrence: the common fixed-field degree is at least r−1 when the two pairs return the same direction; 1 is the offset. [Proof](https://github.com/eliottcassidy2000/math/commit/635c2136ac695a03946d71690f463a5c416d8292).
+- Unrelated archival occurrence: the Lonely Runner pressure replay marks private clearance exactly when the active-owner set has size 1. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/5f8768621ee47cf49a70b9e5bba8e5f7b47fa438/04-computation/lrc_pressure_private_overlap_s504.py).
+- Shared numeral only; no mathematical implication is claimed.
