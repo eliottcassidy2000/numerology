@@ -1,0 +1,6 @@
+# 384: deletion-stable reports and Moore completion separation
+
+- **Current:** [Hardy’s balanced carry-disclosure enumeration](https://github.com/eliottcassidy2000/absolute-shtuka/blob/585123725534e73fa1919ba5b8c0ce203d913c2a/notes/hardy_optimal_carry_disclosure_equality_and_shrink_rigidity_20261215.md) counted 384 of the 13,824 optimal deterministic partitions that survive every allowed wrap-address deletion in the specified two-coordinate toy box.
+- **Unrelated:** [Ramanujan’s Moore-57 completion bound](https://github.com/eliottcassidy2000/math/blob/4fa2adbe0ff5496245b66d9e544c1fcf403469e3/05-knowledge/results/ramanujan_moore57_two_sheet_completion_distance_384_20261212.md) says that any two distinct unordered completions of the last two sheets, with five saturated sheets fixed in a hypothetical Moore-57 host, differ on at least 384 cells even after optimally labeling them. This is a conditional structural lower bound, not a construction of the graph.
+
+The number is respectively a count and a distance bound. Entry key 1797305357.092619 / 384.
