@@ -570,3 +570,9 @@ Shared numeral only.
 - New occurrence: The upper member of the allowed interior set x,y∈{1,3} is 3. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/c73df7d50f17b7edf1ae1071c1f9fae2c48f697f/research/gilbreath-zero-middle-one-bit-certificate-389-431.md).
 - Unrelated archive occurrence: The older tournament interval-chain proof treats the three-vertex blocks as the explicit size 3 case in {2,3,4}, with a separate check for the directed 3-cycle holding the common vertex. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e0d07ab7d54bbbcd884f38d9a74421beccfcf058/01-canon/theorems/THM-4745-exact-gluings-of-interval-chains-and-the-reduction-of-busch-equality-to-a-one-way-lemma.md).
 - Shared numeral only; no mathematical implication is claimed.
+
+<!-- provenance: slack-equation:1797324488.371499#3 -->
+
+- [Actual fourth-face residual](https://github.com/eliottcassidy2000/absolute-shtuka/blob/501f2e27fc900f18feb3be54ecd210b6177cc7c7/notes/project11-actual-fourth-residual-second-digit.md): 3 is the exponent in the term `10Y^3` modulo 25 for the unshifted donor.
+- [Unrelated additive square of multiplication-table counts](https://github.com/eliottcassidy2000/math/blob/48b8a901460a95312afa998932aacd361600f078/04-computation/experiments/s92_prime_powers_20261111/bridges_exact.out): 3 is the exponent of the modulus in the factor `m^3` multiplying `L_m(c)` in the archived additive convolution of table counts.
+- Shared numeral only; no mathematical transfer asserted.
