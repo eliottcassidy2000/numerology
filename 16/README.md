@@ -126,3 +126,9 @@ The March five-vertex tournament path formula has constant summand 120/16 before
 - New occurrence: At half retention with silent replacement, the pair-score variance fraction is 1/16. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/257b6c2e3964a7b6315d0d8a13341dcb82be99a5/marked-matching-walk/noisy-port-fourth-power-information.md).
 - Unrelated archive occurrence: The Fibonacci cat-map replay gives the Pisano period π(F₈)=16. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/9f5abf3a3b675219e5303b478c4c017ce6c26b77/04-computation/experiments/chessboard_weave_20261006_fib_catmap.out).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797450847.188939 / 16
+
+- New occurrence: 16 is the square of the longer leg coefficient in 16n²+9n²=25n². [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797450847188939) · [Proof](https://github.com/eliottcassidy2000/math/blob/88a43f09fa16d169f4a8b0ea4d62d0fe9e3bb064/research/littlewood-collatz-shifted-square-chords-signed-47-wedge.md)
+- Unrelated archive occurrence: 16 is the number of sharp three-tile exchange templates per color palette in a multiplicative wheel. [Pinned source](https://github.com/eliottcassidy2000/math/blob/bca06b11ffcff005336f690732355a0f048a690b/research/gilbreath-width8-three-exchange-nine-hole-classification.md)
+- Shared natural number only; no mathematical implication is claimed.
