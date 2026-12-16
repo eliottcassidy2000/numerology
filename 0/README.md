@@ -49,3 +49,11 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797459648.507329#0 -->
+
+## Arithmetic progression of marked starts / 0
+
+- [Euler’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797463850582919): 0 is the marked base point of the prescribed arithmetic progression of starts.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/73f6a999628539bb2da8e218cd1f59eb7a87d4a7/05-knowledge/results/jacobian_secondary_kummer_bockstein_thm2695.out): The four-divisible class plane has Bockstein rank zero.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797463850.582919#0 -->
