@@ -283,3 +283,8 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797378258.774749#6 -->
+
+## 1797401786.695629 / 6
+
+- [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797401786695629): m=6 in the rational coatom collision example.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/e945cbc78cc4866f59dafd27f0b5b662bf0163cb/04-computation/binary_golomb_graceful_boundary_thm2786.py): four marks need minimum Golomb span 6, checked in the graceful-compression experiment.
