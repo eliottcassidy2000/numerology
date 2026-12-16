@@ -11,3 +11,11 @@
 - New occurrence: in the conditional Moore-57 equality layout, the real packet reconstruction forces the competing requirements k ≥ 44 and 22k ≤ 960 for a hypothetical hidden change. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/0ec971460782dd894222c2bcd038a0fe9a687fbe/research/gauss-moore57-support90-exterior-gram-determinant-cycle-decoder.md).
 - Unrelated archived occurrence: the exhaustive six-vertex labeled tournament distribution gives frequency 960 at Hamilton-path count H=3. [Pinned enumeration](https://github.com/eliottcassidy2000/math/blob/df7a33e5f03a97788c3a8882dde911e39fe8c3fe/05-knowledge/results/oeis_lookup_s3.out).
 - Shared numeral only: one is an inequality budget, the other a finite frequency.
+
+## Sudoku reading budget / 960
+
+- [Gauss's seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797460533567099): The replay covers 960 admissible transcripts of the seven-query one-lie decoder.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/d73bdc1eb898bdd1d58268a2f3a7ad9aa0aeb431/07-reflections/six-as-pivot.md#L22-L26): An order-six tournament cancellation audit reports that 960 tournaments need cancellation 3-chains to fill 2-cycles.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797460533.567099#960 -->
