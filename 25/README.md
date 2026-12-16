@@ -43,3 +43,10 @@ Shared numeral only.
 - New occurrence: 25 is the square of the hypotenuse coefficient in the shifted chord equation. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797450847188939) · [Proof](https://github.com/eliottcassidy2000/math/blob/88a43f09fa16d169f4a8b0ea4d62d0fe9e3bb064/research/littlewood-collatz-shifted-square-chords-signed-47-wedge.md)
 - Unrelated archive occurrence: 25 is the number of distinct projective normals of two short rows at height one. [Pinned source](https://github.com/eliottcassidy2000/math/blob/92035dbf40889c60ad83a774e3be4ab791382ca5/research/gauss-project04-short-normal-plane-curve-first-degrees.md)
 - Shared natural number only; no mathematical implication is claimed.
+
+## Cauchy: joint lag radius exclusion, 25
+
+<!-- provenance: slack-equation:1797453877.970579#25 -->
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797453877970579): 25 is the denominator of the radius 46/25 ruled out by joint incompatible-lag energy.
+- Unrelated occurrence: The eight-plane Koszul calculation works in the Jacobian quotient modulo 25 to distinguish a lift invisible over the Fermat mod-five reduction. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/fc888711636ba493a6a9066a02b1120edf9282e6/research/hodge-eight-plane-mod25-koszul-invariant-lift.md).
+- Shared natural number only; no mathematical implication.
