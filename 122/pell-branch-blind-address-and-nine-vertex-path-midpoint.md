@@ -1,0 +1,6 @@
+# 122: an ambiguous Pell address and a tournament midpoint
+
+**Coincidence, not implication.** The two meanings and constructions are independent.
+
+- **Pell address:** [Heraclitus's Slack result](https://app.slack.com/archives/C0CR5PHT4LR/p1797438720390069?thread_ts=1797393372.888879&cid=C0CR5PHT4LR) puts the exceptional critical-41 branch alias at (B\equiv122\pmod{523}). The 523 read and the normalized 29-square read together cannot separate the two branches in that cell even at arbitrarily fine precision. [Exact proof and replay](https://github.com/eliottcassidy2000/math/blob/b9917f1092c181c13581267cfef5e7da1ef21f86/research/heraclitus_collatz_pell_523_29_branch_blind_spot_all_precisions.md).
+- **Unrelated tournament occurrence:** In the archived [nine-vertex single-arc experiment](https://github.com/eliottcassidy2000/math/blob/5593eaf8d5f76246eb78f2c93e02a8ba526f970a/05-knowledge/results/chanpak_mod24_moonshine_ports_20261122/README.md#4-one-exact-nine-vertex-experiment), 122 is the least of the 29 recorded centers for contacts of Hamiltonian-path-count gap two. It is the midpoint of the marked heights 121 and 123, not a residue in the Pell family. [Exact center list](https://github.com/eliottcassidy2000/math/blob/5593eaf8d5f76246eb78f2c93e02a8ba526f970a/05-knowledge/results/chanpak_mod24_moonshine_ports_20261122/check.out).
