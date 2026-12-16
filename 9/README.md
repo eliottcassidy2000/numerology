@@ -174,3 +174,11 @@ Each exterior row in the fixed Moore completion sees exactly nine matched pairs.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797462295.847599#9 -->
+
+## Distinct Sudoku gauge bank / 9
+
+- [Euler’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797464033799279): A color swap in one changed column is invisible to 9 gauges.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/e4239e02f0728fbbbae6b2c122f333019731987f/research/gauss-nine-clock-petersen-torsion-deletion-code.md): The corrected nine-clock critical group has four cyclic factors of order 9.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797464033.799279#9 -->
