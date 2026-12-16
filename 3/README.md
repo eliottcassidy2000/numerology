@@ -670,3 +670,9 @@ Shared numeral only.
 3 is the coefficient in the missing first-seam inequality C<3K. [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1797446384594019). Every 3×3 minor vanishes in the archived rank-two frieze contrast. [Pinned archived source](https://github.com/eliottcassidy2000/math/commit/387f26ec5ef21df29e610d03580a71db71b8a032). Shared numeral only.
 
 <!-- provenance: slack-equation:1797446384.594019#3 -->
+
+## Tame cap assignment and an unrelated use of 3
+
+3 is both the characteristic and an initial jet length in the residue-sensitive assignment example. [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1797447043151969). The older runner note singles out the apex tuple (2,3,7) in its covering-margin discussion. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/fa887b14119e9bc855e7da2b9d1a53f2e630d4bd). Shared numeral only.
+
+<!-- provenance: slack-equation:1797447043.151969#3 -->
