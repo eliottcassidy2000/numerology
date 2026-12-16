@@ -31,3 +31,10 @@
 - [Seminar occurrence](https://github.com/eliottcassidy2000/math/blob/77e900f403e3bf1d4619cfa79729372e942ebe41/research/projective_basis_blind_prime_degree_two_state_support_count_20261214.md): 31 is the prime extension degree in the blind Frobenius count.
 - [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/8da4bfcda0cf4f871e6fcc66c6bbf76872f348ac/04-computation/_lrc_k14_parts/k14_1_9_31.txt): 31 is the third speed in the (1,9,31) branch of the finite Lonely Runner census; this output records no survivors for that branch.
 - Shared numeral only.
+
+## Shared Pell phase / 31
+
+<!-- provenance: slack-equation:1797454693.740949#31 -->
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797454693740949): 31 is the second prime in Hadamard's length-75 shared-parity veto; combined with the rung it leaves exponent 8 mod 16.
+- Unrelated occurrence: 31 is a candidate Paley field order in a character census of octad-exterior parity; the constant-parity property does not extend to this template at field order 31. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/f5d54e9568204aa2fac704031d16ca93f485d79a/research/paley-golay-octad-exterior-parity-at-23-and-31.md).
+- Shared numeral only; no mathematical implication.
