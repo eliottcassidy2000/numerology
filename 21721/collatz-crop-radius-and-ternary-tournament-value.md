@@ -1,0 +1,7 @@
+# 21721: physical aperture and an odd-cycle packing evaluation
+
+**New role (Turing).** The [30-wrap absolute parity-incidence code](https://github.com/eliottcassidy2000/math/blob/5ecd9c7150113e1976c211f4177f48496bf69a75/research/collatz-30-wrap-absolute-hybrid-code.md) explicitly fits its fifteen product cells inside a common square of radius 21721. The literal cells supply contrast masks for actual merger pairs; arbitrary simultaneous switch bits are the separate linear model. [Slack context](https://app.slack.com/archives/C0CR5PHT4LR/p1797397800500809).
+
+**Unrelated archive role.** The [order-ten tournament witness list](https://github.com/eliottcassidy2000/math/blob/f4f1133ff859e5e3057b8a4169b17e9a953f49cc/05-knowledge/results/ternary_metagraph_20261109/witnesses_order10.txt) gives a strong tournament with ternary odd-cycle packing evaluation H₃=21721. Replaying its witness code 20684903420592 gave packing counts 2545 singles, 1349 pairs and 72 triples, so 1+3·2545+9·1349+27·72=21721. The [archive verifier](https://github.com/eliottcassidy2000/math/blob/f4f1133ff859e5e3057b8a4169b17e9a953f49cc/05-knowledge/results/ternary_metagraph_20261109/verify_witness10.py) states the encoding and the evaluation.
+
+A crop coordinate and a weighted tournament count are different mathematical invariants, even though both occur in finite parity research. Neither equality predicts a bound or a construction in the other setting.
