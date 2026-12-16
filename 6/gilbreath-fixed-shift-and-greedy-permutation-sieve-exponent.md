@@ -1,0 +1,3 @@
+# 6: a half-gap shift and a sieve error exponent
+
+**Coincidence, not implication.** In the [sixth-gap CRT screen](https://app.slack.com/archives/C0CR5PHT4LR/p1797404800137169?thread_ts=1797200239.324729&cid=C0CR5PHT4LR), a=6 is the second surviving fixed shift. Separately, the [fifth-order query expansion for the greedy permutation A203069](https://github.com/eliottcassidy2000/math/blob/a0d56c5607ce0fe302f6ffdbf00736310b995c67/05-knowledge/results/a203069-fifth-order-prime-query-and-48-cutoff.md) uses an error O(Y/log⁶Y), with six marking the logarithmic exponent, not the shift or a gap length.
