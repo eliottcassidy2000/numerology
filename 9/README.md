@@ -152,3 +152,9 @@ Each exterior row in the fixed Moore completion sees exactly nine matched pairs.
 - Shared numeral only; no mathematical relationship is claimed.
 
 <!-- provenance: slack-equation:1797297228.735199#9 -->
+
+## slack-1797450847.188939 / 9
+
+- New occurrence: 9 is the square of the shorter leg coefficient in the shifted square-sum chord. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797450847188939) · [Proof](https://github.com/eliottcassidy2000/math/blob/88a43f09fa16d169f4a8b0ea4d62d0fe9e3bb064/research/littlewood-collatz-shifted-square-chords-signed-47-wedge.md)
+- Unrelated archive occurrence: Nine is the sharp number of foreign tiles needed for an arbitrary four-deletion repair in the equal-ratio synthetic wheel. [Pinned source](https://github.com/eliottcassidy2000/math/commit/ccd5bab25fe8eea3b7bf4c29091b36f9dffe9083)
+- Shared natural number only; no mathematical implication is claimed.
