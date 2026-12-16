@@ -693,3 +693,9 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - New occurrence: The constant subtracted in the projective point count (q^(j+1)−1)/(q−1). [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797450254433629) · [Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/cfa60ec9395ea5367aadecbb707118c79fc33560/sources/fermat-project04-finite-field-joint-pole-trace-blocking-threshold.md)
 - Unrelated archive occurrence: One accepted transposition per matching pair need not realize the optimal fixed-band Lucas rejection. [Pinned source](https://github.com/eliottcassidy2000/math/commit/cb74af60fdf73663c29acc3253cc82071287d9d1)
 - Shared natural number only; no mathematical implication is claimed.
+
+## slack-1797450443.152519 / 1
+
+- New occurrence: The saving of one in the exact terminal tariff 2k−1. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797450443152519) · [Proof](https://github.com/eliottcassidy2000/math/blob/462e17865d696e51c7a5cfd86c56a38dd8dba959/research/gilbreath-3617-six-step-rail-complete-second-threshold-152.md)
+- Unrelated archive occurrence: The initial binary signal has two monomials, including its constant coefficient 1 in 1+X. [Pinned source](https://github.com/eliottcassidy2000/math/commit/d887872d1df32ab45514b8b8e87a3d94375c49a5)
+- Shared natural number only; no mathematical implication is claimed.
