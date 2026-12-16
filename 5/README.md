@@ -371,3 +371,11 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - Shared numeral only. One 5 is a degree cutoff coefficient, the other is an integer geometric parameter.
 
 <!-- provenance: slack-equation:1797460958.830449#5 -->
+
+## Comparable-height tower phase split / 5
+
+- [Euler's seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797462295847599): 5 is the numerator of the short-arc edge 5/11.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/d73bdc1eb898bdd1d58268a2f3a7ad9aa0aeb431/session208/square-bounds/PROOF.md#L16-L19): In the order-four core metric, the shortest A-edge detour has length 5 with unit edge lengths.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797462295.847599#5 -->
