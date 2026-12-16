@@ -1212,3 +1212,11 @@ Shared numeral only.
 
 <!-- provenance: slack-equation:1797457082.185609#2 -->
 - **Shared numeral only.** [Euler’s forbidden three-link mask patterns {3,5,6} and {1,2,4,7}](https://app.slack.com/archives/C0CR5PHT4LR/p1797457082185609). Independently, The polygon on n vertices used in the marked frieze has n−2 triangles. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/ee7a2d35593a78aa7287114a9d253a8e689e98a0/research/frieze_wedge_factoring_and_quadratic_polynomial_hierarchy.md).
+
+## Sudoku corruption threshold / 2
+
+- [Euler's seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797459648507329): 2 is the positive multiplicity change in the invisible defect (2,−1,−1).
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/8fe6fc5c037f810b26f7c8a614a6734e7c0b0f54/07-reflections/fano-primes-snarks.md#L22-L30): The snark discussion uses the two-dimensional F₂-vector space F₂² as the edge-flow group.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797459648.507329#2 -->
