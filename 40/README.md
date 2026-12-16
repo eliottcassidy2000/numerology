@@ -32,3 +32,11 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797235227.131329#40 -->
+
+
+<!-- provenance: slack-equation:1797442346.522539#40 -->
+## Mixed-seam numeral and separate archive occurrence
+
+- **Current occurrence:** 40 is the depth-one left-edge difference in the mixed tape. [Proof](https://github.com/eliottcassidy2000/math/blob/20881af7cd8963630150a9b01d18cf24f0ce8e5d/research/gilbreath-mixed-pascal-mask-common-first-hit-admissible.md).
+- **Unrelated archive occurrence:** The separate tournament enumeration gives a(40) exactly. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/86fe1ab1a78b702f03a2667e68fce706bfec7348/04-computation/a000568_n40_verified.txt).
+- **Scope:** Shared numeral only.
