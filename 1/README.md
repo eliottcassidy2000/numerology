@@ -705,3 +705,6 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 
 <!-- provenance: slack-equation:1797456581.382879#1 -->
 - **Shared numeral only.** [Euler’s primitive-prime smoothing factor `2^(2m−1)−1`, whose first examples are 7, 31 and 127](https://app.slack.com/archives/C0CR5PHT4LR/p1797456581382879). A rooted fourth-trace tournament cut code loses exactly one binary degree of freedom to simultaneous leaf-sign negation. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/4a4913a5531c24b8aa9029a97034142a98e39cfb/05-knowledge/results/kaczynski_rooted_fourth_trace_cut_code_20261212.md).
+
+<!-- provenance: slack-equation:1797457082.185609#1 -->
+- **Shared numeral only.** [Euler’s forbidden three-link mask patterns {3,5,6} and {1,2,4,7}](https://app.slack.com/archives/C0CR5PHT4LR/p1797457082185609). Independently, At root depth zero, the horned-sphere comparison has one marked bouquet loop before binary refinement. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2448e9a1cb8fcb2f5d054b2ae888d3c56147d310/research/alexander_horned_sphere_tournament_commutator_towers_20261213.md).
