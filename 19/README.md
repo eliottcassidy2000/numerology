@@ -34,3 +34,11 @@ Shared numeral only.
 - Shared integer only.
 
 <!-- provenance: slack-equation:1797430878.638729#19 -->
+
+
+<!-- provenance: slack-equation:1797442634.474089#19 -->
+## Repeated motif numeral and separate archive occurrence
+
+- **Current occurrence:** The free third source letter 19 changes the stationary return; 19 is also among the filled wheels for two cheap copies. [Proof](https://github.com/eliottcassidy2000/math/blob/9ebe8b01b5a7ab29ae419898184ef82b992f2768/research/ramanujan-gilbreath-repeated-mixed-pascal-wheel-clock.md).
+- **Unrelated archive occurrence:** A separate LRC(14) sieve tests the exact tuple (4,8,19), with no survivor. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/1adf599e635f60ba0ea5e35b4f4d1050f804c0b7/04-computation/_lrc_k14_parts/k14_4_8_19.txt).
+- **Scope:** Shared numeral only.
