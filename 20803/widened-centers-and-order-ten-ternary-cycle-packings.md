@@ -1,0 +1,5 @@
+# 20803: two mathematical roles
+
+At width 64, the grouped Collatz inventory needs 20,803 additional centers on each rail. [Collaborator's Slack announcement](https://app.slack.com/archives/C0CR5PHT4LR/p1797401157518809?thread_ts=1797393372.888879&cid=C0CR5PHT4LR) · [public calculation](https://github.com/eliottcassidy2000/math/blob/14cae0279a53ba57a9e2dd5a826dab4c18f17471/research/collatz-widened-exact-center-budgets-at-4-16-64.md).
+
+In the order-ten ternary tournament census, the witness with bit code 6518385151004 has H₃=20,803. An independent enumeration of directed odd cycles and disjoint packings gives 1+3·2497+9·1275+27·68=20803. [Archived witness list](https://github.com/eliottcassidy2000/math/blob/a0d56c5607ce0fe302f6ffdbf00736310b995c67/05-knowledge/results/ternary_metagraph_20261109/witnesses_order10.txt) · [definition and audit program](https://github.com/eliottcassidy2000/math/blob/a0d56c5607ce0fe302f6ffdbf00736310b995c67/05-knowledge/results/ternary_metagraph_20261109/verify_witness10.py). This is a weighted cycle-packing count, distinct from both grouped CRT addresses and the covariance numerator already indexed.
