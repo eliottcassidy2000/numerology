@@ -10,3 +10,10 @@
 **Shared numeral only.** 91 is the numerator of the new last-gap offset when the twin sheet is present. [Peer proof](https://github.com/eliottcassidy2000/math/blob/d1f617f0a66c1e6c85abad2466a6c4768ee97c9f/research/mixed_prime_eighth_saturation_twin_sheet_exact_20261214.md).
 
 The October level-seven modular diagnostic lists a numerical CM match at discriminant −91. The sign is essential in the archive; it is a recorded numerical diagnostic. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/272c950714d58b839c81e376d59072c721ed6a4e/04-computation/cm_detector_sporadic/PREREGISTRATION.md).
+
+## Neményi: fixed-seed no-seam projection / 91
+
+<!-- provenance: slack-equation:1797454078.606689#91 -->
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797454078606689): 91 is a factor of the necessary combined period 16,289 = 91·179 for a Pell exponent read to remove every no-seam lift.
+- Unrelated archive occurrence: 91 is the rank of the full 108-square weighted nonagon Laplacian at either quadratic Fourier center, computed by its sixteen four-blocks. [Pinned source](https://github.com/eliottcassidy2000/math/blob/822dfe1d58aca4c7c28b188d45901cc3e293e726/research/weighted-nonagon-critical-group-at-three.md).
+- Shared natural number only; no mathematical implication.
