@@ -1,0 +1,6 @@
+# 210: a midpoint step and a quartic test census
+
+- In the [symmetric prime midpoint bracket calculation](https://github.com/eliottcassidy2000/math/blob/3bf7fab7404087f5629ed19ac3152ab0f3cc935d/research/ramanujan_gilbreath_exact_midpoint_symmetric_brackets_210.md), 210 is the smallest common arithmetic-progression step for four or more pairs on the long cap-18 packets. Every prime in {2,3,5,7} forces a factor. The [free-spacing refinement](https://github.com/eliottcassidy2000/math/blob/cea319492911514a9efd16490c9df8c6b0e96a22/research/gilbreath-midpoint-optimal-unrestricted-multiplier-wheel.md) still has a 210-period multiplier wheel but serves fifteen pairs per period.
+- In the older [quartic pair-sum resolvent audit](https://github.com/eliottcassidy2000/math/blob/7a42691dde5bb75791fd27a3206b66536445e68c/05-knowledge/results/quartic_pair_sum_resolvent_discriminant_thm2758.out), 210 counts distinct-root test cases, fifty on the opposite-sum wall. The [replay](https://github.com/eliottcassidy2000/math/blob/7a42691dde5bb75791fd27a3206b66536445e68c/04-computation/quartic_pair_sum_resolvent_discriminant_thm2758.py) chooses four distinct roots from the ten integers −4 through 5, hence binom(10,4)=210.
+
+This is a numerical echo: the quartic count changes with the test range, while the midpoint step is a forced residue modulus.
