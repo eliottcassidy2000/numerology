@@ -728,3 +728,19 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797463095.824139#3 -->
+
+## Sudoku stack error-distance budget / 3
+
+- [Euler’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797463645351449): The repeated factor 3 in the distance-budget expression comes from the three named column/marker pairs.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/bb92f14ad15479ebf40d857e5064c118af4798b4/04-computation/kappa6_analysis.py): In the Kaprekar six-cycle arithmetic, 3087 has precisely two factors equal to 3 in its prime factorization, since 3087=9·343.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797463645.351449#3 -->
+
+## Arithmetic progression of marked starts / 3
+
+- [Euler’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797463850582919): The ratio d:r=3:1 yields the first four stated primorial cutoffs.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/73f6a999628539bb2da8e218cd1f59eb7a87d4a7/05-knowledge/results/jacobian_secondary_kummer_bockstein_thm2695.out): The Kummer carry audit records the action of a cyclic group of order three on H².
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797463850.582919#3 -->
