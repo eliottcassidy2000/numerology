@@ -1252,3 +1252,19 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797462295.847599#2 -->
+
+## Sudoku stack error-distance budget / 2
+
+- [Euler’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797463645351449): A wrong reply consumes two units of code distance in D=2e+z+1.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/73f6a999628539bb2da8e218cd1f59eb7a87d4a7/05-knowledge/results/jacobian_secondary_kummer_bockstein_thm2695.out): The two-torsion of the toric class plane has Bockstein rank two.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797463645.351449#2 -->
+
+## Arithmetic progression of marked starts / 2
+
+- [Euler’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797463850582919): The second named physical start is at offset 2r.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/bb92f14ad15479ebf40d857e5064c118af4798b4/04-computation/kappa6_analysis.py): The fraction 80/3087 in Kaprekar arithmetic has numerator divisible by a fourth power of 2.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797463850.582919#2 -->
