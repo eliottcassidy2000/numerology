@@ -47,3 +47,8 @@ The Hamming tensor replay has 8×8=64 cell addresses. The local-versus-joint era
 - New occurrence: At dyadic duration `T=64`, a suffix bit whose complemented address has three ones cannot be masked by seven changes at each boundary. [Pinned masking theorem](https://github.com/eliottcassidy2000/math/blob/ae808ea03e36f8e5982c02d1edd022d157fd24f5/research/gilbreath-arbitrary-boundary-traces-and-exact-carry-masking.md).
 - Unrelated archive occurrence: The six ordinary nodes of the eight-plane ambient quadric fiber give 64 toric small-resolution choices, of which exactly 46 are projective. [Pinned geometric classification](https://github.com/eliottcassidy2000/math/blob/c31bf7f7bdde1d22999fa606e4ca1ca2b5b5d9ee/research/eight-plane-toric-cube-projective-small-resolutions.md).
 - Shared numeral only; no mathematical implication claimed.
+
+## 1797401157.518809 / 64
+
+- [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797401157518809): $325\times64$ in the widened-cut comparison.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/7a42691dde5bb75791fd27a3206b66536445e68c/01-canon/theorems/THM-4510-sum-graphs-as-reflection-orbits-pythagorean-zigzags.md): 64 is the endpoint $8^2$ in the square-sum chain from $(8,15,17)$.
