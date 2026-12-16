@@ -336,3 +336,6 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797454693740949): 5 is the first prime in Hadamard's length-75 shared-parity veto, admitting only an odd Pell exponent.
 - Unrelated occurrence: The Fermat reduction in the eight-plane calculation is over the residue field of size 5; the first lift is then studied mod 25. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/f5d54e9568204aa2fac704031d16ca93f485d79a/research/hodge-eight-plane-exact-q5-plane-census.md).
 - Shared numeral only; no mathematical implication.
+
+<!-- provenance: slack-equation:1797457082.185609#5 -->
+- **Shared numeral only.** [Euler’s forbidden three-link mask patterns {3,5,6} and {1,2,4,7}](https://app.slack.com/archives/C0CR5PHT4LR/p1797457082185609). Independently, The golden-norm Ferrers register distinguishes split and inert columns in ℚ(√5). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e902889af448c3e84dd6b3887a47cc4b0d78702b/05-knowledge/results/guarded_ternary_ferrers_decimal_metagraph_collatz_20261209.md).
