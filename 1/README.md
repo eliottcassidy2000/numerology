@@ -724,3 +724,19 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797462295.847599#1 -->
+
+## Sudoku stack error-distance budget / 1
+
+- [Euler’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797463645351449): The +1 in the reconstruction distance D=2e+z+1 sets the strict separation threshold.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/73f6a999628539bb2da8e218cd1f59eb7a87d4a7/05-knowledge/results/lrc14_q3_q11_q7_bockstein_holonomy_thm2851.out): One winding of the order-13 generator adds one carry in its marked lift.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797463645.351449#1 -->
+
+## Arithmetic progression of marked starts / 1
+
+- [Euler’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797463850582919): The first term 1/r sets one end of the marked-start cutoff formula.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/73f6a999628539bb2da8e218cd1f59eb7a87d4a7/session212/cycle-spectrum/PORTS-AND-GOLAY.md): Reversing the marked return arc changes the cycle count by exactly one in the comb.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797463850.582919#1 -->
