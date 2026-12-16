@@ -682,3 +682,6 @@ Shared numeral only.
 - New occurrence: The size of the base field in the two-pole, two-trace example. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797450254433629) · [Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/cfa60ec9395ea5367aadecbb707118c79fc33560/sources/fermat-project04-finite-field-joint-pole-trace-blocking-threshold.md)
 - Unrelated archive occurrence: The 3 in 3^(s+1) counts the ternary accumulation in the Sierpiński support formula, not the field characteristic. [Pinned source](https://github.com/eliottcassidy2000/math/commit/d47d5701bbe4904ac684638ca5ee17df21dc7f69)
 - Shared natural number only; no mathematical implication is claimed.
+
+<!-- provenance: slack-equation:1797453833.143449#3 -->
+- **Shared numeral only.** [The three Smith capacity bins `1+2+3`](https://github.com/eliottcassidy2000/absolute-shtuka/blob/85c3778cf7019a04e87d382079c6ce98f0680b3c/sources/project04-sharp-smith-specialization-budget-hessenberg-realization.md); in a separate historical session, [the marked signed tournament pencil `P(3,1,0)=3A+(J-I)` is one of the tested spectral cases](https://github.com/eliottcassidy2000/math/blob/1aeb87fe0beebf0d38eadd24acd4e34aed16014f/05-knowledge/results/signed_pencil_spectral_monad.out).
