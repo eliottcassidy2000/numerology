@@ -1,0 +1,6 @@
+# 757: first-shell height and a flag-homology sample count
+
+- **Marked Eisenstein rational lift.** At depths (7,0), the rotated generator has coordinates (1006,249). The six norm-minimizing associates have best max-coordinate height 1006−249=757. A norm-three multiplier improves the unrestricted rational optimum to 508/747, of height 747. Thus 757 is the constrained minimum on the unit shell, not the true minimum. See the [pinned exact two-shell calculation](https://github.com/eliottcassidy2000/absolute-shtuka/blob/4aa9e28428345b0f33bf736247b19905d629fe25/sources/bombieri-lang-eisenstein-marked-rational-height-exact-two-shells.md).
+- **Earlier tournament archive.** In the [seven-vertex flag-homology computation](https://github.com/eliottcassidy2000/math/blob/a01e5e93f90446761d8ccfb277ff5048d17bc407/05-knowledge/results/beta2_flag_complex.out#L28-L30), 757 of the 2,000 tested tournaments have nonzero second flag homology. The positive-dimension buckets sum to 561+160+33+3=757. This is a sample count, not a census of order-seven tournament isomorphism classes.
+
+The first 757 is a minimum over a fixed algebraic shell; the second counts positive homology in a finite tournament sample. This is a numerical echo, not a correspondence.
