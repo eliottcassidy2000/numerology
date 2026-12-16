@@ -12,3 +12,9 @@
 - Shared numeral only; no implication.
 
 <!-- provenance: slack-equation:1797245870.654229#109 -->
+
+## slack-1797450179.859089 / 109
+
+- New occurrence: At k=109 the rail wraps and the final lane-five patch becomes unnecessary. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797450179859089) · [Proof](https://github.com/eliottcassidy2000/math/commit/2168ce846960b7c95ac229adfd6e3b04e0aed8cd)
+- Unrelated archive occurrence: 109 is an order in the unlabeled-tournament enumeration a(109), not an orbit length. [Pinned source](https://github.com/eliottcassidy2000/math/blob/db4ac013b36d616446d5b608da89b3969e9d4226/04-computation/a000568_n109_verified.txt)
+- Shared natural number only; no mathematical implication is claimed.
