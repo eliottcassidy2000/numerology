@@ -636,3 +636,9 @@ Shared numeral only.
 - New occurrence: The mod 3 read is one bank of an orthogonal pair on six uniform labels. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/8ece98298f0d85028c2db2236fb9668a82c6e5f4/research/reconnection-rotating-pools-projector-overlap.md).
 - Unrelated archive occurrence: The Moser-spindle field construction uses squared Eisenstein distance N=3. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/0d4702c46b6f80cdf30f4360305d99b078a0c566/07-reflections/hn-moser-spindle-field-tower-fta-s687.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797386205.014849 / 3
+
+- New occurrence: The abstract reflection obstruction begins its two half-tapes with (3,1,…) and (1,…,3); 3 is the distinguished endpoint height. [Public mathematical context](https://github.com/eliottcassidy2000/math/blob/11d11d4faff67ab893faa240136588091eea6a35/research/ramanujan_gilbreath_two_width_overlaps_and_oriented_wall.md).
+- Unrelated archive occurrence: The July Pfaffian spectrum classifies the n=4 values |Pf|∈{1,3}; 3 is the larger attained absolute Pfaffian. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/01-canon/theorems/THM-1475-the-pfaffian-is-the-odd-function-and-its-spectrum-has-gaps.md).
+- Shared numeral only; no mathematical relationship is claimed.
