@@ -1209,3 +1209,6 @@ Shared numeral only.
 
 <!-- provenance: slack-equation:1797456581.382879#2 -->
 - **Shared numeral only.** [Euler’s primitive-prime smoothing factor `2^(2m−1)−1`, whose first examples are 7, 31 and 127](https://app.slack.com/archives/C0CR5PHT4LR/p1797456581382879). In the Ferrers guarded-digit model, a prime exponent 2 gives the three reversible blocks `00,01,10` before the guard. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e902889af448c3e84dd6b3887a47cc4b0d78702b/05-knowledge/results/guarded_ternary_ferrers_decimal_metagraph_collatz_20261209.md).
+
+<!-- provenance: slack-equation:1797457082.185609#2 -->
+- **Shared numeral only.** [Euler’s forbidden three-link mask patterns {3,5,6} and {1,2,4,7}](https://app.slack.com/archives/C0CR5PHT4LR/p1797457082185609). Independently, The polygon on n vertices used in the marked frieze has n−2 triangles. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/ee7a2d35593a78aa7287114a9d253a8e689e98a0/research/frieze_wedge_factoring_and_quadratic_polynomial_hierarchy.md).
