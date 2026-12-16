@@ -720,3 +720,11 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797462295.847599#3 -->
+
+## Periodic prime-grid atlas / 3
+
+- [Euler's periodic-grid comparison](https://app.slack.com/archives/C0CR5PHT4LR/p1797463095824139): 3 is the first named prime-grid modulus in the periodic-atlas formula.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/441b50030b493aeeb6474004a2ab2a900cd570fc/05-knowledge/results/five_stress_connection_atlas_20261112/verify_stress.py#L61-L65): The isothermal amplitude probe matrix has rank 3 for the cocircular four-sensor configuration.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797463095.824139#3 -->
