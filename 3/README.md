@@ -712,3 +712,11 @@ Shared numeral only.
 - **New occurrence:** In the two-value Gilbreath read model, the random scale enters the exact distribution through `popcount(3s)`. [Pinned read-budget analysis](https://github.com/eliottcassidy2000/math/blob/aa40c9715cd6d875f36dc4cd68458b4611554bb5/research/gilbreath-rule90-scale-spectrum-exact-popcount-polynomial.md).
 - **Unrelated archive occurrence:** The fixed-short-cycle tournament calculation invokes the strong-tournament size limit `n ≤ 1+3 log_5 X` for at most `X` Hamiltonian paths. [Pinned short-fiber archive](https://github.com/eliottcassidy2000/math/blob/d04e2df7303383763f10870c42d265967b770203/05-knowledge/results/chanpak_vitali_short_fiber_capacity_20261209.md).
 - **Shared numeral only.** Binary address expansion and the logarithmic order limit play different roles.
+
+## Comparable-height tower phase split / 3
+
+- [Euler's seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797462295847599): 3 is the grid-class modulus in the comparable-height split.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/da5923cd24252e770efad2a1d7ccb33ec1a3abf7/research/sudoku-full-shadow-reconstruction-eighteen-fixed-trits.md): A whole Sudoku wheel has three stacks and three independent residue classes per stack in the exact shadow-recovery theorem.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797462295.847599#3 -->
