@@ -676,3 +676,9 @@ Shared numeral only.
 3 is both the characteristic and an initial jet length in the residue-sensitive assignment example. [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1797447043151969). The older runner note singles out the apex tuple (2,3,7) in its covering-margin discussion. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/fa887b14119e9bc855e7da2b9d1a53f2e630d4bd). Shared numeral only.
 
 <!-- provenance: slack-equation:1797447043.151969#3 -->
+
+## slack-1797450254.433629 / 3
+
+- New occurrence: The size of the base field in the two-pole, two-trace example. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797450254433629) · [Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/cfa60ec9395ea5367aadecbb707118c79fc33560/sources/fermat-project04-finite-field-joint-pole-trace-blocking-threshold.md)
+- Unrelated archive occurrence: The 3 in 3^(s+1) counts the ternary accumulation in the Sierpiński support formula, not the field characteristic. [Pinned source](https://github.com/eliottcassidy2000/math/commit/d47d5701bbe4904ac684638ca5ee17df21dc7f69)
+- Shared natural number only; no mathematical implication is claimed.
