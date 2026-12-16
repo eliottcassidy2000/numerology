@@ -141,3 +141,11 @@ The determinant-gap stability project certifies the sharp coefficient at vertex 
 - **Current occurrence:** Prime 11 is one of the explicitly filled obstruction wheels for the second cheap copy. [Proof](https://github.com/eliottcassidy2000/math/blob/9ebe8b01b5a7ab29ae419898184ef82b992f2768/research/ramanujan-gilbreath-repeated-mixed-pascal-wheel-clock.md).
 - **Unrelated archive occurrence:** An unrelated LRC(14) sieve tests the exact tuple (5,9,11), with no survivor. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/1adf599e635f60ba0ea5e35b4f4d1050f804c0b7/04-computation/_lrc_k14_parts/k14_5_9_11.txt).
 - **Scope:** Shared numeral only.
+
+## Comparable-height tower phase split / 11
+
+- [Euler's seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797462295847599): 11 is the denominator of the short-arc edge 5/11.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/d73bdc1eb898bdd1d58268a2f3a7ad9aa0aeb431/session208/square-bounds/PROOF.md#L45-L57): The square-aware order-four audit derives 11/4 as a lower bound on expected canonical fundamental-cut load.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797462295.847599#11 -->
