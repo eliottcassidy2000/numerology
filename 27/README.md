@@ -83,3 +83,11 @@ The [older McKay exploration](https://github.com/eliottcassidy2000/math/blob/c06
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797459648.507329#27 -->
+
+## Distinct Sudoku gauge bank / 27
+
+- [Euler’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797464033799279): The bank has 27 gauges at each named column.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/e4239e02f0728fbbbae6b2c122f333019731987f/05-knowledge/results/session294_context_27_20261113/README.md): A parity polynomial test imposes evaluations at 1,2,3 modulo 27.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797464033.799279#27 -->
