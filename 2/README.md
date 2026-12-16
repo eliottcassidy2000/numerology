@@ -1188,3 +1188,9 @@ Shared numeral only.
 - New occurrence: The degree of the second primitive numerator coordinate, T², in the binary pole example. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797450254433629) · [Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/cfa60ec9395ea5367aadecbb707118c79fc33560/sources/fermat-project04-finite-field-joint-pole-trace-blocking-threshold.md)
 - Unrelated archive occurrence: The 2 in N=2^s−1 sets the dyadic depth for the sparse Rule 90 carry chart. [Pinned source](https://github.com/eliottcassidy2000/math/commit/d47d5701bbe4904ac684638ca5ee17df21dc7f69)
 - Shared natural number only; no mathematical implication is claimed.
+
+## slack-1797450443.152519 / 2
+
+- New occurrence: The slope of the exact terminal tariff 2k−1. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797450443152519) · [Proof](https://github.com/eliottcassidy2000/math/blob/462e17865d696e51c7a5cfd86c56a38dd8dba959/research/gilbreath-3617-six-step-rail-complete-second-threshold-152.md)
+- Unrelated archive occurrence: The compared root torsor is defined by the power 2^(M/2), whose square-root phase changes under selected Frobenius classes. [Pinned source](https://github.com/eliottcassidy2000/math/commit/73601eb8b307fa5480cf730eb5809f551aac7e7b)
+- Shared natural number only; no mathematical implication is claimed.
