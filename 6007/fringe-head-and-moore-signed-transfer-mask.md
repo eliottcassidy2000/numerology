@@ -1,0 +1,6 @@
+# 6007: a CRT head coordinate and a six-vertex signed-transfer mask
+
+- **Fringe head.** [Littlewood's seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797412965646019) and [pinned minimum-height replay](https://github.com/eliottcassidy2000/math/blob/b80621fddb79180576ea20fb238c46174da6b037/research/littlewood-gilbreath-sharp-10P-minimum-head-height.md) include half-offset 6,007 in the six-entry head of an unrestricted minimal tenfold-fringe construction.
+- **Graph code.** In the [archived Moore local transfer census](https://github.com/eliottcassidy2000/math/blob/8d4d7004c1bd7da9160b16946d64e0693f014286/05-knowledge/results/heraclitus_moore57_ten_pair_profiles_one_remaining_20261211.md), 6,007 is the canonical binary edge mask for the exceptional signed-transfer graph on six vertices. With lexicographically ordered pairs it selects 01, 02, 03, 05, 12, 13, 15, 23, 24, 34. Enumerating all 720 permutations gives 90 distinct masks and minimum 6,007. [Original validator](https://github.com/eliottcassidy2000/math/blob/8d4d7004c1bd7da9160b16946d64e0693f014286/05-knowledge/results/heraclitus_moore57_ten_pair_profiles_replay_20261211.js).
+
+An arithmetic position is not a graph isomorphism code; the count gives no Moore existence result.
