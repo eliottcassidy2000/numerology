@@ -347,3 +347,11 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797459648.507329#5 -->
+
+## Carry conflict graph / 5
+
+- [Euler's seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797460828874289): 5 is the minimum length in the forbidden induced-cycle criterion for the carry graph and its complement.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/002fabd78610fec5e7a7e48458506d28a7e81891/research/collatz-winning-pair-exact-dyadic-rung-fibers.md): The Pell-coordinate comparison has the valuation shift v₂(B(e)−B(f))=t+5 when v₂(e−f)=t≥1.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797460828.874289#5 -->
