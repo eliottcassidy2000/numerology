@@ -1162,3 +1162,11 @@ Shared numeral only.
 - **Current occurrence:** The leading relative correction for extra spare labels uses the inverse square of depth, 1/(e d²). [Proof](https://github.com/eliottcassidy2000/math/blob/0b89c0450b7093920bbe713620ff2010fb2f483a/research/gilbreath-deletion-catalogue-uniform-spares-and-second-order.md).
 - **Unrelated archive occurrence:** An archived quarter-circle calculation gives the axis-parallel staircase length exactly 2R at radius R, independent of the number of steps. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/98f8f343610795f6fe5de3d2393cfebdbd0898ee/05-knowledge/results/staircase_paradox_s339.out).
 - **Scope:** Shared numeral only.
+
+
+<!-- provenance: slack-equation:1797442953.054399#2 -->
+## Marked field lag two and separate prime product
+
+- **Current occurrence:** Hyperelliptic curves of genus at least three have sharp denominator-to-full-field lag two. [Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/eca403b1dab8004234eed9d51ef8adef26b3af0f/sources/project04-marked-denominator-to-field-sharp-unmarked-transfer.md).
+- **Unrelated archive occurrence:** The archived Euclid example uses 2 as a prime factor in 2·3·7+1. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/5593eaf8d5f76246eb78f2c93e02a8ba526f970a/07-reflections/42-to-43.md).
+- **Scope:** Shared numeral only.
