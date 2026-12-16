@@ -1,0 +1,6 @@
+# 78504: frozen wheel classes and a poset comparison cell
+
+- **Frozen CRT prefixes.** [Littlewood's seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797416339496559) and [pinned replay](https://github.com/eliottcassidy2000/math/blob/04e65562417a858623d8e219083a7306ac9be3ea/research/littlewood-gilbreath-twelve-marks-frozen-versus-joint-clearance.md) count 78,504 cap-223 prefixes that clear the old span, protect the extra endpoint, and clear three of the eleven new sites.
+- **Linear extensions.** In the [independent saturated-barrier tables](https://github.com/eliottcassidy2000/math/blob/f869795a9d8385341a94a4a951b60b44d26f9c3b/05-knowledge/results/saturated_barrier_gold_20261019/review/independent-count-tables.json), take the lower profile with only coordinate 2 nonzero (1) and upper profile with coordinates 8, 10, 11 equal to 1, 2, 1. The first comparison cell has 78,504 linear extensions, out of 325,436. An independent ideal recursion on the 15-vertex poset reproduces all four counts: (78,504, 84,214, 87,470, 75,248). [Profile and comparison definitions](https://github.com/eliottcassidy2000/math/blob/46b263946d52c1a8ae063b7533b88f2476e6df10/05-knowledge/results/saturated_barrier_gold_20261019/review/independent_controls.py).
+
+These count different objects. There is no asserted correspondence between CRT prefixes and orders of the poset.
