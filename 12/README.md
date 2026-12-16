@@ -132,3 +132,8 @@ July's separate Lonely Runner argument has a terminal rank 12 target for bounded
 - New occurrence: The first read misses the moment of order 12. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797354170496479).
 - Unrelated archive occurrence: The old Niemeier comparison has folded ranks precisely the divisors of 12, with 12 the rank of the widest folded component. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6be868e3e6c84522ae8af346d034fd2fe0e6ccbb/05-knowledge/results/monster_baby_zsigmondy_leech_13_seam_20261209.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## 1797401888.085399 / 12
+
+- [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797401888085399): $m=12$ in the rank-one Frobenius orbit-noise example.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/207743046984f6bf79d15ea55189ac1068c0dc10/04-computation/signed_path_gap_tail_graceful_thm2787.py): the marked six-vertex hostile parent has exactly 12 graceful labelings in the signed path-gap experiment.
