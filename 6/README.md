@@ -288,3 +288,10 @@ Shared numeral only.
 
 - [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797401786695629): m=6 in the rational coatom collision example.
 - [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/e945cbc78cc4866f59dafd27f0b5b662bf0163cb/04-computation/binary_golomb_graceful_boundary_thm2786.py): four marks need minimum Golomb span 6, checked in the graceful-compression experiment.
+
+
+## 1797404800.137169 / 6
+
+- [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797404800137169): a=6 is a half-gap translation in the sharp sixth-gap CRT cover.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/commit/ef09a0ffb3e291084b4043466acac3a13ee8f489): The independent Boolean carry model starts with six orientation bits. Here 6 counts Boolean variables, not a translation.
+- Shared numeral only, not a mathematical implication.
