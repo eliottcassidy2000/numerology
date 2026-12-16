@@ -667,3 +667,11 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - **Current occurrence:** The hardest row-uniform profile on d+1 labels has generating function e^x(sec x + tan x − 1); the subtracted unit removes the empty catalogue contribution. [Proof](https://github.com/eliottcassidy2000/math/blob/d3fa549322ea4b5c3dd8aaffdc9ea78e1ea7cab3/research/gilbreath-worst-shortest-orientation-word-boustrophedon.md).
 - **Unrelated archive occurrence:** A separate exact LRC(13) calculation used the normalized prefix (1,3,11) and reported no survivor for that fixture. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2ea0220b4d248e855358a60af07ecea3489bceb8/04-computation/_lrc_k13_parts/k13_1_3_11.txt).
 - **Scope:** Shared numeral only.
+
+
+<!-- provenance: slack-equation:1797442953.054399#1 -->
+## Marked field lag and a separate archive occurrence
+
+- **Current occurrence:** The sharp denominator-to-full-field lag equals 1 for nonhyperelliptic curves. [Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/eca403b1dab8004234eed9d51ef8adef26b3af0f/sources/project04-marked-denominator-to-field-sharp-unmarked-transfer.md).
+- **Unrelated archive occurrence:** The unrelated Euclid calculation compares the primes 2,3,7 with the new value 2·3·7+1. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/5593eaf8d5f76246eb78f2c93e02a8ba526f970a/07-reflections/42-to-43.md).
+- **Scope:** Shared numeral only.
