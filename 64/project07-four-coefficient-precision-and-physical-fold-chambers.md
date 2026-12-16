@@ -1,0 +1,6 @@
+# 64: modulus for a split shift; chambers of a real fold
+
+- [Project 07 four-read calculation](https://github.com/eliottcassidy2000/absolute-shtuka/blob/20f54bc982d3e1b00890b0f8c29a4d68aa6c0e86/sources/project07-split-shift-four-read-full-cost-distribution.md): reducing the four marked translated coefficients modulo 64 suffices to determine the full local denominator depth in the fixed-two-marks model. The six binary precision digits come from the depth interval 8 through 14. This is a modulus, not the number of coefficient banks or outcomes.
+- [Depth-three Gilbreath folding calculation](https://github.com/eliottcassidy2000/math/blob/1af639e29989b45d16b44ca2bdeca23df9111ce1/research/ramanujan_gilbreath_depth_three_64_chambers_tournament_address_and_linear_defect.md): the eight open orthants each have eight physically realizable comparison chambers, for exactly 64. They can be labeled by the six arc directions of a four-vertex tournament. The physical adjacency graph and the tournament edit graph are different.
+
+This is an exact shared number in independent settings, not an identification of the local precision ring with the chamber fan. One counts local precision along one coefficient; the other counts realizable sign addresses before introducing any coefficient lattice.
