@@ -716,3 +716,11 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797461944.623859#1 -->
+
+## Comparable-height tower phase split / 1
+
+- [Euler's seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797462295847599): 1 is the allowed grid residue p≡1 mod 3 selecting the steeper cutoff.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/5ff409e83bb070ca7c00e9470cfde3d0fe2d96e7/05-knowledge/results/nemenyi_collatz27_moore_row_hamming_elliptic_pell_20261212.md): In the odd Moore-cycle Pythagorean triple, the larger leg and the hypotenuse differ by exactly one.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797462295.847599#1 -->
