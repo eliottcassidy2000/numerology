@@ -83,3 +83,11 @@ Under u=q², the polynomial 3u²+2u+3 has discriminant −32; this is a signed q
 - New occurrence: 32 is the row of the anchored terminal odd-cell example. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797368705820169?thread_ts=1797200239.324729&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/4a36342c050a4197e3394d49dcf5734f694af669/research/gilbreath-terminal-collar-universal-overlap-determinant.md).
 - Unrelated archive occurrence: The finite-zeta comparison uses 32 as the denominator of its exact two-read determinant −3/32. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/01689ee7015c60827a340f47f0202246a3a251ba/05-knowledge/results/finite_zeta_and_moore_pentagon_boards_20261128/README.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Collatz first-pair horizon and a tournament tower vertex / 32
+
+- Current occurrence: both reverse tapes of the fixed first surviving fresh square-join pair have length 32, written (32,32). The sharper least-seed claim concerns these particular tapes. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/40bb1cf949117540a422c682fe6c3cc62794117f/concepts/guarded-computation/collatz-fixed-square-joins-least-seed-and-length-66.md).
+- Unrelated archive occurrence: the June tournament tower gives 32 as an actual vertex label in its displayed transitive eleven-vertex witness (23,56,32,2,26,61,37,6,30,57,33) in T63. The label is not a bound on the size of a tournament. [Pinned archived witness](https://github.com/eliottcassidy2000/math/blob/4e5d92cc868a074094d8db82838257397e8f8a23/01-canon/theorems/THM-455-trans-subtournament-doubling-and-tower.md).
+- Shared numeral only; neither result is evidence for the other.
+
+<!-- provenance: slack-equation:1797450704.904539#32 -->
