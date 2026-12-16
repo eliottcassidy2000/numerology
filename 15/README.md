@@ -82,3 +82,11 @@ In the March degree-two tournament cancellation the archived coefficient is 15�
 - Ramanujan's three-packet exponent scheme uses moduli `(6,10,15)`. The packet modulo 15 keeps the CRT coordinates with moduli 3 and 5. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797349556158319) · [proof](https://github.com/eliottcassidy2000/math/blob/a61a4a8afaeabb07b3a85ec4a95e1f0f23471be9/research/ramanujan_folded_smith_packets_crt_cube_rank_width.md).
 - Independently, `n ∈ {15,16,25,26,27} ∪ [29,∞)` classifies orders admitting free nice pairs in the square-sum graph in the archived normalization. Here 15 is the first graph order. [THM-4850](https://github.com/eliottcassidy2000/math/blob/d434f55f30b02e994b9f59c6612f16a5bbcc4056/01-canon/theorems/THM-4850-ninja-pairs-of-the-square-sum-graph-start-at-42-and-the-base-49-numeration.md).
 - Shared numeral only: a modular projection and a graph-size threshold.
+
+## Periodic prime-grid atlas / 15
+
+- [Euler's periodic-grid comparison](https://app.slack.com/archives/C0CR5PHT4LR/p1797463095824139): 15 is the next grid modulus, once period two is retained.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/441b50030b493aeeb6474004a2ab2a900cd570fc/05-knowledge/results/five_stress_connection_atlas_20261112/SAMPLING.md#L203-L210): The strong-tournament census bounds the number of Hamiltonian paths from below by 15 at every order at least six.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797463095.824139#15 -->
