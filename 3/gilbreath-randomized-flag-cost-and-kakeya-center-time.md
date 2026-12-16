@@ -1,0 +1,3 @@
+# 3: randomized flag cost and a Kakeya center time
+
+The [pinned randomized flag result](https://github.com/eliottcassidy2000/math/blob/588171c7dd1d3f749d913f9e359fc7a66e469f3e/research/gilbreath-shift-fifteen-randomized-six-flag-reader.md) gives minimax expected cost 16/3 with zero error against a report fixed before the reader's random seed. Independently, the [six-ray Kakeya center identity](https://github.com/eliottcassidy2000/math/blob/2e6fcef1370cdbc0cfda7006b5b22f257f07118c/01-canon/theorems/THM-1154-six-ray-kakeya-resolution.md) has exact center time u = 3/4 for all six marked rays. This identity does not assert the global sojourn bound. The shared numeral is not an implication.
