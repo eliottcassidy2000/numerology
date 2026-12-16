@@ -702,3 +702,6 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 
 <!-- provenance: slack-equation:1797453748.391759#1 -->
 - **Shared numeral only.** [Skolem’s formal root bound H+1](https://github.com/eliottcassidy2000/absolute-shtuka/blob/2b4d9ec33908c7f3f963e79a5be7f1b692929aa5/sources/heraclitus_project03_skolem_characteristic_radius_and_two_lag_gap.md); in a separate historical session, [tournament antipodal cells satisfy `A[i][j]+A[j][i]=1` for distinct vertices](https://github.com/eliottcassidy2000/math/blob/834df1effe025ada8468e214b50c1be2386ae2af/05-knowledge/results/four_tournament_compression_s307.out).
+
+<!-- provenance: slack-equation:1797456581.382879#1 -->
+- **Shared numeral only.** [Euler’s primitive-prime smoothing factor `2^(2m−1)−1`, whose first examples are 7, 31 and 127](https://app.slack.com/archives/C0CR5PHT4LR/p1797456581382879). A rooted fourth-trace tournament cut code loses exactly one binary degree of freedom to simultaneous leaf-sign negation. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/4a4913a5531c24b8aa9029a97034142a98e39cfb/05-knowledge/results/kaczynski_rooted_fourth_trace_cut_code_20261212.md).
