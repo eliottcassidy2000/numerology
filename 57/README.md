@@ -13,3 +13,11 @@
 - The crossed-blocker lower bound is 57−2g, with g the number of free mate edges. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/9f3e4d2914b423fcdd5ed5d51ebb38a5fedf6998/erdos-151/order-43-seven-mates-impossible.md).
 - The corrected triangular-lattice construction on 21 Eisenstein integers has exactly 57 pairs at squared distance seven. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/4279179154741c16eeeacdf3d4dc7c6be0a41ce0/01-canon/theorems/THM-431-unit-distance-u21-equals-57.md).
 - Shared numeral only.
+
+## Weighted seam Boolean gate / 57
+
+- [Euler’s exact-one gate](https://app.slack.com/archives/C0CR5PHT4LR/p1797465029996729): 57 is one of the four discriminants obtained from the possible Hamming weights of three input bits.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f121ba8b721a9ddc300c787cbdf8f383ce9d69ff/research/moore-57-52-pin-overlap-second-moment.md): An exact overlap test concerns possible imposed-pin repairs in a hypothetical degree-57 Moore graph.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797465029.996729#57 -->
