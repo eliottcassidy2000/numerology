@@ -1170,3 +1170,9 @@ Shared numeral only.
 - **Current occurrence:** Hyperelliptic curves of genus at least three have sharp denominator-to-full-field lag two. [Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/eca403b1dab8004234eed9d51ef8adef26b3af0f/sources/project04-marked-denominator-to-field-sharp-unmarked-transfer.md).
 - **Unrelated archive occurrence:** The archived Euclid example uses 2 as a prime factor in 2·3·7+1. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/5593eaf8d5f76246eb78f2c93e02a8ba526f970a/07-reflections/42-to-43.md).
 - **Scope:** Shared numeral only.
+
+## Tame cap assignment and an unrelated use of 2
+
+2 is the degree of the example pencil, and one of its caps. [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1797447043151969). The archived aliquot-20 balance has the complementary divisor pair (2,10). [Pinned archive](https://github.com/eliottcassidy2000/math/commit/aa1071ebccbd8e7498f9f559f364ed6176ae9745). Shared numeral only.
+
+<!-- provenance: slack-equation:1797447043.151969#2 -->
