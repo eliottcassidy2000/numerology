@@ -1,0 +1,7 @@
+# 24: an interaction degree and a cycle count
+
+**Current arithmetic occurrence.** In [Neményi's finite Witt calculation](https://github.com/eliottcassidy2000/math/blob/e808b3a4dd673377be2190d5af772fb232d2550e/research/rh-witt-genuine-three-tap-cutoff-and-higher-order-dilation.md), at precision mod 8 the first genuine three-tap carry occurs at degree **4+8+12=24**. The alternating read across the eight on/off configurations removes all proper-face contributions. This number is a marked degree in a truncated modular product, not a coefficient count or an RH estimate.
+
+**Unrelated archive occurrence.** In the [Paley(7) cycle census, pinned snapshot](https://github.com/eliottcassidy2000/math/blob/a0d56c5607ce0fe302f6ffdbf00736310b995c67/05-knowledge/results/H_ck_theory.out), the tournament on ℤ/7 with out-steps {1,2,4} has exactly **c₇=24** directed Hamilton cycles, counted up to rotation. One may count all permutations of the six remaining vertices after fixing 0 first and check all seven oriented edges including the closing edge; each rotation class is represented once. This counts circuits in a directed graph, not degrees in a Witt product.
+
+These are deliberately separate meanings. No transfer is claimed.
