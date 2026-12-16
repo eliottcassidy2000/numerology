@@ -177,3 +177,9 @@ The archived Hoffman–Singleton marked shore exchange has order eight, in contr
 - New occurrence: The three unknown slots can each be raised by 8 without changing their residues modulo 8. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/8a6ee67c18357de7cf7a47b64f2492aee9653314/research/nemenyi_gilbreath_first_cap_break_dyadic_three_way_mask.md).
 - Unrelated archive occurrence: The older Pythagorean recurrence x↦2+1/x has quadratic fixed-point discriminant 8. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/3b97e015e0cc52f235f3c67c9b4807acf3ca46e1/05-knowledge/results/gold_budget_golden_golay_20261019.md).
 - Shared numeral only; no mathematical implication is claimed.
+
+## Full continuation width and the delayed-choice lattice
+
+In [Kaczynski's wheel bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797446099759719), eight is the upper bound on addresses one full continuation adds, hence the denominator in ceil((p−17)/8). In the [archived tournament cover lattice](https://github.com/eliottcassidy2000/math/commit/557a67f0990478206285b8acd1bd39b274ee1807), eight is the tournament order with a one-dimensional delayed-choice lattice, before the two-dimensional order-nine case. Shared numeral only; the delayed-choice lattice does not prove the wheel bound.
+
+<!-- provenance: slack-equation:1797446099.759719#8 -->
