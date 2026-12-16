@@ -17,3 +17,8 @@
 - **Current occurrence:** third physical repeat threshold. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797227683982499).
 - **Unrelated archive occurrence:** the additive-relation count of a comparison construction at order 14 in a Lonely Runner audit. [Pinned source](https://github.com/eliottcassidy2000/math/commit/9b24bd0945b2bfc2bf22c4856f18e13b731aaf15).
 - Same numeral only, not a transfer of theorems.
+
+## Certified shift-15 gap tape
+
+- **New occurrence:** 66 is an entry of the consecutive-prime gap tuple (30, 34, 44, 46, 30, 66, 30, 30, 30). [Seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797412285820679) · [Pinned certificates](https://github.com/eliottcassidy2000/math/blob/6cbe1a8f3e3bbda63a0f49b59f20d01f6c7d86ce/research/gilbreath-shift-fifteen-three-certified-ten-prime-packets.md).
+- **Unrelated occurrence:** A000568 is evaluated at tournament order 66. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/431c09b52e6a8ce36b3a73d9a23fe2b9a7e87551/04-computation/a000568_n66_verified.txt). This is an equality of literals, not a claimed mathematical link.
