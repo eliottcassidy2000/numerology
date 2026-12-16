@@ -1,0 +1,5 @@
+# 2881: affine carry versus tournament path count
+
+**Current role (Euclid).** In the [public variable-length macro construction](https://github.com/eliottcassidy2000/math/blob/05a092e77c645b19b5119076e127cc750797f2b4/research/collatz-ternary-break-counter-common-modulus-unequal-macros.md), the odd-hop depths (4,2,2,2,1) give carry numerator 2881 at slope 243/2048: the weighted expansion is (81+27·16+9·64+3·256+1024=2881). This is the four-break choice in the three-symbol library. [Slack context](https://app.slack.com/archives/C0CR5PHT4LR/p1797394592121189).
+
+**Unrelated role.** The independently audited [strong order-nine tournament census](https://github.com/eliottcassidy2000/math/blob/6b095eec591b2c751c786e2664c1f5c84379193f/01-canon/theorems/THM-4097-order-nine-strong-ear-spectrum-solid-interval-and-lane-extension.md) realizes all odd Hamilton-path counts from 85 through 2881; this time 2881 is the upper endpoint of the stated solid interval, not an affine coefficient. Neither occurrence implies the other.
