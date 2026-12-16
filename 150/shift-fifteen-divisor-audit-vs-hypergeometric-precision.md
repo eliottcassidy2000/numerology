@@ -1,0 +1,4 @@
+# 150: small-prime coverage versus numerical precision
+
+- **Prime-gap certificate.** Small divisors through 109 cover 150 of the 161 odd interior positions of the second shift-15 packet in the [independent audit](https://github.com/eliottcassidy2000/math/blob/c3c1c6f8735160bdfacb84f812e82a574803b027/research/gilbreath-shift-fifteen-two-prime-packets-independent-gap-audit.md); the other 11 need larger divisors. See the [report](https://app.slack.com/archives/C0CR5PHT4LR/p1797412287390709).
+- **Unrelated archive occurrence.** The [hypergeometric evaluator](https://github.com/eliottcassidy2000/math/blob/431c09b52e6a8ce36b3a73d9a23fe2b9a7e87551/04-computation/amm_sk_k6.py#L1-L4) sets mpmath working precision to 150 decimal digits for numerical relation searches on pi times a 3F2 value. This is a precision setting, not a count of relations or a proof of one.
