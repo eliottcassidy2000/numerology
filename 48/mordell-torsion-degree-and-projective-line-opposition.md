@@ -1,0 +1,6 @@
+# 48: a Mordell degree allowance and a projective symmetry group
+
+- In the [binary zero-height Mordell shift](https://github.com/eliottcassidy2000/absolute-shtuka/blob/80a81855df5cc47df42b95e935bde8e3acd01395/sources/mordell-zero-height-linear-degree-all-torsion.md), a nonreal torsion exclusion contributes 48 to one sufficient degree budget: twelve four-slot groups per record. This is an allowance from one union-bound construction, not a lower bound; [keeping both cyclotomic tracks](https://github.com/eliottcassidy2000/absolute-shtuka/blob/5a6104da427c131828a5325f267343f004cc9440/sources/mordell-zero-height-torsion-two-track-twelve.md) reduces the coefficient to 12.
+- In the earlier [base-four six-edge atlas](https://github.com/eliottcassidy2000/math/blob/03052758783ebffe81d602e0d6b46ff54865864d/05-knowledge/results/base4_six_edge_atlas_gluing_obstruction_20261209.md#L11), PGL₂(ℤ/4) has exactly 48 elements. Its faithful action on the six projective points identifies it with the full group preserving the three opposite pairs: independently swap the members of each pair, then permute the pairs, for 2³·3! possibilities.
+
+Numerical echo only. The group order is exact and invariant under relabeling; the original degree allowance is not invariant under improving the proof.
