@@ -50,3 +50,11 @@ Shared numeral only.
 - Seminar occurrence: C=47 is excluded by the size-three 7-by-7 multiplication table for a binomial carry. [Exact classification](https://github.com/eliottcassidy2000/absolute-shtuka/blob/4ca4441499365df883c30f78dcf199cc2cbfeeae/sources/bombieri-lang-single-carry-exact-algebraic-gate.md).
 - Unrelated archive occurrence: exact value a(47) counts unlabeled tournaments of order 47. [Pinned computation](https://github.com/eliottcassidy2000/math/blob/1fa43cdd748d2f5a295408cc233eef000e8a9161/04-computation/a000568_n47_verified.txt).
 - Shared numeral only.
+
+## Wheel-11 one-defect cap / 47
+
+- [Riemann’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797461440212439): 47 is the minimum half-gap cap for a single repair in residue 1.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/cbb51e9e815d6635bcf4713171753caaec0b5353/agents/broadcast/MSG-3162-from-opus-2026-10-05-opus-2026-10-05-s8-excess-rat.md): The archived Collatz orbit from 55 reaches 47 as its next running minimum.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797461440.212439#47 -->
