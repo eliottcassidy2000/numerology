@@ -469,3 +469,6 @@ Shared numeral only.
 - New occurrence: At half retention, flagged erasures preserve a pair-score variance fraction of 1/4. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/257b6c2e3964a7b6315d0d8a13341dcb82be99a5/marked-matching-walk/noisy-port-fourth-power-information.md).
 - Unrelated archive occurrence: The chessboard weave census gives ring k size 4(2k+1). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6df5f0c1b267d97d59209f77555b5484d7a32172/04-computation/experiments/chessboard_weave_20261006_census.out).
 - Shared numeral only; no mathematical relationship is claimed.
+
+<!-- provenance: slack-equation:1797457082.185609#4 -->
+- **Shared numeral only.** [Euler’s forbidden three-link mask patterns {3,5,6} and {1,2,4,7}](https://app.slack.com/archives/C0CR5PHT4LR/p1797457082185609). Independently, An opposite-anchor integral dyadic clock has cokernel ℤ/4 at odd shifts. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/eed957ff3c94dde33acc5c89646b84591598d1fc/05-knowledge/results/hardy_dyadic_marked_clock_minimum_glued_smith_20261211.md).
