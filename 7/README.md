@@ -165,3 +165,11 @@ The October Campedelli-face computation uses the norm-seven Eisenstein quotient 
 <!-- provenance: slack-equation:1797275923.295619#7 -->
 
 **Shared numeral only.** The depth-three quadratic apex experiment needs 7 fixed reads for one adversarial error. [Pinned error-budget proof](https://github.com/eliottcassidy2000/math/blob/b53d0d9ac0f92432d62b53110448ed0a49ead843/research/gilbreath_quadratic_apex_one_error_exact_probe_budget_20261214.md). In an unrelated signed Lonely Runner floor census, the finite case n=7 has infimum 4/29 over its tested speed sets. [Pinned census](https://github.com/eliottcassidy2000/math/blob/56b72f1ee251468f137512e7759e7ba59f55af5b/05-knowledge/results/signed_lrc_pairwise_inf_floor_monad_s3.out).
+
+
+<!-- provenance: slack-equation:1797439164.508819#7 -->
+## Pell fold ceiling and a separate finite archive check
+
+- **Current occurrence:** 7 multiplies the square root of S in the reflection-divisor bound. [Proof](https://github.com/eliottcassidy2000/math/blob/c5eedcdb076eea9573517efcdca194d8fcd2a0e0/research/collatz-pell-square-root-fold-bound-and-conditional-prime-relays.md).
+- **Unrelated archive occurrence:** An archived exact LRC(13) sieve reports no survivor for modular prefix (5,7,11). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2ea0220b4d248e855358a60af07ecea3489bceb8/04-computation/_lrc_k13_parts/k13_5_7_11.txt).
+- **Scope:** Shared numeral only.
