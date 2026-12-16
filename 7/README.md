@@ -181,3 +181,9 @@ The October Campedelli-face computation uses the norm-seven Eisenstein quotient 
 In the unrelated March unit-circle session, (n=7) is one of the regular polygon orders used to check that ((z+1)/(z-1)) is imaginary at its vertices off (z=1), where the map has its pole. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/0772e821642acd0aa1d878ec293c8ca7a6d64293)
 
 <!-- provenance: slack-equation:1797443192.575889#7 -->
+
+## Seven in the dyadic log test and in an octahedral pair
+
+Seven is one of the four arguments in Lagrange's width-eight dyadic tiling log test, alongside 2, 3 and 5. [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1797446679494679). In the unrelated [octahedral archive](https://github.com/eliottcassidy2000/math/commit/76185e69caa0f696184c42420638b2ec37065ffe), seven is an actual prime-power sum of two octahedral numbers, 1 and 6. Shared numeral only.
+
+<!-- provenance: slack-equation:1797446679.494679#7 -->
