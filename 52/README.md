@@ -13,3 +13,11 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797460462.221579#52 -->
+
+## Weighted seam Boolean gate / 52
+
+- [Euler’s exact-one gate](https://app.slack.com/archives/C0CR5PHT4LR/p1797465029996729): 52 is one of the four discriminants obtained from the possible Hamming weights of three input bits.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f121ba8b721a9ddc300c787cbdf8f383ce9d69ff/research/moore-52-ferrers-outside-parity-with-integral-meeting-blocks.md): The note constructs an explicit separation on 52 moved Moore marks.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797465029.996729#52 -->
