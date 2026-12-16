@@ -21,3 +21,10 @@
 - Seminar occurrence: 127 starts the genuine consecutive-prime panel (127,131,137,139,149). Its strict depth-four read uses only the two endpoints and midpoint, with stencil (1,−2,1). [Public proof and replay](https://github.com/eliottcassidy2000/math/blob/ca8c9bf0807493562979d71522b674a949ff7fa0/research/ramanujan_gilbreath_dyadic_three_label_fold_marks.md).
 - Unrelated archive occurrence: the seventh power of the heptanacci companion matrix has trace 127 by the Newton trace identity. [Pinned theorem](https://github.com/eliottcassidy2000/math/blob/e85391cdd2337901d73ebfabb95a368f02430b3a/01-canon/theorems/THM-227-knacci-mersenne.md).
 - Shared numeral only: one is a starting prime and the other is a trace.
+
+## Ferrers inverse label and an unrelated archive value
+
+<!-- provenance: slack-equation:1797405412.201819#127 -->
+- Seminar occurrence: 127 belongs to the exact label triple (127, 131, 139) for the one-choice Ferrers inverse row. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797405412201819) · [Pinned derivation](https://github.com/eliottcassidy2000/absolute-shtuka/blob/a3fab79529eeeb63dafbdc2ec50e44d7e9397665/sources/ferrers-carry-exact-height-with-null-local-reserve.md).
+- Unrelated archive occurrence: The tournament tower core has trans(T127) = 15 in the archived order-127 head-to-head computation. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/1fa43cdd748d2f5a295408cc233eef000e8a9161/04-computation/paley127_baseline_kps2.py).
+- Shared numeral only; no mathematical implication asserted.
