@@ -1,0 +1,6 @@
+# 602: a half-fiber edge tariff and a Bernoulli divisor test
+
+- **Moore graph repair budget.** In the extreme 29-mixed-link regime of the marked half-fiber argument, the projector calculation gives at least 602 individual mismatched edges. It is a conditional boundary calculation, not a realizable completion; later work also excludes the 29-link regime. [Posted result](https://app.slack.com/archives/C0CR5PHT4LR/p1797382638226569) · [Public proof](https://github.com/eliottcassidy2000/math/blob/0fb12b89c640b6943efae9e96bb7d28b24025dab/research/moore57-fractional-projector-marked-mixing-budget.md) · [Later exclusion](https://github.com/eliottcassidy2000/math/blob/2d5e9bdebe5c99ccbc793dd37ca6872ba433848a/research/moore57-balanced-half-fibers-at-least-thirty-mixed.md).
+- **Unrelated Bernoulli calculation.** In the [corrected Bernoulli-denominator fixed point](https://github.com/eliottcassidy2000/math/blob/27d9a948f3a7d743de45722cd290d4e510444284/07-reflections/bernoulli-fixed-point.md), 602=2·7·43 is one of the divisors of 1806 to test. Its successor 603=9·67 is composite, so this divisor supplies no new von Staudt–Clausen denominator prime.
+
+One is a conditional edit count, the other a divisor in a finite arithmetic certificate; the coincidence supplies no graph or number-theory implication.
