@@ -20,3 +20,8 @@
 - Shared numeral only; no implication.
 
 <!-- provenance: square-sum-cone-grid-replay#72 -->
+
+## 1797401157.518809 / 72
+
+- [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797401157518809): $72D$ mandatory CRT centers.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/7a42691dde5bb75791fd27a3206b66536445e68c/01-canon/theorems/THM-4510-sum-graphs-as-reflection-orbits-pythagorean-zigzags.md): 72 is the endpoint $12^2/2$ in the square-sum chain from $(5,12,13)$.
