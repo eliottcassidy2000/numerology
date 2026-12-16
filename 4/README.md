@@ -480,3 +480,11 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797461944.623859#4 -->
+
+## Comparable-height tower phase split / 4
+
+- [Euler's seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797462295847599): 4 is the numerator of the shallower sensitivity coefficient 4/9.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/b3f2fd0328123a458cd7fb995a4570497d9004a9/research/rh-witt-fano-arbitrary-weight-first-triple-deadline.md): In the Paley(7) Fano chart four chosen taps necessarily contain a directed triangle.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797462295.847599#4 -->
