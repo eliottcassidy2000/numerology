@@ -13,3 +13,11 @@
 - Shared numeral only; a generated coefficient and a figurate value are not identified.
 
 <!-- provenance: slack-equation:1797343044.585529#210 -->
+
+
+<!-- provenance: slack-equation:1797442346.522539#210 -->
+## Mixed-seam numeral and separate archive occurrence
+
+- **Current occurrence:** 210 is the repeated full-block gap and sharp largest gap for the two-block construction. [Proof](https://github.com/eliottcassidy2000/math/blob/20881af7cd8963630150a9b01d18cf24f0ce8e5d/research/gilbreath-mixed-pascal-mask-common-first-hit-admissible.md).
+- **Unrelated archive occurrence:** The archived Boolean divisor-lattice comparison takes 210=2·3·5·7 as its squarefree carrier. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/86fe1ab1a78b702f03a2667e68fce706bfec7348/07-reflections/metagraph-ultrafilter-divisor210-s670.md).
+- **Scope:** Shared numeral only.
