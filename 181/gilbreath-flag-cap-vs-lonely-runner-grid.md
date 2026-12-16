@@ -1,0 +1,3 @@
+# 181: read cap and prime grid
+
+Shared numeral only, not a theorem. In the [seminar formula](https://app.slack.com/archives/C0CR5PHT4LR/p1797408596129949?thread_ts=1797200239.324729&cid=C0CR5PHT4LR), the six-flag optimum requires its largest prime to be at least 181. In an unrelated lonely-runner construction, [the archived microstaircase note](https://github.com/eliottcassidy2000/math/blob/5bc3ea29025405f21f55cab619fefeddf37cbad1/05-knowledge/hypotheses/HYP-1817-lrc-k13-microstaircase.md) lists (p=181) among the tested prime grids. The former is a minimum on a designated read bank; the latter is a test modulus, not a stated minimum.
