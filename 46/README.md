@@ -19,3 +19,8 @@
 - **Current occurrence:** first physical repeat threshold. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797227683982499).
 - **Unrelated archive occurrence:** the board count in a small tournament path-homology census. [Pinned source](https://github.com/eliottcassidy2000/math/commit/47c71ddf378129715365485c52a959ff290d544a).
 - Same numeral only, not a transfer of theorems.
+
+## Certified shift-15 gap tape
+
+- **New occurrence:** 46 is an entry of the consecutive-prime gap tuple (30, 34, 44, 46, 30, 66, 30, 30, 30). [Seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797412285820679) · [Pinned certificates](https://github.com/eliottcassidy2000/math/blob/6cbe1a8f3e3bbda63a0f49b59f20d01f6c7d86ce/research/gilbreath-shift-fifteen-three-certified-ten-prime-packets.md).
+- **Unrelated occurrence:** the A246107 partition replay records n=46 with 116,127 partitions. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/431c09b52e6a8ce36b3a73d9a23fe2b9a7e87551/04-computation/a246107_stderr.log). This is an equality of literals, not a claimed mathematical link.
