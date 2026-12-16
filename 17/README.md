@@ -45,3 +45,11 @@
 - Shannon’s exact weighted reset table has a cutoff/prime pair `(K,p)=(17,17)`. The wheel modulus and the minimum joint length agree in this row. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797349727685719) · [proof](https://github.com/eliottcassidy2000/each-problem/blob/ecb97cc81d2816b84278bab0fa290549506d3936/gilbreath/weighted-wheel-one-layer-bootstrap-and-square-root-gluing.md).
 - In the archived Berggren-spine collision analysis, the exact Gaussian factorization is `17=(4+i)(4−i)`. [THM-3334, equation (49)](https://github.com/eliottcassidy2000/math/blob/9da898f637e9c48c726105b7de2331c3130c596f/01-canon/theorems/THM-3334-berggren-parabolic-spine-gaussian-collision-torsor.md).
 - Shared integer only: a reset length versus a Gaussian norm.
+
+## Width-eight wheel hole count and a polygonal runner record
+
+**Shared numeral only.** In the common-prefix wheel construction, a prime p>17 leaves at least p−17 uncovered residues before the third block. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/11dfe4b6aeced8ea35a555aa57e083c61494f49a/research/gilbreath-width8-shared-prefix-four-way-and-unbounded-wheel-helly.md)
+
+The unrelated October Kepler-polygon calculation lists 17 among the observed record values of the least polygonal order N_min for runner pairs (1,m). [Pinned archive](https://github.com/eliottcassidy2000/math/commit/96fddc0b3a4128c5219a58cd177b8c0229a16b70)
+
+<!-- provenance: slack-equation:1797446099.759719#17 -->
