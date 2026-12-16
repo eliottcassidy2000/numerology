@@ -94,3 +94,6 @@ Under u=q², the polynomial 3u²+2u+3 has discriminant −32; this is a signed q
 
 <!-- provenance: slack-equation:1797453793.487569#32 -->
 - **Shared numeral only.** [The surviving `(32,32)` raw-square Collatz reverse horizons](https://github.com/eliottcassidy2000/math/blob/6610e56ecb71de5d9506eb987185a5796a653db5/research/collatz-third-square-join-later-blocks-excluded-through-75.md); in a separate historical session, [the Fibonacci doubling identity gives `F_32=F_16 L_16=987·2207=2178309`](https://github.com/eliottcassidy2000/math/blob/88e4d6d8a1ee984a27973d9e6129f6b9e7a65214/05-knowledge/results/cassini_deep_s116l.out).
+
+<!-- provenance: slack-equation:1797454980.248329#32 -->
+- **Shared numeral only.** [The `(32,32)` reverse horizons of the two surviving fixed Collatz joins](https://github.com/eliottcassidy2000/math/blob/cae48f235beaf26b21a727bd04732886a7e1688f/research/collatz-third-square-join-exclusion-75-shared-suffix-and-pell-state.md); in a separate historical session, [an October audit used `M₃(Γ₀(32),χ₋₄)` as the 12-dimensional level-32 space rebuilt from theta products](https://github.com/eliottcassidy2000/math/blob/ed7402cc0a829183bf4a48e5065c9de0c2c4d86c/04-computation/experiments/paley_s35_audit_20261014/REPORT.md).
