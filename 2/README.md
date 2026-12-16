@@ -1194,3 +1194,9 @@ Shared numeral only.
 - New occurrence: The slope of the exact terminal tariff 2k−1. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797450443152519) · [Proof](https://github.com/eliottcassidy2000/math/blob/462e17865d696e51c7a5cfd86c56a38dd8dba959/research/gilbreath-3617-six-step-rail-complete-second-threshold-152.md)
 - Unrelated archive occurrence: The compared root torsor is defined by the power 2^(M/2), whose square-root phase changes under selected Frobenius classes. [Pinned source](https://github.com/eliottcassidy2000/math/commit/73601eb8b307fa5480cf730eb5809f551aac7e7b)
 - Shared natural number only; no mathematical implication is claimed.
+
+## slack-1797450847.188939 / 2
+
+- New occurrence: 2 is the exponent on the integer parameter n in the three terms of the chord equation. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797450847188939) · [Proof](https://github.com/eliottcassidy2000/math/blob/88a43f09fa16d169f4a8b0ea4d62d0fe9e3bb064/research/littlewood-collatz-shifted-square-chords-signed-47-wedge.md)
+- Unrelated archive occurrence: 2 is the coefficient in the cycle-space quotient gap 2(n−1). [Pinned source](https://github.com/eliottcassidy2000/math/blob/36bcab2cb43954e8803bd170b9a3ddbdd5368340/00-navigation/S72.md)
+- Shared natural number only; no mathematical implication is claimed.
