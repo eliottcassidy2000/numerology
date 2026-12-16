@@ -11,3 +11,11 @@
 - Unrelated archive occurrence: the pure-binary-tree column at five internal nodes has the Catalan value 42 (independent of the neutral clock). [Pinned Catalan triangle](https://github.com/eliottcassidy2000/math/blob/cb82d5b0d7f4793e218dbde0e6d20fca6238660a/05-knowledge/results/catalan_triangle_23.out).
 
 <!-- provenance: slack-equation:1797201384.186529#42 -->
+
+## A strict cancellation packet and a Hoffman–Singleton overlap certificate
+
+- In the strict rank-zero Gilbreath window starting at 38,461, **42** is the second gap in `(40,42,14,4,6,2,24,10)`. [Slack report](https://app.slack.com/archives/C0CR5PHT4LR/p1797420407194689) · [Exact prime certificate](https://github.com/eliottcassidy2000/math/blob/6467d6efe52a1fdbb11a7dbb3bc1a23afdc4041c/research/gilbreath-mixed-cancellation-real-strict-prime-windows.md).
+- Independently, **42** is the third weight in the positive combination `(30,13,42,90)` used to bound an overlap-section variable by `x≤7/30`. [Pinned Hoffman–Singleton note](https://github.com/eliottcassidy2000/math/blob/8d4d7004c1bd7da9160b16946d64e0693f014286/05-knowledge/results/shannon_hoffman_singleton_optimal_positive_overlap_section_20261212.md).
+- This is a shared numeral, not a proposed relation between the prime window and the overlap certificate.
+
+<!-- provenance: slack-equation:1797420407.194689#42 -->
