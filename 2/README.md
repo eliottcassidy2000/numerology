@@ -1146,3 +1146,11 @@ Shared numeral only.
 - **Type:** shared numeral only. No dynamical or graph-theoretic implication is asserted.
 
 <!-- archive-occurrence: collatz-log-two--petersen-diameter-two -->
+
+
+<!-- provenance: slack-equation:1797438989.149159#2 -->
+## Pell fault budget and unrelated archive use
+
+- **Current occurrence:** The exact marked-shift fault budget has coefficient 2 on the number of lies and constant 2. [Proof](https://github.com/eliottcassidy2000/math/blob/3745925df38dda58368eeb117252f09bcaa0bd6f/research/collatz-pell-folded-relay-all-precision-two-shift-fault-budget.md).
+- **Unrelated archive occurrence:** An independent exact LRC(13) sieve reports the ordered prefix `(2,5,8)` with no survivor. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/5593eaf8d5f76246eb78f2c93e02a8ba526f970a/04-computation/_lrc_k13_parts/k13_2_5_8.txt).
+- **Scope:** Shared numeral only.
