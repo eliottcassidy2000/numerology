@@ -41,3 +41,6 @@
 
 <!-- provenance: slack-equation:1797454986.202599#31 -->
 - **Shared numeral only.** [The third fixed-pair square form is `31B mod 31²` on the tape rejected at 31](https://github.com/eliottcassidy2000/math/blob/484f97faf568a590c252c6a5726b83f380e0e1d9/research/ramanujan-collatz-length70-unrestricted-kummer-cover-empty-at-31.md); in a separate historical session, [the cyclotomic evaluations `Φ₃(5)=Φ₅(2)=31` also identify the point count of `PG(2,F₅)`](https://github.com/eliottcassidy2000/math/blob/58a34125640fcb80a8de6ab8e67004dcacaa6c79/05-knowledge/results/what_each_number_is.out).
+
+<!-- provenance: slack-equation:1797456581.382879#31 -->
+- **Shared numeral only.** [Euler’s primitive-prime smoothing factor `2^(2m−1)−1`, whose first examples are 7, 31 and 127](https://app.slack.com/archives/C0CR5PHT4LR/p1797456581382879). The independent nine-clock monodromy pairing has exactly 31 maximal isotropic gluings. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/c77fafa83788c837866925f29574da9f9c73a462/research/heraclitus_nine_clock_all_maximal_ternary_gluings_20261216.md).
