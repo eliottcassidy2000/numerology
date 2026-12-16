@@ -1,0 +1,6 @@
+# 3617: a wheel modulus and a Bernoulli numerator
+
+- **Gilbreath wheel modulus.** In the [public eighth-power tiling proof](https://github.com/eliottcassidy2000/math/blob/321b7e08228542ddc50d983250a85069d761e5c9/research/gilbreath-width-eight-eighth-power-wheel-exact-obstruction-arity.md), the width-eight full-continuation chart at C/K=0 mod p takes **p=3617** as its first qualifying prime above 44. The eight representatives 1 through 8 hit distinct eighth-power cosets. The normalized prefix supplies one tile, leaving exactly (p−1)/8−1=451 indispensable continuations. This is a synthetic wheel-cover result, not a consecutive-prime statement.
+- **Bernoulli numerator.** In the [separate Project11 marked evaluation experiment](https://github.com/eliottcassidy2000/math/blob/d72c5c72d2400426e8b2e4c8449fa36480a99e0d/research/project11-irregular-3617-subgroup-alias-four-shift-optimum.md), the classical rational identity **B₁₆=−3617/510** makes a top moment difference invisible modulo 3617. The integer here is the reduced numerator magnitude of a Bernoulli value, not an arm count or a choice of tile.
+
+Coincidence, not implication. The wheel property is a multiplicative coset condition; the Bernoulli value is fixed by the coefficients of z/(exp(z)−1). Neither calculation proves the other.
