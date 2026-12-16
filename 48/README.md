@@ -15,3 +15,11 @@
 - **Roth occurrence.** The stable uniform head-degree cutoff for the graded donor torsion of the quintic at p=11 is 11(5−1)+5−1=48, reached from donor degree 5. At donor degree 1 that cutoff is 44. [Pinned calculation](https://github.com/eliottcassidy2000/absolute-shtuka/blob/688dca0f9ef68d0fdcc8bc8a066a07ed02605c9e/notes/roth-nonlinear-donor-torsion-exact-stable-conductor.md).
 - **Independent archive occurrence.** There are 48 five-vertex tournament perspectives, i.e. isomorphism types with a distinguished vertex, not the 56 ordinary six-vertex classes. Replaying all 1,024 labeled orientations under the 24 permutations fixing one vertex gives 48 orbits. [Archived perspective census](https://github.com/eliottcassidy2000/math/commit/ec22f2c30bef2f4733957226953e60af3669a2f6).
 - Shared numeral only: a polynomial conductor threshold is not a rooted graph count.
+
+## Weighted seam Boolean gate / 48
+
+- [Euler’s exact-one gate](https://app.slack.com/archives/C0CR5PHT4LR/p1797465029996729): 48 is one of the four discriminants obtained from the possible Hamming weights of three input bits.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f121ba8b721a9ddc300c787cbdf8f383ce9d69ff/research/moore-57-ferrers-48-to-56-pin-bound.md): A conditional degree-57 Moore graph marking has a lasting pin lower bound of 48 in that audit.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797465029.996729#48 -->
