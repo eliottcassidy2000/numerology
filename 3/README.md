@@ -688,3 +688,11 @@ Shared numeral only.
 
 <!-- provenance: slack-equation:1797457082.185609#3 -->
 - **Shared numeral only.** [Euler’s forbidden three-link mask patterns {3,5,6} and {1,2,4,7}](https://app.slack.com/archives/C0CR5PHT4LR/p1797457082185609). Independently, A different chessboard construction reads 3-adic valuation shells as the rings of its loosened Collatz walk. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/9f5abf3a3b675219e5303b478c4c017ce6c26b77/05-knowledge/results/chessboard_weave_20261006.md).
+
+## Sudoku corruption threshold / 3
+
+- [Euler's seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797459648507329): At 3, three column defects are needed for balance.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/8fe6fc5c037f810b26f7c8a614a6734e7c0b0f54/05-knowledge/results/session285_five_web_20261112/stress/PROOF.md#L50-L70): The stress trace derivative depends on three real coordinates: a and the real and imaginary parts of b in az+bar(b).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797459648.507329#3 -->
