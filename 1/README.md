@@ -651,3 +651,11 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - New occurrence: In the adjacent absolute-difference term |aᵢ₊₁−aᵢ|, 1 is the index increment. [Public mathematical context](https://github.com/eliottcassidy2000/math/blob/4767d2729512ee10645c81305daf3ce01a0615c8/research/gilbreath-staggered-loss-endpoint-graph.md).
 - Unrelated archive occurrence: The July symplectic-suspension record uses 1 as the canonical Poisson bracket: {D,R}=1. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/01-canon/theorems/THM-2044-explicit-rank-two-poisson-counterexample-by-symplectic-suspension.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Collatz interval occupancy / unrelated pentagonal archive
+
+- **Current occurrence:** In the fixed-time Collatz estimate, 1 is the numerator of the multiplier cutoff 1/2 separating its good starts. [Pinned public proof](https://github.com/eliottcassidy2000/math/blob/0872c84b679ab2d631a4c0ca3d7961eb99b130d0/research/collatz-individual-orbit-power-sparsity-from-parity-survival.md).
+- **Unrelated archive occurrence:** The two-rail Moore archive has exactly one primitive hypotenuse-5 triangle, (3,4,5). [Pinned archive](https://github.com/eliottcassidy2000/math/commit/098fffc807ebc2d7f8c5d31e499bd79d9bbebfb7).
+- **Type:** shared numeral only. No dynamical or graph-theoretic implication is asserted.
+
+<!-- archive-occurrence: collatz-good-slope-half--unique-primitive-hypotenuse-five -->
