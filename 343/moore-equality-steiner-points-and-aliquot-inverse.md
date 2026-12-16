@@ -1,0 +1,6 @@
+# 343: conditional Steiner points and an exact aliquot inverse
+
+- **Moore equality seam.** In the conditional minimum-support negative-eigenvector case of a hypothetical degree-57 Moore graph, the vertices outside both plane contacts number 343. Their size-seven neighborhoods give the points of a Steiner 2-(343,7,1) design. [Slack derivation cue](https://app.slack.com/archives/C0CR5PHT4LR/p1797425050438449) · [pinned proof](https://github.com/eliottcassidy2000/math/blob/aae7a121601ac93a4d891e2a510316dd30d681d2/research/moore57-minus-eight-integer-eigenvector-projective-plane-equality.md). No Moore existence claim.
+- **Independent aliquot occurrence.** Exactly 19 integers have proper-divisor sum 343; the only even one is 578. The replay uses the finite bound (343−1)^2 for any preimage: for a composite n its largest proper divisor is at least sqrt(n) and the sum also includes 1; primes have sum 1. The value then descends by s(343)=57. [Pinned independent replay](https://github.com/eliottcassidy2000/math/blob/ad2dd7363c91a5c937c5b8c5406de435ceaddbe3/05-knowledge/results/session111_scale_connections_20261030/aliquot_fibre.js).
+
+These are different uses of the same integer. Neither count explains the other.
