@@ -1,0 +1,6 @@
+# 50: an exact prefix horizon and an uncolored Moore-graph reconstruction
+
+- In the [ramified prefix-clock note](https://github.com/eliottcassidy2000/absolute-shtuka/blob/b4563392e531a10cd55a9eefbed39fe65435312d/sources/mordell-ramified-prefix-and-fault-correction-horizon.md), the concrete noiseless example q=3 at moduli 32, 27 and 13 gives horizon 50. The ternary tail starts at 2, and the two unit periods combine to 48, so indices 0 through 49 are distinguishable. One erasure reduces the horizon to 5; one wrong report reduces it to 3.
+- In an earlier [Hoffman–Singleton switch-graph reconstruction](https://github.com/eliottcassidy2000/math/blob/628d990ed151e0d17ae8130998e2dbbd0018d560/05-knowledge/results/hardy_hoffman_singleton_boolean_vertex_eigenspace_20261212.md#L1-L10), the uncolored switch adjacency W yields exactly 50 binary solutions of Wc=6·1−5c. The solutions are the incidence indicators of the 50 physical vertices, with adjacency recovered by intersecting supports.
+
+Numerical echo, not a structural equivalence. The first 50 is a first-collision cutoff derived from local periods and a tail. The second is the number of surviving Boolean solutions to a static graph equation. Both are named reconstruction results; neither count describes the other carrier.
