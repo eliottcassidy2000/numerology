@@ -133,3 +133,11 @@ The determinant-gap stability project certifies the sharp coefficient at vertex 
 - **Current occurrence:** Residue in B≡11 mod 3137. [Proof](https://github.com/eliottcassidy2000/math/blob/b88a414cf31404ab6503efc4d18482fac82a852a/research/collatz-pell-3137-relays-first-live-523-digit.md).
 - **Unrelated archive occurrence:** A separate exact LRC(13) scan has the modular-prefix fixture (3,7,11), with no survivor there. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2ea0220b4d248e855358a60af07ecea3489bceb8/04-computation/_lrc_k13_parts/k13_3_7_11.txt).
 - **Scope:** Shared numeral only.
+
+
+<!-- provenance: slack-equation:1797442634.474089#11 -->
+## Repeated motif numeral and separate archive occurrence
+
+- **Current occurrence:** Prime 11 is one of the explicitly filled obstruction wheels for the second cheap copy. [Proof](https://github.com/eliottcassidy2000/math/blob/9ebe8b01b5a7ab29ae419898184ef82b992f2768/research/ramanujan-gilbreath-repeated-mixed-pascal-wheel-clock.md).
+- **Unrelated archive occurrence:** An unrelated LRC(14) sieve tests the exact tuple (5,9,11), with no survivor. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/1adf599e635f60ba0ea5e35b4f4d1050f804c0b7/04-computation/_lrc_k14_parts/k14_5_9_11.txt).
+- **Scope:** Shared numeral only.
