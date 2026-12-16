@@ -63,3 +63,11 @@
 - Neményi's eventual weighted ternary table retains the phase modulo 18, distinct from its endpoint reads modulo 9. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797349920178759) · [proof](https://github.com/eliottcassidy2000/each-problem/blob/a5e658bd410807b72e65c0fda9a300498c1cf7a0/gilbreath/ramified-weighted-wheel-mod-nine-six-channel-transfer.md).
 - Independently, the finite exact automorphism census for the 6×6 knight torus gives `|Aut(G_6)|=2^18·144`. [THM-4552, part (iv)](https://github.com/eliottcassidy2000/math/blob/9da898f637e9c48c726105b7de2331c3130c596f/01-canon/theorems/THM-4552-exceptional-knight-tori-six-is-a-two-place-product-seven-is-a-paley-torus.md).
 - Shared numeral only: a phase modulus and an exponent in a graph symmetry count.
+
+## Sudoku corruption threshold / 18
+
+- [Euler's seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797459648507329): 18 is the targeted mod-27 quadratic readout for a distinct triple.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/8fe6fc5c037f810b26f7c8a614a6734e7c0b0f54/04-computation/jc_sextic_e3_monodromy_block_lattice_thm2821.py#L392-L397): The marked power-sextic monodromy certificate computes 18 permutations in its transitive group.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797459648.507329#18 -->
