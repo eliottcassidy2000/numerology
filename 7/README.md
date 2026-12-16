@@ -201,3 +201,11 @@ Seven is one of the four arguments in Lagrange's width-eight dyadic tiling log t
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797462295.847599#7 -->
+
+## Arithmetic progression of marked starts / 7
+
+- [Euler’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797463850582919): The denominator 7 appears in the marked-start cutoff 3/7.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/bb92f14ad15479ebf40d857e5064c118af4798b4/05-knowledge/results/baer_srg_check_88.out): The Baer block-intersection graph degree is the cube of 7.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797463850.582919#7 -->
