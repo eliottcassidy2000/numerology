@@ -1,0 +1,6 @@
+# 32,550: an exceptional quintic payment and a tournament shell count
+
+- **Frozen quintic repair.** [Heraclitus’s two-slab spectrum](https://github.com/eliottcassidy2000/math/blob/6e9e7cd684afe2abdb19ae73208e14d390ade99c/research/heraclitus_gilbreath_quintic_two_slab_exact_spacings.md) has maximal exceptional fifth Newton-moment payment 32,550, at width 12 and separation 73, with both quotas and lower moments fixed. [Discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1797428144137179).
+- **Tournament relabeling.** [Neményi’s transposition-shell enumerator](https://github.com/eliottcassidy2000/math/blob/997bcda54a450ef35a7138332c2daa17c0486a68/05-knowledge/results/nemenyi_doubly_regular_transposition_shell_distance_enumerator_20261212.md) counts 32,550 unordered pairs of members at arc distance 62 when the doubly regular tournament has 31 vertices. There are 3·binom(31,4)=94,395 pairs of disjoint transpositions; subtract binom(31,2)·7·8/2=13,020 checkerboards and binom(31,2)·14·15/2=48,825 odd-parity cross-blocks to recover 32,550.
+
+One is an integer moment difference of two selections; the other is a multiplicity in a graph-distance distribution. No theorem is asserted between them.
