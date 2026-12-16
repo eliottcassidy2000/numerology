@@ -704,3 +704,11 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797461056.198769#3 -->
+
+## 3 as the Rule 90 scale multiplier and the strong-tournament order coefficient
+
+<!-- provenance: slack-equation:1797461761.917669#3 -->
+
+- **New occurrence:** In the two-value Gilbreath read model, the random scale enters the exact distribution through `popcount(3s)`. [Pinned read-budget analysis](https://github.com/eliottcassidy2000/math/blob/aa40c9715cd6d875f36dc4cd68458b4611554bb5/research/gilbreath-rule90-scale-spectrum-exact-popcount-polynomial.md).
+- **Unrelated archive occurrence:** The fixed-short-cycle tournament calculation invokes the strong-tournament size limit `n ≤ 1+3 log_5 X` for at most `X` Hamiltonian paths. [Pinned short-fiber archive](https://github.com/eliottcassidy2000/math/blob/d04e2df7303383763f10870c42d265967b770203/05-knowledge/results/chanpak_vitali_short_fiber_capacity_20261209.md).
+- **Shared numeral only.** Binary address expansion and the logarithmic order limit play different roles.
