@@ -1,0 +1,6 @@
+# Beal equation ledger: two exact structural families
+
+Start with the shared [equation source index](https://github.com/eliottcassidy2000/numerology/blob/f0675bf43e4dc4ba5564c180befcfb1a9b989aa7/papers/beal-equation-numeral-source-index.md), not a list of numerical matches.
+
+- **3, 4, 6 → 1, 2, 3.** These are exactly the rational regular flag polygons, and the corresponding projective determinant scales for an elementary rotation. The two even examples need quadratic ramification at their indicated prime for a simultaneous integral chart. [Proof](https://github.com/eliottcassidy2000/math/blob/1a1d9f41bc7719f263e9635bde9a79a08df32296/research/rational-regular-flags-346-exact-integral-symmetry.md).
+- **81, 243, 729, 57 and 91.** These are residue period, exact denominator, next coefficient denominator, unique least-gap class, and next coefficient numerator in the length-13 repunit calculation. The gap observer is a prime-power isometry for any prescribed root exponent q=p^r in length qm+1. [Proof](https://github.com/eliottcassidy2000/math/blob/7d4818729ec1a2c611993e55c2c18d4defcda195/research/beal-repunit-laurent-gap-isometry-prime-powers.md). Shared numerals elsewhere do not imply a connection.
