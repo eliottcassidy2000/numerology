@@ -675,3 +675,9 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - **Current occurrence:** The sharp denominator-to-full-field lag equals 1 for nonhyperelliptic curves. [Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/eca403b1dab8004234eed9d51ef8adef26b3af0f/sources/project04-marked-denominator-to-field-sharp-unmarked-transfer.md).
 - **Unrelated archive occurrence:** The unrelated Euclid calculation compares the primes 2,3,7 with the new value 2·3·7+1. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/5593eaf8d5f76246eb78f2c93e02a8ba526f970a/07-reflections/42-to-43.md).
 - **Scope:** Shared numeral only.
+
+## Tame cap assignment and an unrelated use of 1
+
+1 is the lower cap in Hardy's residue-sensitive assignment example. [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1797447043151969). The archived toothpick-reroute proposal uses 1 as the additive constant of its progression a=7m+1, not as a truncation budget. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/b2baf1db368c1bd620827114c0f7329a445d7b4e). Shared numeral only.
+
+<!-- provenance: slack-equation:1797447043.151969#1 -->
