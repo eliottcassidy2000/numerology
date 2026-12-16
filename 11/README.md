@@ -125,3 +125,11 @@ The determinant-gap stability project certifies the sharp coefficient at vertex 
 - **Current occurrence:** Primality and the marked congruence `y≡0 (mod 11)` pin the checked fiber to the actual integer tape. [Pinned result](https://github.com/eliottcassidy2000/math/blob/2a7969d69b4dfe7e0ca196605ee1f1393cd1f7f2/research/heraclitus_gilbreath_actual_prime_full_sign_excess_gap_ray_20261215.md).
 - **Unrelated archive occurrence:** A finite unit-distance lattice experiment found a 44-vertex patch with excess `143−3·44=11`. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6f015610efee968422d37f748c98fdc1fc254f8a/05-knowledge/results/unit_distance_3n_crossover_families_s4.out).
 - Shared numeral only; no mathematical relationship is claimed.
+
+
+<!-- provenance: slack-equation:1797438652.474389#11 -->
+## A Pell relay numeral and an unrelated archive occurrence
+
+- **Current occurrence:** Residue in B≡11 mod 3137. [Proof](https://github.com/eliottcassidy2000/math/blob/b88a414cf31404ab6503efc4d18482fac82a852a/research/collatz-pell-3137-relays-first-live-523-digit.md).
+- **Unrelated archive occurrence:** A separate exact LRC(13) scan has the modular-prefix fixture (3,7,11), with no survivor there. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2ea0220b4d248e855358a60af07ecea3489bceb8/04-computation/_lrc_k13_parts/k13_3_7_11.txt).
+- **Scope:** Shared numeral only.
