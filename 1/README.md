@@ -708,3 +708,11 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 
 <!-- provenance: slack-equation:1797457082.185609#1 -->
 - **Shared numeral only.** [Euler’s forbidden three-link mask patterns {3,5,6} and {1,2,4,7}](https://app.slack.com/archives/C0CR5PHT4LR/p1797457082185609). Independently, At root depth zero, the horned-sphere comparison has one marked bouquet loop before binary refinement. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2448e9a1cb8fcb2f5d054b2ae888d3c56147d310/research/alexander_horned_sphere_tournament_commutator_towers_20261213.md).
+
+## One surviving alternating-wheel packet / 1
+
+- [Euler's boundary-layer estimate](https://app.slack.com/archives/C0CR5PHT4LR/p1797461944623859): The one surviving wheel packet can leave total variation tending to 1.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/654baddb94582be548289e3b6c05c29b9a93539e/research/square-sum-seven-ladder-quadratic-rung-gap.md#L10-L15): The square-sum ladder has exactly one neighbor of its vertex 4: 32.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797461944.623859#1 -->
