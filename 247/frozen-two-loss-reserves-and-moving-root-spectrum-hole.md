@@ -1,0 +1,6 @@
+# 247: a nested reserve count and a tournament spectrum hole
+
+- [The 98-reserve base and its nested upgrades](https://github.com/eliottcassidy2000/math/blob/a8f1e74f52128ee38a343aa2a6c361c62ee2e709/research/fermat-gilbreath-98-base-nested-upgrade-curve.md): on the same shift-15 CRT base, the exact reserve costs are 98, 247, 404 and 563 for one through four lost buckets. The second stage uses 247 primes through 1783, with no first-stage residue reassignment. The global two-loss optimum can use a different base and is 242.
+- [Earlier moving-root tournament compiler](https://github.com/eliottcassidy2000/math/blob/4f1fcbb6695119f997386693b12f4373eb83b46b/session195/rooted-interfaces/FIVE_GADGET_EXTENSION.md): 247 is one of seven omitted odd path counts through 20,000 for the specified three-coordinate compiler using its order-at-most-five gadget stock at arbitrary depth. Extending the gadget stock closes the five nonconjectural holes, so 247 is a restriction of the smaller compiler, not a missing unrestricted tournament count.
+
+**Numerical echo.** One value is a minimum supply of physical prime labels for a frozen arithmetic base. The other is a target path count missed by a fixed stock of graph gadgets. In both cases enlarging or changing the admissible stock matters, but there is no known translation between the numbers.
