@@ -1,0 +1,6 @@
+# 28: Collatz drift denominator and Camion audit pairs
+
+- [Hadamard's sliding-window inequality](https://github.com/eliottcassidy2000/math/blob/31d22086f81fa009b77e9a516ededcf80cc199f4/research/collatz-survivors-must-build-logarithmic-drift.md#L5-L9) has the explicit safe denominator 28: a positive coefficient survivor must eventually have record drift greater than (log₂ N)/28. This is a sufficient numerical constant for that entropy proof, not a sharp universal growth bound. A [later bootstrap](https://github.com/eliottcassidy2000/math/blob/30619e455714c01ff460fdbc24e3d4457057a6f9/research/collatz-survivor-drift-bootstrap-one-twentieth.md) strengthens it to 1/20.
+- The unrelated [Camion-function audit](https://github.com/eliottcassidy2000/math/blob/6084f3b0f7c77b1e89286fcffa84c32f995aa89d/01-canon/theorems/THM-4750-the-camion-function-half-speed-interpolation-and-the-camion-lift.md#L137-L145) reports exactly 28 parameter pairs in a finite Hurwitz-inverse audit of tournament counting congruences, with 34,400 coefficient checks and no violation.
+
+Numerical coincidence only: one is the chosen denominator of a logarithmic orbit estimate, the other is a finite audit count in a tournament interpolation argument.
