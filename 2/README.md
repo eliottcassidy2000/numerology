@@ -1236,3 +1236,11 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797461014.078219#2 -->
+
+## 2 as the Pascal bank base and the Artin carrier depth
+
+<!-- provenance: slack-equation:1797462023.022179#2 -->
+
+- **New occurrence:** At nondyadic scale s, the exact read-free, single-depth Rule 90 bank contains `2^popcount(s)` forced marks. [Pinned proof](https://github.com/eliottcassidy2000/each-problem/blob/23b1a33755a345defe4118a6f19e0ac5f7b1d5e5/gilbreath/rule90-exact-read-free-mark-budget-all-scales.md).
+- **Unrelated archive occurrence:** The depth-two Artin carrier for `C_3^2` and `k ⊕ k[C_3^2]` have the same Jordan profiles on every nonzero linear direction but different joint Loewy lengths. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/cbb51e9e815d6635bcf4713171753caaec0b5353/05-knowledge/results/absolute_shtuka_artin_carrier_axis_blind_loewy_20261210.md).
+- **Shared numeral only.** One 2 is a Boolean subset-count base; the other is a group-product exponent in a finite coefficient module.
