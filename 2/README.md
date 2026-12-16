@@ -1228,3 +1228,11 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797461056.198769#2 -->
+
+## Independent Witt return length / 2
+
+- [Euler's seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797461014078219): Two is the exponent of D in the leading rail length.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/d73bdc1eb898bdd1d58268a2f3a7ad9aa0aeb431/session208/square-bounds/PROOF.md#L5-L10): The native order-four metagraph core has two edge orbits under vertex relabeling and converse.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797461014.078219#2 -->
