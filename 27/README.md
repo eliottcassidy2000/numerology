@@ -75,3 +75,11 @@ The [older McKay exploration](https://github.com/eliottcassidy2000/math/blob/c06
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797340782.352269#27 -->
+
+## Sudoku corruption threshold / 27
+
+- [Euler's seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797459648507329): 27 is the modulus that separates a distinct triple from a repeated one.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/522566c48d93a2c8d452146992aea4596facd18d/05-knowledge/results/nemenyi_collatz27_pell_two_prime_clock_gluing_20261212.md#L1-L13): The first noninitial value of the square-to-Hamming Pell clock n+s√6=(3+√6)(5+2√6)^k is n=27.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797459648.507329#27 -->
