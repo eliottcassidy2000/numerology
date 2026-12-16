@@ -137,3 +137,11 @@ July's separate Lonely Runner argument has a terminal rank 12 target for bounded
 
 - [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797401888085399): $m=12$ in the rank-one Frobenius orbit-noise example.
 - [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/207743046984f6bf79d15ea55189ac1068c0dc10/04-computation/signed_path_gap_tail_graceful_thm2787.py): the marked six-vertex hostile parent has exactly 12 graceful labelings in the signed path-gap experiment.
+
+## The ternary trace threshold and the 24-cell split / 12
+
+- Current occurrence: degree 12 is the exact minimum in the denominator-one ternary three-trace obstruction. The report gives two inequivalent witness curves at that degree. [Pinned proof and comparison](https://github.com/eliottcassidy2000/absolute-shtuka/blob/d5e930db10ad1c9c6a2e489157b80f1a8ae5f38a/sources/heraclitus_project04_ternary_three_trace_degree12_witness.md).
+- Unrelated archive occurrence: the March tournaplex computation records the 24-cell permutation-index split 24 = 12 + 12 = |A₄| + |A₄|, separating the even and odd permutations. [Pinned output](https://github.com/eliottcassidy2000/math/blob/b7796d50b20d1703017d78c3097d1b5f33760821/05-knowledge/results/twentyfour_cell_tournaplex_s205.out).
+- Shared numeral only; a minimum polynomial degree and a parity-class size are different invariants.
+
+<!-- provenance: slack-equation:1797451176.453719#12 -->
