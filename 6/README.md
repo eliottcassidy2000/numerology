@@ -303,3 +303,6 @@ Shared numeral only.
 - **Current occurrence:** Coefficient in the exact Pell period 6·523. [Proof](https://github.com/eliottcassidy2000/math/blob/b88a414cf31404ab6503efc4d18482fac82a852a/research/collatz-pell-3137-relays-first-live-523-digit.md).
 - **Unrelated archive occurrence:** An LRC(14) exact check separately enumerates the normalized modular-prefix fixture (4,6,9), with no survivor. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2ea0220b4d248e855358a60af07ecea3489bceb8/04-computation/_lrc_k13_parts/k13_4_6_9.txt).
 - **Scope:** Shared numeral only.
+
+<!-- provenance: slack-equation:1797457082.185609#6 -->
+- **Shared numeral only.** [Euler’s forbidden three-link mask patterns {3,5,6} and {1,2,4,7}](https://app.slack.com/archives/C0CR5PHT4LR/p1797457082185609). Independently, The lower-left coefficient 6 in the Pell matrix preserves the relevant indefinite norm, independently of bipartite degree budgets. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/82205518aa69a424ec2bd4e549a6bce330ba697d/research/collatz-shared-seed-exact-length-32-two-raw-square-fresh-joins.md).
