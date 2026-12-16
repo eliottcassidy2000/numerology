@@ -1,0 +1,5 @@
+# 21280: four-way wheel cap and a Paley-family row mask
+
+- **Seminar occurrence:** 21280 is the sharp largest gap of the minimal four-way obstruction at prime 13, subject to every proper subfamily passing every wheel. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/11dfe4b6aeced8ea35a555aa57e083c61494f49a/research/gilbreath-width8-shared-prefix-four-way-and-unbounded-wheel-helly.md).
+- **Different archive occurrence:** 21280 is one actual row mask in the recorded 16-vertex tournament D8_187 from the 300-sample Paley-family audit. [Exact row](https://github.com/eliottcassidy2000/math/blob/a002004e161acf040918b01521e92b00f5f93efb/05-knowledge/results/paleyeven_20261109/audit/d8_sample_masks.txt#L188) · [audit context](https://github.com/eliottcassidy2000/math/blob/a002004e161acf040918b01521e92b00f5f93efb/05-knowledge/results/paleyeven_20261109/AUDIT_P1.md).
+- **Distinction:** the gap cap is an optimized metric size; the mask is a labeling-dependent bit pattern, not a second gap count. This is separate from the Lonely Runner fraction already indexed here.
