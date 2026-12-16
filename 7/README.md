@@ -187,3 +187,6 @@ In the unrelated March unit-circle session, (n=7) is one of the regular polygon 
 Seven is one of the four arguments in Lagrange's width-eight dyadic tiling log test, alongside 2, 3 and 5. [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1797446679494679). In the unrelated [octahedral archive](https://github.com/eliottcassidy2000/math/commit/76185e69caa0f696184c42420638b2ec37065ffe), seven is an actual prime-power sum of two octahedral numbers, 1 and 6. Shared numeral only.
 
 <!-- provenance: slack-equation:1797446679.494679#7 -->
+
+<!-- provenance: slack-equation:1797456581.382879#7 -->
+- **Shared numeral only.** [Euler’s primitive-prime smoothing factor `2^(2m−1)−1`, whose first examples are 7, 31 and 127](https://app.slack.com/archives/C0CR5PHT4LR/p1797456581382879). For 998001, its exponent-six Ferrers column has seven ordinary allocations, before the independent exponent-two column is attached. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e902889af448c3e84dd6b3887a47cc4b0d78702b/05-knowledge/results/guarded_ternary_ferrers_decimal_metagraph_collatz_20261209.md).
