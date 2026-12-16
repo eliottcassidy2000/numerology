@@ -659,3 +659,11 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - **Type:** shared numeral only. No dynamical or graph-theoretic implication is asserted.
 
 <!-- archive-occurrence: collatz-good-slope-half--unique-primitive-hypotenuse-five -->
+
+
+<!-- provenance: slack-equation:1797439816.255689#1 -->
+## The subtracted unit in a Gilbreath orientation series
+
+- **Current occurrence:** The hardest row-uniform profile on d+1 labels has generating function e^x(sec x + tan x − 1); the subtracted unit removes the empty catalogue contribution. [Proof](https://github.com/eliottcassidy2000/math/blob/d3fa549322ea4b5c3dd8aaffdc9ea78e1ea7cab3/research/gilbreath-worst-shortest-orientation-word-boustrophedon.md).
+- **Unrelated archive occurrence:** A separate exact LRC(13) calculation used the normalized prefix (1,3,11) and reported no survivor for that fixture. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2ea0220b4d248e855358a60af07ecea3489bceb8/04-computation/_lrc_k13_parts/k13_1_3_11.txt).
+- **Scope:** Shared numeral only.
