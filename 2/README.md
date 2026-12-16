@@ -1244,3 +1244,11 @@ Shared numeral only.
 - **New occurrence:** At nondyadic scale s, the exact read-free, single-depth Rule 90 bank contains `2^popcount(s)` forced marks. [Pinned proof](https://github.com/eliottcassidy2000/each-problem/blob/23b1a33755a345defe4118a6f19e0ac5f7b1d5e5/gilbreath/rule90-exact-read-free-mark-budget-all-scales.md).
 - **Unrelated archive occurrence:** The depth-two Artin carrier for `C_3^2` and `k ⊕ k[C_3^2]` have the same Jordan profiles on every nonzero linear direction but different joint Loewy lengths. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/cbb51e9e815d6635bcf4713171753caaec0b5353/05-knowledge/results/absolute_shtuka_artin_carrier_axis_blind_loewy_20261210.md).
 - **Shared numeral only.** One 2 is a Boolean subset-count base; the other is a group-product exponent in a finite coefficient module.
+
+## Comparable-height tower phase split / 2
+
+- [Euler's prime-grid cutoff](https://app.slack.com/archives/C0CR5PHT4LR/p1797462295847599): 2 is the prime residue modulo 3 selecting the shallower cutoff.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/af7e8811ec7b79c0e6e5371a9ae714bd85cb8c85/research/collatz-split-compactification-survivor-boundary.md): The Collatz compactification has two coordinates, the 2-adic address and reciprocal height, to distinguish a finite starting integer from a boundary address.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797462295.847599#2 -->
