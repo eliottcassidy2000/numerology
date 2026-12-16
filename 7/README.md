@@ -193,3 +193,11 @@ Seven is one of the four arguments in Lagrange's width-eight dyadic tiling log t
 
 <!-- provenance: slack-equation:1797457082.185609#7 -->
 - **Shared numeral only.** [Euler’s forbidden three-link mask patterns {3,5,6} and {1,2,4,7}](https://app.slack.com/archives/C0CR5PHT4LR/p1797457082185609). Independently, The older cylinder-tiling check at order 7 records a transitive drawing cost of 19 versus optimum 9. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/51672e8aff2c723d8ffd134644ad2eae9e87feab/00-navigation/SESSION-LOG.md).
+
+## Comparable-height tower phase split / 7
+
+- [Euler's seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797462295847599): 7 is the denominator of the inherited continuum cutoff 3/7.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/ed52d09dda0173cf8eaaaac55fa9af4b2746c6dd/05-knowledge/results/gauss_zeckendorf89_tournament_two_tilings_gilbreath_finite_carry_20261212.md): The Zeckendorf carry comparator identifies seven carries for its fixed finite-state Fibonacci addition mechanism.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797462295.847599#7 -->
