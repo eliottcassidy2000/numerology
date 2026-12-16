@@ -22,3 +22,11 @@
 
 - **New occurrence:** 66 is an entry of the consecutive-prime gap tuple (30, 34, 44, 46, 30, 66, 30, 30, 30). [Seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797412285820679) · [Pinned certificates](https://github.com/eliottcassidy2000/math/blob/6cbe1a8f3e3bbda63a0f49b59f20d01f6c7d86ce/research/gilbreath-shift-fifteen-three-certified-ten-prime-packets.md).
 - **Unrelated occurrence:** A000568 is evaluated at tournament order 66. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/431c09b52e6a8ce36b3a73d9a23fe2b9a7e87551/04-computation/a000568_n66_verified.txt). This is an equality of literals, not a claimed mathematical link.
+
+## CRT Witt pentagon / 66
+
+- [Littlewood's seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797461056198769): 66 is one of the five marked tap indices in the five-tap common-rail obstruction.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/cbb51e9e815d6635bcf4713171753caaec0b5353/05-knowledge/results/moore57_mod5_image_weight_66_excess_cover_20261210.md): The mod-five Laplacian image of a hypothetical degree-57 Moore graph has no word of weight 66.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797461056.198769#66 -->
