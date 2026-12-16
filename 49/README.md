@@ -26,3 +26,11 @@ An exact July dyadic danger cover at level 7 has 49 intervals. [Pinned evaluator
 - Seminar occurrence: the carry Y=49X² has the individually admissible size-three relation Y/7−7X². [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/098eb48c96907d738a9b58412f96b7ba06370320/sources/bombieri-lang-lean-size-marked-toric-carry-gates.md).
 - Unrelated archive occurrence: the signed Lonely Runner Fourier packet estimate has exact bound constant 6/49 from the centered sector primitive. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/1fa43cdd748d2f5a295408cc233eef000e8a9161/07-reflections/the-rational-constant-6-over-49.md).
 - Shared numeral only.
+
+## Weighted seam Boolean gate / 49
+
+- [Euler’s exact-one gate](https://app.slack.com/archives/C0CR5PHT4LR/p1797465029996729): 49 is one of the four discriminants obtained from the possible Hamming weights of three input bits.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f121ba8b721a9ddc300c787cbdf8f383ce9d69ff/05-knowledge/results/information_observers_collatz_20261014a.md): The two compared Collatz observers have equal Fisher information 208/49.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797465029.996729#49 -->
