@@ -1268,3 +1268,11 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797463850.582919#2 -->
+
+## Distinct Sudoku gauge bank / 2
+
+- [Euler’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797464033799279): The least nontrivial fixed distance in the no-reread formula is 2.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/e4239e02f0728fbbbae6b2c122f333019731987f/01-canon/theorems/THM-387-lrc-two-gap-monotonicity-and-fiber-flow.md): A speed-deletion monotonicity rule is proved in the exactly two-gap setting.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797464033.799279#2 -->
