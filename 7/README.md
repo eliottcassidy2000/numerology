@@ -190,3 +190,6 @@ Seven is one of the four arguments in Lagrange's width-eight dyadic tiling log t
 
 <!-- provenance: slack-equation:1797456581.382879#7 -->
 - **Shared numeral only.** [Euler’s primitive-prime smoothing factor `2^(2m−1)−1`, whose first examples are 7, 31 and 127](https://app.slack.com/archives/C0CR5PHT4LR/p1797456581382879). For 998001, its exponent-six Ferrers column has seven ordinary allocations, before the independent exponent-two column is attached. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e902889af448c3e84dd6b3887a47cc4b0d78702b/05-knowledge/results/guarded_ternary_ferrers_decimal_metagraph_collatz_20261209.md).
+
+<!-- provenance: slack-equation:1797457082.185609#7 -->
+- **Shared numeral only.** [Euler’s forbidden three-link mask patterns {3,5,6} and {1,2,4,7}](https://app.slack.com/archives/C0CR5PHT4LR/p1797457082185609). Independently, The older cylinder-tiling check at order 7 records a transitive drawing cost of 19 versus optimum 9. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/51672e8aff2c723d8ffd134644ad2eae9e87feab/00-navigation/SESSION-LOG.md).
