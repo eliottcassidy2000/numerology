@@ -1,0 +1,3 @@
+# 7: a coefficient-bank side and a connected-signature count
+
+**Coincidence, not implication.** In the [first Lean carry window](https://app.slack.com/archives/C0CR5PHT4LR/p1797406037677449?thread_ts=1797299067.437509&cid=C0CR5PHT4LR), the size-three multiplier bank is 7×7. In the unrelated [fourth-order A203069 expansion](https://github.com/eliottcassidy2000/math/blob/83bbc89867fa4ef80686a8f85efa4189c038bec7/05-knowledge/results/a203069-connected-prime-query-coefficients-fourth-order.md), exactly seven admissible gap signatures have nonzero connected coefficients. The latter is a count of patterns, not a bound on each coefficient.
