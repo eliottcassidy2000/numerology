@@ -25,3 +25,12 @@ One quantity is a length of a marked return; the other is a minimum multiplicity
 - [Math archive](https://github.com/eliottcassidy2000/math/blob/ba1ddfbf4fa86895bb3aebc255c961d81619210f/05-knowledge/results/merge_18_19_11_22_collatz_hn_20261018.md): The Collatz clock archive gives ord₁₉(2)=18.
 
 Shared numeral only.
+
+
+## Aligned table seam and a runner interval endpoint
+
+- In the [aligned Collatz table equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797430878638729), N=2M±19, and 19 is the possible common nontrivial quotient. [Pinned calculation](https://github.com/eliottcassidy2000/math/blob/d902da1e06afb9dd35bc995545dce4525fb8925d/research/collatz-table-overlap-along-arcs-and-the-mod19-seam.md).
+- In an unrelated [older decorrelation-bound replay](https://github.com/eliottcassidy2000/math/blob/b7daf83bacc9c26d4d93d3a4820b1434e38d2a79/05-knowledge/results/lrc_fin_single-block-cover-bound_kps-Sx-wf.out), 19 is the first positive speed of the counterexample family [0,19,…,25] to the quoted wide-implies-cover shortcut. It is a speed label, not a modulus or divisor.
+- Shared integer only.
+
+<!-- provenance: slack-equation:1797430878.638729#19 -->
