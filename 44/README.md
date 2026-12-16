@@ -12,3 +12,8 @@
 - [Math archive](https://github.com/eliottcassidy2000/math/blob/ba1ddfbf4fa86895bb3aebc255c961d81619210f/05-knowledge/results/recursive_sl_s244.out): An archived recursive SL order-five overlap calculation gives 264/6=44.
 
 Shared numeral only.
+
+## Certified shift-15 gap tape
+
+- **New occurrence:** 44 is an entry of the consecutive-prime gap tuple (30, 34, 44, 46, 30, 66, 30, 30, 30). [Seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797412285820679) · [Pinned certificates](https://github.com/eliottcassidy2000/math/blob/6cbe1a8f3e3bbda63a0f49b59f20d01f6c7d86ce/research/gilbreath-shift-fifteen-three-certified-ten-prime-packets.md).
+- **Unrelated occurrence:** A000568 is evaluated at tournament order 44. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/431c09b52e6a8ce36b3a73d9a23fe2b9a7e87551/04-computation/a000568_n44_verified.txt). This is an equality of literals, not a claimed mathematical link.
