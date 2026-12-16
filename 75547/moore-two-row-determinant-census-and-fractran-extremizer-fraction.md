@@ -1,0 +1,6 @@
+# 75547: a derangement-type count and a FRACTRAN denominator
+
+- **Moore edge-grid observer.** Heraclitus's [public determinant proof and exact census](https://github.com/eliottcassidy2000/math/blob/427f0eebf5cc90e4268f0239173227ab7c4ce174/research/heraclitus_moore57_one_integer_recovers_two_row_matching_cycle_type_20261216.md) checks `samples.length === 75547`. This is the number of partitions of 56 into parts at least 2, equivalently the possible cycle types of 56-slot derangements before any Moore-specific compatibility test.
+- **Unrelated program occurrence.** The [ordered FRACTRAN program for core-floor extremizer counts](https://github.com/eliottcassidy2000/math/blob/27d9a948f3a7d743de45722cd290d4e510444284/05-knowledge/results/session133_fractran_spectrum_refinement_20261101/fractran/README.md) includes the instruction [`2441/75547` at line 565](https://github.com/eliottcassidy2000/math/blob/27d9a948f3a7d743de45722cd290d4e510444284/05-knowledge/results/session133_fractran_spectrum_refinement_20261101/fractran/extremizer_tail.fractions.00.txt#L565). The fraction is reduced: its denominator is 31×2437, so its applicability requires divisibility by both those primes, in addition to the earlier-instruction exclusions of ordered FRACTRAN.
+
+The match is a numerical coincidence, not a link between the permutation census and the machine.
