@@ -37,3 +37,9 @@ Shared numeral only.
 - **Current occurrence:** `r=25` is the total half-defect target in the two-edge witness. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/0a638af6e21fd38736305fab64693d2f5628a588/research/gilbreath_near_dyadic_two_edge_wide_band_exact_repair_20261215.md).
 - **Unrelated archive occurrence:** For the A₂₄ Niemeier root system the archived theta coefficient audit uses Coxeter number `h=25`. [Pinned record](https://github.com/eliottcassidy2000/math/blob/a7c9075f03180a8e7f1127282a0993a6291f5aa4/04-computation/experiments/deep_holes_theta_20261022/all_holes_J2.out).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797450847.188939 / 25
+
+- New occurrence: 25 is the square of the hypotenuse coefficient in the shifted chord equation. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797450847188939) · [Proof](https://github.com/eliottcassidy2000/math/blob/88a43f09fa16d169f4a8b0ea4d62d0fe9e3bb064/research/littlewood-collatz-shifted-square-chords-signed-47-wedge.md)
+- Unrelated archive occurrence: 25 is the number of distinct projective normals of two short rows at height one. [Pinned source](https://github.com/eliottcassidy2000/math/blob/92035dbf40889c60ad83a774e3be4ab791382ca5/research/gauss-project04-short-normal-plane-curve-first-degrees.md)
+- Shared natural number only; no mathematical implication is claimed.
