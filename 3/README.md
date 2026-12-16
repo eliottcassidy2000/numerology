@@ -650,3 +650,9 @@ Shared numeral only.
 - **Type:** shared numeral only. No dynamical or graph-theoretic implication is asserted.
 
 <!-- archive-occurrence: collatz-entropy-log-base-three--petersen-degree-three -->
+
+## 1797404800.137169 / 3
+
+- [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797404800137169): a=3 is a half-gap translation in the sharp sixth-gap CRT cover.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/commit/ef09a0ffb3e291084b4043466acac3a13ee8f489): The independent Boolean carry model groups its orientation variables into three pairs. Here 3 counts groups, not a translation.
+- Shared numeral only, not a mathematical implication.
