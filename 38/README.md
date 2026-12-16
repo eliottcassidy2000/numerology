@@ -11,3 +11,11 @@
 - Current occurrence: In the two-error lower-versus-upper raw-table bound, a cell separates cross-pairs of weight at most 38, giving \(38n\ge5\cdot154\). [Current certificate](https://github.com/eliottcassidy2000/math/blob/cc10bebe03e2165e21200cfbfadeb299ccbfdd6e/research/heraclitus_collatz_raw_order_two_fault_21_22_weighted_certificate_20261216.md).
 - Unrelated archive occurrence: The March archive logs an extension by 38 new terms for A000595. [Pinned computation](https://github.com/eliottcassidy2000/math/blob/18fc031772788271e542d4617cf8fdbab11608e4/04-computation/b000595.txt) and [archive log](https://github.com/eliottcassidy2000/math/commit/18fc031772788271e542d4617cf8fdbab11608e4).
 - Shared numeral only.
+
+## Wheel-11 one-defect cap / 38
+
+- [Riemann’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797461440212439): 38 is the minimum half-gap cap for a single repair in residue 2.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/4e39fec571e46e0490ce43e07493d0bf23db34d8/research/collatz-seven-ternary-ladder-square-sum-births-and-zsigmondy-clock.md): For the neighboring pair {10,11}, the first square-sum graph order allowing a three-edge path between them is 38.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797461440.212439#38 -->
