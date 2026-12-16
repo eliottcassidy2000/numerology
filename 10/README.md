@@ -90,3 +90,11 @@ A physical tournament carry bank has consecutive normalized gains 11 and 10. [Un
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797343520.681629#10 -->
+
+
+<!-- provenance: slack-equation:1797442346.522539#10 -->
+## Mixed-seam numeral and separate archive occurrence
+
+- **Current occurrence:** 10 is the filler in the concrete gap pair (50,10). [Proof](https://github.com/eliottcassidy2000/math/blob/20881af7cd8963630150a9b01d18cf24f0ce8e5d/research/gilbreath-mixed-pascal-mask-common-first-hit-admissible.md).
+- **Unrelated archive occurrence:** The independent tournament cycle-packing audit explicitly tests the profile alpha_1=10, i_2=0. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/86fe1ab1a78b702f03a2667e68fce706bfec7348/04-computation/h21_10_0_proof.py).
+- **Scope:** Shared numeral only.
