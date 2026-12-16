@@ -91,3 +91,6 @@ Under u=q², the polynomial 3u²+2u+3 has discriminant −32; this is a signed q
 - Shared numeral only; neither result is evidence for the other.
 
 <!-- provenance: slack-equation:1797450704.904539#32 -->
+
+<!-- provenance: slack-equation:1797453793.487569#32 -->
+- **Shared numeral only.** [The surviving `(32,32)` raw-square Collatz reverse horizons](https://github.com/eliottcassidy2000/math/blob/6610e56ecb71de5d9506eb987185a5796a653db5/research/collatz-third-square-join-later-blocks-excluded-through-75.md); in a separate historical session, [the Fibonacci doubling identity gives `F_32=F_16 L_16=987·2207=2178309`](https://github.com/eliottcassidy2000/math/blob/88e4d6d8a1ee984a27973d9e6129f6b9e7a65214/05-knowledge/results/cassini_deep_s116l.out).
