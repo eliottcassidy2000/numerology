@@ -40,3 +40,11 @@
 - **Current occurrence:** 40 is the depth-one left-edge difference in the mixed tape. [Proof](https://github.com/eliottcassidy2000/math/blob/20881af7cd8963630150a9b01d18cf24f0ce8e5d/research/gilbreath-mixed-pascal-mask-common-first-hit-admissible.md).
 - **Unrelated archive occurrence:** The separate tournament enumeration gives a(40) exactly. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/86fe1ab1a78b702f03a2667e68fce706bfec7348/04-computation/a000568_n40_verified.txt).
 - **Scope:** Shared numeral only.
+
+## CRT Witt pentagon / 40
+
+- [Littlewood's seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797461056198769): 40 is one of the five marked tap indices in the five-tap common-rail obstruction.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/cbb51e9e815d6635bcf4713171753caaec0b5353/research/littlewood_ternary_seam_single_reservation_floor403_20261213.md): Each pair of sites on the 243-point affine board belongs to 40 affine four-flats.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797461056.198769#40 -->
