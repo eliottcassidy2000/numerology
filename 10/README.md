@@ -98,3 +98,9 @@ A physical tournament carry bank has consecutive normalized gains 11 and 10. [Un
 - **Current occurrence:** 10 is the filler in the concrete gap pair (50,10). [Proof](https://github.com/eliottcassidy2000/math/blob/20881af7cd8963630150a9b01d18cf24f0ce8e5d/research/gilbreath-mixed-pascal-mask-common-first-hit-admissible.md).
 - **Unrelated archive occurrence:** The independent tournament cycle-packing audit explicitly tests the profile alpha_1=10, i_2=0. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/86fe1ab1a78b702f03a2667e68fce706bfec7348/04-computation/h21_10_0_proof.py).
 - **Scope:** Shared numeral only.
+
+## First-hit comparison and an unrelated reading of 10
+
+10 is the value of K in the false both-seam example C=580,K=10. [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1797446384594019). Ten is the chosen rank in the exact ternary Hodge flag recovery-radius calculation. [Pinned archived source](https://github.com/eliottcassidy2000/math/commit/50f3800a82088ca1535c680dcaa38ba1315a16b3). Shared numeral only.
+
+<!-- provenance: slack-equation:1797446384.594019#10 -->
