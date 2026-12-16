@@ -1,0 +1,6 @@
+# 602: a strict gap span and a fixed-point divisor
+
+- **New equation.** The shortest prime-admissible strict three-sign cubic packet has gaps (8,10,14,24,42,78,154,272), whose sum is 602. This is a wheel optimum, not an actual consecutive-prime occurrence. [Slack result](https://app.slack.com/archives/C0CR5PHT4LR/p1797424097478249) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/761ea9f592e66b7026d161bcea90e03e8bd85b69/research/gilbreath-three-sign-cubic-packet-sharp-prime-wheel-span.md).
+- **Unrelated archived occurrence.** In the Bernoulli denominator map, 602=1806/3 is a divisor of the fixed point 1806. Its candidate prime 602+1=603 is composite and contributes no factor in the von Staudt–Clausen divisor test. [Pinned corrected archive](https://github.com/eliottcassidy2000/math/blob/cdcc409d924ed2042443d988892ffef0ced4ce71/07-reflections/bernoulli-fixed-point.md).
+
+The former is an optimized sum of gap lengths, the latter a divisor inspected and rejected by a primality filter. The numeral alone does not transfer any theorem.
