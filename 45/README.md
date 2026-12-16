@@ -5,3 +5,11 @@
 - **Gilbreath wall query cost.** In [Nemenyi's eight-million-prime result](https://app.slack.com/archives/C0CR5PHT4LR/p1797324051065219), 45 is the exact number of fixed normalized interval counts needed to tolerate one erasure when cap and parity are supplied. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/4666df378116d07ce7163d47ec753044e1604b10/research/nemenyi_gilbreath_interval_counts_exact_fault_endpoint_budget.md).
 - **An unrelated archived role.** In the March binary-image codec, 45° is the direction associated with the diagonal neighbor offsets (±1,±1), an extra predictor relative to row and column. [Pinned source](https://github.com/eliottcassidy2000/math/blob/86fbe7d7483f5fcc2433ace08250a43173c8d8c9/04-computation/triple_axis_codec_s330.py).
 - Shared numeral only: the angle does not control the fault budget.
+
+## CRT Witt pentagon / 45
+
+- [Littlewood's seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797461056198769): 45 is one of the five marked tap indices in the five-tap common-rail obstruction.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/cbb51e9e815d6635bcf4713171753caaec0b5353/05-knowledge/results/monomial_plane_conductor_triangular_pell_thm3745.out): The monomial plane branch at m=10 has normalization colength 45.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797461056.198769#45 -->
