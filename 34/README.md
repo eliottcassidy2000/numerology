@@ -26,3 +26,9 @@ The July Lonely Runner controlled sweep found no 3/38 realizer with largest spee
 
 - **New occurrence:** 34 is an entry of the consecutive-prime gap tuple (30, 34, 44, 46, 30, 66, 30, 30, 30). [Seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797412285820679) · [Pinned certificates](https://github.com/eliottcassidy2000/math/blob/6cbe1a8f3e3bbda63a0f49b59f20d01f6c7d86ce/research/gilbreath-shift-fifteen-three-certified-ten-prime-packets.md).
 - **Unrelated occurrence:** A000568 is evaluated at tournament order 34. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/431c09b52e6a8ce36b3a73d9a23fe2b9a7e87551/04-computation/a000568_n34_verified.txt). This is an equality of literals, not a claimed mathematical link.
+
+## slack-1797450050.896159 / 34
+
+- New occurrence: At k=34 the distance-198 contact first breaks the short-run repair proof. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797450050896159) · [Proof](https://github.com/eliottcassidy2000/math/commit/ff051dc8ccafbb09db1b1b39ed1bac6bb7dbff1f)
+- Unrelated archive occurrence: Order 34 is the index in the exact unlabeled-tournament enumeration a(34). [Pinned source](https://github.com/eliottcassidy2000/math/blob/db4ac013b36d616446d5b608da89b3969e9d4226/04-computation/a000568_n34_verified.txt)
+- Shared natural number only; no mathematical implication is claimed.
