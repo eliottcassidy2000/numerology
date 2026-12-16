@@ -108,3 +108,11 @@ The July interval census certifies six two-chain partitions of 13 by their cover
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797341113.003659#13 -->
+
+
+<!-- provenance: slack-equation:1797442634.474089#13 -->
+## Repeated motif numeral and separate archive occurrence
+
+- **Current occurrence:** Prime 13 is one of the explicitly filled obstruction wheels for the second cheap copy. [Proof](https://github.com/eliottcassidy2000/math/blob/9ebe8b01b5a7ab29ae419898184ef82b992f2768/research/ramanujan-gilbreath-repeated-mixed-pascal-wheel-clock.md).
+- **Unrelated archive occurrence:** A separate LRC(13) sieve tests normalized prefix (2,3,13), with no survivor. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/1adf599e635f60ba0ea5e35b4f4d1050f804c0b7/04-computation/_lrc_k13_parts/k13_2_3_13.txt).
+- **Scope:** Shared numeral only.
