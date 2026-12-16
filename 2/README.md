@@ -1206,3 +1206,6 @@ Shared numeral only.
 
 <!-- provenance: slack-equation:1797454986.202599#2 -->
 - **Shared numeral only.** [The unrestricted local obstruction to the length-70 tape reads the third form modulo `31²`](https://github.com/eliottcassidy2000/math/blob/484f97faf568a590c252c6a5726b83f380e0e1d9/research/ramanujan-collatz-length70-unrestricted-kummer-cover-empty-at-31.md); separately, [the tournament master polynomial has `C_I(r,n)=2^{parts(I)} F_f(r)`, marking disjoint odd cycles](https://github.com/eliottcassidy2000/math/blob/a0d56c5607ce0fe302f6ffdbf00736310b995c67/01-canon/theorems/THM-059-universal-master-polynomial.md).
+
+<!-- provenance: slack-equation:1797456581.382879#2 -->
+- **Shared numeral only.** [Euler’s primitive-prime smoothing factor `2^(2m−1)−1`, whose first examples are 7, 31 and 127](https://app.slack.com/archives/C0CR5PHT4LR/p1797456581382879). In the Ferrers guarded-digit model, a prime exponent 2 gives the three reversible blocks `00,01,10` before the guard. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e902889af448c3e84dd6b3887a47cc4b0d78702b/05-knowledge/results/guarded_ternary_ferrers_decimal_metagraph_collatz_20261209.md).
