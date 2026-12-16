@@ -1182,3 +1182,9 @@ Shared numeral only.
 - New occurrence: The coefficient of k in the exact six-spaced repair cost 2k+1. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797450050896159) · [Proof](https://github.com/eliottcassidy2000/math/commit/ff051dc8ccafbb09db1b1b39ed1bac6bb7dbff1f)
 - Unrelated archive occurrence: The modular wedge subtracts the two zero-product axes before quotienting by sign and exchange. [Pinned source](https://github.com/eliottcassidy2000/math/commit/7caf92b55bd87b4aa061854ec162f8e6961ee6f7)
 - Shared natural number only; no mathematical implication is claimed.
+
+## slack-1797450254.433629 / 2
+
+- New occurrence: The degree of the second primitive numerator coordinate, T², in the binary pole example. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797450254433629) · [Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/cfa60ec9395ea5367aadecbb707118c79fc33560/sources/fermat-project04-finite-field-joint-pole-trace-blocking-threshold.md)
+- Unrelated archive occurrence: The 2 in N=2^s−1 sets the dyadic depth for the sparse Rule 90 carry chart. [Pinned source](https://github.com/eliottcassidy2000/math/commit/d47d5701bbe4904ac684638ca5ee17df21dc7f69)
+- Shared natural number only; no mathematical implication is claimed.
