@@ -687,3 +687,9 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - New occurrence: The constant endpoint charge in the exact six-spaced repair cost 2k+1. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797450050896159) · [Proof](https://github.com/eliottcassidy2000/math/commit/ff051dc8ccafbb09db1b1b39ed1bac6bb7dbff1f)
 - Unrelated archive occurrence: The power-map residue class 1 mod 8 has positive sign in the archived mod-40 signed orbit calculation. [Pinned source](https://github.com/eliottcassidy2000/math/commit/eb5cee4bfc2f945c819b610181c8eb2ad06f945d)
 - Shared natural number only; no mathematical implication is claimed.
+
+## slack-1797450254.433629 / 1
+
+- New occurrence: The constant subtracted in the projective point count (q^(j+1)−1)/(q−1). [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797450254433629) · [Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/cfa60ec9395ea5367aadecbb707118c79fc33560/sources/fermat-project04-finite-field-joint-pole-trace-blocking-threshold.md)
+- Unrelated archive occurrence: One accepted transposition per matching pair need not realize the optimal fixed-band Lucas rejection. [Pinned source](https://github.com/eliottcassidy2000/math/commit/cb74af60fdf73663c29acc3253cc82071287d9d1)
+- Shared natural number only; no mathematical implication is claimed.
