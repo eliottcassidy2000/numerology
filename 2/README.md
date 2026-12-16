@@ -1200,3 +1200,6 @@ Shared numeral only.
 - New occurrence: 2 is the exponent on the integer parameter n in the three terms of the chord equation. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797450847188939) · [Proof](https://github.com/eliottcassidy2000/math/blob/88a43f09fa16d169f4a8b0ea4d62d0fe9e3bb064/research/littlewood-collatz-shifted-square-chords-signed-47-wedge.md)
 - Unrelated archive occurrence: 2 is the coefficient in the cycle-space quotient gap 2(n−1). [Pinned source](https://github.com/eliottcassidy2000/math/blob/36bcab2cb43954e8803bd170b9a3ddbdd5368340/00-navigation/S72.md)
 - Shared natural number only; no mathematical implication is claimed.
+
+<!-- provenance: slack-equation:1797453833.143449#2 -->
+- **Shared numeral only.** [The three Smith capacity bins `1+2+3`](https://github.com/eliottcassidy2000/absolute-shtuka/blob/85c3778cf7019a04e87d382079c6ce98f0680b3c/sources/project04-sharp-smith-specialization-budget-hessenberg-realization.md); in a separate historical session, [the graph edge-sum discriminant has vertex-difference exponent `2 c_H(u,v)`, recording twice the codegree](https://github.com/eliottcassidy2000/math/blob/47b525bb9347e92a5ec64be7e5254a0c599e5fe8/01-canon/theorems/THM-2761-graph-edge-sum-discriminant-codegree-factorization-and-graceful-sign-gauge.md).
