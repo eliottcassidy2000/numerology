@@ -20,3 +20,10 @@ This is a shared integer, not an equivalence between the two settings.
 - [Unrelated Bernoulli archive](https://github.com/eliottcassidy2000/math/blob/1a54c5b8d7c83f510cba8d895c39bc7d4bfd905e/07-reflections/bernoulli-hurwitz.md#the-p-adic-correction): prime 43 occurs in the denominator of B_42 by von Staudt–Clausen, since 43−1 divides 42. This is a denominator multiplicative factor, not a graph port.
 
 <!-- provenance: slack-equation:1797185155.262829#43 -->
+
+## Shared Pell phase / 43
+
+<!-- provenance: slack-equation:1797454640.749349#43 -->
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797454640749349): 43 is the least prime ceiling for the exact joint length-67 square sieve.
+- Unrelated occurrence: 43 is the prime base of the 43^5 line in the Orevkov large-symmetric-group census. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/f5d54e9568204aa2fac704031d16ca93f485d79a/research/orevkov-eight-large-symmetric-groups.md).
+- Shared numeral only; no mathematical implication.
