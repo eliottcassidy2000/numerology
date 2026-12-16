@@ -1,0 +1,3 @@
+# 378000: width-eight wheel and unrelated archive result
+
+**Shared numeral only.** The [seminar wheel analysis](https://app.slack.com/archives/C0CR5PHT4LR/p1797447140041109?thread_ts=1797200239.324729&cid=C0CR5PHT4LR) uses the maximum span 378,000 for the five-stem bank. Independently, the [older math archive](https://github.com/eliottcassidy2000/math/blob/11dfe4b6aeced8ea35a555aa57e083c61494f49a/05-knowledge/results/lrc14_clean_root_guard_danger_thirteen_chart_thm2458.out) contains the same numeral as the number of archived three-or-four-support checks. No reduction between the two results is claimed.
