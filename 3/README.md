@@ -696,3 +696,11 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797459648.507329#3 -->
+
+## CRT Witt pentagon / 3
+
+- [Littlewood's seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797461056198769): 3 is tap index, residue prime, and common rail count in the five-tap common-rail obstruction.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/cbb51e9e815d6635bcf4713171753caaec0b5353/05-knowledge/results/perron_toothpick_klein_S315.out): The midpoint toothpick automaton has population 3 at the canonical index 2.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797461056.198769#3 -->
