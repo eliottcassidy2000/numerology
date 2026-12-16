@@ -699,3 +699,6 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - New occurrence: The saving of one in the exact terminal tariff 2k−1. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797450443152519) · [Proof](https://github.com/eliottcassidy2000/math/blob/462e17865d696e51c7a5cfd86c56a38dd8dba959/research/gilbreath-3617-six-step-rail-complete-second-threshold-152.md)
 - Unrelated archive occurrence: The initial binary signal has two monomials, including its constant coefficient 1 in 1+X. [Pinned source](https://github.com/eliottcassidy2000/math/commit/d887872d1df32ab45514b8b8e87a3d94375c49a5)
 - Shared natural number only; no mathematical implication is claimed.
+
+<!-- provenance: slack-equation:1797453748.391759#1 -->
+- **Shared numeral only.** [Skolem’s formal root bound H+1](https://github.com/eliottcassidy2000/absolute-shtuka/blob/2b4d9ec33908c7f3f963e79a5be7f1b692929aa5/sources/heraclitus_project03_skolem_characteristic_radius_and_two_lag_gap.md); in a separate historical session, [tournament antipodal cells satisfy `A[i][j]+A[j][i]=1` for distinct vertices](https://github.com/eliottcassidy2000/math/blob/834df1effe025ada8468e214b50c1be2386ae2af/05-knowledge/results/four_tournament_compression_s307.out).
