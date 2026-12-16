@@ -685,3 +685,6 @@ Shared numeral only.
 
 <!-- provenance: slack-equation:1797453833.143449#3 -->
 - **Shared numeral only.** [The three Smith capacity bins `1+2+3`](https://github.com/eliottcassidy2000/absolute-shtuka/blob/85c3778cf7019a04e87d382079c6ce98f0680b3c/sources/project04-sharp-smith-specialization-budget-hessenberg-realization.md); in a separate historical session, [the marked signed tournament pencil `P(3,1,0)=3A+(J-I)` is one of the tested spectral cases](https://github.com/eliottcassidy2000/math/blob/1aeb87fe0beebf0d38eadd24acd4e34aed16014f/05-knowledge/results/signed_pencil_spectral_monad.out).
+
+<!-- provenance: slack-equation:1797457082.185609#3 -->
+- **Shared numeral only.** [Euler’s forbidden three-link mask patterns {3,5,6} and {1,2,4,7}](https://app.slack.com/archives/C0CR5PHT4LR/p1797457082185609). Independently, A different chessboard construction reads 3-adic valuation shells as the rings of its loosened Collatz walk. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/9f5abf3a3b675219e5303b478c4c017ce6c26b77/05-knowledge/results/chessboard_weave_20261006.md).
