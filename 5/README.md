@@ -379,3 +379,11 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797462295.847599#5 -->
+
+## Arithmetic progression of marked starts / 5
+
+- [Euler’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797463850582919): The denominator 5 appears in the marked-start cutoff 3/5.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/bb92f14ad15479ebf40d857e5064c118af4798b4/04-computation/kappa6_analysis.py): The old Kaprekar quotient has numerator 80=16·5, with exactly one factor of 5.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797463850.582919#5 -->
