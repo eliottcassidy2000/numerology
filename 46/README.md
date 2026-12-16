@@ -24,3 +24,10 @@
 
 - **New occurrence:** 46 is an entry of the consecutive-prime gap tuple (30, 34, 44, 46, 30, 66, 30, 30, 30). [Seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797412285820679) · [Pinned certificates](https://github.com/eliottcassidy2000/math/blob/6cbe1a8f3e3bbda63a0f49b59f20d01f6c7d86ce/research/gilbreath-shift-fifteen-three-certified-ten-prime-packets.md).
 - **Unrelated occurrence:** the A246107 partition replay records n=46 with 116,127 partitions. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/431c09b52e6a8ce36b3a73d9a23fe2b9a7e87551/04-computation/a246107_stderr.log). This is an equality of literals, not a claimed mathematical link.
+
+## Cauchy: joint lag radius exclusion, 46
+
+<!-- provenance: slack-equation:1797453877.970579#46 -->
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797453877970579): 46 is the numerator of the radius 46/25 ruled out by joint incompatible-lag energy.
+- Unrelated occurrence: The marked-chamber audit of the six-wall Segre flop-gallery arrangement found swap diameter 15 at each of its 46 starting chambers. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/fc888711636ba493a6a9066a02b1120edf9282e6/research/segre-flop-gallery-square-detours.md).
+- Shared natural number only; no mathematical implication.
