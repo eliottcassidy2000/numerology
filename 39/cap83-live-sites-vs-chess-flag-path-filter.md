@@ -1,0 +1,3 @@
+# 39: live sites and a chess-flag path filter
+
+Shared numeral only, not a theorem. The [seminar wheel count](https://app.slack.com/archives/C0CR5PHT4LR/p1797416101989159?thread_ts=1797200239.324729&cid=C0CR5PHT4LR) uses 39 live interior sites before the clean prime tail. The unrelated [chess-flag tournament construction](https://github.com/eliottcassidy2000/math/blob/f869795a9d8385341a94a4a951b60b44d26f9c3b/05-knowledge/results/chess_39_aliquot_40_marked_41_binary_grid_20261208.md) leaves 39 Hamiltonian paths after filtering only the simultaneous use of two named arcs, not by a divisor wheel or by deleting either arc.
