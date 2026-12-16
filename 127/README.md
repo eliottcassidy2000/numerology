@@ -28,3 +28,6 @@
 - Seminar occurrence: 127 belongs to the exact label triple (127, 131, 139) for the one-choice Ferrers inverse row. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797405412201819) · [Pinned derivation](https://github.com/eliottcassidy2000/absolute-shtuka/blob/a3fab79529eeeb63dafbdc2ec50e44d7e9397665/sources/ferrers-carry-exact-height-with-null-local-reserve.md).
 - Unrelated archive occurrence: The tournament tower core has trans(T127) = 15 in the archived order-127 head-to-head computation. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/1fa43cdd748d2f5a295408cc233eef000e8a9161/04-computation/paley127_baseline_kps2.py).
 - Shared numeral only; no mathematical implication asserted.
+
+<!-- provenance: slack-equation:1797456581.382879#127 -->
+- **Shared numeral only.** [Euler’s primitive-prime smoothing factor `2^(2m−1)−1`, whose first examples are 7, 31 and 127](https://app.slack.com/archives/C0CR5PHT4LR/p1797456581382879). In the separate Collatz common-endpoint gate, 127 available slots support exactly five optional gates when all other bits are zero. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/bc4488bca5dcd14490db86ef8b665c02e91dfc65/research/collatz_27_127_common_endpoint_gate_cube_rule90_20261214.md).
