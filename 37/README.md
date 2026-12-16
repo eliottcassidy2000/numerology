@@ -31,3 +31,9 @@ Same number, different roles: arithmetic tests around a boundary versus vertices
 - [Math archive](https://github.com/eliottcassidy2000/math/blob/e4f480fa1088714a08994d95f7f9facc52509c3a/05-knowledge/results/prime_gap_horizon_golden_pisano_p2qr_20261209.md): The mod-30 prime-ending wheel assigns a J₃₇ current between endings 3 and 7.
 
 Shared numeral only.
+
+## slack-1797398307.756059 / 37
+
+- New occurrence: 37 is the coefficient of distance in the 30-wrap odd-distance lower bound `8n ≥ 37d + 5`. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797398307756059?thread_ts=1797393372.888879&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/99833cb142b2863c6d2b06982746f38b19a32079/research/collatz-thirty-wrap-odd-distance-parity-surcharge-and-sharp-forty-three.md).
+- Unrelated archive occurrence: In the Schur-count versus BONF5 census, the row with Schur count 2 and BONF5 −0.74007 has minimum speed 37. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/03052758783ebffe81d602e0d6b46ff54865864d/05-knowledge/results/schur_bonf5_opus_S370.out).
+- Shared numeral only: weighted code distance versus minimum speed in an additive census.
