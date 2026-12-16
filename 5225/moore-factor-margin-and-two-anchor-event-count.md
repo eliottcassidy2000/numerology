@@ -1,0 +1,6 @@
+# 5225: common-cut margin and two-anchor event tally
+
+- In the [conditional common-cut argument](https://github.com/eliottcassidy2000/math/blob/62ef08815c26a8f8cd3db1837148ca07485e8c42/research/moore57-factor-common-cut-spectral-margin.md), 5225 is a lower bound on all cuts with both shores at least 301 in one complementary 29-factor of a hypothetical Moore-57 graph. A [later simultaneous bound](https://github.com/eliottcassidy2000/math/blob/3a63e7721aaf91ff1e754fd88f809908b94e686b/research/moore57-complementary-factors-uniform-expansion.md) strengthens the margin.
+- The [older two-anchor experiment](https://github.com/eliottcassidy2000/math/blob/6b484f7fe412defac7ad1ed5217860cd56c5cdc5/04-computation/experiments/twoanchor_20261007/km_analysis.out) reports 5225 events at R=2, T=16 in its product-law comparison, with reported ratio 1.11. The [analysis script](https://github.com/eliottcassidy2000/math/blob/6b484f7fe412defac7ad1ed5217860cd56c5cdc5/04-computation/experiments/twoanchor_20261007/km_analysis.py) computes the reported tally as the integer part of q_R times 20,000. This is an experimental tally, not a universal hitting-time constant.
+
+There is no asserted connection between the graph cut and the two-anchor count.
