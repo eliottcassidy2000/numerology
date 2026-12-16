@@ -1176,3 +1176,9 @@ Shared numeral only.
 2 is the degree of the example pencil, and one of its caps. [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1797447043151969). The archived aliquot-20 balance has the complementary divisor pair (2,10). [Pinned archive](https://github.com/eliottcassidy2000/math/commit/aa1071ebccbd8e7498f9f559f364ed6176ae9745). Shared numeral only.
 
 <!-- provenance: slack-equation:1797447043.151969#2 -->
+
+## slack-1797450050.896159 / 2
+
+- New occurrence: The coefficient of k in the exact six-spaced repair cost 2k+1. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797450050896159) · [Proof](https://github.com/eliottcassidy2000/math/commit/ff051dc8ccafbb09db1b1b39ed1bac6bb7dbff1f)
+- Unrelated archive occurrence: The modular wedge subtracts the two zero-product axes before quotienting by sign and exchange. [Pinned source](https://github.com/eliottcassidy2000/math/commit/7caf92b55bd87b4aa061854ec162f8e6961ee6f7)
+- Shared natural number only; no mathematical implication is claimed.
