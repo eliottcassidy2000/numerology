@@ -1132,3 +1132,9 @@ Shared numeral only.
 - New occurrence: The exponent 2 squares the expected retained fraction for independent random banks. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/8ece98298f0d85028c2db2236fb9668a82c6e5f4/research/reconnection-rotating-pools-projector-overlap.md).
 - Unrelated archive occurrence: The archived tournament determinant question has coefficient 2 in det(I+2A). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/92901c5f2c595fb3a4ee179df9895bb6a3ad3a7d/04-computation/perfect_square_det.py).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797386119.369309 / 2
+
+- New occurrence: The interval-loss identity uses 2 as the coefficient of the interval mass and the sum of adjacent minima. [Public mathematical context](https://github.com/eliottcassidy2000/math/blob/4767d2729512ee10645c81305daf3ce01a0615c8/research/gilbreath-staggered-loss-endpoint-graph.md).
+- Unrelated archive occurrence: The March tournament transfer-matrix note derives d²+d−1=0 for a repeated eigenvalue; 2 is the exponent of d. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/01-canon/theorems/THM-224-golden-exceptional-points.md).
+- Shared numeral only; no mathematical relationship is claimed.
