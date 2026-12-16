@@ -116,3 +116,11 @@ The July interval census certifies six two-chain partitions of 13 by their cover
 - **Current occurrence:** Prime 13 is one of the explicitly filled obstruction wheels for the second cheap copy. [Proof](https://github.com/eliottcassidy2000/math/blob/9ebe8b01b5a7ab29ae419898184ef82b992f2768/research/ramanujan-gilbreath-repeated-mixed-pascal-wheel-clock.md).
 - **Unrelated archive occurrence:** A separate LRC(13) sieve tests normalized prefix (2,3,13), with no survivor. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/1adf599e635f60ba0ea5e35b4f4d1050f804c0b7/04-computation/_lrc_k13_parts/k13_2_3_13.txt).
 - **Scope:** Shared numeral only.
+
+## Fermat quartic residue field and a circulant tournament calculation
+
+**Shared numeral only.** The canonical-image blind class for the Fermat quartic equation over F₁₃ has 32 directions. [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/b02d18db84c62c810883f01138e9f15b7d1c4bf1/sources/project04-canonical-pencil-blind-locus-and-test-budget.md)
+
+The unrelated March circulant experiment reports an empirical positive correlation between Hamilton-path count and additive energy at order p=13, in contrast with its p=7 sample. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/53f8ad9dfa7175125625d8250c4a598bcb227cc5)
+
+<!-- provenance: slack-equation:1797443411.836889#13 -->
