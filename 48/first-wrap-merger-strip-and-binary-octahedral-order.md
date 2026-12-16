@@ -1,0 +1,6 @@
+# 48: a widened Collatz strip and a double cover of the octahedral rotation group
+
+- In the [one-wrap exact-merger construction](https://github.com/eliottcassidy2000/math/blob/8a14374f9e22d87104e2c7bb9124d288d782ebd9/research/collatz-one-wrap-arbitrary-fault-order-recovery.md), multiplying the first unhalved update by 4 adds two initial halvings on each history. The two histories retain their break counts while the first-wrap table-order gap changes from 12 to 48. For two faults that extra room holds five distinct products at a common threshold.
+- In the earlier [Fano–Leech–Moore chiral-flags notes](https://github.com/eliottcassidy2000/math/blob/03052758783ebffe81d602e0d6b46ff54865864d/05-knowledge/results/fano_leech_moore_chiral_flags_20261203/README.md#L7), the 24 proper rotations of a cube or octahedron lift under unit-quaternion conjugation to the binary octahedral group of order 48. The kernel is the central two-element subgroup, rather than an extra spatial rotation.
+
+Numerical echo, not a map. The factors count different operations: two additional halvings stretch the arithmetic first-strip gap by four; quaternion conjugation gives a two-to-one group map from lifts to spatial rotations.
