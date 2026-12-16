@@ -15,3 +15,8 @@ Shared numeral only.
 
 - [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797401998831209): the order bound is 30 in the rational exact-distance spectrum.
 - [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/207743046984f6bf79d15ea55189ac1068c0dc10/research/square_sum_frozen_prime_bank_private_exit_gram_20261213.md): 30 is one of the three square roots of the private-exit edge sums in a square-sum frozen-prime graph.
+
+## Certified shift-15 gap tape
+
+- **New occurrence:** 30 is an entry of the consecutive-prime gap tuple (30, 34, 44, 46, 30, 66, 30, 30, 30). [Seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797412285820679) · [Pinned certificates](https://github.com/eliottcassidy2000/math/blob/6cbe1a8f3e3bbda63a0f49b59f20d01f6c7d86ce/research/gilbreath-shift-fifteen-three-certified-ten-prime-packets.md).
+- **Unrelated occurrence:** the exact paired-norm comparison vector includes 30. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/431c09b52e6a8ce36b3a73d9a23fe2b9a7e87551/session197/paired-norm/PROOF.md). This is an equality of literals, not a claimed mathematical link.
