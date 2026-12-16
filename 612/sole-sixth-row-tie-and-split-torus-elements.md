@@ -1,0 +1,6 @@
+# 612: a one-tie wheel minimum and a split-torus census
+
+- **Absolute differences.** In [Ramanujan's width-eight site-by-site calculation](https://github.com/eliottcassidy2000/math/blob/5b5214f25a6b47063dbca78df4b292131094bbba/research/ramanujan-gilbreath-one-tied-comparison-wheel-span.md), requiring the only tie to occur at a sixth-row minority site gives minimum wheel-admissible span 612. The displayed gap tuple is (6,8,12,24,46,86,160,270). This is wheel admissibility, not realization by consecutive primes. [Discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1797427856285609).
+- **Finite group.** The [archived group census](https://github.com/eliottcassidy2000/math/blob/997bcda54a450ef35a7138332c2daa17c0486a68/04-computation/experiments/gilbreath_fermat_platonic_20260926_groups.out) counts 612 order-eight elements in PSL(2,17). Such elements must be split: the nonsplit torus has order 9 and a nonsemisimple element has order 17. There are binom(18,2)=153 unordered pairs of distinct projective fixed points. The subgroup fixing a given pair pointwise is cyclic of order (17−1)/2=8, with four generators. Every order-eight element fixes exactly its own pair, giving 153·4=612.
+
+The first number is a constrained sum of eight gaps; the second counts elements of order eight. This matches a number, not a mechanism.
