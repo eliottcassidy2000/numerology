@@ -1,0 +1,6 @@
+# 562: reserve primes and tournament homology samples
+
+- [Shift-15 reserve/read frontier](https://github.com/eliottcassidy2000/math/blob/2e6fcef1370cdbc0cfda7006b5b22f257f07118c/research/gilbreath-shift-fifteen-joint-two-false-flag-frontier.md): with four actual bucket losses and two false reports, 562 extra reserve primes is the first budget in the four pinned completion model admitting six once-only reads. At 561 the optimum is nine adaptive or eleven fixed, and at 563 it is zero.
+- [Earlier tournament seesaw sample](https://github.com/eliottcassidy2000/math/blob/5bc3ea29025405f21f55cab619fefeddf37cbad1/05-knowledge/results/seesaw_large_sample.out): among the 3,000 eight-vertex samples in the reported calculation, 562 had third Betti number exactly one. Including the single sample with third Betti number two raises the count with positive third Betti number to 563. None of those samples had positive first Betti number.
+
+**Numerical echo only.** One count is the size of an optimized supply of named primes; the other is a frequency in a specific homology experiment. Even the consecutive pair 562/563 has different mechanisms: adding a reserve option versus relaxing an observed Betti-value filter. No bijection or universal tournament assertion follows.
