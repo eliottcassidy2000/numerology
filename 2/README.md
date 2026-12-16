@@ -1154,3 +1154,11 @@ Shared numeral only.
 - **Current occurrence:** The exact marked-shift fault budget has coefficient 2 on the number of lies and constant 2. [Proof](https://github.com/eliottcassidy2000/math/blob/3745925df38dda58368eeb117252f09bcaa0bd6f/research/collatz-pell-folded-relay-all-precision-two-shift-fault-budget.md).
 - **Unrelated archive occurrence:** An independent exact LRC(13) sieve reports the ordered prefix `(2,5,8)` with no survivor. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/5593eaf8d5f76246eb78f2c93e02a8ba526f970a/04-computation/_lrc_k13_parts/k13_2_5_8.txt).
 - **Scope:** Shared numeral only.
+
+
+<!-- provenance: slack-equation:1797439975.616279#2 -->
+## Second-order catalogue correction and an unrelated length formula
+
+- **Current occurrence:** The leading relative correction for extra spare labels uses the inverse square of depth, 1/(e d²). [Proof](https://github.com/eliottcassidy2000/math/blob/0b89c0450b7093920bbe713620ff2010fb2f483a/research/gilbreath-deletion-catalogue-uniform-spares-and-second-order.md).
+- **Unrelated archive occurrence:** An archived quarter-circle calculation gives the axis-parallel staircase length exactly 2R at radius R, independent of the number of steps. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/98f8f343610795f6fe5de3d2393cfebdbd0898ee/05-knowledge/results/staircase_paradox_s339.out).
+- **Scope:** Shared numeral only.
