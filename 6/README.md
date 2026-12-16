@@ -295,3 +295,11 @@ Shared numeral only.
 - [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797404800137169): a=6 is a half-gap translation in the sharp sixth-gap CRT cover.
 - [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/commit/ef09a0ffb3e291084b4043466acac3a13ee8f489): The independent Boolean carry model starts with six orientation bits. Here 6 counts Boolean variables, not a translation.
 - Shared numeral only, not a mathematical implication.
+
+
+<!-- provenance: slack-equation:1797438652.474389#6 -->
+## A Pell relay numeral and an unrelated archive occurrence
+
+- **Current occurrence:** Coefficient in the exact Pell period 6·523. [Proof](https://github.com/eliottcassidy2000/math/blob/b88a414cf31404ab6503efc4d18482fac82a852a/research/collatz-pell-3137-relays-first-live-523-digit.md).
+- **Unrelated archive occurrence:** An LRC(14) exact check separately enumerates the normalized modular-prefix fixture (4,6,9), with no survivor. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2ea0220b4d248e855358a60af07ecea3489bceb8/04-computation/_lrc_k13_parts/k13_4_6_9.txt).
+- **Scope:** Shared numeral only.
