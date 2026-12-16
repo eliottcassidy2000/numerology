@@ -75,3 +75,11 @@ In the November order-cover problem for exponential forms, Selfridge’s coverin
 - [Seminar occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797286507072789): width 36 supports Selfridge's arithmetic cover but the nearest-neighbor Rule 90 symbol fails the lift equation modulo 8.
 - [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/d08bc52667611d0a1b7806b07142f2aacdc87247/05-knowledge/results/dihedral_tournament.out): 36 is the number of independent degree-two pair coefficients in the interval-side Walsh comparison (the dihedral side has 4).
 - Shared numeral only.
+
+## Distinct Sudoku gauge bank / 36
+
+- [Euler’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797464033799279): 36 is the maximum distance under unique named probes.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/e4239e02f0728fbbbae6b2c122f333019731987f/research/beal-genus-four-jacobian-two-elliptic-twists.md): The singularity comparison has a 36-element monodromy group acting on the 3-torsion of the j=1728 elliptic curve.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797464033.799279#36 -->
