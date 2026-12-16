@@ -681,3 +681,9 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 1 is the lower cap in Hardy's residue-sensitive assignment example. [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1797447043151969). The archived toothpick-reroute proposal uses 1 as the additive constant of its progression a=7m+1, not as a truncation budget. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/b2baf1db368c1bd620827114c0f7329a445d7b4e). Shared numeral only.
 
 <!-- provenance: slack-equation:1797447043.151969#1 -->
+
+## slack-1797450050.896159 / 1
+
+- New occurrence: The constant endpoint charge in the exact six-spaced repair cost 2k+1. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797450050896159) · [Proof](https://github.com/eliottcassidy2000/math/commit/ff051dc8ccafbb09db1b1b39ed1bac6bb7dbff1f)
+- Unrelated archive occurrence: The power-map residue class 1 mod 8 has positive sign in the archived mod-40 signed orbit calculation. [Pinned source](https://github.com/eliottcassidy2000/math/commit/eb5cee4bfc2f945c819b610181c8eb2ad06f945d)
+- Shared natural number only; no mathematical implication is claimed.
