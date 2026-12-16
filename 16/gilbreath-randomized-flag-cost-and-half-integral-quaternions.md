@@ -1,0 +1,3 @@
+# 16: randomized flag cost and tetrahedral half-units
+
+The [pinned randomized flag result](https://github.com/eliottcassidy2000/math/blob/588171c7dd1d3f749d913f9e359fc7a66e469f3e/research/gilbreath-shift-fifteen-randomized-six-flag-reader.md) gives minimax expected cost 16/3 with zero error against a report fixed before the reader's random seed. Independently, the [binary tetrahedral description](https://github.com/eliottcassidy2000/math/blob/2e6fcef1370cdbc0cfda7006b5b22f257f07118c/07-reflections/the-correct-dimensions.md) has 16 half-integral unit quaternions, one for each sign vector in (±1±i±j±k)/2. The numerator and group-element count share a numeral, not an implication.
