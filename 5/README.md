@@ -329,3 +329,10 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - New occurrence: 5 is the first failing exponent π⁵ in that example. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797371230472989?thread_ts=1797299067.437509&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/6a34819a61e89605810bec2c9c1f6886eaea7338/sources/hardy-projective-symplectic-ramified-sign-gate-and-counts.md).
 - Unrelated archive occurrence: The two-grid class-number criterion has d=5 among its exact cases d=5,13,37. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b651bd5ea0f7183952696c4fa8e56cc338948714/05-knowledge/results/two_grids_ring_or_ideal_class_13_37_20261027.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Shared Pell phase / 5
+
+<!-- provenance: slack-equation:1797454693.740949#5 -->
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797454693740949): 5 is the first prime in Hadamard's length-75 shared-parity veto, admitting only an odd Pell exponent.
+- Unrelated occurrence: The Fermat reduction in the eight-plane calculation is over the residue field of size 5; the first lift is then studied mod 25. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/f5d54e9568204aa2fac704031d16ca93f485d79a/research/hodge-eight-plane-exact-q5-plane-census.md).
+- Shared numeral only; no mathematical implication.
