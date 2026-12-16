@@ -363,3 +363,11 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797461056.198769#5 -->
+
+## 5 in the short Witt rail window and a hexagonal triangle ratio
+
+- Witt occurrence: at odd precision for p=2, the early exception uses the cutoff `5M/2 ≤ D < 3M`. [Research thread](https://app.slack.com/archives/C0CR5PHT4LR/p1797460958830449) and [exact rail formula](https://github.com/eliottcassidy2000/math/blob/276c1f1b7cc346bc22532cf58ba99aeac6c10a2e/research/rh-witt-rail-count-closed-form-and-direct-coloring.md).
+- Unrelated archive occurrence: the consecutive-hexagonal Pythagorean-leg ratio is integral only at the branch parameter `r=5`, giving `220/20=11`. [Pinned triangle calculation](https://github.com/eliottcassidy2000/math/blob/c01b515cd3ba067b58de2163c9a034a6ba036dc6/05-knowledge/results/two_21_leg_triangles_hexagonal_pell_20261203/README.md).
+- Shared numeral only. One 5 is a degree cutoff coefficient, the other is an integer geometric parameter.
+
+<!-- provenance: slack-equation:1797460958.830449#5 -->
