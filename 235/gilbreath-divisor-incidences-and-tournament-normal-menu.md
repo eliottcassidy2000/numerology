@@ -1,0 +1,6 @@
+# 235: divisor incidences versus a tournament normal menu
+
+- [Shift-15 reserve certificate](https://github.com/eliottcassidy2000/math/blob/6b2f372286dbd119ca8ed0e1b1e9a786faee37be/research/gilbreath-shift-fifteen-560-reserves-with-zero-flags.md): one pinned cap-109 CRT class has 235 original site–divisor incidences over 161 interior sites. To survive four deleted buckets it needs 570 more incidences, with ten double-cover primes saving ten labels. The resulting 560-prime zero-read reserve is exact for that base class, not a global optimum or a ten-prime occurrence.
+- [Earlier tournament compiler, §5](https://github.com/eliottcassidy2000/math/blob/3289ce7fb9158a13a46e339f68ee5732fe0362c2/session201/central-arithmetic/PROOF.md#5-boundary-absorption-and-the-235-word-normal-menu): the length-at-most-eight central-word menu retains 235 representatives after absorbing exposed O/Z boundary blocks into endpoint unit indices. The length counts are 1,1,1,1,3,8,21,55,144. The reduction preserves the union of attainable values, not graph isomorphism.
+
+**Numerical echo.** One 235 counts every contact, including competing contacts with the same site. The other counts precisely what survives a reduction of descriptions. Their juxtaposition is a reminder to specify whether a certificate prices contacts or representatives; no bijection is asserted.
