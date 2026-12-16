@@ -642,3 +642,11 @@ Shared numeral only.
 - New occurrence: The abstract reflection obstruction begins its two half-tapes with (3,1,…) and (1,…,3); 3 is the distinguished endpoint height. [Public mathematical context](https://github.com/eliottcassidy2000/math/blob/11d11d4faff67ab893faa240136588091eea6a35/research/ramanujan_gilbreath_two_width_overlaps_and_oriented_wall.md).
 - Unrelated archive occurrence: The July Pfaffian spectrum classifies the n=4 values |Pf|∈{1,3}; 3 is the larger attained absolute Pfaffian. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/01-canon/theorems/THM-1475-the-pfaffian-is-the-odd-function-and-its-spectrum-has-gaps.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Collatz interval occupancy / unrelated pentagonal archive
+
+- **Current occurrence:** The translated-interval Collatz exponent is H₂(log₃ 2); 3 is the base of the inner logarithm. [Pinned public proof](https://github.com/eliottcassidy2000/math/blob/f424d5cdf976e4ae06a9d949f4a7812c0aaeab7d/research/collatz-recursive-occupancy-entropy-threshold.md).
+- **Unrelated archive occurrence:** In the archive's generalized Petersen construction, adding the matching to the two cycles produces the degree-3 Moore graph at N=5. Here 3 counts neighbors, not a multiplier. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/098fffc807ebc2d7f8c5d31e499bd79d9bbebfb7).
+- **Type:** shared numeral only. No dynamical or graph-theoretic implication is asserted.
+
+<!-- archive-occurrence: collatz-entropy-log-base-three--petersen-degree-three -->
