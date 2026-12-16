@@ -16,3 +16,9 @@
 - New occurrence: 2048 is the width in the newest-pivot minimum common row-count example. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797368961298299?thread_ts=1797200239.324729&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/551f9f0724acf279808cca8254823b78615b6292/research/gilbreath-terminal-collar-borrow-interval-rank-budget.md).
 - Unrelated archive occurrence: The archived H mod 32 census gives the uniform comparison count as exactly 2048 in each displayed residue. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/01689ee7015c60827a340f47f0202246a3a251ba/05-knowledge/results/overnight_s3.out).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797394854.993759 / 2048
+
+- New occurrence: In the named Collatz neutral-core return law, 2048 is the base of the dyadic legality factor `2048ᴺ·Qᵈ/gcd(Qᵈ,H)`. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797394854993759?thread_ts=1797393372.888879&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/9ad197cc6b44846eb0697dc25f8785c7268ac17c/research/collatz-named-return-product-height-and-compatibility.md).
+- Unrelated archive occurrence: The AMM Rule A adjoint-horizon check fixes `R=2048` and separates the terminal failure at offset 37 from survival at 38. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6b095eec591b2c751c786e2664c1f5c84379193f/05-knowledge/results/amm12592_r2048_terminal_failure_adjoint_horizon_thm3601.out).
+- Shared numeral only: a Collatz dyadic denominator base versus an AMM verification radius.
