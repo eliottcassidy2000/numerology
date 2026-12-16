@@ -1220,3 +1220,11 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797459648.507329#2 -->
+
+## CRT Witt pentagon / 2
+
+- [Littlewood's seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797461056198769): 2 is tap index and local rail count (also a residue prime) in the five-tap common-rail obstruction.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/cbb51e9e815d6635bcf4713171753caaec0b5353/05-knowledge/results/root_change_local_factors_20261107/README.md): The archived ordinal-tournament word model keeps exactly two J-marks for its fixed-length membership equation.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797461056.198769#2 -->
