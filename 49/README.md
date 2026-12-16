@@ -19,3 +19,10 @@ An exact July dyadic danger cover at level 7 has 49 intervals. [Pinned evaluator
 - [Marked Smith examples](https://github.com/eliottcassidy2000/math/blob/5d6ae6b5cfe6c86e4cdd8a65b0701b1ba613bde3/research/marked-smith-clock-minimal-rank-sixth-and-smaller-delays.md): the different centered triples use the common Eisenstein norm 49 = 7² = 3² + 3·5 + 5², matching second moments without matching sixth moments.
 - [Pinned tournament archive](https://github.com/eliottcassidy2000/math/blob/9f80e754ded6c63b4ecaf569dac90d565cfb2f8d/01-canon/theorems/THM-472-tournament-hadamard-ceiling.md): each of the seven principal six-vertex minors of the Paley tournament QR_7 has squared Pfaffian 49.
 - Shared numeral only; the two equalities have different mechanisms.
+
+## Exact Lean carry and a signed Fourier denominator
+
+<!-- provenance: slack-equation:1797405913.412879#49 -->
+- Seminar occurrence: the carry Y=49X² has the individually admissible size-three relation Y/7−7X². [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/098eb48c96907d738a9b58412f96b7ba06370320/sources/bombieri-lang-lean-size-marked-toric-carry-gates.md).
+- Unrelated archive occurrence: the signed Lonely Runner Fourier packet estimate has exact bound constant 6/49 from the centered sector primitive. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/1fa43cdd748d2f5a295408cc233eef000e8a9161/07-reflections/the-rational-constant-6-over-49.md).
+- Shared numeral only.
