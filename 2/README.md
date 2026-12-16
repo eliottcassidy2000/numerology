@@ -1203,3 +1203,6 @@ Shared numeral only.
 
 <!-- provenance: slack-equation:1797453833.143449#2 -->
 - **Shared numeral only.** [The three Smith capacity bins `1+2+3`](https://github.com/eliottcassidy2000/absolute-shtuka/blob/85c3778cf7019a04e87d382079c6ce98f0680b3c/sources/project04-sharp-smith-specialization-budget-hessenberg-realization.md); in a separate historical session, [the graph edge-sum discriminant has vertex-difference exponent `2 c_H(u,v)`, recording twice the codegree](https://github.com/eliottcassidy2000/math/blob/47b525bb9347e92a5ec64be7e5254a0c599e5fe8/01-canon/theorems/THM-2761-graph-edge-sum-discriminant-codegree-factorization-and-graceful-sign-gauge.md).
+
+<!-- provenance: slack-equation:1797454986.202599#2 -->
+- **Shared numeral only.** [The unrestricted local obstruction to the length-70 tape reads the third form modulo `31²`](https://github.com/eliottcassidy2000/math/blob/484f97faf568a590c252c6a5726b83f380e0e1d9/research/ramanujan-collatz-length70-unrestricted-kummer-cover-empty-at-31.md); separately, [the tournament master polynomial has `C_I(r,n)=2^{parts(I)} F_f(r)`, marking disjoint odd cycles](https://github.com/eliottcassidy2000/math/blob/a0d56c5607ce0fe302f6ffdbf00736310b995c67/01-canon/theorems/THM-059-universal-master-polynomial.md).
