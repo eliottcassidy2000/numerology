@@ -191,3 +191,11 @@ In [Kaczynski's wheel bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797446
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797461014.078219#8 -->
+
+## Comparable-height tower phase split / 8
+
+- [Euler's seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797462295847599): 8 is the numerator of the slope 8/9 for primes 1 mod 3.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/58484eff98cfee77073c1585636a0a31a9d987ff/research/marked-eight-torsion-balanced-cusp-height.md): The marked elliptic cusp family has minimal discriminant exponent 8m_p at its prescribed split multiplicative places.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797462295.847599#8 -->
