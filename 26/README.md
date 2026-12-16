@@ -33,3 +33,9 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797341617.158539#26 -->
+
+## 1797405441.732959 / 26
+
+- [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797405441732959): −26 is the representative of the odd-prime prefix product modulo 316769 in the phase-4 tariff.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/commit/e8fb51c613f3d187cb75daa6c692b75142a1138a): 26 counts cells in the negative core of a finite Moore graph construction, whose A-bank assignment is exhaustively checked.
+- Shared absolute numeral only; no mathematical implication.
