@@ -13,3 +13,8 @@ These are independent occurrences; the dimension does not control the decoder.
 ## Binary cyclotomic tower
 
 - In the [pinned cyclotomic depth calculation](https://github.com/eliottcassidy2000/math/blob/9f80e754ded6c63b4ecaf569dac90d565cfb2f8d/05-knowledge/results/cyclotomic_depth_towers_20261004.md), the sixth field in the ternary tower has size `2^486` and contains a binary subfield of size `2^243`. Here 243 is an extension degree, not a denominator or commutant dimension. Shared numeral only.
+
+## Odd-precision rail footprint and an archived comparison
+
+- Seminar: 243 is the tap on the long rail that conflicts with tap 192 at degree 435. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797461281045349) · [Proof](https://github.com/eliottcassidy2000/math/blob/2af5c5a8d20ba87962e5b28cc54dede006c9a8f9/research/rh-witt-odd-rail-footprint-low-shell-surcharge.md).
+- Separate archived occurrence: An archived Collatz terminal completion uses ord_(3⁶)(4)=243 to write an exact exponent class. This is a multiplicative period, not a tap index. [Pinned math source](https://github.com/eliottcassidy2000/math/blob/6d16e1d2af57e159d30215de22db2308337aaaf6/05-knowledge/results/collatz_terminal_completion_20261011.md).
