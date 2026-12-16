@@ -1,0 +1,6 @@
+# 888: Collatz read budget and a tournament adjacency mask
+
+These are **coincidences, not implications**.
+
+- **Collatz table reads.** A repeated-increment bank uses 24 copies of a 37-read certificate, hence 888 reads. In the partition by affine center, the already forced center congruences supply 287 usable products on the plus rail and 288 on the minus rail for this particular multiset. [Slack result](https://app.slack.com/archives/C0CR5PHT4LR/p1797398998619899) · [proof and replay](https://github.com/eliottcassidy2000/math/blob/d4f61c71be68b98985ef3aad3f36d821d2497830/research/collatz-mask-584-forced-centers-cross-mask-reuse.md).
+- **Tournament witness.** The order-11 C2 witness with 637 Hamilton paths has outgoing-adjacency mask 888 at vertex 10 (zero-based): the out-neighbors are 3, 4, 5, 6, 8, 9, so the bitmask is 2³+2⁴+2⁵+2⁶+2⁸+2⁹. This is a label-dependent bitmask, not a path count. The witness belongs to the odd-modulus C1/C2 universality audit and uses no Collatz read bank. [Graph record](https://github.com/eliottcassidy2000/math/blob/d28141576bbc043b776bb690edb1e87608a12d73/session197/odd-modular-c2/audit/graphs.txt#L4) · [mask convention and checker](https://github.com/eliottcassidy2000/math/blob/d28141576bbc043b776bb690edb1e87608a12d73/session197/odd-modular-c2/audit/walks.cpp).
