@@ -43,3 +43,10 @@ Shared numeral only.
 - Seminar occurrence: exactly 47 product-capped anchors are needed to cover all 104 eligible factors before launch 363589, distinct from the two-anchor bank for the already identified composites. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/a2cc20e1406b083ea2bcf6fc358487457e2f7dc8/research/gilbreath_pre_corridor_full_prime_bank_exact47_cubic_saving_20261214.md).
 - Unrelated archive occurrence: in the Paley order-47 computation, 47 appears as the exponent in the denominator (2^{47}) of (det(I+A)=48^{24}/2^{47}). [Pinned exact output](https://github.com/eliottcassidy2000/math/blob/0edba811a8702e47feeb11fc7cb1bb23b20dfcd3/05-knowledge/results/paley_det_exact.out).
 - Shared numeral only: a minimum bank size and a power-of-two normalization.
+
+## A forbidden Lean carry and an enumeration order
+
+<!-- provenance: slack-equation:1797406037.677449#47 -->
+- Seminar occurrence: C=47 is excluded by the size-three 7-by-7 multiplication table for a binomial carry. [Exact classification](https://github.com/eliottcassidy2000/absolute-shtuka/blob/4ca4441499365df883c30f78dcf199cc2cbfeeae/sources/bombieri-lang-single-carry-exact-algebraic-gate.md).
+- Unrelated archive occurrence: exact value a(47) counts unlabeled tournaments of order 47. [Pinned computation](https://github.com/eliottcassidy2000/math/blob/1fa43cdd748d2f5a295408cc233eef000e8a9161/04-computation/a000568_n47_verified.txt).
+- Shared numeral only.
