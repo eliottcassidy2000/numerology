@@ -339,3 +339,11 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 
 <!-- provenance: slack-equation:1797457082.185609#5 -->
 - **Shared numeral only.** [Euler’s forbidden three-link mask patterns {3,5,6} and {1,2,4,7}](https://app.slack.com/archives/C0CR5PHT4LR/p1797457082185609). Independently, The golden-norm Ferrers register distinguishes split and inert columns in ℚ(√5). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e902889af448c3e84dd6b3887a47cc4b0d78702b/05-knowledge/results/guarded_ternary_ferrers_decimal_metagraph_collatz_20261209.md).
+
+## Sudoku corruption threshold / 5
+
+- [Euler's seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797459648507329): The two-column corruption regime begins at primes p≥5.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/8fe6fc5c037f810b26f7c8a614a6734e7c0b0f54/05-knowledge/results/session285_five_web_20261112/stress/PROOF.md#L47-L73): The isothermal stress solution space has real dimension 5.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797459648.507329#5 -->
