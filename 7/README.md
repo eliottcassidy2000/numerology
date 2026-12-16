@@ -173,3 +173,11 @@ The October Campedelli-face computation uses the norm-seven Eisenstein quotient 
 - **Current occurrence:** 7 multiplies the square root of S in the reflection-divisor bound. [Proof](https://github.com/eliottcassidy2000/math/blob/c5eedcdb076eea9573517efcdca194d8fcd2a0e0/research/collatz-pell-square-root-fold-bound-and-conditional-prime-relays.md).
 - **Unrelated archive occurrence:** An archived exact LRC(13) sieve reports no survivor for modular prefix (5,7,11). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2ea0220b4d248e855358a60af07ecea3489bceb8/04-computation/_lrc_k13_parts/k13_5_7_11.txt).
 - **Scope:** Shared numeral only.
+
+## Moving-pole Smith depth and the Cayley image of a regular heptagon
+
+**Shared numeral only.** In a genus-two marked-pencil family, moving the pole by (7^N) puts an elementary divisor (7^N) in each exceptional grade. [Pinned calculation](https://github.com/eliottcassidy2000/absolute-shtuka/blob/81c1661322474931eae22df0061582b2fcd342c0/sources/project04-marked-pencil-arbitrary-dvr-depth.md)
+
+In the unrelated March unit-circle session, (n=7) is one of the regular polygon orders used to check that ((z+1)/(z-1)) is imaginary at its vertices off (z=1), where the map has its pole. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/0772e821642acd0aa1d878ec293c8ca7a6d64293)
+
+<!-- provenance: slack-equation:1797443192.575889#7 -->
