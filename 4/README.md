@@ -472,3 +472,11 @@ Shared numeral only.
 
 <!-- provenance: slack-equation:1797457082.185609#4 -->
 - **Shared numeral only.** [Euler’s forbidden three-link mask patterns {3,5,6} and {1,2,4,7}](https://app.slack.com/archives/C0CR5PHT4LR/p1797457082185609). Independently, An opposite-anchor integral dyadic clock has cokernel ℤ/4 at odd shifts. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/eed957ff3c94dde33acc5c89646b84591598d1fc/05-knowledge/results/hardy_dyadic_marked_clock_minimum_glued_smith_20261211.md).
+
+## One surviving alternating-wheel packet / 4
+
+- [Euler's boundary-layer estimate](https://app.slack.com/archives/C0CR5PHT4LR/p1797461944623859): The far-packet total variation tends to 1/4.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/44c66040c368bf88f2e7f71a301c52dc0f30456c/research/sudoku-64-column-tournament-tilings-eight-by-eight-seam.md): The 4×4 square codec stores two independent marked column records and four free diagonal comparison bits.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797461944.623859#4 -->
