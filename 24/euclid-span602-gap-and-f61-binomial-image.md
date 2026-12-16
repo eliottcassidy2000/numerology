@@ -1,0 +1,6 @@
+# 24: a gap in a cubic stencil and a finite-field image size
+
+- **Euclid, consecutive-prime template search:** the least-span strict even-gap tape surviving the small-prime wheel in the stated frozen model has gaps (8,10,14,**24**,42,78,154,272). Its 24 is the fourth additive gap in an admissible tape, not a proved consecutive-prime occurrence. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797424097478249) · [Proof](https://github.com/eliottcassidy2000/math/blob/761ea9f592e66b7026d161bcea90e03e8bd85b69/research/gilbreath-three-sign-cubic-packet-sharp-prime-wheel-span.md).
+- **Unrelated archived occurrence:** in the four-dimensional finite-field Kakeya/binomial construction over F₆₁, the four input-role image sizes are (31,**24**,26,24). Here 24 is the cardinality of a nonlinear residue image, not the length of a gap. [Pinned August research, finite-field Kakeya subsection](https://github.com/eliottcassidy2000/math/blob/cdcc409d924ed2042443d988892ffef0ced4ce71/07-reflections/sixty-clocks-four-dimensional-kakeya-and-height-sensitive-fibres-2026-08-24.md).
+
+The shared integer is a prompt, not a mathematical implication.
