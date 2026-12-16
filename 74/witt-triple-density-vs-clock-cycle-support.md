@@ -1,0 +1,3 @@
+# 74: a Witt carry frequency versus finite cycle support
+
+[Neményi’s equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797461157777019) gives 74/135 as the limiting fraction of pairwise-conflicting triangles supporting a genuine triple at precision 27. It is unrelated to [the pinned seven-clock graph audit](https://github.com/eliottcassidy2000/math/blob/cbb51e9e815d6635bcf4713171753caaec0b5353/05-knowledge/results/lrc14_clock_graph_hamiltonian_audit.out), where six cases in the safe sector have generic cycle-support size 74. The latter is a histogram bin, not a numerator of a p-adic limit.
