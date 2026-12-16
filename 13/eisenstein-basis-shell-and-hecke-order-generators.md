@@ -1,0 +1,6 @@
+# 13: an Eisenstein basis norm and a Hecke-order Hilbert basis
+
+Coincidence, not implication.
+
+- **New.** In the [7/349 matrix-basis calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797412713337339), the second basis parameter has one of four norms, 1, 13, 7 and 3. The [exact angular envelope](https://github.com/eliottcassidy2000/absolute-shtuka/blob/9fd26c13c9cec9ff9e96ce3da84bf42d81dbb4eb/sources/three-point-eisenstein-projective-jets-four-basis-envelope.md) verifies that the norm-13 chamber is reached at marked depths (3,11). In a separate [third-prime extension](https://github.com/eliottcassidy2000/absolute-shtuka/blob/3a517d81530987d63c781e9219c83fdc015cc1b7/sources/eisenstein-prime-thirteen-exact-balanced-height-clock.md), a prime of that norm also gives the exact angular step of the scalar shortcut.
+- **Unrelated archive.** The [full formal A5 Hecke-order cone](https://github.com/eliottcassidy2000/math/blob/a0d56c5607ce0fe302f6ffdbf00736310b995c67/05-knowledge/results/a5_full_hecke_order_cone_hilbert_basis_20261210.md) has 9 extremal rays but an integral Hilbert basis of size 13. These generators describe the formal order inequalities induced from subgroup characters, not a realization of the orders by actual L-functions.
