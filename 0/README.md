@@ -41,3 +41,11 @@
 - New occurrence: Hadamard fixes x₀=0 in the Fibonacci witness; the zero pins the first coordinate. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797352876891079).
 - Unrelated archive occurrence: The vertex is the 0-simplex in the cuboid face-polynomial factorization. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6be868e3e6c84522ae8af346d034fd2fe0e6ccbb/05-knowledge/results/cuboid_dehn_s112.out).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Sudoku corruption threshold / 0
+
+- [Euler's seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797459648507329): 0 is the quadratic readout for a repeated triple.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/8fe6fc5c037f810b26f7c8a614a6734e7c0b0f54/07-reflections/fano-primes-snarks.md#L23-L29): The three nonzero values of a vertex in a nowhere-zero Klein-four flow sum to 0.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797459648.507329#0 -->
