@@ -5,3 +5,11 @@
 **Unrelated archive occurrence.** The committed A000568 certificate verifies the number of tournament isomorphism classes at order 52. [Pinned math archive](https://github.com/eliottcassidy2000/math/blob/84758b49f195ee9b79d2b9a2c6aa30b26cdc56a9/04-computation/a000568_n52_verified.txt).
 
 **Scope.** Shared value only, not an equivalence.
+
+## Sudoku reading budget / 52
+
+- [Euler's seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797460462221579): 52 is the word-length-two span dimension with the fixed-axis diagonal gate.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/d73bdc1eb898bdd1d58268a2f3a7ad9aa0aeb431/session208/square-bounds/PROOF.md#L14-L19): The square-bound audit's length-four/length-five mixed device with two retained contacts has total 52.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797460462.221579#52 -->
