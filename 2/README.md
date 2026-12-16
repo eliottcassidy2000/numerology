@@ -1138,3 +1138,11 @@ Shared numeral only.
 - New occurrence: The interval-loss identity uses 2 as the coefficient of the interval mass and the sum of adjacent minima. [Public mathematical context](https://github.com/eliottcassidy2000/math/blob/4767d2729512ee10645c81305daf3ce01a0615c8/research/gilbreath-staggered-loss-endpoint-graph.md).
 - Unrelated archive occurrence: The March tournament transfer-matrix note derives d²+d−1=0 for a repeated eigenvalue; 2 is the exponent of d. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/01-canon/theorems/THM-224-golden-exceptional-points.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Collatz interval occupancy / unrelated pentagonal archive
+
+- **Current occurrence:** The translated-interval Collatz exponent is H₂(log₃ 2); 2 is the argument of the inner logarithm. [Pinned public proof](https://github.com/eliottcassidy2000/math/blob/f424d5cdf976e4ae06a9d949f4a7812c0aaeab7d/research/collatz-recursive-occupancy-entropy-threshold.md).
+- **Unrelated archive occurrence:** The cubic closure of the marked pentagon and pentagram is Petersen and has diameter exactly 2. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/098fffc807ebc2d7f8c5d31e499bd79d9bbebfb7).
+- **Type:** shared numeral only. No dynamical or graph-theoretic implication is asserted.
+
+<!-- archive-occurrence: collatz-log-two--petersen-diameter-two -->
