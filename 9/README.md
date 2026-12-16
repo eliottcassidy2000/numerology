@@ -166,3 +166,11 @@ Each exterior row in the fixed Moore completion sees exactly nine matched pairs.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797459648.507329#9 -->
+
+## Comparable-height tower phase split / 9
+
+- [Euler's seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797462295847599): 9 is the slope denominator in the two comparable-height phase cutoffs.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/6d16e1d2af57e159d30215de22db2308337aaaf6/05-knowledge/results/twenty_four_twenty_five_signed_clocks_20261209/README.md): The 24/25 weighted prime-area study changes the negative prime-square coefficient from −9 to −5.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797462295.847599#9 -->
