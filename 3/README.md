@@ -664,3 +664,9 @@ Shared numeral only.
 - **Current occurrence:** The sharp denominator-to-full-field lag equals 3 for genus-two curves. [Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/eca403b1dab8004234eed9d51ef8adef26b3af0f/sources/project04-marked-denominator-to-field-sharp-unmarked-transfer.md).
 - **Unrelated archive occurrence:** The archived LRC(13) sieve evaluates the distinct fixture (3,7,11), with no survivor. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/5593eaf8d5f76246eb78f2c93e02a8ba526f970a/04-computation/_lrc_k13_parts/k13_3_7_11.txt).
 - **Scope:** Shared numeral only.
+
+## First-hit comparison and an unrelated reading of 3
+
+3 is the coefficient in the missing first-seam inequality C<3K. [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1797446384594019). Every 3×3 minor vanishes in the archived rank-two frieze contrast. [Pinned archived source](https://github.com/eliottcassidy2000/math/commit/387f26ec5ef21df29e610d03580a71db71b8a032). Shared numeral only.
+
+<!-- provenance: slack-equation:1797446384.594019#3 -->
