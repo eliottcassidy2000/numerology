@@ -1,0 +1,6 @@
+# 341: an exact repair cost and a pseudoprime counterexample
+
+- **Repair cost.** [Roth's public construction](https://github.com/eliottcassidy2000/math/blob/2168ce846960b7c95ac229adfd6e3b04e0aed8cd/research/gilbreath-3617-six-step-rail-wrap-savings.md), discussed in [the proof thread](https://app.slack.com/archives/C0CR5PHT4LR/p1797450179859089), repairs the first 171 stride-six deletions in the synthetic 3617 wheel with 341 foreign tiles. The [matching lower bound](https://github.com/eliottcassidy2000/math/blob/b85378066a8503aafbef852790fe9d4a1c0b2fab/research/gilbreath-3617-exact-171-deletion-repair.md) counts individually incompatible contacts.
+- **Independent archive occurrence.** The [tournament pseudoprime audit](https://github.com/eliottcassidy2000/math/blob/db4ac013b36d616446d5b608da89b3969e9d4226/05-knowledge/results/tournament_pseudoprimes_camion_fermat_20261021.md) uses 341 as a control separating the basic and strong base-2 tests. Here 341=11·31 and 2^10=1024≡1 mod 341, so 2^340≡1. But 340=4·85 and 2^85≡32, whose square is 1 although 32 is neither 1 nor −1; the strong test therefore rejects.
+
+The first 341 counts required objects in a finite cover, whereas the second is the modulus under two primality tests. No relation between the mechanisms is asserted.
