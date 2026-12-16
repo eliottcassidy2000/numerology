@@ -1,0 +1,6 @@
+# 3024: a Collatz aperture numerator and a tournament census
+
+- In the [widened distance-8h aperture frontier](https://github.com/eliottcassidy2000/math/blob/eabf59e75495024e481849408f6536df19902b93/research/collatz-widened-exact-all-apertures-at-distance-8h.md), 3024 is the numerator of the normalized product phase 3024/121. At a 40h-cell budget, its square root gives the sharp limiting radius relative to the square root of the minimum order.
+- In the older [seven-vertex tournament census](https://github.com/eliottcassidy2000/math/blob/d28141576bbc043b776bb690edb1e87608a12d73/05-knowledge/results/h21_structural.out#L29-L42), exactly 3024 retained labeled tournaments were reported with six distinct odd-cycle vertex supports and no disjoint pair of supports. The [enumerator](https://github.com/eliottcassidy2000/math/blob/628d990ed151e0d17ae8130998e2dbbd0018d560/04-computation/h21_structural.py#L155-L209) filters the census by directed-triangle and support counts. This count is not a statement about Hamiltonian paths.
+
+Numerical echo only. The first occurrence is part of a reduced rational aperture; the second is a multiplicity in a labeled finite enumeration. In particular one should not interpret the aperture's numerator as a number of physical products.
