@@ -1,0 +1,6 @@
+# 17: a checked word length and a path-assembly ceiling
+
+- **Signed Collatz:** [the defect-tolerant Fibonacci seam](https://github.com/eliottcassidy2000/math/blob/74371fcc327741b60ddc49af162c073c290ab928/research/collatz-golden-seam-critical-occupancy-with-finite-lookahead.md) checks its broken-gap coefficient against all 262,142 nonempty binary words through length **17**. The number is the end of the finite replay, not the range of the proved coefficient identity.
+- **Earlier square-sum archive:** [the order-23 Hamilton assembly defect](https://github.com/eliottcassidy2000/math/blob/ff21109996514960bedab4199ce69fdfea3a2408/research/metagraph-tiling-fibers-and-square-sum-difference-defect.md) gives **17** as the largest number of distinct edge differences used by a single Hamilton path, out of 18 ambient differences. Difference 14 occurs on the edge 1–15 but cannot occur on an assembled Hamilton path. This is not the path order or the endpoint labeled 17.
+
+**Numerical echo, not a translation.** The first 17 is a freely chosen verification depth; the second is a forced extremum. The portable caution is that counting a local menu and realizing the menu along a single trajectory are different questions.
