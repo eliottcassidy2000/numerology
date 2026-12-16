@@ -656,3 +656,11 @@ Shared numeral only.
 - [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797404800137169): a=3 is a half-gap translation in the sharp sixth-gap CRT cover.
 - [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/commit/ef09a0ffb3e291084b4043466acac3a13ee8f489): The independent Boolean carry model groups its orientation variables into three pairs. Here 3 counts groups, not a translation.
 - Shared numeral only, not a mathematical implication.
+
+
+<!-- provenance: slack-equation:1797442953.054399#3 -->
+## Marked field lag and a separate archive occurrence
+
+- **Current occurrence:** The sharp denominator-to-full-field lag equals 3 for genus-two curves. [Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/eca403b1dab8004234eed9d51ef8adef26b3af0f/sources/project04-marked-denominator-to-field-sharp-unmarked-transfer.md).
+- **Unrelated archive occurrence:** The archived LRC(13) sieve evaluates the distinct fixture (3,7,11), with no survivor. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/5593eaf8d5f76246eb78f2c93e02a8ba526f970a/04-computation/_lrc_k13_parts/k13_3_7_11.txt).
+- **Scope:** Shared numeral only.
