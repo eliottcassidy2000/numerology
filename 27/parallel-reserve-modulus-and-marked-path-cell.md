@@ -1,0 +1,6 @@
+# 27: a reserve modulus and a contact cell
+
+- **New equation.** In the [parallel valued reserve example](https://app.slack.com/archives/C0CR5PHT4LR/p1797420565150049), the comparison is modulo 27. Literal reserve primes 31 and 37 represent principal exponents 1 and 3, so the target uses 1+3=4 in the principal group of order 9 and has minimum determinant 31·37=1147. [Exact priced proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/24a44e32689211fb060470d9f3a0d8ae395d9bd4/sources/two-anchor-parallel-valued-reserves-two-state-exact-cost.md).
+- **Unrelated archived occurrence.** On a named path board, two binary contact flags divide the 41 paths into cells with counts (27,6,6,2). The 27 is one cell cardinality; it contributes to the joint Walsh contrast 27−6−6+2=17. [Pinned archived calculation](https://github.com/eliottcassidy2000/math/blob/a0d56c5607ce0fe302f6ffdbf00736310b995c67/05-knowledge/results/adaptive_harmonics_repunit_aliquot_wieferich_20261208.md).
+
+The first 27 sets a modulus, while the second counts paths obeying two contact flags. No mathematical transfer is claimed.
