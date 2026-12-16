@@ -5,3 +5,9 @@
 - **Current occurrence:** The exact first binary depth is 38 in the bounded two-hot normalized gap model at height cap 8 or 9. [Pinned wheel replay](https://github.com/eliottcassidy2000/abstract-structures/commit/588c350ec8fb23a2f61542841e0f653653b19f21).
 - **Unrelated archived occurrence:** The September Syracuse inverse-tree audit computed seed-1 harmonic mass through depth 38 via the depth decomposition, reporting approximately 0.445 at that final layer. The asymptotic behavior remained open. [Pinned finite audit](https://github.com/eliottcassidy2000/math/blob/df907c0f01ca26e9996d39a0aced0eccaa683dc6/05-knowledge/results/mazur_positive_density_20260928.md).
 - Shared numeral only.
+
+## March enumeration extension
+<!-- occurrence-key: raw-order-38-oeis-march-38 -->
+- Current occurrence: In the two-error lower-versus-upper raw-table bound, a cell separates cross-pairs of weight at most 38, giving \(38n\ge5\cdot154\). [Current certificate](https://github.com/eliottcassidy2000/math/blob/cc10bebe03e2165e21200cfbfadeb299ccbfdd6e/research/heraclitus_collatz_raw_order_two_fault_21_22_weighted_certificate_20261216.md).
+- Unrelated archive occurrence: The March archive logs an extension by 38 new terms for A000595. [Pinned computation](https://github.com/eliottcassidy2000/math/blob/18fc031772788271e542d4617cf8fdbab11608e4/04-computation/b000595.txt) and [archive log](https://github.com/eliottcassidy2000/math/commit/18fc031772788271e542d4617cf8fdbab11608e4).
+- Shared numeral only.
