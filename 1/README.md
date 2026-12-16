@@ -645,3 +645,9 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - New occurrence: 1 is the numerator of both score fractions 1/4 and 1/16. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/257b6c2e3964a7b6315d0d8a13341dcb82be99a5/marked-matching-walk/noisy-port-fourth-power-information.md).
 - Unrelated archive occurrence: In the Zeckendorf comparison, the independence polynomial for the nonconsecutive representation is evaluated at x=1. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/bf43e53e41a80db15bc8dc49950ab2098aaefad5/07-reflections/zeckendorf-non-consecutivity-pairing.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797386119.369309 / 1
+
+- New occurrence: In the adjacent absolute-difference term |aᵢ₊₁−aᵢ|, 1 is the index increment. [Public mathematical context](https://github.com/eliottcassidy2000/math/blob/4767d2729512ee10645c81305daf3ce01a0615c8/research/gilbreath-staggered-loss-endpoint-graph.md).
+- Unrelated archive occurrence: The July symplectic-suspension record uses 1 as the canonical Poisson bracket: {D,R}=1. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/01-canon/theorems/THM-2044-explicit-rank-two-poisson-counterexample-by-symplectic-suspension.md).
+- Shared numeral only; no mathematical relationship is claimed.
