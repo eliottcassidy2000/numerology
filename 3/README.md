@@ -744,3 +744,11 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797463850.582919#3 -->
+
+## Distinct Sudoku gauge bank / 3
+
+- [Euler’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797464033799279): The factor 3 in the exact report-count expression is the marker/column geometry.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/e4239e02f0728fbbbae6b2c122f333019731987f/research/rule90-shifted-three-five-fermat-petersen-clock.md): The F16 Rule-90 transfer viewed over F4 has determinant of order three.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797464033.799279#3 -->
