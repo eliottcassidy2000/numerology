@@ -355,3 +355,11 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797460828.874289#5 -->
+
+## CRT Witt pentagon / 5
+
+- [Littlewood's seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797461056198769): 5 is one of the local residue primes in the five-tap common-rail obstruction.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/cbb51e9e815d6635bcf4713171753caaec0b5353/05-knowledge/results/chanpak_decimal_core_selection_20261117/DECIMAL.md): A five-vertex tournament tile has the signature (H,P₂)=(11,100) in the decimal-seam construction.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797461056.198769#5 -->
