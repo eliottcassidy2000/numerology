@@ -21,3 +21,8 @@ The July Lonely Runner controlled sweep found no 3/38 realizer with largest spee
 - New occurrence: phase 34 is the common endpoint of both distance-one sides in the retained-parity three-phase witness. [Pinned proof](https://github.com/eliottcassidy2000/math/commit/e83cf6ae110b1c88bc7d859f6dc14e7fdf85a30e).
 - Unrelated older occurrence: the torus table at winding pair (3,5) gives the nonprimitive triple (16,30,34), halving to (8,15,17). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/3eb82434bab859434a69207e52a56fd1bc1d8f7e/05-knowledge/results/strong_blue_games_20261020f/torus.md).
 - Same numeral only: a phase label and a hypotenuse.
+
+## Certified shift-15 gap tape
+
+- **New occurrence:** 34 is an entry of the consecutive-prime gap tuple (30, 34, 44, 46, 30, 66, 30, 30, 30). [Seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797412285820679) · [Pinned certificates](https://github.com/eliottcassidy2000/math/blob/6cbe1a8f3e3bbda63a0f49b59f20d01f6c7d86ce/research/gilbreath-shift-fifteen-three-certified-ten-prime-packets.md).
+- **Unrelated occurrence:** A000568 is evaluated at tournament order 34. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/431c09b52e6a8ce36b3a73d9a23fe2b9a7e87551/04-computation/a000568_n34_verified.txt). This is an equality of literals, not a claimed mathematical link.
