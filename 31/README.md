@@ -38,3 +38,6 @@
 - [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797454693740949): 31 is the second prime in Hadamard's length-75 shared-parity veto; combined with the rung it leaves exponent 8 mod 16.
 - Unrelated occurrence: 31 is a candidate Paley field order in a character census of octad-exterior parity; the constant-parity property does not extend to this template at field order 31. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/f5d54e9568204aa2fac704031d16ca93f485d79a/research/paley-golay-octad-exterior-parity-at-23-and-31.md).
 - Shared numeral only; no mathematical implication.
+
+<!-- provenance: slack-equation:1797454986.202599#31 -->
+- **Shared numeral only.** [The third fixed-pair square form is `31B mod 31²` on the tape rejected at 31](https://github.com/eliottcassidy2000/math/blob/484f97faf568a590c252c6a5726b83f380e0e1d9/research/ramanujan-collatz-length70-unrestricted-kummer-cover-empty-at-31.md); in a separate historical session, [the cyclotomic evaluations `Φ₃(5)=Φ₅(2)=31` also identify the point count of `PG(2,F₅)`](https://github.com/eliottcassidy2000/math/blob/58a34125640fcb80a8de6ab8e67004dcacaa6c79/05-knowledge/results/what_each_number_is.out).
