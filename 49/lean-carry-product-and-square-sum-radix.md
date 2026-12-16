@@ -1,0 +1,3 @@
+# 49: a bounded carry product and a graph recursion radix
+
+**Coincidence, not implication.** The [size-three Lean coefficient example](https://app.slack.com/archives/C0CR5PHT4LR/p1797406037677449?thread_ts=1797299067.437509&cid=C0CR5PHT4LR) admits the carry 49=7×7. In the unrelated [square-sum graph recursion](https://github.com/eliottcassidy2000/math/blob/3289ce7fb9158a13a46e339f68ee5732fe0362c2/01-canon/theorems/THM-4850-ninja-pairs-of-the-square-sum-graph-start-at-42-and-the-base-49-numeration.md), 49 is the radix in the size update n↦49n+r with r=24,…,72. The graph update glues Hamiltonian paths; it does not certify an algebraic carry.
