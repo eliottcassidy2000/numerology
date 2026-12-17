@@ -783,3 +783,11 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 **Shared numeral only.** In the [sharp split census](https://github.com/eliottcassidy2000/absolute-shtuka/blob/b847f9fb5db2b79f101df31326e857393adf3375/sources/project11-fully-split-wild-determinant-minimum-at-twenty-three.md), the final +1 is a single normalized-zero spare in the 415-root optimum. In the old square-block stopping audit the literal +1 in the offset gives the exact shortcut formula T²(n)=(3n+1)/4 for n≡1 mod 4, n>1, independently of the labeled Pell cylinders. [Pinned Collatz audit](https://github.com/eliottcassidy2000/math/blob/cdb5875f98a429e9726155470070e12c37f3079b/05-knowledge/results/collatz_stopping_square_block_pell_cylinders_20261209.md).
 
 <!-- provenance: slack-equation:1797479278.381589#1 -->
+
+### Oblique Witt cutoff and a signed prime-knot weight
+
+- [Oblique facet](https://github.com/eliottcassidy2000/absolute-shtuka/blob/15e083335b58d53041c89c46b1636c60e07b5422/sources/effective-ridout-witt-oblique-facet-primitive-score.md): the strict illustrative wall is `2s_1+s_2<1/2`.
+- [Independent archive occurrence](https://github.com/eliottcassidy2000/math/blob/16f9cc8449a43a42d155d279da7265edf0b4c1db/05-knowledge/results/rh_twenty_four_twenty_five_transfer_atlas_20261209.md): the signed prime-power knot filter assigns `b(1)=1` by exponent.
+- Shared numeral only; no proof relationship is claimed.
+
+<!-- provenance: slack-equation:1797490941.824259#1 -->
