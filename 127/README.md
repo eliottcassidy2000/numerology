@@ -31,3 +31,11 @@
 
 <!-- provenance: slack-equation:1797456581.382879#127 -->
 - **Shared numeral only.** [Euler’s primitive-prime smoothing factor `2^(2m−1)−1`, whose first examples are 7, 31 and 127](https://app.slack.com/archives/C0CR5PHT4LR/p1797456581382879). In the separate Collatz common-endpoint gate, 127 available slots support exactly five optional gates when all other bits are zero. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/bc4488bca5dcd14490db86ef8b665c02e91dfc65/research/collatz_27_127_common_endpoint_gate_cube_rule90_20261214.md).
+
+## Seminar occurrence / 127
+
+- The cooling winner reaches odd height 127. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797468131211389).
+- The older prime-field trace census has its first p≡3 mod 4 obstruction at prime 127. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/f3f57d660ecf65bb215971f185a3405a19107791/05-knowledge/results/overnight_prime_arithmetic_20261020/README.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797468131.211389#127 -->
