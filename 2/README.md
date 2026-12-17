@@ -1313,3 +1313,11 @@ Shared numeral only.
 - [New occurrence](https://github.com/eliottcassidy2000/math/blob/2c19427d3b656a2df6f8338b4cb73e54410ec5d3/research/mondrian-square-ladder-exact-critical-layer-law.md): The least possible ladder valuation is `ceil(j/2)` and its odd-depth leading factor is `2−1/p−1/p²`.
 - [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/8c626077a7544d289bc6145220a3e0192b0c98bb/05-knowledge/results/tau_and_360.out): In the March divisor notebook the exact prime factorization is `360=2³·3²·5`, where 2 is both a prime base and the exponent of 3.
 - Shared numeral only; no proof relationship is claimed.
+
+### Depth-three Witt switch and an independent 2
+
+- [Exact local dimension comparison](https://github.com/eliottcassidy2000/absolute-shtuka/blob/3773c1e96d75077ee2624a3193dc6b2184e459bd/sources/effective-ridout-depth-three-exact-prime-two-switch.md): `e ≥ 2ν` is the degree range of the exact three-level local count.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/16f9cc8449a43a42d155d279da7265edf0b4c1db/05-knowledge/results/kotzig_patterned_starter_residue_rewire_kempe_first_loss_20261211.md): In the exact cycle census for two factors in distinct patterned-starter residue classes, each secondary cycle has length `2pn/d`.
+- Shared numeral only; no proof relationship is claimed.
+
+<!-- provenance: slack-equation:1797490690.192519#2 -->
