@@ -1,0 +1,3 @@
+# 24 and 1/8: an actual density calculation, not a wedge identification
+
+[Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/f723e68754186cb29f268c728044546c19708e6d/sources/project11-alternating-binomial-root-density-euler-factors-and-degree24.md). In the alternating affine Galois family, degree 24 factors as 8·3. After keeping the parity fiber on the 8-part, the two root-positive probabilities are 3/16 and 2/3. Their product is 1/8 of the good primes; the probability of complete splitting is 1/96. This connects the labels in one specified arithmetic construction. No identification with the Collatz or modular multiplication 1/8 wedge is known. The degree is unrelated to the existing Mondrian 24-piece certificate.
