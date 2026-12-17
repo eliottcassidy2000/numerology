@@ -222,3 +222,9 @@ In [Kaczynski's wheel bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797446
 - In [Euler’s p=19 example](https://app.slack.com/archives/C0CR5PHT4LR/p1797478418702009), 8 is the doubled normalized residue.
 - In the [four-point projection tournament](https://github.com/eliottcassidy2000/math/blob/77e85a3bd62cbe1c00122dd36747ad524cb7d032/research/square-peg-four-point-tournament-angular-certificate.md), a marked nondegenerate parallelogram has precisely eight possible measured orders under a rotating oriented direction. The measure on those eight chambers is uniform exactly for squares.
 - Shared numeral only.
+
+## Eight adaptive reads and eight rounding deletions
+<!-- provenance: slack-equation:1797480405.665459#8 -->
+
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797480405665459?thread_ts=1797200239.324729&cid=C0CR5PHT4LR): with depth 13 on a sixteen-site binary Lucas carrier, two wrong whole reports cost eight adaptive reads instead of ten fixed. [Exact mixed-fault proof](https://github.com/eliottcassidy2000/math/blob/6a20ae676e6ebcbb3af4502cabf6e576a74b3/research/gilbreath-cyclic-lucas-adaptive-lower-bound-and-stabilizer-optimum.md).
+- [Unrelated Mondrian rounding calculation](https://github.com/eliottcassidy2000/math/blob/aa57ec4d4b374ef492348f950560193f7d6e224b/research/mondrian-exact-rounding-six-and-eight-consecutive-deletions.md): prescribed valuations at four primes can attain the exact maximum eight consecutive deleted scales on the fixed 24-tile near-square chart. This is a sharp run length for that rounding model, not a read count or a Mondrian minimality statement.
