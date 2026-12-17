@@ -44,3 +44,11 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797474165.435339#22 -->
+
+## Fixed cubic offset and a fold ceiling
+
+<!-- provenance: slack-equation:1797528841.544469#22 -->
+
+- **Current:** 22 is the second coordinate of the offset pair (3,22), one of three fixed cubic read patterns in the three-field lonely-runner repair test. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/130a19da8d62e98012a9c126c9c5176136f69350/research/lonely-runner-64-phase-three-cubics-f193-all-roots.md).
+- **Unrelated:** On the synthetic rooted Gilbreath edge (11,3,1,0,3,0,0,1,0,1,1), the exact hole-free entrance ceiling is 1+21=22. This is a finite absolute-difference example, not a statement about primes. [Pinned proof and enumeration](https://github.com/eliottcassidy2000/math/blob/f8b297204e740fe1206f2924d1aad9212c673250/research/gilbreath-exact-all-suffix-orbit-mass-monotone-hull.md).
+- Shared numeral only.
