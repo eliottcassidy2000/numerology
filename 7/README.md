@@ -209,3 +209,9 @@ Seven is one of the four arguments in Lagrange's width-eight dyadic tiling log t
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797463850.582919#7 -->
+
+## Ternary depth seven and a seven-site clock return
+<!-- provenance: slack-equation:1797480529.749149#7 -->
+
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797480529749149?thread_ts=1797200239.324729&cid=C0CR5PHT4LR): depth 7 on the ternary Lucas carrier of size nine is the omitted-class observer. With one wrong report and three erasures, seven queries are impossible and eight suffice. [Source and replay](https://github.com/eliottcassidy2000/math/blob/b7a2396bf1ca8ae86cd7ad0789a4ec389720c764/research/gilbreath-cyclic-lucas-adaptive-subgroup-and-erasure-stabilizer.md).
+- [Unrelated Rule 30 quotient](https://github.com/eliottcassidy2000/math/blob/cdb5875f98a429e9726155470070e12c37f3079b/05-knowledge/results/riemann_rule30_pell_clock_columns_aperiodic_odd_periods_15_17_20261211.md): seven is the spatial length of the shortest elementary return to the branched state of the time-15 clock quotient, and its time voltage is nine. It is not the length of a closed marked spatial ring. The shared numeral is a depth (and a rejected query cap) in the first example and a spatial length in the second.
