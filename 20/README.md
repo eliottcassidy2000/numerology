@@ -35,3 +35,11 @@
 - Shared numeral only: a graph order bound is not a finite temporal read length.
 
 <!-- provenance: slack-equation:1797253146.612559#20 -->
+
+## Mondrian seam height and finite dyadic orbit / 20
+
+- Seminar occurrence: the named low bit port is reported at height 0 or 20. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797466704862969).
+- Unrelated archive occurrence: under doubling with cutoff 28, the old finite dyadic-atom example records the orbit through 5 as [5, 10, 20]. [Pinned output](https://github.com/eliottcassidy2000/math/blob/e05d6783568b8821e98d58ccdafaefcb8e9024b4/05-knowledge/results/kaprekar_bott_vitali_s90be.out).
+- Same numeral only; an orbit endpoint is not a seam height.
+
+<!-- provenance: slack-equation:1797466704.862969#20 -->
