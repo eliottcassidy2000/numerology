@@ -18,3 +18,10 @@ Shared numeral only: a maximum vertex label versus a sufficient cylinder lift in
 <!-- provenance: slack-equation:1797252984.360579#77 -->
 
 - **77, sheet spectrum ↔ an independent archive occurrence.** In the [seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797252984360579), 77 is the numerator of the first-eighth increment 77/8. In [older math work](https://github.com/eliottcassidy2000/math/blob/2a81371237324e1d6fa82df80b324b6c36b2b44f/05-knowledge/results/hadamard_golay_centroid_full_linear_stabilizer_20261212.md), 77 is the weight-three contribution to a binary Golay centroid cell. Numerical link only.
+
+## Transversal readout punctures / 77
+
+<!-- provenance: slack-equation:1797535630.680449#77 -->
+- [Seminar occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797535630680449): 77 is the exact number of systematic three-local reads after deleting three flags from one shore, at distance nine.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/40b3e212813d0974d1926a563197d4934d07600a/04-computation/a000568_n77_verified.txt): 77 is the vertex order of an independently archived A000568 count of unlabeled tournaments (an order, not the number of tournaments).
+- Shared numeral only. The archive object does not give the punctured read budget.
