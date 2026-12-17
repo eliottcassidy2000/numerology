@@ -139,3 +139,10 @@ The unrelated March circulant experiment reports an empirical positive correlati
 - [Recent occurrence](https://github.com/eliottcassidy2000/math/blob/bba8894e2a383989d72be138ef6875f130e1a200/research/mondrian-two-prime-rounding-superadditive-merged-gaps.md): 13 is the second prime in the marked pair (3,13), one of the two exceptional pairs in the common-baseline theorem.
 - [Unrelated October occurrence](https://github.com/eliottcassidy2000/math/blob/b5b09a744ed4a02ee4768b15fcf8f325923ffc1a/05-knowledge/results/square_sum_ports_20261023/README.md): 13 is the new vertex of the edge 3–13 because 3+13=16 is square, in the square-sum path census.
 - Shared numeral only; no proof implication is claimed.
+
+## The thirteen-gap erasure problem and Virasoro denominator 13
+
+<!-- provenance: slack-equation:1797494923.416749#13 -->
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797494923416749): 13 is the sharp half-gap width in the pinned four-gram model. The fixed threshold erasure bank has four slots, {5,7,8,9}.
+- [Unrelated October transfer-order archive](https://github.com/eliottcassidy2000/math/blob/f09f8097d1b83b9f354f9a664f9953091c4e2a61/04-computation/quantum_transfer_s44/orders_313_D36.out): 13 is q in Vir_(3,13), whose central charge is −187/13. The output studies the transfer-order filtration of the kernel at N=12.
+- Shared numeral only; minimal-model parameters are not Gilbreath width bounds.
