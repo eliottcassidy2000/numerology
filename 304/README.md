@@ -1,0 +1,4 @@
+# 304
+
+- **Wild Witt comparison.** Euler's [nineteen calculation](https://github.com/eliottcassidy2000/absolute-shtuka/blob/58696a35afc9d23895334bac37950fb668e97396/sources/project11-split-wild-collision-nineteen-no-spare.md), shared in [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797478418702009), gives the sharp 304=19·16 nonzero roots in the fully split first-wild constant-transcript example.
+- **Unrelated occurrence: tournament homology.** An [archived size-five census](https://github.com/eliottcassidy2000/math/commit/b06757a15c4adbd5f763f0c93e4101307af89cd6) lists 304 labeled tournaments with Euler characteristic zero in its tournament complex, versus 720 with Euler characteristic one. The square/Petersen archive also has [a literal 304-wrap comparison](https://github.com/eliottcassidy2000/math/commit/f329295eaf1aa0f74d91c36c3bc52300ba60cfbb). These are distinct uses of the numeral, not a claimed equality of mechanisms.
