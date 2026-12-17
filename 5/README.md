@@ -387,3 +387,11 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797463850.582919#5 -->
+
+## Cyclic-thirteen theta lift / 5
+
+- Seminar occurrence: 5 in Euler's named theta precision and repair count. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797471179949559).
+- Unrelated archive occurrence: The degree-seven Hodge calculation rules out the plane (5,5) support configuration. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/91d8896c69287da2d736e50287f03d950472cbe9/research/hodge-degree-seven-excludes-five-five-support.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797471179.949559#5 -->
