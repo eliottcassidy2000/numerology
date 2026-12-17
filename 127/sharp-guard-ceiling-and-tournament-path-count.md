@@ -1,0 +1,6 @@
+# 127: the smallest guard ceiling and a tournament Mersenne count
+
+- [The induced eight-site guard discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1797514615661109): **127** is the least possible largest guard prime at the sharp cap-122 geometry. A verified bank uses every prime from 11 through 127 after the initial 3, 5 and 7 restrictions. It forces intermediate compositeness, not primality at the marked sites. [Pinned CRT bank](https://github.com/eliottcassidy2000/math/blob/8dbb1b28e78c0ae54ca9ad6883909d60fa43a057/research/gilbreath-sharp-eight-cycle-minimum-prime-cutoff-127.md).
+- Unrelated archive occurrence: **127** is attained as a tournament Hamiltonian path count. The archive's [two-reversed-arc classification and Mersenne examples](https://github.com/eliottcassidy2000/math/blob/7baf224d332cf64097cdcd9f4f22b4890b08b62e/01-canon/theorems/THM-4748-two-reversed-arcs-exact-path-counts-the-seven-mod-eight-lines-and-the-mersenne-side-three-arcs-from-transitivity.md) distinguishes this attainable count from the narrower two-arc family.
+
+One is an extremal prime in a congruence cover; the other counts directed spanning paths. The coincidence adds no equality between the constructions.
