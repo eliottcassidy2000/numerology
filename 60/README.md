@@ -35,3 +35,7 @@
 
 - [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797476350591299): 60 branching components in the mod-15 six-difference wheel have no singleton potential phase but do have a phase with two offsets.
 - [Older icosahedron audit](https://github.com/eliottcassidy2000/math/blob/0ef1d64389d8e140bdbb210f69c6622bb6a3571e/05-knowledge/results/session17_prime_shapes_20261020/F5_PATH_PAIR_ICOSAHEDRON.md): among the 144 ordered vertex pairs, 60 are adjacent and a different 60 are at distance two. Shared numeral only.
+
+## Sixty Mondrian contact graphs from a Ferrers interval
+
+The 24-piece incidence chart has **60** generic labeled contact graphs: the 15 shuffles of four lower and two upper breakpoints, times four height-sign choices. A seam crossing adds or deletes one square in a 2×4 Ferrers diagram. The labels have a 2-subset action of S6 and two separate C2 switches, not an A5 interpretation. The icosahedral rotation group also has order 60, but its mechanism is unrelated. [Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/27240133a6600790e8d06e10fd77875122d0194b/research/mondrian-24-ferrers-contact-atlas-and-binary-read-budgets.md).
