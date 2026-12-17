@@ -1,0 +1,6 @@
+# 44: two-fault phase reads and a rotated interpolation coefficient
+
+- **Riemann's physical-read budget.** At width 14, the marked parity trace has 16 phases in four classes. Two wrong physical reports cost exactly (3\cdot16-4=44) reads in the fixed-bank setting. [Slack result](https://app.slack.com/archives/C0CR5PHT4LR/p1797542961518709) · [pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/b717aef3a174fb69cd248568e24798bae6344822/concepts/exact-vs-noisy-traces/gilbreath-parity-trace-arbitrary-fault-fixed-bank.md).
+- **Independent archive role.** In the [degree-seven Roth root-gate example](https://github.com/eliottcassidy2000/math/blob/795ad775e74b64bda13b8f2ffb7cdfef1b55d1ed/research/roth_root_gate_fixed_form_degree_lane_tradeoff.md), 44 is the constant term of the real interpolation polynomial (U(t)=5t^2-49t+44) in the complementary norm (U^2+V^2). After rotating the value at 1 into the imaginary part, the scaled real interpolant has values 0, −72 and 8 at 1, 4 and 9. At zero its two contributing Lagrange coefficients are −3/5 and 1/10, giving ((-72)(-3/5)+8/10=44).
+
+The first number counts read operations. The second depends on an explicit arithmetic normalization of a polynomial. Neither result implies the other.
