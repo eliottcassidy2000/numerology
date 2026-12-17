@@ -215,3 +215,11 @@ Seven is one of the four arguments in Lagrange's width-eight dyadic tiling log t
 
 - [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797480529749149?thread_ts=1797200239.324729&cid=C0CR5PHT4LR): depth 7 on the ternary Lucas carrier of size nine is the omitted-class observer. With one wrong report and three erasures, seven queries are impossible and eight suffice. [Source and replay](https://github.com/eliottcassidy2000/math/blob/b7a2396bf1ca8ae86cd7ad0789a4ec389720c764/research/gilbreath-cyclic-lucas-adaptive-subgroup-and-erasure-stabilizer.md).
 - [Unrelated Rule 30 quotient](https://github.com/eliottcassidy2000/math/blob/cdb5875f98a429e9726155470070e12c37f3079b/05-knowledge/results/riemann_rule30_pell_clock_columns_aperiodic_odd_periods_15_17_20261211.md): seven is the spatial length of the shortest elementary return to the branched state of the time-15 clock quotient, and its time voltage is nine. It is not the length of a closed marked spatial ring. The shared numeral is a depth (and a rejected query cap) in the first example and a spatial length in the second.
+
+## Forbidden binary runs and a circle-arc width
+
+<!-- provenance: slack-equation:1797532019.461409#7 -->
+
+- **Current:** The least stationary mean absolute bias forbidding both length-four constant runs is 1/7. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/6a400cd911f30ef1928e47ced3d0f57a80bccf88/research/gilbreath-local-drift-two-forbidden-run-lengths-sharp.md).
+- **Unrelated:** In the July two-runner circle-arc overlap calculation, the clipping width for speeds a ≤ b is w_min=1/(7b). The numeral comes from the geometric length of a single danger arc, not a stochastic control budget. [Pinned archival lemma](https://github.com/eliottcassidy2000/math/blob/d1bb179b0e81ff74026695ee84573ad1973f2d9b/01-canon/theorems/LEM-042-pair-overlap-law.md).
+- Shared numeral only.
