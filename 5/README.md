@@ -425,3 +425,10 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - Current occurrence: 5 is the largest root in (1,3,5), the cluster that defeats every six-time fixed bank for one wrong sample at clean 2-adic precision. [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/49559db16086ab2260de01f6a93e4f93aefd0bf9/sources/project03-cluster-one-wrong-sample-at-clean-precision.md).
 - Unrelated archive occurrence: 5 is one of the allowed odd cycle lengths k in {3,5,…,p} for the exact linear co-occurrence theorem on interval tournaments. [March theorem](https://github.com/eliottcassidy2000/math/blob/fcfe141f76226fd11f774a3b4a24a98ace0f0b97/01-canon/theorems/THM-143-general-co-occ-linearity.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+### Ragged Pascal gap address and a Collatz necklace run (2026-12-17)
+<!-- provenance: slack-equation:1797538845.400589#5 -->
+
+- [Ragged Pascal rank](https://github.com/eliottcassidy2000/math/blob/fd7b43f2582940a32c0a3f4a4a9aeeab7848b498/research/hardy-gilbreath-near-dyadic-ragged-gap-pascal-rank.md): the literal 5 is a named missing address in {0,1,4,5}; the two four-address banks have different conditional ranks.
+- [Unrelated pinned Collatz census](https://github.com/eliottcassidy2000/math/blob/cc602ccb8c0ffb2db2162830911916081cf5a8c6/05-knowledge/results/collatz_necklace_20260929_orderings_11_7.out#L5): the word `00011011111` records the run-length tuple (5, 3). This is an enumerated negative-sheet necklace fixture, not a prime-gap statement.
+- Shared numeral only; no mathematical equivalence is claimed.
