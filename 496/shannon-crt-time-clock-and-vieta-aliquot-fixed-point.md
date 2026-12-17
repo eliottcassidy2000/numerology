@@ -1,0 +1,4 @@
+# 496: CRT time labels and a perfect aliquot carrier
+
+- [Euler’s CRT tensor](https://github.com/eliottcassidy2000/math/blob/749ba8bca82e33e0cb41830e0e8e7c3c8ae263cd/research/lonely-runner-kleene-crt-tensor-certificate-and-rank-obstruction.md): (496=31\cdot16) is the grid modulus split into prime and dyadic time registers. The exact unit-speed minor has size 16, not 496.
+- [Archived divisor-sum carrier](https://github.com/eliottcassidy2000/math/blob/1fb5f5d00a363ecf1fbc6ddbce8bf7d6173aceac/07-reflections/vieta-perfect-aliquot-carriers-s644.md): (s(496)=496). Here (496=2^4\cdot31), and multiplicativity gives \(\sigma(496)=(1+2+4+8+16)(1+31)=992\). The defining operation is summing proper divisors rather than counting time labels. This is a distinct occurrence from the already indexed BCH pair count and homology sample. The shared factorization does not transfer a coverage theorem.
