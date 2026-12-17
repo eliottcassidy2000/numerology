@@ -1321,3 +1321,11 @@ Shared numeral only.
 - Shared numeral only; no proof relationship is claimed.
 
 <!-- provenance: slack-equation:1797490690.192519#2 -->
+
+### Oblique Witt cutoff and a signed prime-knot weight
+
+- [Oblique facet](https://github.com/eliottcassidy2000/absolute-shtuka/blob/15e083335b58d53041c89c46b1636c60e07b5422/sources/effective-ridout-witt-oblique-facet-primitive-score.md): the strict illustrative wall is `2s_1+s_2<1/2`.
+- [Independent archive occurrence](https://github.com/eliottcassidy2000/math/blob/16f9cc8449a43a42d155d279da7265edf0b4c1db/05-knowledge/results/rh_twenty_four_twenty_five_transfer_atlas_20261209.md): the signed prime-power knot filter assigns `b(2)=-9` by exponent.
+- Shared numeral only; no proof relationship is claimed.
+
+<!-- provenance: slack-equation:1797490941.824259#2 -->
