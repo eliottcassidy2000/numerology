@@ -1,0 +1,5 @@
+# 30: sum of isolated edit savings and a Pell blind weight
+
+**Coincidence, not an implication.** In the [two-outlier prime census](https://github.com/eliottcassidy2000/math/blob/248a9471dc95ced71e66dc4362722ac178fc8f53/research/gilbreath-final-band-two-exceptions-prime-census.md), the individual savings of the winning exceptions on the same endpoint are 4 and 26, adding to 30. Their joint saving is 54, since the common upset contributes a signed correction.
+
+In the separate [Krawtchouk tournament-shell calculation](https://github.com/eliottcassidy2000/math/blob/6f2ccd0b00d684b9f41117a57ace82bb44f87108/research/krawtchouk-blind-free-two-three-mixture-and-sharp-pell-gain.md), the first positive blind weight admissible at tournament order at least five is b=30 at order 26, from the positive Pell solution (x,h)=(49,10) of x²−24h²=1. This 30 measures a spectral weight, not parity flips saved.
