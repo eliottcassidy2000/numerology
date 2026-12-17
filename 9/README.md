@@ -182,3 +182,11 @@ Each exterior row in the fixed Moore completion sees exactly nine matched pairs.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797464033.799279#9 -->
+
+## Balanced frieze digit modulus / 9
+
+- [Slack equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797468274976799): For the three brackets `(−b,a,b−a)` with port values 1 or −2, requiring the sum of chosen values to vanish mod 9 enforces exactly one −2; mod 3 accepts every assignment.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/f3f57d660ecf65bb215971f185a3405a19107791/05-knowledge/results/cauchy_pollock_moving_congruence_balance_gap_20261211.md): The Pollock five-tetrahedra moving-center balance-gap argument has the exponent `13/9+ε` in the upper bound for the number of sum-zero Clebsch targets.
+- Shared numeral only; no mathematical implication is claimed.
+
+<!-- provenance: slack-equation:1797468274.976799#9 -->
