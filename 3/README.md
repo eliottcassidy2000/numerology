@@ -790,3 +790,11 @@ Shared numeral only.
 **Shared numeral only.** The coefficient 3 in the fixed read budget 3q means three readable copies per named site when any one whole cyclic Lucas report can be wrong. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/f2885beb1ee1dddbd2cd84c66b9ac58f9f4f1de3/research/ramanujan-gilbreath-cyclic-lucas-sharp-adaptive-slab.md). Independently, the October Keller-module cusp analysis uses a connected cover of degree 3 over the trefoil complement, with S₃ monodromy. [Pinned historical calculation](https://github.com/eliottcassidy2000/math/blob/cdb5875f98a429e9726155470070e12c37f3079b/05-knowledge/results/keller_module_length_cusp_20261012.md). This is a covering degree, not an error threshold.
 
 <!-- provenance: slack-equation:1797480303.566449#3 -->
+
+### Depth-three Witt switch and an independent 3
+
+- [Exact local dimension comparison](https://github.com/eliottcassidy2000/absolute-shtuka/blob/3773c1e96d75077ee2624a3193dc6b2184e459bd/sources/effective-ridout-depth-three-exact-prime-two-switch.md): The main switching line contains `ceil(11ν/3)+3`.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/16f9cc8449a43a42d155d279da7265edf0b4c1db/05-knowledge/results/hodge_brauer_k_lattice_factorial_defect_20261210.md): The Hodge fiber defect in codimension `d=3` vanishes for the labeled Severi–Brauer products in the stated surface-base theorem.
+- Shared numeral only; no proof relationship is claimed.
+
+<!-- provenance: slack-equation:1797490690.192519#3 -->
