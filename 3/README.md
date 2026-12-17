@@ -768,3 +768,11 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797471179.949559#3 -->
+
+## Paley selective winding / 3
+
+- [Euler’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797473146443559) uses 3 in the selected-winding coefficient or physical read count.
+- The Farey clock twin is an Eisenstein reflection and a −3 twist. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/e7443a6584a4d7f04445974f903c8f24b3899154/research/euclid_farey_clock_eisenstein_twins_and_nonintegral_j_20261214.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797473146.443559#3 -->
