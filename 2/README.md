@@ -1386,3 +1386,6 @@ Shared numeral only.
 - **Current:** 2 is the numerator in the growing-modulus exponent 2/3. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/48982a91cd4d77966855374798aa420f7e254822/research/twin-chowla-sharp-lag-uniform-primitive-gate-range.md). The growing-modulus result measures incidence, not signed cancellation.
 - **Unrelated archive:** The Fibonacci substitution audit records 2 as the first nonzero partial sum of its word on the alphabet {2,3}. [Pinned source](https://github.com/eliottcassidy2000/math/blob/8ba8f4178e9c126fa9d2eb82d22a4cdd6cc71704/05-knowledge/results/fibonacci_23_composition.out).
 - Shared numeral only.
+
+<!-- provenance: slack-equation:1797546781.965039#2 -->
+- **Shared numeral only.** In the [zero-sum color register](https://github.com/eliottcassidy2000/abstract-structures/blob/01840250018c3b28814810496523ce19c0adb1df/abstract-concepts/zero-sum-color-bank-minimal-supports-and-ghost-groups.md), the first genuinely odd-primary test for an odd prime p appears at p+2 colors. Independently, the [square-sum lift example](https://github.com/eliottcassidy2000/math/blob/29ed1747e91e0bbe3e67fb5a8cb9c41048b0b20b/research/square_sum_residue_lift_branch_budget_20261213.md) sets the root residue to 2 mod 16, whose squares lie in the class 4 mod 64. No implication between the results.
