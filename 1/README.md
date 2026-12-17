@@ -798,3 +798,10 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - New occurrence: in the sharp boundary contribution π(1/a+1/b)/(nR), 1 is the numerator of each reciprocal endpoint term. [Pinned bandwidth proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/90bf4f14ffec0e56110eda7317aa142d3680f54c/research/fermat-split-prime-window-sharp-bandwidth-constant.md).
 - Unrelated archive occurrence: c₂=+1 is the fixed point of the affine Collatz branch F₂(x)=(3x+1)/4; subtracting that center linearizes the repeated branch. [Pinned October proof](https://github.com/eliottcassidy2000/math/blob/2ba93dab07b14a9a816914ff86a5a73d298ff29f/01-canon/theorems/THM-4600-anchored-debts-are-run-transparent-the-borel-torus-picture-of-pair-chains.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+<!-- provenance: slack-equation:1797527872.377819#1 -->
+## Prime-2 reverse-fold interval versus a walk determinant
+
+- Current occurrence: reverse propagation in the anchored difference array starts from the allowed tip interval [0,1]. The upper endpoint 1 is part of the exact finite test, not a proof of the infinite prime claim. [Pinned derivation](https://github.com/eliottcassidy2000/math/blob/e9d3f989bc4db3e87287edbc7313dbcd6f4a6da3/research/gilbreath-prime2-reverse-fold-gap-interval.md).
+- Unrelated archive occurrence: in the March tournament walk calculation, W(z)=prod_i(1+z λ_i*)/(1−z λ_i); 1 is the constant term of each spectral factor. [Pinned source](https://github.com/eliottcassidy2000/math/blob/c3e73712e459869757073991d4c35db3f9b9421d/04-computation/io_multilinear_extraction.py).
+- Shared numeral only; no mathematical relationship is claimed.
