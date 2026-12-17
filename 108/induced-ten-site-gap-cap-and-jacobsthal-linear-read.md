@@ -1,0 +1,4 @@
+# 108: an induced guard gap and a Jacobsthal linear read
+
+* [The induced ten-site guard board](https://github.com/eliottcassidy2000/math/blob/4a643f2951e17aaeea315c46b5185e7ca63e57b0/research/littlewood-gilbreath-ranked-shores-sharp-induced-cycle-gap-caps.md) has sharp maximum-full-gap cap 108 in the full-wheel modular model. The cap is a lower bound on any consecutive-prime realization, not evidence that one occurs.
+* In [the archived Jacobsthal check](https://github.com/eliottcassidy2000/math/blob/fb6a21adc76eb761afe498c24cb8305a01435e44/05-knowledge/results/modular_tournament_87.out), the linear read at k=6 is 3J(7)−J(6)=3·43−21=108 for J(0)=0, J(1)=1, J(n+2)=J(n+1)+2J(n). The archive explicitly compares this read to, and distinguishes it from, its tournament correction coefficient 66. This is an exact recurrence value, not a tournament correction coefficient or a statement about prime gaps.
