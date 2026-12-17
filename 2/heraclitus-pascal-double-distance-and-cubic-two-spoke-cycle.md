@@ -1,0 +1,3 @@
+# 2: a scan-distance multiplier and a two-spoke cycle
+
+**Coincidence.** The [trusted-base Pascal code](https://github.com/eliottcassidy2000/math/blob/e18c808c80ed192d669f6c0c14ee61d281ed4056/research/gauss-gilbreath-safe-bank-trusted-base-sharp-distance.md) has full-lane report distance 2b. In the independent [cubic transition family](https://github.com/eliottcassidy2000/math/blob/c2661ba60e67a568567e8fee859129e0b140f96a/05-knowledge/results/fermat_orientation_cubic_moore_transition_20261209.md), a rail-changing cycle of length below eight must use exactly two matching spokes; four spokes would already require eight edges. The 2 counts graph edges crossing between rails, rather than the Hamming weight from duplicated scan hits.
