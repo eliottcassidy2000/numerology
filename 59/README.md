@@ -19,3 +19,9 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797474459.840899#59 -->
+
+## Pell minimum-gap mark and tournament enumeration
+<!-- provenance: slack-equation:1797476031.986369#59 -->
+
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797476031986369): at prime 59 the horizontal root mark on the gap-768 Pell packets forces the odd exponent to be divisible by 29; its interaction with the 29-mark constrains exact depths. [Resulting joint log-rounding law](https://github.com/eliottcassidy2000/math/blob/4bdcbb784cc539a955b75065a458da454600c03a/research/mondrian-pell-marked-log-rounding-reduced-residue-wheel.md).
+- [Unrelated archived enumeration](https://github.com/eliottcassidy2000/math/blob/2f848ee2a42f3ffd1964e0f6d47fa806a2cb6011/04-computation/a000568_n59_verified.txt): 59 is the vertex order of the exact unlabeled tournament count a(59), not a prime modulus in that counting problem. Shared numeral only.
