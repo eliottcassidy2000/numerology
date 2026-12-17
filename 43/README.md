@@ -35,3 +35,10 @@ This is a shared integer, not an equivalence between the two settings.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797474459.840899#43 -->
+
+## 43 as a prime-wheel endpoint and an unrelated tournament count
+<!-- provenance: slack-equation:1797484114.099859#43 -->
+
+- [Exact guarded modulus for four thirteen-site profiles](https://github.com/eliottcassidy2000/math/blob/b3c10c3439286112f1ad627224f547d2869ead92/research/gilbreath-thirteen-site-minimum-crt-guard-modulus.md): 43 is the endpoint in the exact least guard modulus 43# = 13,082,761,331,670,030. This forces skipped sites composite on designated progressions, not marked sites prime.
+- [Earlier physical tournament replacement work](https://github.com/eliottcassidy2000/math/blob/4b1c14596333f4c9c59c84dacc4592281fe2a9b2/session198/target43-replacement/PROOF.md): for the target count H=43, all C2/C3 source-pair presentations fail to produce 85 or 87 by the tested extension and family-switch operations, while both children have fresh constructions. The result is specific to those operations and is not an obstruction to arbitrary tournament coverage.
+- Shared numeral only; no implication between the constructions is claimed.
