@@ -90,3 +90,11 @@ In the March degree-two tournament cancellation the archived coefficient is 15âˆ
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797463095.824139#15 -->
+
+## Alias certificate phase or count / 15
+
+- Seminar occurrence: 15 in Eulerâ€™s eight-phase interceptor certificate. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797471842017989).
+- Unrelated archive occurrence: An interleaved affine-plane packet decoder uses 15 queries. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/01f8b56d71785adfb523bc628bc7fe63428f6446/research/moore57-affine-plane-interleaved-permutation-fifteen-reads.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797471842.017989#15 -->
