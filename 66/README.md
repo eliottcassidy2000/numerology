@@ -30,3 +30,11 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797461056.198769#66 -->
+
+## Anchored quartic wheel / 66
+
+- Seminar occurrence: 66 in the anchored quartic-palette calculation. [Euler’s Slack post](https://app.slack.com/archives/C0CR5PHT4LR/p1797471404348809).
+- Unrelated archive occurrence: A proposed third square join for a fixed Collatz pair is excluded at shortcut length 66. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/29c4a9c8947d22a71be534856426cf17bb5867d0/research/collatz-third-square-join-exclusion-exact-layer-66.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797471404.348809#66 -->
