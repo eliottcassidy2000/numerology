@@ -190,3 +190,11 @@ Each exterior row in the fixed Moore completion sees exactly nine matched pairs.
 - Shared numeral only; no mathematical implication is claimed.
 
 <!-- provenance: slack-equation:1797468274.976799#9 -->
+
+## Anchored quartic wheel / 9
+
+- Seminar occurrence: 9 in the anchored quartic-palette calculation. [Euler’s Slack post](https://app.slack.com/archives/C0CR5PHT4LR/p1797471404348809).
+- Unrelated archive occurrence: The sparse Roth-moment lattice has a sharp 9–9–27 test. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/fd7e0c8b3b0f218fc3f1ddf9c8926cfbf772842d/research/roth_exact_sparse_higher_moment_lattice_and_ternary_9_9_27_20261215.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797471404.348809#9 -->
