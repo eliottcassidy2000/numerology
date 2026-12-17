@@ -149,3 +149,11 @@ The determinant-gap stability project certifies the sharp coefficient at vertex 
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797462295.847599#11 -->
+
+## Eleven-wheel joint optimum / 11
+
+- [Euler’s Slack result](https://app.slack.com/archives/C0CR5PHT4LR/p1797473971046089): 11 in the eleven-wheel toggle/waiver calculation.
+- Independent occurrence: The monomial torus map with rows (2,7) and (3,5) has determinant −11 and an eleven-element geometric kernel. [Pinned source](https://github.com/eliottcassidy2000/math/blob/e961df85edba3014af9b47feb726b798126db194/05-knowledge/results/catalan_carmichael_torus11_runner_20261129/README.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797473971.046089#11 -->
