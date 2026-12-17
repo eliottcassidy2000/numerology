@@ -1,0 +1,6 @@
+# 397
+
+- **Wild determinant edit census.** In the [fixed-origin p=23 census](https://github.com/eliottcassidy2000/absolute-shtuka/blob/08d82f99b87a2cfee12bf5716a70e3040db439c4/sources/project11-prime23-packet-edit-distance-from-minimum.md), the shell with one deleted packet and five additions contains 397 passing inventories at packet budget 22. Only 19 avoid the spare root. [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1797479492156539?thread_ts=1797301279.555149&cid=C0CR5PHT4LR).
+- **An older, unrelated 397.** An independent set of size 397 in the common-nonneighbor grid of an edge of a hypothetical degree-57 Moore graph forces a small core of vertices with exactly nine contacts to that set. [Pinned contact-defect argument](https://github.com/eliottcassidy2000/math/blob/0ffed0813e78e79a2b07fd73bc0762704a98859a/research/moore57-397-coclique-rigid-negative-contact-core.md) derives a 26–31 site interval. [Subsequent exclusion of 26](https://github.com/eliottcassidy2000/math/blob/cdb5875f98a429e9726155470070e12c37f3079b/research/moore57-397-coclique-excludes-26-nine-contact-cells.md) leaves 27–31. This does not construct a coclique or decide Moore-57.
+
+The first 397 is an exact count of feasible endpoints in a finite edit shell; the second is a hypothetical size to exclude. The shared numeral does not transfer either conclusion.
