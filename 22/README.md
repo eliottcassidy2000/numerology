@@ -28,3 +28,11 @@ The archived partition-function computation gives p(8)=22, so the numeral counts
 - [Math archive](https://github.com/eliottcassidy2000/math/blob/ba1ddfbf4fa86895bb3aebc255c961d81619210f/05-knowledge/results/prime_gap_pisano_memory_20261209/PISANO_AND_SELECTOR.md): The Fibonacci matrix M^16 mod 7² has lower-right entry 22 in the prime-gap clock chart.
 
 Shared numeral only.
+
+## Anchored quartic wheel / 22
+
+- Seminar occurrence: 22 in the anchored quartic-palette calculation. [Euler’s Slack post](https://app.slack.com/archives/C0CR5PHT4LR/p1797471404348809).
+- Unrelated archive occurrence: The reciprocity comparison loses at least 22 routes per Steiner star. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/0187777e6bed59494e33c649c28733f0fda3669d/research/littlewood-moore57-projective-seam-reciprocity-defect-41-paths.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797471404.348809#22 -->
