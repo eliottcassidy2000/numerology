@@ -1,0 +1,5 @@
+# 2: relative hexagon path length and an aliquot residue pair
+
+- **New occurrence.** In the [relative hexagon distance result](https://github.com/eliottcassidy2000/math/blob/1656d7ab515870b7544bbc8d303b77c9588e828a/research/heraclitus-relative-hexagon-offset-short-path-exact-distance.md), the number of length-two observations is one of the two exact distance bottlenecks. It measures what remains visible when the hexagons supply only differences from a reference.
+- **Unrelated archive occurrence.** In [Session 112, Theorem A](https://github.com/eliottcassidy2000/math/blob/0a4308dc885a8a35b9bd8aec1dc2325b2f9050c9/05-knowledge/results/session112_counting_interfaces_20261030/arithmetic/ALIQUOT_MODULAR.md), two observations `s(n),s(p^t n) mod p^k` recover `n mod p^k`. The truncated valuation of their difference chooses the inverse formula; the geometric sum has already stabilized when the valuation cannot be determined exactly.
+- **Distinction.** One 2 is a walk length, the other a count of residue inputs. The aliquot calculation gives no fault distance for hexagon data.
