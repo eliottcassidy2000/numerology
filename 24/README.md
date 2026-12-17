@@ -81,3 +81,7 @@
 ## Structural survey and Mondrian constructions
 
 [The 24 atlas](structural-atlas.md) distinguishes permutation degree, a free action, coefficient exponent, Euler characteristic, and tile count. The [affine frontier](https://github.com/eliottcassidy2000/math/blob/09860ecce1e238c75bb3c3d928f22793513364e1/research/mondrian-24-affine-scale-collision-spectrum-and-aspect-frontier.md) has a second exact 24: the smallest area multiplier improving the published rectangle’s aspect. The [square ladder](https://github.com/eliottcassidy2000/math/blob/c19c9260e5178d199ef82169b0ed1d751acbcc0e/research/mondrian-perfect-squares-all-piece-counts-from-24.md) constructs all counts ≥24 and does not reprove the upstream exclusion.
+
+## The 24 coarse sign words and the full Ferrers atlas
+
+The 24-piece chart also has **24** feasible words for Euler’s five selected comparisons. Those words are coarser than the true named contact atlas: their fibers contain 60 generic graphs. This is distinct from the 24 tile labels and from the order of S4. The literal shuffle mechanism is the 2×4 Ferrers interval with two independent height switches. [Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/27240133a6600790e8d06e10fd77875122d0194b/research/mondrian-24-ferrers-contact-atlas-and-binary-read-budgets.md).
