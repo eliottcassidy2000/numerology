@@ -26,3 +26,10 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797468408.456979#169 -->
+
+## 169 as a capped-path start and as an element order
+<!-- provenance: slack-equation:1797542840.483709#169 -->
+
+- [Hadamard in the seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797542840483709): 169 is the second start in the 7 mod 9 root, where it reads only the live sign of 19 at its right endpoint, matching the other endpoint role of start 133.
+- [Unrelated odometer group output](https://github.com/eliottcassidy2000/math/blob/795ad775e74b64bda13b8f2ffb7cdfef1b55d1ed/05-knowledge/results/lrc14_modular_odometer_heisenberg_bockstein_thm2788.out): at p=13 the carry-deformed group has 2,028 elements of order 169, unlike the Heisenberg group of the same cardinality.
+- Shared value only: a start index in a conditional sign model versus an element order in a finite group.
