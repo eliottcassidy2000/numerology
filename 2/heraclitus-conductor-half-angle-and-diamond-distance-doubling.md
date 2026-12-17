@@ -1,0 +1,4 @@
+# 2: primitive-character angle denominator and graph-distance doubling
+
+- In the [acute box criterion](https://github.com/eliottcassidy2000/abstract-structures/blob/02b149d7415eee003ae188335af64a741d89cda8/research/dirichlet-conductor-acute-minimum-box-angle-threshold.md), the strict angle cutoff in units of π is 1/2. Equality is already enough for a primitive coefficient with zero real part.
+- In the independent [two-terminal substitution result](https://github.com/eliottcassidy2000/math/blob/fcc1c2c084fd03090b55ebf143f1c41236de5808/research/heraclitus-geodesic-fractal-edge-substitution-read-write-laws.md), the planar diamond doubles both shortest-write and minimum-read-mask distances. Its two length-two paths achieve the exact cost of four edges in the homogeneous unweighted model. This is a distance multiplier, not a Fourier angle condition; neither implies the other.
