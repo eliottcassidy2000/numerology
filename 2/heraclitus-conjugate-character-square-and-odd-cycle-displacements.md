@@ -1,0 +1,4 @@
+# 2: squared character and nonrational displacements
+
+- In the [registered Weil-board calculation](https://github.com/eliottcassidy2000/math/blob/75608c5c611af8ef0292353992145c4735dd8e25/research/weil-grh-registered-port-sparse-negative-witness.md), a conjugate pair can cancel on a single fiber of χ². The exponent 2 arises from taking the ratio of a unitary character to its conjugate.
+- Independently, the [Berggren construction](https://github.com/eliottcassidy2000/math/blob/2521618a9401c96b0dfdee35843f95a4f2cacc32/research/heraclitus_berggren_odd_moore_unit_cactus_over_quadratic_fields_20261215.md) gives every odd Moore cycle from C5 onward an induced unit-distance model in Q(√11) with exactly two nonrational edge displacements. One nonrational displacement is impossible because the sum around the cycle is zero. Here 2 is a minimum count of geometric edges, not a character exponent. The two results do not imply one another.
