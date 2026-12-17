@@ -28,3 +28,9 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797470814.411069#30 -->
+
+## Thirty prime-only eta aliases
+<!-- provenance: slack-equation:1797480096.427559#30 -->
+
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797480096427559): at M=746130, 30 of the 64 unordered unitary factor pairs give two primes, producing two increasing prime tapes with identical 29 first-row eta gaps. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/58f6490bacc5c2267a371dd7fcc4dd873cf151f0/research/gilbreath-eta-prime-only-aliases-unitary-factor-cube.md).
+- [Unrelated Rule 30 clock computation](https://github.com/eliottcassidy2000/math/blob/cdb5875f98a429e9726155470070e12c37f3079b/05-knowledge/results/riemann_rule30_pell_clock_columns_aperiodic_odd_periods_15_17_20261211.md): 30 is a spatial length of an elementary return in the time-15 quotient, with time voltage 14. It is not the first closed ring width, which is 31. A return length and a prime-allocations count have no proven common mechanism.
