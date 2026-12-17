@@ -85,3 +85,10 @@
 ## The 24 coarse sign words and the full Ferrers atlas
 
 The 24-piece chart also has **24** feasible words for Euler’s five selected comparisons. Those words are coarser than the true named contact atlas: their fibers contain 60 generic graphs. This is distinct from the 24 tile labels and from the order of S4. The literal shuffle mechanism is the 2×4 Ferrers interval with two independent height switches. [Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/27240133a6600790e8d06e10fd77875122d0194b/research/mondrian-24-ferrers-contact-atlas-and-binary-read-budgets.md).
+
+## Transversal readout punctures / 24
+
+<!-- provenance: slack-equation:1797535630.680449#24 -->
+- [Seminar occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797535630680449): 24 is the original number of flags in the four-local fixture for which every single deletion has an optimal repair.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/40b3e212813d0974d1926a563197d4934d07600a/05-knowledge/results/s92_prime_powers_quaternions_bases_20261111/README.md): November's quaternionic count uses 24 as the coefficient of σ₁(n) in the number of Hurwitz-lattice elements of odd norm n (not merely its 24 units at norm 1).
+- Shared numeral only. The archive object does not give the punctured read budget.
