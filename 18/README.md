@@ -79,3 +79,10 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797467240.167779#18 -->
+
+
+## First wild comparison and unrelated archive usage
+
+- [Euler’s census](https://app.slack.com/archives/C0CR5PHT4LR/p1797478418702009): 18 is inventories at the first minimum that do not need a spare root.
+- [Separate math occurrence](https://github.com/eliottcassidy2000/math/commit/450c1caa11bf2902dc38337d8530bc1c20cad4b2): 18 is one of the two distinct ranks in the free 18/36 simplex smoothing block.
+- Shared numeral only.
