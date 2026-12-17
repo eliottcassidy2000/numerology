@@ -39,3 +39,11 @@
 - [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797405441732959): −26 is the representative of the odd-prime prefix product modulo 316769 in the phase-4 tariff.
 - [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/commit/e8fb51c613f3d187cb75daa6c692b75142a1138a): 26 counts cells in the negative core of a finite Moore graph construction, whose A-bank assignment is exhaustively checked.
 - Shared absolute numeral only; no mathematical implication.
+
+## First-42 signless fault budget / 26
+
+- [Euler’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797474459840899) uses 26 in the anchored square-sum board read budget or count.
+- Independent occurrence: An eighth-power wheel comparison has exact ratio 59 to 26. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/59c469f6d0a142e68094f54a9dc48f51fee31a0d/research/gilbreath-fixed-transversal-wheel-prefix-59-to-26.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797474459.840899#26 -->
