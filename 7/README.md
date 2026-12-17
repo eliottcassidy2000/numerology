@@ -230,3 +230,6 @@ Seven is one of the four arguments in Lagrange's width-eight dyadic tiling log t
 - [Hadamard’s seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797543597826649): the candidate minimum dependency size seven between the lower and upper bounds.
 - [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/0ee1973baf8d56c3099f7652f3f236d6030daf99/research/square-sum-seven-ladder-quadratic-rung-gap.md): the scale 7 multiplying the ternary powers in the square-sum ladder’s two rails.
 - Shared numeral only; no equivalence is claimed.
+
+<!-- provenance: slack-equation:1797545836.599159#7 -->
+- **Shared numeral only.** 7 is the denominator of the sharp torus ratio 16/7 for the [weighted graphic-code exponent gap](https://github.com/eliottcassidy2000/abstract-structures/blob/6794e8ed06cba2b30fe735961a6fc55561e8d455/research/parity-holder-first-handle-heawood-rigidity.md). Independently, The named Bott bank census has n=7 as the first argument in its equal consecutive-order counts (1365,1365). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/72989bdba148eb4688f72f8330353584cc9c123e/research/bott-optimal-fixed-probe-bank-labeled-census.md).
