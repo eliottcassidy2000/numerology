@@ -1372,3 +1372,10 @@ Shared numeral only.
 - **Current:** In the fair Pascal benchmark the exact endpoint size is n=2^k. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/fa99cfa20adb048848847117fddccfbe1d433bb4/research/gilbreath-fair-pascal-one-edit-sharp-endpoint-discrepancy.md).
 - **Unrelated:** For the ramified quadratic comparison, the Frobenius graph forces the lattice sandwich O² ⊆ L ⊆ δ⁻¹O², after passing to the local integer ring O. The exponent 2 specifies the two sheets, not a dyadic length. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/ebb6ce84947de6fee8af1ece1c73ca0fbfa3d4a4/05-knowledge/results/littlewood_quadratic_rank_four_normalization_forced_20261212.md).
 - Shared numeral only.
+
+### Ragged Pascal gap address and a Collatz necklace run (2026-12-17)
+<!-- provenance: slack-equation:1797538845.400589#2 -->
+
+- [Ragged Pascal rank](https://github.com/eliottcassidy2000/math/blob/fd7b43f2582940a32c0a3f4a4a9aeeab7848b498/research/hardy-gilbreath-near-dyadic-ragged-gap-pascal-rank.md): the literal 2 is a named missing address in {0,2,4,6}; the two four-address banks have different conditional ranks.
+- [Unrelated pinned Collatz census](https://github.com/eliottcassidy2000/math/blob/cc602ccb8c0ffb2db2162830911916081cf5a8c6/05-knowledge/results/collatz_necklace_20260929_orderings_11_7.out#L11): the word `00110011111` records the run-length tuple (2, 2). This is an enumerated negative-sheet necklace fixture, not a prime-gap statement.
+- Shared numeral only; no mathematical equivalence is claimed.
