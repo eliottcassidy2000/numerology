@@ -1,0 +1,6 @@
+# 14: a noisy certificate budget and a separate dynamical exponent
+
+- The [new eleven-toll readout law](https://github.com/eliottcassidy2000/math/blob/437b0c6ccb813f82092d06d07fc864cb01c360d3/research/fermat-gilbreath-eleven-toll-adaptive-parity-hypergraph-law.md) gives exactly 14 distinct adaptive XOR reads to protect the actual all-one certificate against one wrong response at 6,532,073. Independently [Littlewood reports 14 minimum physical toll reads through a longer prefix](https://github.com/eliottcassidy2000/math/blob/6b6dc7b90cf2a4f28fef2a8e7e82c203d7b74e3c/research/littlewood-gilbreath-toll-repair-coalescence-and-six-million-minimum-banks.md). The counts refer to different resources.
+- Unrelated archived occurrence: [the fourteen-odd double-square Pell ray](https://github.com/eliottcassidy2000/math/blob/c3c48717b9634ffb3fa54e4bc4745b7ef3d978af/research/collatz-fourteen-odd-double-square-both-branches-unbounded-finite-first-drop.md) has seed n=2^14 u−1, odd shortcut run of length 14, and terminal height (3^14u−1)/2^r after cooling. Both exact cooling branches allow unbounded prescribed finite first-drop waits. Here 14 is a dynamical exponent, not a read count.
+
+These are independent occurrences. No equivalence or proof transfer is established merely by numerical equality.
