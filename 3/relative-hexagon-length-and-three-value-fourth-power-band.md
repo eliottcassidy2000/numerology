@@ -1,0 +1,5 @@
+# 3: relative hexagon path length and a fourth-power band
+
+- **New occurrence.** In the [relative hexagon distance result](https://github.com/eliottcassidy2000/math/blob/1656d7ab515870b7544bbc8d303b77c9588e828a/research/heraclitus-relative-hexagon-offset-short-path-exact-distance.md), a length-three observation is cross-shore. Those reads bound the binary cut between shores and see the offset when length-two paths are blind to it.
+- **Unrelated archive occurrence.** In [Session 78, positive-domain split](https://github.com/eliottcassidy2000/math/blob/0a4308dc885a8a35b9bd8aec1dc2325b2f9050c9/05-knowledge/results/session78_fourth_power_aliquot_20261027/README.md), exactly three elements in the second positive band, 32, 33 and 34, are representable with two copies of 16 and up to two copies of 1 in a four-summand budget. Zeros complete the four fourth powers.
+- **Distinction.** Three counts admissible sums in the old band, not a modulus or a length. The band follows from the summand budget, not phase repair.
