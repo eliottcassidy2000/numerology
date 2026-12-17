@@ -71,3 +71,11 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797459648.507329#18 -->
+
+## Prime rail catalogue literal 18
+
+- [Seminar post](https://app.slack.com/archives/C0CR5PHT4LR/p1797467240167779): A single physical gap of 18 is allowed as a marked exception.
+- The Chowla-iteration finite census reports eighteen two-cycles. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/3b044376500d2e8c689587a87b4b1a0702b06952/05-knowledge/results/ogg_triangular_chowla_20260927.md)
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797467240.167779#18 -->
