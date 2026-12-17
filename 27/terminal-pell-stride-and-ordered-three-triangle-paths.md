@@ -1,0 +1,6 @@
+# 27: a Pell synchronization factor and a path-choice count
+
+- In the [eleven-odd terminal Collatz family](https://github.com/eliottcassidy2000/math/blob/e08d72d675a1d1b0e9948260515a5670e20afb4a/research/collatz-eleven-odd-terminal-29-square-rival-four-pell-rays.md), the exact marked Pell stride is 442368 = 27·2^14. The modulus 81 has two allowed ternary hits separated by 27; the parity of the dyadic address decides which hit survives. The [dyadic count](https://github.com/eliottcassidy2000/abstract-structures/blob/6ca51ab770df59f9a6f44cafa3f128a6f2427b2e/research/collatz-eleven-odd-dyadic-square-fiber-log-counts.md) uses the same stride, but squaring, not this factor 27, causes the nonuniform seed fibers.
+- In the archived [ordered join of three directed triangles](https://github.com/eliottcassidy2000/math/blob/5bb534e6cb16c0c35401414a1089bf18765aee76/05-knowledge/results/prime_quartet_27_41_marked_1009_repunit_20261208.md#4-a-literal-2741-retaining-the-three-ternary-choices), a spanning directed path chooses one of three initial vertices independently in each triangle: 3³=27. A three-arc edit gives 41 paths, with a separately marked 27-path subfamily retaining all three choices.
+
+A period factor and the cardinality of a three-coordinate choice set are different mechanisms. No action identifying the two is claimed.
