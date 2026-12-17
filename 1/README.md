@@ -764,3 +764,9 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797471179.949559#1 -->
+
+## slack-1797475265.582729 / 1
+
+- New occurrence: In Euler's limit law, one is the fixed increment in the variance ratio (p+1)/(p−1). [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797475265582729).
+- Unrelated archive occurrence: The Fibonacci clock family has r=t²−3t+1; one is the constant term because det(F²)=1. [Pinned record](https://github.com/eliottcassidy2000/math/blob/020dcabbc1ec278a8722ebf1c97ee6c49008bfe0/research/first-42-divisor-clock-fibonacci-full-period.md).
+- Shared numeral only; no identity of mechanisms is claimed.
