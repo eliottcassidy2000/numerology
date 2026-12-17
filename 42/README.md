@@ -19,3 +19,12 @@
 - This is a shared numeral, not a proposed relation between the prime window and the overlap certificate.
 
 <!-- provenance: slack-equation:1797420407.194689#42 -->
+
+
+## Recursive cyclic filling and the divisor sum of 820
+
+- The full cyclic-triangle substitution at depth three leaves 42 free generators on 27 vertices. [Seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797538963684199) · [Presentation](https://github.com/eliottcassidy2000/abstract-structures/blob/9cb1bee12f09a1327485c6ad02d5c68648310cd8/research/cyclic-tournament-substitution-nonabelian-free-product.md).
+- Independently the arithmetic audit gives σ(820)=1764=42². Its proper-divisor sum is 944, so the square divisor sum alone does not make 820 amicable. [Pinned aliquot audit](https://github.com/eliottcassidy2000/math/blob/9f65a78112db21d59ea1dcfe068d855499cf6bdb/05-knowledge/results/aliquot_220_820_log_zeta_twelve_clock_20261209.md).
+- Shared numeral, not an identification of an arithmetic invariant with the loop rank.
+
+<!-- provenance: slack-equation:1797538963.684199#42 -->
