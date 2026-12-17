@@ -11,3 +11,11 @@ Same number, different type: a prime modulus versus a count of steps. Neither co
 - [Math archive](https://github.com/eliottcassidy2000/math/blob/ab0beae0cfe5cf7af44d4ad93055df856a02cbe1/05-knowledge/results/fermat_pollock_pell_affine_lift_unique_20261211.md): A Pollock–Pell affine calculation records 59 as the first type-I value of D at n=2.
 
 Shared numeral only.
+
+## First-42 signless fault budget / 59
+
+- [Euler’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797474459840899) uses 59 in the anchored square-sum board read budget or count.
+- Independent occurrence: A cubic denominator screen is checked over 59 marked primes. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/598ccd0252f38e0c3a6d0245a635d6d8d64f4cfe/04-computation/roth_root_gate_second_frobenius_degree_frontier_20261215.js).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797474459.840899#59 -->
