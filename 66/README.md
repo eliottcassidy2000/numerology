@@ -38,3 +38,10 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797471404.348809#66 -->
+
+## Centered seven-prime jet / 66
+
+- [Seminar occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797483104250399): 66 is the second positive interior offset in the shared seven-prime jet.
+- [Unrelated archived square bounds](https://github.com/eliottcassidy2000/math/blob/c340f2488799b2f56aac0487b8b303584591a4f4/session208/square-bounds/README.md): 66 is the denominator of the second recorded optimal expected stretch value, 211/66. This is a numerical cross-index, not a correspondence between the two models.
+
+<!-- provenance: slack-equation:1797483104.250399#66 -->
