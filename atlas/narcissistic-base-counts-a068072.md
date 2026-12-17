@@ -1,0 +1,3 @@
+# A068072: narcissistic counts by base
+
+[OEIS A068072](https://oeis.org/A068072) counts positive fixed points, indexed by base starting at 2. Base 15 has 202, not 203. The [term-by-term atlas](https://github.com/eliottcassidy2000/math/blob/b29050a837cc9c2f1b6c4e421ec1ca2d3c686b32/research/narcissistic-base-counts-marked-offsets-and-twin-deficit.md) covers the requested 15 entries, records independent archived roles, and distinguishes exact mechanisms from echoes. Strongest examples: 88 decimal fixed points versus 88 self-converse seven-vertex tournament classes (not a bijection); 59 in the mod-20 readout slope; 103 as an endpoint of a genuine twin pair; and 293 as a primitive Pythagorean hypotenuse with Euclid parameter 17.
