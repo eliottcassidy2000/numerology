@@ -148,3 +148,11 @@ The March five-vertex tournament path formula has constant summand 120/16 before
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797467240.167779#16 -->
+
+## Cyclic-thirteen theta lift / 16
+
+- Seminar occurrence: 16 in Euler's named theta precision and repair count. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797471179949559).
+- Unrelated archive occurrence: Seven-read decision strategies in an adaptive parity problem are reduced to one width-16 read graph. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/22495817df91517099d49dcb2342b576c45914ea/research/gilbreath-dyadic-interior-handoff-eight-adaptive.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797471179.949559#16 -->
