@@ -60,3 +60,11 @@ The Hamming tensor replay has 8×8=64 cell addresses. The local-versus-joint era
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797468102.521349#64 -->
+
+
+## Scale-square choices and marked conductor erasures
+
+- Of 64 uniform, scale-dependent choices for the two local XOR compositions on a geometric 2-by-3 refinement square, exactly one commutes. [Seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797539322550019) · [Mask table](https://github.com/eliottcassidy2000/abstract-structures/blob/f6e7ad5a13ace7f2b1c34c0b0dc72cd5bdec4352/research/golden-geodesic-two-overlapping-scale-dependent-read-squares.md).
+- In the unrelated conductor-225 Fourier read, exactly 64 erasures are necessary and sufficient to blind a fixed primitive character from rational pure-grid tests. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/4bacf72fcea81f61618aef6a932b6d43222d6a5b/research/hardy-dirichlet-squarefull-conductor-marked-erasure.md). This number is a tensor dimension, not a count of mask choices.
+
+<!-- provenance: slack-equation:1797539322.550019#64 -->
