@@ -199,3 +199,11 @@ In [Kaczynski's wheel bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797446
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797462295.847599#8 -->
+
+## Prime rail catalogue literal 8
+
+- [Seminar post](https://app.slack.com/archives/C0CR5PHT4LR/p1797467290309599): The maximum allowed physical prime gap in each run is 8.
+- The marked square-residue note uses an 8-by-8 address chart to compare two finite observations. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/3b044376500d2e8c689587a87b4b1a0702b06952/05-knowledge/results/square_prime_bit_39_wedge_20261209/README.md)
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797467290.309599#8 -->
