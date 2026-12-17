@@ -32,3 +32,11 @@ The July Lonely Runner controlled sweep found no 3/38 realizer with largest spee
 - New occurrence: At k=34 the distance-198 contact first breaks the short-run repair proof. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797450050896159) · [Proof](https://github.com/eliottcassidy2000/math/commit/ff051dc8ccafbb09db1b1b39ed1bac6bb7dbff1f)
 - Unrelated archive occurrence: Order 34 is the index in the exact unlabeled-tournament enumeration a(34). [Pinned source](https://github.com/eliottcassidy2000/math/blob/db4ac013b36d616446d5b608da89b3969e9d4226/04-computation/a000568_n34_verified.txt)
 - Shared natural number only; no mathematical implication is claimed.
+
+## Rebuilt one-gap cooling catalogue / 34
+
+- The number of half-gaps in the named catalogue. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797467626123029)
+- The Fibonacci address atlas uses 34 in its 89=55+34 wing split. [Pinned math source](https://github.com/eliottcassidy2000/math/blob/2712a940827563dd47bc89163314ed91d571d53f/05-knowledge/results/kaczynski_zeckendorf_34_wing_optimal_reader_bias_profiles_20261212.md)
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797467626.123029#34 -->
