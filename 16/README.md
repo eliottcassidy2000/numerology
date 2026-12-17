@@ -132,3 +132,11 @@ The March five-vertex tournament path formula has constant summand 120/16 before
 - New occurrence: 16 is the square of the longer leg coefficient in 16n²+9n²=25n². [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797450847188939) · [Proof](https://github.com/eliottcassidy2000/math/blob/88a43f09fa16d169f4a8b0ea4d62d0fe9e3bb064/research/littlewood-collatz-shifted-square-chords-signed-47-wedge.md)
 - Unrelated archive occurrence: 16 is the number of sharp three-tile exchange templates per color palette in a multiplicative wheel. [Pinned source](https://github.com/eliottcassidy2000/math/blob/bca06b11ffcff005336f690732355a0f048a690b/research/gilbreath-width8-three-exchange-nine-hole-classification.md)
 - Shared natural number only; no mathematical implication is claimed.
+
+## Minimum loaded Mondrian closure / 16
+
+- [Euler’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797466214022809): The modular collision test permits 16 filler orientation masks.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/bf32782d5465536e1c8311981d1add76f6c38c44/05-knowledge/results/drt_tower31_paley_kps1.out): The binary adjacency ranks at the order-31 tower and its Paley comparison are both 16.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797466214.022809#16 -->
