@@ -1,0 +1,6 @@
+# 11: a slope numerator and a binary precision index
+
+* **Witt count:** the [depth-three exact prime-2 switch](https://github.com/eliottcassidy2000/absolute-shtuka/blob/3773c1e96d75077ee2624a3193dc6b2184e459bd/sources/effective-ridout-depth-three-exact-prime-two-switch.md) has leading slope 11/3. The 11 is the constant in the leading factor 3λ−11 of a cross-multiplied ratio, with λ=e/ν. Residue-class offsets are separate. Under the [exact all-prime minimizer search](https://github.com/eliottcassidy2000/math/blob/9ad4e2e37393cc55a9608a74cf0ed43729569263/research/witt-depth-three-every-strict-cutoff-attains-worst-prime.md), the number 11 also occurs in a different role as the unique minimizing prime for (ν,e)=(2,5).
+* **Earlier, unrelated occurrence:** [the 24-tile Mondrian chart](https://github.com/eliottcassidy2000/math/blob/9c0798add36cfe7e7da9a196d027b6c6a9166e05/research/mondrian-24-all-constant-eleventh-bit-certificates.md) has eight fixed constant-contradiction certificates at normalized bit 11, with a unique support of size four. Here 11 is a precision index after the mod-1024 rival chart, not a prime or a slope numerator. The eight supports form a coset of the residual kernel.
+
+**Numerical echo.** Both proofs isolate what survives cancellation, but no map identifies the Witt coefficient, the minimizing prime, or the Mondrian bit.
