@@ -1,0 +1,6 @@
+# 262: forbidden shape ratios and reciprocal-sum split phases
+
+- [Fixed-gap Mondrian collision census](https://github.com/eliottcassidy2000/math/blob/3e479d4cbb5a81d677d901549b18e7f18df64a06/research/mondrian-primitive-fixed-gap-shape-collision-exact-delay.md): the 24-tile primitive profile has **262** forbidden affine ratios, including square tiles and rotated congruences. Each ratio has exactly one positive coprime scale pair, and the signed-gap projection has one double collision.
+- [Earlier Erdős–Straus cofactor-splitting chart](https://github.com/eliottcassidy2000/math/blob/2f848ee2a42f3ffd1964e0f6d47fa806a2cb6011/research/erdos_straus_composite_cofactor_invisible_split_20261214.md): the **262** phases are the nonzero residues in F_263, parametrizing a split in a two-denominator chart. Exactly 196 phases give no increase in the representation count.
+
+Numerical echo: one 262 counts a layout-specific excluded set in a rational aspect line, the other is a complete multiplicative residue group. The coincident count supplies no map between them.
