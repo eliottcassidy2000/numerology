@@ -1,0 +1,5 @@
+# 722 — shortest joint Gilbreath hull and independent archive occurrence
+
+Euler's [joint-hull result](https://app.slack.com/archives/C0CR5PHT4LR/p1797495474438899) gives this minimum translated two-window span in its wheel-admissible model. The [finite actual-prime exclusion](https://github.com/eliottcassidy2000/math/blob/240b00f78229b742c8fc148e01b28c8c3a3dfd28/research/gilbreath-minimal-modular-alias-hulls-excluded-to-ten-quadrillion.md) does not identify any actual realization.
+
+In the archived n=7 Worpitzky coefficient row, 722 occurs twice as the second coefficient from either end. The palindromic row is [1,722,10543,23548,10543,722,1]. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/62ae33525df8211fdc979a9fa5b8a6bd241f70ee/05-knowledge/results/worpitzky_universal.out). The two occurrences are an index connection only.
