@@ -145,3 +145,11 @@ July's separate Lonely Runner argument has a terminal rank 12 target for bounded
 - Shared numeral only; a minimum polynomial degree and a parity-class size are different invariants.
 
 <!-- provenance: slack-equation:1797451176.453719#12 -->
+
+## Anchored quartic wheel / 12
+
+- Seminar occurrence: 12 in the anchored quartic-palette calculation. [Euler’s Slack post](https://app.slack.com/archives/C0CR5PHT4LR/p1797471404348809).
+- Unrelated archive occurrence: The pinned Moore mixed-component configuration under exclusion has sizes 4+12+12. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/997bcda54a450ef35a7138332c2daa17c0486a68/research/moore57-norm120-single32-excludes-4-12-12.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797471404.348809#12 -->
