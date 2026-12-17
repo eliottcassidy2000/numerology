@@ -748,3 +748,11 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797467006.870149#1 -->
+
+## Near-limit report stencil / 1
+
+- [Seminar formula](https://app.slack.com/archives/C0CR5PHT4LR/p1797467159876179): the maximal error-only setting is 2^r−1, where 2 is the Boolean base and 1 is the strict-margin decrement.
+- One crossing change takes the positive torus knot T(3,5) to T(2,7). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/7030ae5a10997a5a05c182e2370122b3520af5d1/05-knowledge/results/hyperelliptic_kernel_catalan_20261129/KNOTS.md)
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797467159.876179#1 -->
