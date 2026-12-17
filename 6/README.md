@@ -314,3 +314,10 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797471179.949559#6 -->
+
+### Ragged Pascal gap address and a Collatz necklace run (2026-12-17)
+<!-- provenance: slack-equation:1797538845.400589#6 -->
+
+- [Ragged Pascal rank](https://github.com/eliottcassidy2000/math/blob/fd7b43f2582940a32c0a3f4a4a9aeeab7848b498/research/hardy-gilbreath-near-dyadic-ragged-gap-pascal-rank.md): the literal 6 is a named missing address in {0,2,4,6}; the two four-address banks have different conditional ranks.
+- [Unrelated pinned Collatz census](https://github.com/eliottcassidy2000/math/blob/cc602ccb8c0ffb2db2162830911916081cf5a8c6/05-knowledge/results/collatz_necklace_20260929_orderings_11_7.out#L10): the word `00100111111` records the run-length tuple (6, 2). This is an enumerated negative-sheet necklace fixture, not a prime-gap statement.
+- Shared numeral only; no mathematical equivalence is claimed.
