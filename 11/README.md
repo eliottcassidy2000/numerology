@@ -157,3 +157,11 @@ The determinant-gap stability project certifies the sharp coefficient at vertex 
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797473971.046089#11 -->
+
+### Depth-three Witt switch and an independent 11
+
+- [Exact local dimension comparison](https://github.com/eliottcassidy2000/absolute-shtuka/blob/3773c1e96d75077ee2624a3193dc6b2184e459bd/sources/effective-ridout-depth-three-exact-prime-two-switch.md): The depth-three line uses `ceil(11ν/3)+3`.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/16f9cc8449a43a42d155d279da7265edf0b4c1db/05-knowledge/results/hidden_compositions_5_6_7_eleven_20261113/README.md): The hidden-composition archive compares `1/4+1/7=11/28` with `1/5+1/6=11/30`.
+- Shared numeral only; no proof relationship is claimed.
+
+<!-- provenance: slack-equation:1797490690.192519#11 -->
