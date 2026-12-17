@@ -58,3 +58,11 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797466214.022809#25 -->
+
+## Seminar occurrence / 25
+
+- 25 is one alternating next-nearest bracket in the first odd optimal hexagon. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797468503448319).
+- 25 is in the old exact list of prime powers expressible as the sum of two octahedral numbers. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/79dc55ca6143af100afa2506f95651fa6d2dc34b/05-knowledge/results/lagrange_pollock_exact_octahedral_icosahedral_prime_powers_20261210.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797468503.448319#25 -->
