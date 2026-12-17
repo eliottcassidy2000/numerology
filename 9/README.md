@@ -198,3 +198,6 @@ Each exterior row in the fixed Moore completion sees exactly nine matched pairs.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797471404.348809#9 -->
+
+<!-- provenance: slack-equation:1797545836.599159#9 -->
+- **Shared numeral only.** 9 is the numerator of the higher-rank cap ≤9/4 for the [weighted graphic-code exponent gap](https://github.com/eliottcassidy2000/abstract-structures/blob/6794e8ed06cba2b30fe735961a6fc55561e8d455/research/parity-holder-first-handle-heawood-rigidity.md). Independently, The 9–16–25 relay has the exact Zeckendorf address 9=F₆+F₂. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/a02008f4780ec1ef71e3a828669a729cfcf3757e/05-knowledge/results/9_16_25_braid_zeckendorf_ghost_cycles_euler_density_20261208.md).
