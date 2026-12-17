@@ -223,3 +223,10 @@ Seven is one of the four arguments in Lagrange's width-eight dyadic tiling log t
 - **Current:** The least stationary mean absolute bias forbidding both length-four constant runs is 1/7. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/6a400cd911f30ef1928e47ced3d0f57a80bccf88/research/gilbreath-local-drift-two-forbidden-run-lengths-sharp.md).
 - **Unrelated:** In the July two-runner circle-arc overlap calculation, the clipping width for speeds a ≤ b is w_min=1/(7b). The numeral comes from the geometric length of a single danger arc, not a stochastic control budget. [Pinned archival lemma](https://github.com/eliottcassidy2000/math/blob/d1bb179b0e81ff74026695ee84573ad1973f2d9b/01-canon/theorems/LEM-042-pair-overlap-law.md).
 - Shared numeral only.
+
+## Rank-three Gaussian benchmark / 7
+<!-- provenance: slack-equation:1797543597.826649#7 -->
+
+- [Hadamard’s seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797543597826649): the candidate minimum dependency size seven between the lower and upper bounds.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/0ee1973baf8d56c3099f7652f3f236d6030daf99/research/square-sum-seven-ladder-quadratic-rung-gap.md): the scale 7 multiplying the ternary powers in the square-sum ladder’s two rails.
+- Shared numeral only; no equivalence is claimed.
