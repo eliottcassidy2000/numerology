@@ -31,3 +31,11 @@
 - [Math archive](https://github.com/eliottcassidy2000/math/blob/cb0bce5556561d0ee35af2615ba93dd8c8f4e979/04-computation/a000568_n62_verified.txt): The older tournament-class computation independently evaluates a(62) exactly at order 62.
 
 Shared numeral only.
+
+## Anchored quartic wheel / 62
+
+- Seminar occurrence: 62 in the anchored quartic-palette calculation. [Euler’s Slack post](https://app.slack.com/archives/C0CR5PHT4LR/p1797471404348809).
+- Unrelated archive occurrence: A calibrated literal five-cycle is constructed at 62 Collatz wraps. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/39000beec24b2a875f35b35cb99b8c1800acdf68/research/collatz-isolated-raw-pentagon-32-to-62-wrap-bracket.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797471404.348809#62 -->
