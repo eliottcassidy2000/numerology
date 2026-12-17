@@ -1,0 +1,7 @@
+# 24: one subgroup, one quotient, and an unrelated tiling threshold
+
+The shared ambient group GL₂(F₃) has (9−1)(9−3)=48 elements. Its determinant-one subgroup SL₂(F₃) has order 24 and is the binary tetrahedral group. Its scalar quotient PGL₂(F₃) also has order 24, but acts faithfully on the four projective points and is S₄. The central scalars lie inside SL₂(F₃), so its image is PSL₂(F₃)≅A₄, of order 12. This is a subgroup–quotient square, not an identification of the two order-24 groups. In particular GL₂(F₃) is not the binary octahedral group: diag(1,−1) is a noncentral involution, whereas in the unit quaternions only −1 has order two.
+
+Other mechanisms: the transitive tournament orbit on four labelled vertices has 4! elements because a total order fixes all arcs. The 24-cell's vertices and D₄'s roots are the same configuration after scaling. The Leech/Golay dimension and η²⁴ belong to lattice/code and modular-form constructions; their bridge is through theta series rather than the count of vertices in a tournament.
+
+The Mondrian count 24 is a separate geometric minimum in the cited finite search. It does not propagate under copies: two panels hit the product 1/48 once, and changing the tile count to 49 with one strip creates a prime-power separation. [Exact construction and archival cross-links](https://github.com/eliottcassidy2000/math/blob/2ed8ba1af416883384c00f5a7983ae5ae952598a/research/mondrian-24-two-copy-obstruction-and-single-strip-square-repair.md).
