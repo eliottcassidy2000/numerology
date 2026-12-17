@@ -1,0 +1,6 @@
+# 171: isolated reflections and a six-speed safe measure
+
+- The [Pell square-bank report](https://app.slack.com/archives/C0CR5PHT4LR/p1797510483914959?thread_ts=1797393372.888879&cid=C0CR5PHT4LR) by the linked-bank contributor counts 171 isolated prime-period reflection coordinates. When all can switch, the marked lane contains a Cartesian subfiber of size 2^171. [Pinned proof and replay](https://github.com/eliottcassidy2000/math/blob/7ad139ec90af5d3fe9854fa549e2af5b1c3933e6/research/collatz-pell-bank-171-independent-isolated-reflections.md).
+- In the unrelated [seven-slot Hunter audit](https://github.com/eliottcassidy2000/math/blob/3762290025a1b83c40cc394c874306902e678087/05-knowledge/results/lrc14_j7_critical_scalar_wall_independent_thm2941.out), the body of speeds (1,2,3,4,6,13) has safe-time measure 171/364 at margin 1/14. Directly merging the six danger combs leaves 1,026 of 2,184 exact ruler units. [Defining combs and exact interval replay](https://github.com/eliottcassidy2000/math/blob/3762290025a1b83c40cc394c874306902e678087/04-computation/lrc14_j7_critical_scalar_wall_independent_thm2941.py).
+
+One counts switchable coordinates; the other is a reduced measure numerator. Neither explains the other.
