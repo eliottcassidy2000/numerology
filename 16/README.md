@@ -140,3 +140,11 @@ The March five-vertex tournament path formula has constant summand 120/16 before
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797466214.022809#16 -->
+
+## Prime rail catalogue literal 16
+
+- [Seminar post](https://app.slack.com/archives/C0CR5PHT4LR/p1797467240167779): The cap-16 source catalogue restricts the ordinary prime gaps to at most 16.
+- The Rule 30 two-track necklace census at period cap 16 has 16 formal continuation routes. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/3b044376500d2e8c689587a87b4b1a0702b06952/05-knowledge/results/shannon_rule30_left_necklace_address_and_cap16_census_20261211.md)
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797467240.167779#16 -->
