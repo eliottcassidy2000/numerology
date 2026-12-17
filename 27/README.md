@@ -91,3 +91,11 @@ The [older McKay exploration](https://github.com/eliottcassidy2000/math/blob/c06
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797464033.799279#27 -->
+
+## Cyclic-thirteen theta lift / 27
+
+- Seminar occurrence: 27 in Euler's named theta precision and repair count. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797471179949559).
+- Unrelated archive occurrence: The explicitly screened exceptional Collatz maps still do not form a raw pentagon at wrap 27. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/20987a373cd3fe68aa3939ce48731e3e6bc08da4/research/collatz-five-cycle-raw-exceptional-veto-at-27.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797471179.949559#27 -->
