@@ -2,3 +2,11 @@
 
 - **Prime-gap certificate.** A fixed 79-label panel plus 57 selected triple reads uses **136** mod-4 ending labels, besides the gap height, to screen the newest origin on the first million Gilbreath prefixes. It is not an optimality claim and the same panel misses cases on the next million. [Exact finite test](https://github.com/eliottcassidy2000/math/blob/b0821e15f63ac6cee458a93c59bca99fc63336af/research/gilbreath_sparse_terminal_certificate_multicover_compression_20261214.md)
 - **Tournament determinant experiment.** In a separate order-five tournament study, the Hamilton-path-count 11 class has a single determinant spectrum in the recorded evaluation of the matrix pencil qM+Mᵀ. Its q=3 value is **136**. This is the raw reported determinant in a knot-inspired experiment, not an identification with a Jones polynomial or a connection to prime gaps. [Archived output, Part 5](https://github.com/eliottcassidy2000/math/blob/2b5a849199f69e08b0706c37da5b46819f8e86b3/05-knowledge/results/knot_tournament_bridge_v2.out)
+
+## Seminar numeral 136
+
+- Upper bracket in the centered frieze witness. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797469316175729).
+- 136 occurs in the numerator of the arithmetic horizon coefficient −136/165. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/ab62664658f73c9a4b6a908b3d3cdb019dff76d2/05-knowledge/results/prime_gap_horizon_golden_pisano_p2qr_20261209.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797469316.175729#136 -->
