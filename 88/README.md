@@ -9,3 +9,9 @@ Independently, the Burnside calculation for reversing every arc has 88 self-conv
 <!-- provenance: slack-equation:1797431195.793299#88 -->
 
 **Shared numeral only.** In an [aliquot affine ray](https://github.com/eliottcassidy2000/math/blob/8caf6610ce7544f6aaa9500807fb9fef3c6aa308/research/aliquot-collatz-shadow-prime-rays-and-phase-seams.md), the equation S(88p)=92p+180 uses 88 explicitly. Independently, The independently archived square-sum Hamilton cycle permutation W on [1,99] includes vertex 88; the consecutive sums including the closure edge check as squares. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b7daf83bacc9c26d4d93d3a4820b1434e38d2a79/05-knowledge/results/session330_hidden_composition_20261114/replay_square_quartets.py).
+
+<!-- provenance: slack-equation:1797468322.285129#88 -->
+
+A [higher symplectic frieze pivot](https://github.com/eliottcassidy2000/math/blob/c5e5fea75f2157abff6e546136b650e7ff783cdb/research/frieze-higher-pivot-independent-completions-and-hidden-pairing.md) has **88 ordered two-port completions** over Z/4 instead of 256 independently chosen pairs: 12·4+3·8+16. [Seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797468322285129).
+
+Independently, the [Lonely Runner collar audit](https://github.com/eliottcassidy2000/math/blob/f3f57d660ecf65bb215971f185a3405a19107791/.scratch/thm2825_independent_audit_20260728/REPORT.md) found **88 of 193 cells** with a unit common mask in the signed group algebra for C₂ × C_(13^5); the other 105 fail the parity-difference character. This is a count of cells passing a signed invertibility test, not of symplectic completions. Both examples warn that a coarse aggregate misses a constrained part of a fiber, but no correspondence between the 88 objects is asserted.
