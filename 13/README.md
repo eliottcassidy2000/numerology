@@ -124,3 +124,11 @@ The July interval census certifies six two-chain partitions of 13 by their cover
 The unrelated March circulant experiment reports an empirical positive correlation between Hamilton-path count and additive energy at order p=13, in contrast with its p=7 sample. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/53f8ad9dfa7175125625d8250c4a598bcb227cc5)
 
 <!-- provenance: slack-equation:1797443411.836889#13 -->
+
+## Quartic checkpoint wheel / 13
+
+- Seminar occurrence: 13 in Euler's five-prime wheel calculation. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797470814411069).
+- Unrelated archive occurrence: A variable-length Collatz negative-tree policy improves the rate to 13/6. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/8928774afdb8d83ffb75d343017621b3811dfb88/research/collatz-negative-tree-variable-length-thirteen-sixths-policy.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797470814.411069#13 -->
