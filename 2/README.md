@@ -1329,3 +1329,10 @@ Shared numeral only.
 - Shared numeral only; no proof relationship is claimed.
 
 <!-- provenance: slack-equation:1797490941.824259#2 -->
+
+## Joint affine approximation marks and dyadic sector orbits
+<!-- provenance: slack-equation:1797520640.585599#2 -->
+
+- New occurrence: two projective classes modulo 2 can be paired diagonally or off-diagonally with classes modulo 3, creating different signed mod-6 palettes with identical single-prime projections. [Pinned construction](https://github.com/eliottcassidy2000/absolute-shtuka/blob/b34118236e01d4687fc24f0fffe6f3cda2db25a1/sources/project03-programmable-two-sided-rational-denominator-spectra.md).
+- Unrelated archive occurrence: the June Lonely Runner sector experiment takes the exact map z↦2z mod 7, whose nonzero orbits are {1,2,4} and {3,6,5}. Here 2 is the multiplier, not a projective modulus. [Pinned replay](https://github.com/eliottcassidy2000/math/blob/858ac9a50d62af563120695e5d2cfb304d3cbce3/04-computation/lrc14_euler_dyadic_explore_kps.py).
+- Shared numeral only; no mathematical relationship is claimed.
