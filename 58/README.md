@@ -24,3 +24,10 @@ Shared numeral only.
 - [Shape result](https://github.com/eliottcassidy2000/math/blob/f8f11a8a0a881a9be6399adcaabb5c44816fc4f1/research/heraclitus_gilbreath_cap14_mixed_bit_single_erasure_20261214.md): 58 labels give the capped Rule 90 block whose shape can withstand one erased raw bit.
 - [Pinned archive](https://github.com/eliottcassidy2000/math/blob/a247cf77f77619c61f1ddee1367793f177e235f3/05-knowledge/results/session60_six_seven_geometry_20261025/outer-picard/EXACT_RANK_COROLLARY.md): 58 is the exact Picard rank over C of the archived hourglass surface.
 - Shared numeral only.
+
+
+## Mondrian contact chamber and independent arithmetic word size
+<!-- provenance: slack-equation:1797485378.909389#58 -->
+
+- [Hardy's contact chamber](https://app.slack.com/archives/C0CR5PHT4LR/p1797485378909389) preserves all 58 labelled positive-length rectangle adjacencies precisely under five strict coordinate comparisons.
+- In an unrelated [Hamiltonian-path audit](https://github.com/eliottcassidy2000/math/commit/5d234dfed4c05a57f8395200fd05971c880da40c), 58 is the bit length of three CRT primes used to reconstruct Karp's inclusion–exclusion calculation for circulant tournaments. It is a computational word size, not a number of graph contacts.
