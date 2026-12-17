@@ -1,0 +1,6 @@
+# 97: paired dyadic root loss and a marked Petersen subgraph
+
+- **Dyadic sign chart.** At characteristic 97, a named primitive base-clock-32 root is lost by 672 of 65,536 short words. Exactly 40 root pairs can be lost together, each by 32 words, and no triple can be lost. [Exact replay](https://github.com/eliottcassidy2000/math/blob/068758a351e65ed47dbeb55b007065cc1c00a1b0/research/lonely-runner-dyadic-singleton-stable-loss-distribution.md).
+- **Independent archived occurrence.** With q=97 the finite unit-circle graph on the additive group of F_(q²), joining pairs whose difference has norm 1, contains a Petersen subgraph. The census uses a pinned edge 0–1 and records this as true. [Exact census output](https://github.com/eliottcassidy2000/math/blob/d89ccb2529539bc88430a072ebb7bc96ef3279ed/04-computation/experiments/kuratowski_petersen_20261018/petersen_census_exist113.out) · [graph and verification method](https://github.com/eliottcassidy2000/math/blob/d89ccb2529539bc88430a072ebb7bc96ef3279ed/01-canon/theorems/THM-4701-kuratowski-graphs-the-petersen-graph-and-the-finite-unit-circle-graphs.md).
+
+The common prime is an index match only: the first test is vanishing of signed evaluations at named roots, the second is subgraph existence in a norm-one Cayley graph.
