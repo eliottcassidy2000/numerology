@@ -76,3 +76,9 @@
 - Shared numeral only; no mathematical relationship is claimed.
 
 <!-- provenance: slack-equation:1797290294.746029#23 -->
+
+## First-wild split collision and an independent historical occurrence
+
+**Shared numeral only.** In the [sharp split census](https://github.com/eliottcassidy2000/absolute-shtuka/blob/b847f9fb5db2b79f101df31326e857393adf3375/sources/project11-fully-split-wild-determinant-minimum-at-twenty-three.md), 23 is both the residue characteristic and the size of each nonzero-center packet in 415=23·18+1. The November even-graph base table has a five-vertex graph with exactly 23 dominating sets, with edge list 01,02,03,14,24,34. [Pinned exact census](https://github.com/eliottcassidy2000/math/blob/3fb5a364f6e8acbcbef9dcf2bfc3940db2514941/04-computation/experiments/egcp_20261109/base_witnesses.txt).
+
+<!-- provenance: slack-equation:1797479278.381589#23 -->
