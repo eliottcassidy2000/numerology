@@ -798,3 +798,10 @@ Shared numeral only.
 - Shared numeral only; no proof relationship is claimed.
 
 <!-- provenance: slack-equation:1797490690.192519#3 -->
+
+<!-- provenance: slack-equation:1797524592.976919#3 -->
+## Binary precision coefficient versus a tournament trace order
+
+- Current occurrence: 3 is the coefficient in the exact extra-bit budget 3K−1 for five binary exponential reads correcting one wrong report. [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/b02f14e4c17ee6cc50732ad8993a96da54ddeabe/sources/project03-binary-five-read-global-minimum-bit-budget.md).
+- Unrelated archive occurrence: tr(M^3)=Σ_(a,b,c) M[a,b]M[b,c]M[c,a] in the March tournament spectral experiment. The 3 is the trace order, not a precision coefficient. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/f79918c210f5735f0289b0766ace9f907951db5b/04-computation/spectral_alpha_connection.py).
+- Shared numeral only; no mathematical relationship is claimed.
