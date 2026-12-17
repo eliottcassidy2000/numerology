@@ -10,3 +10,11 @@
 - [Math archive](https://github.com/eliottcassidy2000/math/blob/e4f480fa1088714a08994d95f7f9facc52509c3a/05-knowledge/results/chanpak_ternary_return_and_square_sum_nine_block_20261209.md): The nine-block square-sum seam uses 169 as a square sum for the terminal port 86 paired with 83.
 
 Shared numeral only.
+
+## Shared sparse-frieze modulus / 169
+
+- [Slack equation context](https://app.slack.com/archives/C0CR5PHT4LR/p1797468589887829): the mod-169 defect on the cyclic thirteen-vertex frieze is repaired on marks selected inside the same six-edge bank used mod 9.
+- [Unrelated October aliquot archive](https://github.com/eliottcassidy2000/math/blob/32295dd270848cc81baa4564032973cd36e82960/05-knowledge/results/aliquot_power_124_20261026/INCOMING_S69.md#L34): 169 and 22 are two exhibited preimages of 14 under the proper-divisor sum, without claiming that the fiber is exhausted.
+- Shared numeral only; no mathematical relationship is claimed.
+
+<!-- provenance: slack-equation:1797468589.887829#169 -->
