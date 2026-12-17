@@ -510,3 +510,10 @@ Shared numeral only.
 
 - [Seminar and exact erased-site criterion](https://app.slack.com/archives/C0CR5PHT4LR/p1797480222404429): the Lucas parity criterion for individual strict formal apex erasures is stated for widths n≥4, with width 3 an exception to sufficiency. In the [two-bit coefficient classification](https://github.com/eliottcassidy2000/math/blob/9cd5b4f50906b5a2046adfd2844be8e4dc23efb0/research/gilbreath-optimal-apex-stencil-two-bit-classification-and-nine-primes.md), four is instead the actual minimum retained-site count, including genuine seven-prime witnesses.
 - [Unrelated Mondrian scale census](https://github.com/eliottcassidy2000/math/blob/34c2afc4896062413e564cc7c5fd0e5b1aa0c80b/research/mondrian-twenty-four-affine-spectrum-and-cross-field-atlas.md): exactly four forbidden aspect ratios each cause three shape collisions in the fixed 24-tile layout: 4/7, 12/35, 3/7, 11/28. The count belongs to this layout, not all Mondrian partitions. Repeated numeral, no transfer asserted.
+
+<!-- provenance: slack-equation:1797521297.610319#4 -->
+## Coefficient-height cutoff versus a Lucas subscript
+
+- Current occurrence: for projective gate identification modulo N = 2^k q (k ≥ 2, q odd prime), the exact coefficient-height threshold with one wrong answer is N/4. This is height, not the minimum number of reads. [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/c1297a1a0d5fb8892c82d8720dcc3828d2d75d48/sources/hardy-project03-dyadic-odd-height-one-error.md).
+- Unrelated archive occurrence: in standard Lucas doubling, L_4 = L_2^2 − 2 = 7; 4 is the sequence index, not a modulus or denominator. [March replay](https://github.com/eliottcassidy2000/math/blob/edfcad56b62b57691d62e931eae8f612866be5cd/05-knowledge/results/chain_product_s116m.out).
+- Shared numeral only; no mathematical relationship is claimed.
