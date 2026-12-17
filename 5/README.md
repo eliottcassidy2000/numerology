@@ -418,3 +418,10 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - New occurrence: in the signed endpoint obstruction at p=31, one allowed triangle signature is (−2,−3,−5). The magnitude 5 is signed negative. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/d9eee02799ec60c08b9f04cc7feada75dc22d3d0/research/lonely-runner-p31-signed-endpoint-cycle-gates.md).
 - Unrelated archive occurrence: the October Collatz run-transparency lemma has c₃=1/5 as the center of its third affine branch. Here 5 is the denominator of the rational fixed point, not an endpoint signature. [Pinned statement](https://github.com/eliottcassidy2000/math/blob/2ba93dab07b14a9a816914ff86a5a73d298ff29f/01-canon/theorems/THM-4600-anchored-debts-are-run-transparent-the-borel-torus-picture-of-pair-chains.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+<!-- provenance: slack-equation:1797524050.421269#5 -->
+## Binary exponential roots versus interval-tournament cycle length
+
+- Current occurrence: 5 is the largest root in (1,3,5), the cluster that defeats every six-time fixed bank for one wrong sample at clean 2-adic precision. [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/49559db16086ab2260de01f6a93e4f93aefd0bf9/sources/project03-cluster-one-wrong-sample-at-clean-precision.md).
+- Unrelated archive occurrence: 5 is one of the allowed odd cycle lengths k in {3,5,…,p} for the exact linear co-occurrence theorem on interval tournaments. [March theorem](https://github.com/eliottcassidy2000/math/blob/fcfe141f76226fd11f774a3b4a24a98ace0f0b97/01-canon/theorems/THM-143-general-co-occ-linearity.md).
+- Shared numeral only; no mathematical relationship is claimed.
