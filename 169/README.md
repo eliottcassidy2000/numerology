@@ -18,3 +18,11 @@ Shared numeral only.
 - Shared numeral only; no mathematical relationship is claimed.
 
 <!-- provenance: slack-equation:1797468589.887829#169 -->
+
+## Seminar occurrence / 169
+
+- The follow-up golden pentagon integer chart uses maximum bracket 169. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797468408456979).
+- The older lonely-runner shadow check tests strict witnesses on the grid a/169. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/79dc55ca6143af100afa2506f95651fa6d2dc34b/04-computation/shadow_dichotomy_169_opus_S82.py).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797468408.456979#169 -->
