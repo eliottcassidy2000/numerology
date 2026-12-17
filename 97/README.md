@@ -15,3 +15,9 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797342007.968579#97 -->
+
+## Anchored first-hit height and the tournament order / 97
+
+- [Seminar occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797487272311129): the prime-valued tail 107,109,113 gives wall height 97 at depth four before rejoining the exact row (1,2). This tape skips primes.
+- [Unrelated archive computation](https://github.com/eliottcassidy2000/math/blob/8dda9c4459a18777ad9e6c487c7ba9c1602c8660/04-computation/a000568_n97_verified.txt): 97 is the vertex order for the verified A000568 count of unlabeled tournaments. This is an order, not a difference height.
+- [Replay of the wall calculation](https://github.com/eliottcassidy2000/math/blob/8e1bbd23e72df11defb53d13f0581d8ebe3973bf/research/gilbreath-anchored-three-prime-tail-first-hit-and-exact-row-rejoin.md).
