@@ -1,0 +1,5 @@
+# 42 as a first new direction in the 24-tile Mondrian layout
+
+The known 42-piece square construction counts tiles. The different occurrence of 42 in the [fixed 24-tile Mondrian contact diagram](https://github.com/eliottcassidy2000/math/blob/0c9800a9983fb28b0481a583e3edc91c11e8f214/research/mondrian-24-area-congruence-first-two-axis-branch-forty-two.md) counts **area residue quanta**. At precisions 10–16, rung 41 still permits only seven states of one vertical cut. Rung 42 first permits a horizontal cut to move, independently of the vertical cut, yielding 7×3=21 states. At precision 17 the positive horizontal move leaves the box, so the count drops to 7×2.
+
+The number is forced by a named tile: the width across the new horizontal cut is at most 5376, with equality on tile 23. Moving the cut by four scaled units gives 4·5376/512=42 area quanta. In contrast, the old vertical cut costs 5632/512=11 quanta per step. Neither threshold establishes a minimum piece count for any square partition. The transferable mechanism is to keep the residue quantum, the cut support, and the opposing-side maximum separate.
