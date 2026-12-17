@@ -805,3 +805,11 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - Current occurrence: reverse propagation in the anchored difference array starts from the allowed tip interval [0,1]. The upper endpoint 1 is part of the exact finite test, not a proof of the infinite prime claim. [Pinned derivation](https://github.com/eliottcassidy2000/math/blob/e9d3f989bc4db3e87287edbc7313dbcd6f4a6da3/research/gilbreath-prime2-reverse-fold-gap-interval.md).
 - Unrelated archive occurrence: in the March tournament walk calculation, W(z)=prod_i(1+z λ_i*)/(1−z λ_i); 1 is the constant term of each spectral factor. [Pinned source](https://github.com/eliottcassidy2000/math/blob/c3e73712e459869757073991d4c35db3f9b9421d/04-computation/io_multilinear_extraction.py).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Unit numerator in a correlation and a conflict-graph evaluation
+
+<!-- provenance: slack-equation:1797531369.078549#1 -->
+
+- **Current:** Distinct two-bit edit addresses sharing one digit have normalized fair residual correlation 1/3. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/fa99cfa20adb048848847117fddccfbe1d433bb4/research/gilbreath-fair-pascal-one-edit-sharp-endpoint-discrepancy.md).
+- **Unrelated:** The five-vertex tournament conflict-graph census gives I(G₅,−1)=1 for its independence polynomial. Here the positive 1 is the difference between the numbers of even and odd independent sets. [Pinned archival output](https://github.com/eliottcassidy2000/math/blob/78069e5df131424dc67258885ced4192647b27cb/05-knowledge/results/Gn_independence_poly_s170.out).
+- Shared numeral only.
