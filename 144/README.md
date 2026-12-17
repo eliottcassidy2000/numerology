@@ -20,3 +20,11 @@
 - [Math archive](https://github.com/eliottcassidy2000/math/blob/282841c7aaafb50846d7a3b2c0f5660209f6be84/05-knowledge/results/prime_cycle_surfaces_20261207/SHELLS.md): The level-17 Farey surface has 144 vertices in the archived shell census.
 
 Shared numeral only.
+
+## Seminar occurrence / 144
+
+- 144 is the smaller bracket in the second Pell tetrahedron example. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797468349692749).
+- The Pisano period of the Moore-ledger value 1596 is 144. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/79dc55ca6143af100afa2506f95651fa6d2dc34b/05-knowledge/results/moore_1596_hexagon_duality_20261205/README.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797468349.692749#144 -->
