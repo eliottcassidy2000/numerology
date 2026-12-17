@@ -1,0 +1,6 @@
+# 227: a Pell mark's support, and a marked point on a runner circle
+
+- [Collatz thread](https://app.slack.com/archives/C0CR5PHT4LR/p1797510644076009): the least universal exponent-mark modulus for the reported square bank through 30,000, in the lane e≡1 mod 3, has **227 distinct prime divisors**. This concerns labels compatible with the bank, not feasibility of a third Collatz join. [Exact factorization and proof](https://github.com/eliottcassidy2000/math/blob/711af8507947d34efb8f6d1935da24548da1cab8/research/collatz-pell-universal-mark-two-primary-coupling.md).
+- Unrelated archive occurrence: one marked Lonely Runner circular-order certificate has v₁₁ at **227/588**, with this residue appearing once. The ordering is then read by a half-circle tournament, not by a Pell clock. [Pinned runner/tournament replay](https://github.com/eliottcassidy2000/math/blob/ae4227277fa7582e6ea14ce6de24b3dcdb4bf306/05-knowledge/results/lrc_neighbor_tournament_lift_s431.out).
+
+The first integer is a count of mandatory prime coordinates, while the second is a named circular numerator. Their equality does not identify the structures.
