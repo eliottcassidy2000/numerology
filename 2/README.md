@@ -1379,3 +1379,10 @@ Shared numeral only.
 - [Ragged Pascal rank](https://github.com/eliottcassidy2000/math/blob/fd7b43f2582940a32c0a3f4a4a9aeeab7848b498/research/hardy-gilbreath-near-dyadic-ragged-gap-pascal-rank.md): the literal 2 is a named missing address in {0,2,4,6}; the two four-address banks have different conditional ranks.
 - [Unrelated pinned Collatz census](https://github.com/eliottcassidy2000/math/blob/cc602ccb8c0ffb2db2162830911916081cf5a8c6/05-knowledge/results/collatz_necklace_20260929_orderings_11_7.out#L11): the word `00110011111` records the run-length tuple (2, 2). This is an enumerated negative-sheet necklace fixture, not a prime-gap statement.
 - Shared numeral only; no mathematical equivalence is claimed.
+
+
+## Uniform primitive quotient-gate range / 2
+<!-- provenance: slack-equation:1797542733.437459#2 -->
+- **Current:** 2 is the numerator in the growing-modulus exponent 2/3. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/48982a91cd4d77966855374798aa420f7e254822/research/twin-chowla-sharp-lag-uniform-primitive-gate-range.md). The growing-modulus result measures incidence, not signed cancellation.
+- **Unrelated archive:** The Fibonacci substitution audit records 2 as the first nonzero partial sum of its word on the alphabet {2,3}. [Pinned source](https://github.com/eliottcassidy2000/math/blob/8ba8f4178e9c126fa9d2eb82d22a4cdd6cc71704/05-knowledge/results/fibonacci_23_composition.out).
+- Shared numeral only.
