@@ -1,0 +1,4 @@
+# 7: unequal integer shock and a chessboard diagonal length
+
+- At the named pair of gaps on the first prime span, the [unequal-shock test](https://github.com/eliottcassidy2000/math/blob/31d42b826039bd456d6c07c3bfcdb0eca9bfd43f/research/gilbreath-nonlinear-dyadic-decimation-and-unequal-shock-order.md) gives no slope in any of the eight outputs for (7T,3T), but two nonzero slopes for (3T,7T). Seven is a multiplier of the perturbation size.
+- The [archived chessboard diagonal scaffold](https://github.com/eliottcassidy2000/math/blob/59762d8f38a09c9c13ee3aa5eb6dd79bb8ca6427/05-knowledge/results/glued_chessboard_rings_scaffolds_20261006.md) has diagonal lengths (1,3,5,7,7,5,3,1) along one direction for each color (the directions exchange roles). Seven is the largest length of that odd diagonal list; it is not a shock threshold. No transfer is asserted.
