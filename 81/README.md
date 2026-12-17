@@ -44,3 +44,10 @@
 - [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797495486627319): 81 is the last excluded inverse length for a third fresh square join along the named initial repeated-110 ascent. The genuine (32,32) pair survives.
 - [Unrelated March archive record](https://github.com/eliottcassidy2000/math/commit/20b3d83005404c5f5c83c30e4c73a30c575fd768): the independence polynomial of the Johnson graph J(5,2), evaluated at 2, is 81. Indeed J(5,2) is the line graph of K5; its independent sets are matchings, with counts 1,10,15 in sizes 0,1,2, giving 1+20+60.
 - Shared numeral only: an inverse-depth cutoff versus an exact finite matching weight.
+
+## Transversal readout punctures / 81
+
+<!-- provenance: slack-equation:1797535630.680449#81 -->
+- [Seminar occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797535630680449): 81 is the exact number of systematic three-local reads after deleting two flags from one shore, at distance nine.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/d89ccb2529539bc88430a072ebb7bc96ef3279ed/research/tournament-simplex-three-ternary-planes-cyclic-13-stabilizer.md): 81 is the common-neighborhood size of the marked dependent nonorthogonal triple in the ternary symplectic projective chart; the independent triple instead has 108 neighbors.
+- Shared numeral only. The archive object does not give the punctured read budget.
