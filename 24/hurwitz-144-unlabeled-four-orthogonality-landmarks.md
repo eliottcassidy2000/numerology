@@ -1,0 +1,3 @@
+# 24 in the unlabeled Hurwitz-shell reconstruction
+
+Two intrinsic shells each contain 24 directed sites, or 12 unoriented lines. In the fixed 144-site carrier the unweighted orthogonality graph labels the shells by degrees 13, 21 and 10 on antipodal lines. Exactly three four-landmark banks work, all long-shell frames. This is a fixed-carrier recovery theorem, not a proof that 24 is a minimum in Mondrian geometry. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/309fa771545b1ecfe52ef5b2c6c1b16053e5789e/research/heraclitus-hurwitz-144-unlabeled-shells-four-orthogonal-landmarks.md).
