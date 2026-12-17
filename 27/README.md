@@ -99,3 +99,11 @@ The [older McKay exploration](https://github.com/eliottcassidy2000/math/blob/c06
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797471179.949559#27 -->
+
+
+## Heisenberg permutation ports and one-way geometric reads
+
+- Over F₃, the Heisenberg field partitions (2,2) and (4) first disagree on actions on 27 named permutation ports. [Seminar occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797539481693839) · [Exact count](https://github.com/eliottcassidy2000/math/blob/5055512e4dc6c802ff3e3886dc6a00dd026e0800/research/heisenberg-latin-field-partition-first-permutation-gap.md).
+- In the unrelated geometric refinement calculation, one direction of recovering a route from the other requires 27 individual fine triangle reads per parent; its reverse requires only 3. [Pinned local-mask census](https://github.com/eliottcassidy2000/math/blob/8ea507f37b1784ab2bac996ee4af89e3f7ef59c4/research/geodesic-two-route-exact-single-triangle-read-cost.md). Shared numeral, different resource.
+
+<!-- provenance: slack-equation:1797539481.693839#27 -->
