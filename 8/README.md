@@ -235,3 +235,10 @@ In [Kaczynski's wheel bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797446
 - [Quartic dyadic unfolding](https://github.com/eliottcassidy2000/math/blob/174607791f538b2f6b1e82d7d751115751344328/research/krawtchouk-quartic-dyadic-fold-one-bit-unfolding.md): eight is the denominator of the odd squared-address coordinate z=(u²−1)/8 and the modulus separating the two excluded shell classes.
 - [Independent order-seven tournament audit](https://github.com/eliottcassidy2000/math/blob/4b1c14596333f4c9c59c84dacc4592281fe2a9b2/05-knowledge/results/tournament_strong_base_n7_exact_independent_audit.out): eight is the denominator of the minimum ratio 27/8 among the 353 strong classes; this is a finite exact census, with no all-order conclusion.
 - Shared numeral only; no mathematical implication is claimed.
+
+<!-- provenance: slack-equation:1797521239.743859#8 -->
+## Maximum distance in three projective factors
+
+- Current occurrence: the physical projective query bank with depths (k,1,1), k ≥ 2, has maximum distance 8; the size of a bank attaining it is a separate optimization. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/d05eef5c54aa223fab39dabc872af4a24b9ec362/research/project03-three-prime-depth-k-one-one-sharp-bank.md).
+- Unrelated archive occurrence: the coefficient 8 converts triangular pair count A into a square discriminant, 8A + 1 = (2n − 1)^2. This identity is elementary; the broader aliquot analogy in the note is exploratory. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/8f7e73b7589c84362992545318c6defb6c48db57/05-knowledge/hypotheses/HYP-2220-vieta-perfect-aliquot-carriers.md).
+- Shared numeral only; no mathematical relationship is claimed.
