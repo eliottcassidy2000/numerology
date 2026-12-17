@@ -132,3 +132,10 @@ The unrelated March circulant experiment reports an empirical positive correlati
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797470814.411069#13 -->
+
+## Joint rounding marks and a square-sum graph birth
+<!-- provenance: slack-equation:1797475905.182429#13 -->
+
+- [Recent occurrence](https://github.com/eliottcassidy2000/math/blob/bba8894e2a383989d72be138ef6875f130e1a200/research/mondrian-two-prime-rounding-superadditive-merged-gaps.md): 13 is the second prime in the marked pair (3,13), one of the two exceptional pairs in the common-baseline theorem.
+- [Unrelated October occurrence](https://github.com/eliottcassidy2000/math/blob/b5b09a744ed4a02ee4768b15fcf8f325923ffc1a/05-knowledge/results/square_sum_ports_20261023/README.md): 13 is the new vertex of the edge 3–13 because 3+13=16 is square, in the square-sum path census.
+- Shared numeral only; no proof implication is claimed.
