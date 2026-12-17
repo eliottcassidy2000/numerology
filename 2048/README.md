@@ -22,3 +22,11 @@
 - New occurrence: In the named Collatz neutral-core return law, 2048 is the base of the dyadic legality factor `2048ᴺ·Qᵈ/gcd(Qᵈ,H)`. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797394854993759?thread_ts=1797393372.888879&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/9ad197cc6b44846eb0697dc25f8785c7268ac17c/research/collatz-named-return-product-height-and-compatibility.md).
 - Unrelated archive occurrence: The AMM Rule A adjoint-horizon check fixes `R=2048` and separates the terminal failure at offset 37 from survival at 38. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6b095eec591b2c751c786e2664c1f5c84379193f/05-knowledge/results/amm12592_r2048_terminal_failure_adjoint_horizon_thm3601.out).
 - Shared numeral only: a Collatz dyadic denominator base versus an AMM verification radius.
+
+## Eleventh-bit Mondrian obstruction and a Collatz read bank
+
+- [Seminar occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797483743154519): 2048 is the first dyadic modulus rejecting the rival 24-piece parity placement in the named contact model.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/87e3edf11a4ab9694c55c163254a020cf5686969/research/collatz-consecutive-rails-exact-class-vs-order-2048.md): 2048 counts ordered boards on the consecutive Collatz rails at 1024 scales. Sixteen threshold reads suffice, and are necessary, for either alternating-class decoding or full board location on that crop.
+- Shared numeral only; the modular obstruction is not a Collatz decoding argument.
+
+<!-- provenance: slack-equation:1797483743.154519#2048 -->
