@@ -496,3 +496,11 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797471179.949559#4 -->
+
+## Paley selective winding / 4
+
+- [Euler’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797473146443559) uses 4 in the selected-winding coefficient or physical read count.
+- Fractional pair-guard caps include the exact quarter value 1/4. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/841998489ef8cfc21340a3bcc48ab4b77655d270/research/ramanujan_erdos25_sharp_fractional_pair_guard_diffuseness_20261214.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797473146.443559#4 -->
