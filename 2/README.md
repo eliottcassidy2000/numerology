@@ -1343,3 +1343,10 @@ Shared numeral only.
 - Current occurrence: for the number N of pieces of the limiting shallow-spine partition, the exact count transform is E[2^(−N)] = 1/(c+2). [Pinned proof](https://github.com/eliottcassidy2000/math/blob/1c5641d7e3af62a99429e778ca8e5db6a3e54d15/research/heraclitus-project03-shrinking-spine-piece-count-mod-poisson.md).
 - Unrelated archive occurrence: in the October strong-tournament congruence s(m+p−1) ≡ (2/p)s(m) mod p, the numerator 2 belongs to a Legendre symbol. [Pinned theorem](https://github.com/eliottcassidy2000/math/blob/f002fc425336929fc598f6d304ae4a067d651f6c/01-canon/theorems/THM-4746-camion-pseudoprimes-strong-tournament-counts-are-quasi-periodic-mod-p-korselt-criterion-carmichael-numbers-and-the-triangle.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+<!-- provenance: slack-equation:1797524338.114849#2 -->
+## Physical discovery moment versus an odd tournament trace
+
+- Current occurrence: the normalized marked-spine discovery count N at depth u satisfies E[2^N]=1+u+u²/6. The base 2 prices individual discoveries. [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/a9a70962f1e30d9d64d5fb121c7048a336b26682/sources/project03-marked-pd-exact-physical-depth-count-ewens-clock.md).
+- Unrelated archive occurrence: the March transitive-tournament calculation has tr(M^(2k+1))=1 for k≥0; the coefficient 2 selects the odd powers rather than weighting random discoveries. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/0df280b4bd4cfbb872615838317642f220b2144b/04-computation/char_poly_M_analysis.py).
+- Shared numeral only; no mathematical relationship is claimed.
