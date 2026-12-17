@@ -44,3 +44,10 @@
 
 <!-- provenance: slack-equation:1797456581.382879#31 -->
 - **Shared numeral only.** [Euler’s primitive-prime smoothing factor `2^(2m−1)−1`, whose first examples are 7, 31 and 127](https://app.slack.com/archives/C0CR5PHT4LR/p1797456581382879). The independent nine-clock monodromy pairing has exactly 31 maximal isotropic gluings. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/c77fafa83788c837866925f29574da9f9c73a462/research/heraclitus_nine_clock_all_maximal_ternary_gluings_20261216.md).
+
+## Prime-31 guard cap and 31 symmetric graph types
+
+<!-- provenance: slack-equation:1797494624.596719#31 -->
+- [Current wheel proof](https://github.com/eliottcassidy2000/math/blob/1d8c30a2325c26a810920311c2962044056b1a35/research/gilbreath-trigram-wheel-31-sharp-composite-coverage-and-separation.md): 31 is the upper prime in a composite guard wheel. At the prescribed separation 180 it covers 83 of the 96 unwanted interior positions optimally. [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1797494624596719).
+- [Unrelated November audit](https://github.com/eliottcassidy2000/math/blob/2361591c33978a696ce91dfdc2ddbb80a8685818/05-knowledge/results/session190_constructive_links_20261104/cyclic/session190-cyclic/AUDIT.md): exactly 31 unlabelled automorphism-even graph types in the marked ten-vertex cyclic chart have automorphism groups containing a conjugate of the disjoint 3- and 5-cycle group. There are 32 tournament types in the corresponding chart, obstructing an equivariant type injection.
+- Shared numeral only: a last guarding prime versus a finite orbit count.
