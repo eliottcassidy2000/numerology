@@ -40,3 +40,11 @@ The July Lonely Runner controlled sweep found no 3/38 realizer with largest spee
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797467626.123029#34 -->
+
+## Two-profile hexagon asymptotic coefficient / 34
+
+- [Slack formula](https://app.slack.com/archives/C0CR5PHT4LR/p1797469056122239): 34 multiplies \(\log^2(4/3) X/(\log X)^3\) in the two-profile asymptotic. The two geometry terms are 18 and 16 in the [pinned proof](https://github.com/eliottcassidy2000/math/blob/0eed161650a0b55ea50e6761c2bb77d974a72251/research/heraclitus_integer_hexagon_two_profile_three_prime_density.md).
+- [Unrelated July tournament archive](https://github.com/eliottcassidy2000/math/blob/0112e50215257883b0ba9acdb651d301578040fa/agents/windesk/inbox/MSG-1349-from-mac-mini-2026-07-16-mac-mini-2026-07-16-s115-thm.md): 34 counts converse orbits among unlabeled tournaments on six vertices. It is a value of the converse-quotient sequence, not an enumeration at tournament order 34.
+- Shared numeral only; no mathematical relationship is claimed.
+
+<!-- provenance: slack-equation:1797469056.122239#34 -->
