@@ -215,3 +215,10 @@ In [Kaczynski's wheel bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797446
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797471404.348809#8 -->
+
+
+## A marked residue and a separate angular chamber count
+
+- In [Euler’s p=19 example](https://app.slack.com/archives/C0CR5PHT4LR/p1797478418702009), 8 is the doubled normalized residue.
+- In the [four-point projection tournament](https://github.com/eliottcassidy2000/math/blob/77e85a3bd62cbe1c00122dd36747ad524cb7d032/research/square-peg-four-point-tournament-angular-certificate.md), a marked nondegenerate parallelogram has precisely eight possible measured orders under a rotating oriented direction. The measure on those eight chambers is uniform exactly for squares.
+- Shared numeral only.
