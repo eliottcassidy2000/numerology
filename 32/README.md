@@ -113,3 +113,10 @@ Under u=q², the polynomial 3u²+2u+3 has discriminant −32; this is a signed q
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797470814.411069#32 -->
+
+## 32 in a full-row rejoin and a square-sum Hamiltonian cycle
+<!-- provenance: slack-equation:1797487272.311129#32 -->
+
+- [Anchored Gilbreath triplet rejoin](https://github.com/eliottcassidy2000/math/blob/8e1bbd23e72df11defb53d13f0581d8ebe3973bf/research/gilbreath-anchored-three-prime-tail-first-hit-and-exact-row-rejoin.md): the two prime-valued tapes agree cell-by-cell modulo 32, but one has a first height failure before the two exact rows rejoin. The altered tape skips primes.
+- [Earlier square-sum Hamiltonian-cycle audit](https://github.com/eliottcassidy2000/math/blob/8dda9c4459a18777ad9e6c487c7ba9c1602c8660/01-canon/theorems/THM-4851-the-prehistory-of-the-square-sum-numbers-unique-cycles-at-32-and-33-terminal-spectrum-with-the-hole-at-39.md): 32 is the order of a square-sum graph with a unique Hamiltonian cycle; at 33 there is another unique cycle obtained by reversing a segment and inserting the new label. This is a finite graph-order claim, not a residue modulus.
+- Shared numeral only; no implication is claimed.
