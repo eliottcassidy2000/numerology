@@ -1,0 +1,3 @@
+# 460: wild root budget and an independent tournament count
+
+The [fully split first-wild determinant census](https://github.com/eliottcassidy2000/absolute-shtuka/blob/b847f9fb5db2b79f101df31326e857393adf3375/sources/project11-fully-split-wild-determinant-minimum-at-twenty-three.md) first removes the spare at **460 = 23·20** nonzero roots. In the earlier [Paley(11) path-space calculation](https://github.com/eliottcassidy2000/math/blob/99bf424dd5b0107273824beba774caa3f24cccf2/05-knowledge/results/paley11_fast.out), **460** is the reported degree-five normalized dimension Ω₅/11: the full dimension is 5060 after the allowed-path filter. One number is a root budget, the other a normalized linear dimension. Numerical echo only; there is no shared certificate.
