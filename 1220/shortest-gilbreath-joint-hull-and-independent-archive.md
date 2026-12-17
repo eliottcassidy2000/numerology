@@ -1,0 +1,5 @@
+# 1220 — shortest joint Gilbreath hull and independent archive occurrence
+
+Euler's [joint-hull result](https://app.slack.com/archives/C0CR5PHT4LR/p1797495474438899) gives this minimum translated two-window span in its wheel-admissible model. The [finite actual-prime exclusion](https://github.com/eliottcassidy2000/math/blob/240b00f78229b742c8fc148e01b28c8c3a3dfd28/research/gilbreath-minimal-modular-alias-hulls-excluded-to-ten-quadrillion.md) does not identify any actual realization.
+
+In the archived Paley path-homology rank computation, 1220 is the row count of the degree-five junk-constraint matrix J, of shape 1220 by 1430. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/47f37277b15404b5799b702c16e0e253da234c5a/05-knowledge/results/paley_omega_fast.out). The two occurrences are an index connection only.
