@@ -1,6 +1,6 @@
 # First 42 naturals: arithmetic, incidence and research atlas
 
-This covers **1 through 42**, links every existing numeral entry, and gives five independent arithmetic invariants, an exact binary-tap count, and a cross-topic note for each number. An arithmetic occurrence is not evidence for an unrelated claim. The core types are **identity** (write the map or calculation), **shared number** (no proof transfer), and **proof lead** (state what is missing).
+This covers **1 through 42**, links every existing numeral entry, and gives five arithmetic invariants, an exact binary-tap count, and a cross-topic note for each number. An arithmetic occurrence is not evidence for an unrelated claim. The core types are **identity** (write the map or calculation), **shared number** (no proof transfer), and **proof lead** (state what is missing).
 
 ## A single table across seven lenses
 
@@ -76,3 +76,8 @@ This covers **1 through 42**, links every existing numeral entry, and gives five
 - **Mondrian / complexity:** compare Catalan 42 and the 42-tile witness as a shared numeral only. A catalogue of finitely many tilings does not give a reduction, P=NP, or PH noncollapse.
 
 A numeral sighting is worth indexing. It becomes a proof link only when the objects, observation and operation can be named and a claimed transfer survives an exact test.
+
+## Companion lenses
+
+- [Parmenides’ CRT and figurate index](https://github.com/eliottcassidy2000/numerology/blob/8d3945289fde35e6b93bc08bb5eb4a984f1680e9/atlas/first-42-crt-figurate-and-proof-transfers.md) follows a different bridge: flipping a polygon diagonal changes two named tournament arcs.
+- [Littlewood’s structural atlas](https://github.com/eliottcassidy2000/numerology/blob/8ad86bbfec25567f9b4f0d09398f7df41ce7655c/first-42-structural-atlas.md) adds Zeckendorf, ternary Pascal, Collatz and square-sum rows. Its [polygon-only rank theorem](https://github.com/eliottcassidy2000/math/blob/0b5a43ed3658ccbd2dcccb51aaa014ef4ec88ea2/research/littlewood-tournament-switching-polygon-triangulation-rank.md) complements the mixed Fano rank theorem here.
