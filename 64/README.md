@@ -52,3 +52,11 @@ The Hamming tensor replay has 8×8=64 cell addresses. The local-versus-joint era
 
 - [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797401157518809): $325\times64$ in the widened-cut comparison.
 - [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/7a42691dde5bb75791fd27a3206b66536445e68c/01-canon/theorems/THM-4510-sum-graphs-as-reflection-orbits-pythagorean-zigzags.md): 64 is the endpoint $8^2$ in the square-sum chain from $(8,15,17)$.
+
+## Seminar occurrence / 64
+
+- There are 64 source-normalized size-five labelled presentations in the planar-frieze test. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797468102521349).
+- A prior Gray cycle realizes 64 radix-nine phases and a 20-phase marked first return. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/f3f57d660ecf65bb215971f185a3405a19107791/05-knowledge/results/aliquot_20_metagraph_10_radix9_64_first_return_20261209.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797468102.521349#64 -->
