@@ -1,0 +1,6 @@
+# 816: prime reads and marked tournament tilings
+
+- **Collatz scan cost.** The [minimum total ordered-gate census](https://github.com/eliottcassidy2000/math/blob/a0a8df06162d93f684432bc345152c5edbc7c74c/research/hardy-collatz-width83-minimum-total-ordered-gate-reads.md) needs exactly 816 small-prime checks on the 408 surviving suffix rows at the second, depth-65 prefix. This is an average of two per row under the optimal order, not two for each suffix. The cost stops accumulating on a row after the first veto.
+- **Tournament census.** The earlier [exhaustive size-eight tiling histogram](https://github.com/eliottcassidy2000/math/blob/fc053428c629a7b50f51a8874898badd27157d62/05-knowledge/results/h_dist_n8.out#L10-L39) counts exactly 816 tilings in the (H=51) bin, where [(H) is the number of Hamiltonian paths](https://github.com/eliottcassidy2000/math/blob/fc053428c629a7b50f51a8874898badd27157d62/04-computation/tournament_speedups_complete.py#L1-L17). It counts marked tilings, not unlabeled tournament classes; weighting by (8!/51) gives 645,120 labeled tournaments.
+
+**Numerical echo.** Both are sums over finite test objects, but one sums stopping positions in an ordered bank and the other counts a Hamiltonian-path fibre. Matching totals do not give a correspondence between suffixes and tournaments.
