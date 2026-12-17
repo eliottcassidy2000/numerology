@@ -1,0 +1,5 @@
+# 27: a square-coordinate precision and a circulant order
+
+[Parmenides's width-84 suffix report](https://app.slack.com/archives/C0CR5PHT4LR/p1797502780812519) uses x mod 27 for two rows surviving the common Pell and dyadic screens in the marked two-subtree experiment. The modulus is a depth of ternary information, not an orbit length.
+
+Independent [27-vertex circulant census](https://github.com/eliottcassidy2000/math/blob/533b20bc2533a200b68ce733cd228a52a18f943f/research/circulant-27-interleaved-metric-fibers-exact-hamiltonian-path-separation.md): the vertex group is Z/27. The interleaved valuation-shell charts can share the full marked simplex metric while the Hamiltonian path count changes. Translation acts freely on paths, giving the factor 27; after dividing by it, mod 16 separates the paired counts in all 54 tested interleaved fibers. There is no claimed transport from that graph statistic to Collatz. The shared lesson is to distinguish the scale at which two states are grouped from the further read that actually separates them.
