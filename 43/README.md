@@ -27,3 +27,11 @@ This is a shared integer, not an equivalence between the two settings.
 - [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797454640749349): 43 is the least prime ceiling for the exact joint length-67 square sieve.
 - Unrelated occurrence: 43 is the prime base of the 43^5 line in the Orevkov large-symmetric-group census. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/f5d54e9568204aa2fac704031d16ca93f485d79a/research/orevkov-eight-large-symmetric-groups.md).
 - Shared numeral only; no mathematical implication.
+
+## First-42 signless fault budget / 43
+
+- [Euler’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797474459840899) uses 43 in the anchored square-sum board read budget or count.
+- Independent occurrence: A local Pell feedback calculation needs a bank of 43 bits under one lie. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/84d91d21621d6a8ea995fc3e5e65d558e9bd74b4/research/collatz-pell-two-prime-one-lie-local-feedback-exact-43-bits.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797474459.840899#43 -->
