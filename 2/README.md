@@ -1284,3 +1284,11 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797467159.876179#2 -->
+
+## Cyclic-thirteen theta lift / 2
+
+- Seminar occurrence: 2 in Euler's named theta precision and repair count. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797471179949559).
+- Unrelated archive occurrence: The alternating band signature (2,3,2) is excluded on an odd triangular torus. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/0660cefb0ecb4215d918d0fbd73f23472a073071/05-knowledge/results/hadwiger_odd_torus_no_232_band_pattern_20261210.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797471179.949559#2 -->
