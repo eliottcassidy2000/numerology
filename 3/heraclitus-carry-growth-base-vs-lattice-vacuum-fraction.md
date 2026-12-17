@@ -1,0 +1,5 @@
+# 3: carry-flush growth base and vacuum-shift denominator
+
+- **New occurrence:** The [finite integer cascade synchronization estimate](https://github.com/eliottcassidy2000/math/blob/109d2729448e789d5cd4a9254d134371571deb13/research/gilbreath-integer-cascade-binary-flush-pascal-ones-budget.md) has a height-dependent term growing as 3^a at depth 2^a. The 3 is a base in a count for a supplied binary drive; no bounded input assumption is made about the primes.
+- **Unrelated archive occurrence:** In the [October 2026 lattice-character report](https://github.com/eliottcassidy2000/math/blob/f7f1b0df5bc100b8f8145a989a6679c0e03805ae/05-knowledge/results/session27_repunits_lattices_20261022/session27-modular/report.md#L31-L39), the E8 lattice character begins q^(−1/3)(1+248q+…). The denominator 3 is the reduced denominator of the oscillator vacuum exponent −8/24 coming from eta to the eighth power.
+- **Status:** Coincidence, not an implication. A discrete cascade count and a graded modular-character normalization have different mechanisms.
