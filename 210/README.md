@@ -21,3 +21,11 @@
 - **Current occurrence:** 210 is the repeated full-block gap and sharp largest gap for the two-block construction. [Proof](https://github.com/eliottcassidy2000/math/blob/20881af7cd8963630150a9b01d18cf24f0ce8e5d/research/gilbreath-mixed-pascal-mask-common-first-hit-admissible.md).
 - **Unrelated archive occurrence:** The archived Boolean divisor-lattice comparison takes 210=2·3·5·7 as its squarefree carrier. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/86fe1ab1a78b702f03a2667e68fce706bfec7348/07-reflections/metagraph-ultrafilter-divisor210-s670.md).
 - **Scope:** Shared numeral only.
+
+## December 17 observer and archive cross-index / 210
+
+- [Seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797483259608589): 210 is the full residue wheel for the sharp adjacent-track separation screen, with five admissible offsets per period.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/c340f2488799b2f56aac0487b8b303584591a4f4/research/totient-aliquot-two-observer-first-collisions.md): The only first collision of the joint totient–aliquot observer is 180 and 210, both with totient 48 and aliquot sum 366.
+- Shared numeral only; no implication between the models.
+
+<!-- provenance: slack-equation:1797483259.608589#210 -->
