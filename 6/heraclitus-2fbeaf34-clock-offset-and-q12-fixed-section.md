@@ -1,0 +1,5 @@
+# 6: one cubic offset and a permutohedral fixed dimension
+
+- **Clock.** In the [three-cubic repair at a marked 64-phase root](https://github.com/eliottcassidy2000/math/blob/2fbeaf347e21f4b08949c8b34cbf5aaa6a057525/research/hardy-lonely-runner-64-phase-exact-three-cubic-menu.md), the pattern `(0,1,6)` supplies the third read in one menu at root 11.
+- **Independent archived occurrence.** In the [square-sum graph Q12 block geometry](https://github.com/eliottcassidy2000/math/blob/d8049ff7f91b52d9124a0a12ce21170e70b99146/05-knowledge/results/session257_permutohedron_squares_20261111/SYNTHESIS.md), the reversal group's orbits have sizes `1,1,2,2,2,2,2`. The fixed section of the permutohedron is six-dimensional: seven orbit coordinates subject to one sum equation. The section is identified with a weighted permutohedron by a specified affine change, not by counting vertices.
+- **Relationship:** coincidence only. One 6 is an offset in a Boolean read; the other is the dimension of a fixed real convex set.
