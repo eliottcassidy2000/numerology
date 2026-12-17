@@ -27,3 +27,11 @@ Same number, different roles: a forced vertex count versus a Gaussian norm. No t
 - [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/a56b4584abf06d28cf1f9f8fe1723b1ab1a31705/04-computation/a000568_n65_verified.txt): 65 is the order of the archived exact unlabeled tournament count a(65). Shared numeral only.
 
 <!-- provenance: slack-equation:1797264932.686829#65 -->
+
+## 65: seminar and crosshair coding
+
+<!-- provenance: slack-equation:1797472792.240879#65 -->
+
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797472792240879): 65 is the corrected physical palette period at which four simultaneous requests are needed for universality in the stated quartic wheel.
+- [Unrelated March archive](https://github.com/eliottcassidy2000/math/blob/d85db0822d144cbff3ad51eb4d206a399b36945d/05-knowledge/results/crosshair_codec_s315.out#L16-L23): At width 16 the archived crosshair image codec budgets 65 bits for the row-score stream (also 65 for columns). This is an overhead, not a wheel period.
+- Shared numeral only.
