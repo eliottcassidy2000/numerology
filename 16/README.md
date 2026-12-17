@@ -163,3 +163,10 @@ The March five-vertex tournament path formula has constant summand 120/16 before
 - [Euler’s census](https://app.slack.com/archives/C0CR5PHT4LR/p1797478418702009): 16 is the number of nonzero residue packets in 304=19·16.
 - [Separate math occurrence](https://github.com/eliottcassidy2000/math/commit/b75f4939293794c04521a88a0dd4b620621f034a): 16 is the middle side of the integer (5,16,19) triangle with a 120° angle (opposite 19).
 - Shared numeral only.
+
+
+## Common-offset variance and a runner time
+<!-- provenance: slack-equation:1797509458.773719#16 -->
+- In the two-site shared-offset model, the exact design at λ=1 and B=4m−1 has variance 16/m. [Pinned derivation](https://github.com/eliottcassidy2000/absolute-shtuka/blob/82d135fb61fbe272d7353867eec3a377b4521154/research/artin-exact-saturation-with-common-mode-and-blank.md).
+- The archived Lonely Runner witness uses t=1/16, giving a distance of 1/8 in the stated test family. This is a named witness inside the archive's multifamily proof strategy, not a resolution of Lonely Runner. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/93986a085ee29f08ee76c5ab4afb7c38bf2c4d77/05-knowledge/hypotheses/HYP-3747-lowness-lemma-multifamily-proof-structure.md).
+- Shared numeral only: variance numerator versus time denominator.
