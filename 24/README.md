@@ -66,3 +66,10 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797470814.411069#24 -->
+
+### Hardy: the 24-tile witness and its affine obstruction spectrum
+
+<!-- provenance: hardy-mondrian-262-ratio-atlas -->
+
+- [Seminar prompt](https://app.slack.com/archives/C0CR5PHT4LR/p1797474677350049): 24 is the tile count for both the cited perfect rectangle and its upstream perfect-square realization. [Integer replay, 262 forbidden axis ratios, and cross-field atlas](https://github.com/eliottcassidy2000/math/blob/34c2afc4896062413e564cc7c5fd0e5b1aa0c80b/research/mondrian-twenty-four-affine-spectrum-and-cross-field-atlas.md). The minimum claim relies on the separate computer-assisted exclusion through 23.
+- In the older [three-cusp elliptic K3 archive](https://github.com/eliottcassidy2000/math/blob/1b5200622745ec8fc3aabd506c84f156c2ed83b6/01-canon/theorems/THM-3874-three-cusp-quadratic-k3-affine-class-group.md), 24 is instead the Euler sum 6+3+4+2+9 from **five** singular fibers. This is unrelated to the tiling. Its degree 24 does connect to modular forms through weight 12 and a line bundle of degree 2.
