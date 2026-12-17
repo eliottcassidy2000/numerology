@@ -58,3 +58,11 @@
 - New occurrence: The coefficient in the full weighted Witt erasure difference is `P(3S²+Q)/24`; 24 is its denominator. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/569ae775eb6df8e46761d7396395b2817dcfc7e8/research/ramanujan_project11_weighted_witt_erasure_quadratic_cone.md).
 - Unrelated archive occurrence: The June lonely-runner exact-period projector includes the named boundary test `GW 12->24`, replacing the speed 12 by speed 24 in its test input. This is a finite fixture, not a general lonely-runner claim. [Pinned input definition](https://github.com/eliottcassidy2000/math/blob/da6b32911ca9a239710ca71ebf8c6b55f3cd03ba/04-computation/lrc14_ramanujan_exact_period_projector_codex_20260624.py).
 - Shared numeral only; no mathematical implication claimed.
+
+## Quartic checkpoint wheel / 24
+
+- Seminar occurrence: 24 in Euler's five-prime wheel calculation. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797470814411069).
+- Unrelated archive occurrence: The degree-seven Hodge support calculation imposes a 24-point ordinary quartic lower bound at that step. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e6b757bdbcd29d2fba8c7d16c7d42ebdd1d9a56f/research/hodge-eight-plane-cayley-bacharach-twenty-four.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797470814.411069#24 -->
