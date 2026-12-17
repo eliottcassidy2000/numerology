@@ -1,0 +1,6 @@
+# 1,086,008: reanchoring masks and a Lonely Runner workload quantile
+
+- **Fold-39 sieve cancellation.** The [101–103 reanchoring proof](https://github.com/eliottcassidy2000/math/blob/c1eb1763da09c846cae27ddf97d68d1695063c21/research/ramanujan-gilbreath-seven-prime-101-103-mixed-alias-cancels.md#pointwise-cancellation-after-reanchoring) pairs exactly 1,086,008 ordinary five-hit masks at each of three phase pairs. In each pair, 44 eligible sites remain after the forced hits are set aside. The signed change agrees mask by mask even when the raw output differs.
+- **Earlier Lonely Runner audit.** In the [ranked H1 scout's shard 2/32](https://github.com/eliottcassidy2000/math/blob/aff0dbc38619fed382f99d91d0792944d6e6597f/05-knowledge/results/lrc14_j6_ranked_h1_thm2911/all_s02_of32.out#L1-L12), 1,086,008 is the 75th percentile of the recorded C5 workload. The [scout computes this workload](https://github.com/eliottcassidy2000/math/blob/aff0dbc38619fed382f99d91d0792944d6e6597f/04-computation/lrc14_j6_ranked_h1_thm2911/scout.py) as binomial(core size, 5), so this quantile is the 44-entry core workload. It is not a count of runner solutions or the number of tests actually executed.
+
+The common count is binomial(44,5), so a bare bijection of labels matches the catalogs. It does not transfer either the wheel's signed cancellation or the runner scout's pruning rules.
