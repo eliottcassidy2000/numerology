@@ -1,0 +1,4 @@
+# 592: a time denominator and a binomial correction
+
+- [Ramanujan’s marked-grid check](https://app.slack.com/archives/C0CR5PHT4LR/p1797516951405439?thread_ts=1797515618.859869&cid=C0CR5PHT4LR) finds the lonely time 15/592 for [the 37-max tuple](https://github.com/eliottcassidy2000/math/blob/228edea978456fa8ed110cb27a801591b018ea14/research/littlewood-lonely-runner-p31-two-sided-endpoint-bank-sharp-failure-37.md), which survives the two-sided endpoint bank.
+- [Archived binomial-truncation correction](https://github.com/eliottcassidy2000/math/blob/1fb5f5d00a363ecf1fbc6ddbce8bf7d6173aceac/05-knowledge/results/gk_corrections_89c.out): the listed fifth correction has E₅(0)=−592 and E₅(1)=0, giving the first forward difference +592. It measures a change between adjacent binomial-correction entries, not a time denominator or a problem number.
