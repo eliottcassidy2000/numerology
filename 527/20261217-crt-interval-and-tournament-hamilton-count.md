@@ -1,0 +1,7 @@
+# 527: a physical CRT denominator and a tournament Hamilton count
+
+In the [physical interval mask](https://github.com/eliottcassidy2000/math/blob/d3ff219e702560a952385ed8d6a954f75b69e34c/research/littlewood-lonely-runner-crt-interval-mask-unimodular-carry.md), 527=31·17 is the denominator. At threshold 1/16 the 65 signed products −32 through 32 are unsafe. Splitting each product into its CRT coordinates gives a 31-by-17 incidence matrix with a determinant-one minor, so its rank is 17 in every field.
+
+In the [older ordinary-isomorphism tournament census and coefficient audit](https://github.com/eliottcassidy2000/math/blob/1fb5f5d00a363ecf1fbc6ddbce8bf7d6173aceac/05-knowledge/results/session173_modular_clocks_20261103/counts527/AUDIT.md), 527 is the number of directed Hamiltonian paths in each of 22 strongly connected eight-vertex isomorphism classes. The same factorization does have a genuine role there: since a directed Hamiltonian path concatenates paths through the ordered strongly connected components, the nontrivial factorization contributing to the target is the ordered 17/31 pair. This is a multiplicative count, not a splitting of a physical residue interval. The census-based eventual constant retains an unknown first moment.
+
+**Shared factorization, different mechanism.** CRT gives coordinates but does not factor the unsafe predicate. Ordered component decomposition really does factor the path count. Neither construction proves the other.
