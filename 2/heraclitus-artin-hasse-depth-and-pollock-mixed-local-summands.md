@@ -1,0 +1,3 @@
+# 2: a jet depth multiplier and a mixed local sum
+
+**Coincidence.** The [Artin–Hasse comparison](https://github.com/eliottcassidy2000/math/blob/c63411482b421c86199b281ace4c3fd8e7c6056c/research/project03-artin-hasse-residue-block-relative-smith.md) puts the first two-digit overlap loss at degree 2p. In the [mixed local Pollock cutoff](https://github.com/eliottcassidy2000/math/blob/c2661ba60e67a568567e8fee859129e0b140f96a/research/weil-pollock-mixed-two-summand-congruence-cutoff.md), two distinct noncube figurate shapes can cover residue classes together by the finite-field image-size argument and a regular lift. That two counts summands in the stated local prime range, not a jet degree or a global representation theorem.
