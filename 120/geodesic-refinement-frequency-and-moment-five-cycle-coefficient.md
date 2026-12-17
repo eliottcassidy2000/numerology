@@ -1,0 +1,6 @@
+# 120: geodesic frequency and a different tournament polynomial coefficient
+
+- [Euclid's coherent refinement source](https://github.com/eliottcassidy2000/abstract-structures/blob/726c1e09f6776608d1c0e2746bed65c5b9216bb4/concepts/exact-vs-noisy-traces/golden-geodesic-coherent-refinement-and-midpoint-obstruction.md) has fine frequency 120 in the Golden Geodesic experiment, then considers the ladder 120→240→480; refinement bit count is 10f²(k²−1).
+- Independent older occurrence: [March 6 S28, THM-057 historical moment formula](https://github.com/eliottcassidy2000/math/blob/6c592ecdde982a36bca03cb50fe99293ce3f8ee4/01-canon/theorems/THM-057-general-n-moments.md) puts 120(n−1)(n−4)! on t5 in the reported fifth moment for directed tournaments. This 120 is a combinatorial coefficient, not a spatial subdivision frequency.
+
+The equality of integers does not transfer the moment formula to the geodesic. The [new refinement theorem](https://github.com/eliottcassidy2000/math/blob/ba8f1aa01a1c906227b4c569f6c628ba8abb3659/research/fermat-tournament-hypergraph-refinement-equivariant-split-and-cycle-read-law.md) is a separate exact structural bridge.
