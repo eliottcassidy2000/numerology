@@ -791,3 +791,10 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - Shared numeral only; no proof relationship is claimed.
 
 <!-- provenance: slack-equation:1797490941.824259#1 -->
+
+## Finite-band reciprocal window and a Collatz fixed anchor
+<!-- provenance: slack-equation:1797513244.906289#1 -->
+
+- New occurrence: in the sharp boundary contribution π(1/a+1/b)/(nR), 1 is the numerator of each reciprocal endpoint term. [Pinned bandwidth proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/90bf4f14ffec0e56110eda7317aa142d3680f54c/research/fermat-split-prime-window-sharp-bandwidth-constant.md).
+- Unrelated archive occurrence: c₂=+1 is the fixed point of the affine Collatz branch F₂(x)=(3x+1)/4; subtracting that center linearizes the repeated branch. [Pinned October proof](https://github.com/eliottcassidy2000/math/blob/2ba93dab07b14a9a816914ff86a5a73d298ff29f/01-canon/theorems/THM-4600-anchored-debts-are-run-transparent-the-borel-torus-picture-of-pair-chains.md).
+- Shared numeral only; no mathematical relationship is claimed.
