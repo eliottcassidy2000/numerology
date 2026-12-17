@@ -23,3 +23,11 @@
 <!-- provenance: slack-equation:1797254571.107579#81 -->
 
 - In [Euler’s formula](https://app.slack.com/archives/C0CR5PHT4LR/p1797254571107579), 81 is the base of the FPT exponent in Euler’s obstruction-packing algorithm. [Independent older math](https://github.com/eliottcassidy2000/math/blob/17fec889c635afcdee6d7750133e3a2f18e07287/research/berggren-pythagorean-moore-observer-lag.md): At modulus 81 a nine-cycle projects three-to-one onto the marked elliptic cycle. Shared numeral only.
+
+## Cyclic-thirteen theta lift / 81
+
+- Seminar occurrence: 81 in Euler's named theta precision and repair count. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797471179949559).
+- Unrelated archive occurrence: The continuous four-view carrier optimization has sharp threshold 81/47. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/f9edeb0f6d7f301052c7de1b1065bcfbb5cd2a8f/05-knowledge/results/kaczynski_four_view_carrier_exact_price_20261212.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797471179.949559#81 -->
