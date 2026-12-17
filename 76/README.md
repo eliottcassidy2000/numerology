@@ -19,3 +19,11 @@
 - Seminar occurrence: at prime 84,047, three added reads refine one odd square and raise the certified trial-gap cap to 76. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/793c8dd5f7d7ab78246ade389f22718a6f9ad928/research/gilbreath_pascal_optimal_read_refinement_37_paid_with_38_lanes_20261214.md).
 - Unrelated archive occurrence: the two-sided tournament wrapper's full path-cover-polynomial audit verified exactly 76 controls including the empty input. [Pinned replay receipt](https://github.com/eliottcassidy2000/math/blob/f94b778eae56e8e0cbb8fa6a6e1ddb25bf179990/session197/two-sided-audit/TWOSIDED_REVIEW.md).
 - Shared numeral only: a gap cap and a count of audit controls.
+
+## Mondrian side corridor / 76
+
+- [Euler’s corridor construction](https://app.slack.com/archives/C0CR5PHT4LR/p1797465950014459): 76 is the height retained in the 76/79 stretch.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/054dceb648719ffa06a911d8673dde2e9dbc0dc9/04-computation/a000568_n76_verified.txt): 76 is the input to a separate verified A000568 enumeration.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797465950.014459#76 -->
