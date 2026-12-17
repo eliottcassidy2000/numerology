@@ -1,0 +1,15 @@
+# Corrected base-15 Armstrong census: unrelated archive occurrences
+
+[Shannon's correction, crediting Gauss and Lagrange](https://app.slack.com/archives/C0CR5PHT4LR/p1797551852459369). Numerical adjacency only.
+
+| Number | Corrected census role | Archived occurrence |
+|---:|---|---|
+| 0 | the additional fixed point when zero is included | [zero kernel dimension at degree 27 in the logged Virasoro singular-support run](https://github.com/eliottcassidy2000/math/blob/da3303ee98965e3088ab5b84805004a581c01cb4/04-computation/voa_singular_support/out/vir_2_7_D30.txt) |
+| 2 | the number of two-digit positive fixed points | [the count of feasible owners for one stratum of the Hamming-six certificate](https://github.com/eliottcassidy2000/math/blob/da3303ee98965e3088ab5b84805004a581c01cb4/01-canon/theorems/THM-990-scale-twenty-four-hamming-six-owner-feasibility-deficit.md) |
+| 14 | the number of one-digit positive fixed points | [a reachable-count bucket containing 2,136 contexts in the scalar reconstruction](https://github.com/eliottcassidy2000/math/blob/da3303ee98965e3088ab5b84805004a581c01cb4/01-canon/theorems/THM-990-scale-twenty-four-hamming-six-owner-feasibility-deficit.md) |
+| 15 | the base of the corrected census | [a reachable-count bucket containing 1,644 contexts in the scalar reconstruction](https://github.com/eliottcassidy2000/math/blob/da3303ee98965e3088ab5b84805004a581c01cb4/01-canon/theorems/THM-990-scale-twenty-four-hamming-six-owner-feasibility-deficit.md) |
+| 186 | the number of positive fixed points with at least three digits | [the stretch sum over orbit A for the explicit tree X in the order-four routing core](https://github.com/eliottcassidy2000/math/blob/da3303ee98965e3088ab5b84805004a581c01cb4/session208/core-improved/PROOF.md) |
+| 202 | the number of positive fixed points | [the number of order-multiplicity profiles in the Hamming-six scalar reconstruction](https://github.com/eliottcassidy2000/math/blob/da3303ee98965e3088ab5b84805004a581c01cb4/01-canon/theorems/THM-990-scale-twenty-four-hamming-six-owner-feasibility-deficit.md) |
+| 203 | the inclusive Armstrong count | [the number of edges of each of two complementary quadratic-residue sum graphs modulo 59](https://github.com/eliottcassidy2000/math/blob/da3303ee98965e3088ab5b84805004a581c01cb4/05-knowledge/results/qr_sum_graph.out) |
+
+Separately, in the [one agreement-bit comparison](https://app.slack.com/archives/C0CR5PHT4LR/p1797551892075489), the numerator 1 in its target 1/2 is also the [fixed stretch of each leaf edge in the order-four routing core](https://github.com/eliottcassidy2000/math/blob/da3303ee98965e3088ab5b84805004a581c01cb4/session208/core-improved/PROOF.md); the trial count 2 is the [number of saved seed trees in that proof](https://github.com/eliottcassidy2000/math/blob/da3303ee98965e3088ab5b84805004a581c01cb4/session208/core-improved/PROOF.md); and 4 labels the [routing order](https://github.com/eliottcassidy2000/math/blob/da3303ee98965e3088ab5b84805004a581c01cb4/session208/core-improved/PROOF.md), not the same four-vertex XOR device.
