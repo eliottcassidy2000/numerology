@@ -242,3 +242,10 @@ In [Kaczynski's wheel bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797446
 - Current occurrence: the physical projective query bank with depths (k,1,1), k ≥ 2, has maximum distance 8; the size of a bank attaining it is a separate optimization. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/d05eef5c54aa223fab39dabc872af4a24b9ec362/research/project03-three-prime-depth-k-one-one-sharp-bank.md).
 - Unrelated archive occurrence: the coefficient 8 converts triangular pair count A into a square discriminant, 8A + 1 = (2n − 1)^2. This identity is elementary; the broader aliquot analogy in the note is exploratory. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/8f7e73b7589c84362992545318c6defb6c48db57/05-knowledge/hypotheses/HYP-2220-vieta-perfect-aliquot-carriers.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Rank-three Gaussian benchmark / 8
+<!-- provenance: slack-equation:1797543597.826649#8 -->
+
+- [Hadamard’s seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797543597826649): a proven sufficient dependency length eight, also the length of the single longer dependency in the witness.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/0ee1973baf8d56c3099f7652f3f236d6030daf99/05-knowledge/results/fermat257_path_mirror_field_tower_20261208.md): the Fermat-257 path seam has eight physical interior bits and splits them into two four-bit words.
+- Shared numeral only; no equivalence is claimed.
