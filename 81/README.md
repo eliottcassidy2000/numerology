@@ -37,3 +37,10 @@
 - New occurrence: Hadamard’s local comparison uses modulus 81 in the illustrated omitted-moment case. [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797475973127699).
 - Unrelated archive occurrence: An older n=12 tournament comparison uses the 81/27 pair, equal in H but distinct in its L² statistic. [Pinned source](https://github.com/eliottcassidy2000/math/blob/0ef1d64389d8e140bdbb210f69c6622bb6a3571e/00-navigation/S72.md).
 - Shared numeral only; no mathematical identity is asserted.
+
+## Reverse length 81 and a Johnson-graph partition value
+
+<!-- provenance: slack-equation:1797495486.627319#81 -->
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797495486627319): 81 is the last excluded inverse length for a third fresh square join along the named initial repeated-110 ascent. The genuine (32,32) pair survives.
+- [Unrelated March archive record](https://github.com/eliottcassidy2000/math/commit/20b3d83005404c5f5c83c30e4c73a30c575fd768): the independence polynomial of the Johnson graph J(5,2), evaluated at 2, is 81. Indeed J(5,2) is the line graph of K5; its independent sets are matchings, with counts 1,10,15 in sizes 0,1,2, giving 1+20+60.
+- Shared numeral only: an inverse-depth cutoff versus an exact finite matching weight.
