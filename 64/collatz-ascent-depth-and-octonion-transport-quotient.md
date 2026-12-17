@@ -1,0 +1,4 @@
+# 64: Collatz ascent depth and an octonion transport quotient
+
+- [No-111 Collatz corridor](https://github.com/eliottcassidy2000/math/blob/98e68457db62dc112dd11466d466cac5431da12b/research/fermat-collatz-no-111-100-smaller-join-whole-classes.md): at shortcut depth 64 there are 74,130 universally nondescending triple-free classes; the 100 gadget covers 29,348.
+- [Archived octonion transport cover](https://github.com/eliottcassidy2000/math/blob/cddc556154d02dbddef359978ca5d0957a8e6799/05-knowledge/results/session167_recurring_structures_20261103/octonion/NOTE.md): the generated permutation transport group has order 128 on the 16 signed octonion units, and its quotient by the central sign involution has order 64 and is elementary abelian of rank six. Here 64 is the size of a transport quotient, not a forward depth.
