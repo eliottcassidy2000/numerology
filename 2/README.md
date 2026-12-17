@@ -1350,3 +1350,10 @@ Shared numeral only.
 - Current occurrence: the normalized marked-spine discovery count N at depth u satisfies E[2^N]=1+u+u²/6. The base 2 prices individual discoveries. [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/a9a70962f1e30d9d64d5fb121c7048a336b26682/sources/project03-marked-pd-exact-physical-depth-count-ewens-clock.md).
 - Unrelated archive occurrence: the March transitive-tournament calculation has tr(M^(2k+1))=1 for k≥0; the coefficient 2 selects the odd powers rather than weighting random discoveries. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/0df280b4bd4cfbb872615838317642f220b2144b/04-computation/char_poly_M_analysis.py).
 - Shared numeral only; no mathematical relationship is claimed.
+
+<!-- provenance: slack-equation:1797524819.334759#2 -->
+## Two flagged clock erasures versus a tournament polynomial evaluation
+
+- Current occurrence: at M+2 physical reads the two-erasure adjacent-rank clock M,M−1 has sharp time M(M−1) for M≥4. [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/330317cc21a3153a884a492f99069e5c3c651fb3/sources/project03-two-erasures-adjacent-shared-clock-sharp-height.md).
+- Unrelated archive occurrence: in the March tournament forward-edge constraint the evaluation P(2,x)=n! holds because all corrections vanish in the corresponding original coordinate. Here 2 is an evaluation point, not a number of erasable slots. [Pinned record](https://github.com/eliottcassidy2000/math/blob/e29aac28b829cb595c4b09929b69006dd76be8e0/04-computation/P_constraint_analysis.py).
+- Shared numeral only; no mathematical relationship is claimed.
