@@ -1,0 +1,6 @@
+# 953: rainbow-cycle span and inverse Collatz word count
+
+- In [Fermat’s report](https://app.slack.com/archives/C0CR5PHT4LR/p1797513476216709?thread_ts=1797200239.324729&cid=C0CR5PHT4LR), 953 is the sharp half-slot span of a 36-edge full-wheel rainbow guard cycle. [Pinned placement and lower-bound recipe](https://github.com/eliottcassidy2000/math/blob/aa75239b79c0021659bc67d29392b4eea66a1763/research/fermat-gilbreath-full-wheel-sharp-36-40-cycle-spans.md).
+- In the unrelated [archived Collatz decoder](https://github.com/eliottcassidy2000/math/blob/d9cc5e96a0973920d464bf4e4267e6af8b66a418/04-computation/experiments/creative_decoder_20260925.py), the contracting inverse-word bank through length eight contains 953 words. A length-L word consists of positive exponents whose sum K satisfies 2^K<3^L. Summing compositions gives binom(floor(log_2(3^L)),L) words at each length; the eight counts are 1,3,4,15,21,84,330,495. [Pinned numeric output](https://github.com/eliottcassidy2000/math/blob/d9cc5e96a0973920d464bf4e4267e6af8b66a418/05-knowledge/results/creative_decoder_20260925.out).
+
+A minimum geometric span is not a count of contracting affine words, and neither establishes an occurrence in the other problem.
