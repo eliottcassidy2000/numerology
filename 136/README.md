@@ -10,3 +10,9 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797469316.175729#136 -->
+
+## slack-1797475637384089 / 136
+
+- New occurrence: The vertical square root at Shannon’s minimum gap. [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797475637384089).
+- Unrelated archive occurrence: The archived A000568 computation counts tournament isomorphism classes at 136 vertices. [Pinned source](https://github.com/eliottcassidy2000/math/blob/2f848ee2a42f3ffd1964e0f6d47fa806a2cb6011/04-computation/a000568_n136_verified.txt).
+- Shared numeral only; no mathematical identity is asserted.
