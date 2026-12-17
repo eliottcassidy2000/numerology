@@ -517,3 +517,10 @@ Shared numeral only.
 - Current occurrence: for projective gate identification modulo N = 2^k q (k ≥ 2, q odd prime), the exact coefficient-height threshold with one wrong answer is N/4. This is height, not the minimum number of reads. [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/c1297a1a0d5fb8892c82d8720dcc3828d2d75d48/sources/hardy-project03-dyadic-odd-height-one-error.md).
 - Unrelated archive occurrence: in standard Lucas doubling, L_4 = L_2^2 − 2 = 7; 4 is the sequence index, not a modulus or denominator. [March replay](https://github.com/eliottcassidy2000/math/blob/edfcad56b62b57691d62e931eae8f612866be5cd/05-knowledge/results/chain_product_s116m.out).
 - Shared numeral only; no mathematical relationship is claimed.
+
+### Ragged Pascal gap address and a Collatz necklace run (2026-12-17)
+<!-- provenance: slack-equation:1797538845.400589#4 -->
+
+- [Ragged Pascal rank](https://github.com/eliottcassidy2000/math/blob/fd7b43f2582940a32c0a3f4a4a9aeeab7848b498/research/hardy-gilbreath-near-dyadic-ragged-gap-pascal-rank.md): the literal 4 is a named missing address in {0,2,4,6} and {0,1,4,5}; the two four-address banks have different conditional ranks.
+- [Unrelated pinned Collatz census](https://github.com/eliottcassidy2000/math/blob/cc602ccb8c0ffb2db2162830911916081cf5a8c6/05-knowledge/results/collatz_necklace_20260929_orderings_11_7.out#L12): the word `00111001111` records the run-length tuple (4, 2). This is an enumerated negative-sheet necklace fixture, not a prime-gap statement.
+- Shared numeral only; no mathematical equivalence is claimed.
