@@ -1,0 +1,7 @@
+# Positive narcissistic counts, bases 2–16
+
+Read the [verified table, factorizations, short-gap theorem, and proof links](https://github.com/eliottcassidy2000/math/blob/c216cf25a4173ae21564b9b3680e32b0b4a61692/research/littlewood-narcissistic-carry-pell-hardy-littlewood.md#audit-of-the-sequence). A count is not an invariant value. The basis of the census is [Dik Winter’s primary table](https://deimel.org/rec_math/dik2.htm), whose published numerals were checked. The counts omit 0 uniformly; 203 is the base-15 count including 0, while the positive count is 202.
+
+* **88**: decimal positive fixed points and order-seven self-converse tournament classes. These are differently defined counts; the first changes to 89 on including 0, the second does not. See the [original radix-carry and tournament-orbit comparison](https://github.com/eliottcassidy2000/math/blob/553dd1014cab558bf86b8a072a21570b11cf13b1/05-knowledge/results/radix_carry_moments_and_tournament_orbit_dictionary_20261205/README.md).
+* **29 and 67**: each appears in one pair of counts of the form (2p,3p), namely (58,87) and (134,201). No correspondence between the fixed points is established.
+* **17**: a count at base five, and the first base admitting the two-digit Pell witness (245,261) to a carried positive gap below the base. The census for smaller bases has no such multidigit gap other than 1, and gap 2 is impossible for multidigit fixed points in all bases. The equal number 17 here is an index coincidence, not the proof.
