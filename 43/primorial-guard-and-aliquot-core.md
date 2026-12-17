@@ -1,0 +1,6 @@
+# 43: CRT guard endpoint and aliquot core
+
+- **Prime-gap wheel:** for each of four specified thirteen-site templates, the smallest guaranteed CRT guard modulus including parity is (43\#=13,082,761,331,670,030). The endpoint indexes the largest prime included in this **minimum modulus**; it is not an observed thirteen-prime start. [Minimum guard proof](https://github.com/eliottcassidy2000/math/blob/b3c10c3439286112f1ad627224f547d2869ead92/research/gilbreath-thirteen-site-minimum-crt-guard-modulus.md).
+- **Aliquot inverse fibres:** 43 is a marked odd prime core in the triple (3,13,43). The cores 13 and 43 meet at 46 since (s(52)=s(86)=46); the cores 3 and 43 instead meet at 316 since (s(192)=s(344)=316). Those are distinct second targets, not a common three-core receipt. Here 43 acts through (s(2^a\cdot43)=45(2^a-1)+1), rather than as a cutoff. [Archived pairwise non-gluing example](https://github.com/eliottcassidy2000/math/blob/4b1c14596333f4c9c59c84dacc4592281fe2a9b2/research/aliquot-prime-core-pairwise-joins-do-not-glue.md).
+
+The numerical occurrence is independent. The transferable lesson is to retain the witness labels: the guard's entire CRT phase and the aliquot arms' exact target.
