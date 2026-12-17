@@ -1,0 +1,6 @@
+# 608,256: two unrelated finite counts
+
+- **Dyadic sign spectrum.** Exactly 608,256 length-32 sign polynomials lose two named Frobenius quadratic factors at characteristic 31 on the 64-clock. [Exact spectrum replay](https://github.com/eliottcassidy2000/math/blob/d28fb44b7447d4c3b5b2cdc16be0dc7907d0aa69/research/hardy-lonely-runner-exact-seventeen-thirty-one-spectral-loss.md).
+- **Earlier tournament race.** The order-nine census row `1 1 1 3 0 1 0 1 6 608256` contains six isomorphism classes with total **labelled weight 608,256**. They are self-converse, have nontrivial automorphism group, and are strong; their Hamiltonian path count is 3 modulo 8 and their odd-cycle parity tuple at lengths 3,5,7,9 is (0,1,0,1). The weight is the sum of 9!/|Aut| across the classes, not six identical class weights. [Pinned output](https://github.com/eliottcassidy2000/math/blob/d89ccb2529539bc88430a072ebb7bc96ef3279ed/05-knowledge/results/mod4_race_square_term_20261111/audit/out/census_9.txt) and [census column schema](https://github.com/eliottcassidy2000/math/blob/d89ccb2529539bc88430a072ebb7bc96ef3279ed/05-knowledge/results/mod4_race_square_term_20261111/audit/audit_census.c).
+
+This is a **numerical echo**, not a correspondence between sign masks and tournaments.
