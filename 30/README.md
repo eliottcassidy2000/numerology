@@ -20,3 +20,11 @@ Shared numeral only.
 
 - **New occurrence:** 30 is an entry of the consecutive-prime gap tuple (30, 34, 44, 46, 30, 66, 30, 30, 30). [Seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797412285820679) · [Pinned certificates](https://github.com/eliottcassidy2000/math/blob/6cbe1a8f3e3bbda63a0f49b59f20d01f6c7d86ce/research/gilbreath-shift-fifteen-three-certified-ten-prime-packets.md).
 - **Unrelated occurrence:** the exact paired-norm comparison vector includes 30. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/431c09b52e6a8ce36b3a73d9a23fe2b9a7e87551/session197/paired-norm/PROOF.md). This is an equality of literals, not a claimed mathematical link.
+
+## Quartic checkpoint wheel / 30
+
+- Seminar occurrence: 30 in Euler's five-prime wheel calculation. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797470814411069).
+- Unrelated archive occurrence: Rule 30 sends background 1 to background 0, forcing a reset when comparing to the moving-frame Rule 120. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/64de62881c760d2a1a15f423be2c5f8d584c1d87/research/rule30_comoving_hole_clocks_fibonacci_55_34_20261213.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797470814.411069#30 -->
