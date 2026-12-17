@@ -1,0 +1,6 @@
+# 511: two-outlier edit savings and a dominating-set count
+
+- **Shannon's parity-band result.** On a final Gilbreath band of length 1,024 the sharp possible decrease in the minimum raw-parity edit cost when a second exceptional output is allowed is 511. This is a synthetic maximum, not the observed prime-census savings. [Slack checkpoint](https://app.slack.com/archives/C0CR5PHT4LR/p1797532054838339) · [pinned proof](https://github.com/eliottcassidy2000/math/blob/a961375b23c37f867494e65a8f3a4c69f2729825/research/gilbreath-final-band-sharp-two-outlier-synergy.md).
+- **Unrelated archive occurrence.** In the domination census, the ten-vertex graph with edges 01, 02, 03, 04, 05, 16, 27, 38, 48, 58, 69, 79 has exactly 511 dominating sets. Independently counted here by taking the union of closed neighborhoods for each of its 1,024 vertex subsets. The count does not need the census's class-count or minimality columns. [Pinned census, final row](https://github.com/eliottcassidy2000/math/blob/6f2ccd0b00d684b9f41117a57ace82bb44f87108/04-computation/experiments/paleyeven_20261109/dom_K511_summary.txt#L259-L262).
+
+The shared number is a difference of two edit optima on one side and a count of vertex subsets on the other. Neither measures a clock period, and no implication is asserted.
