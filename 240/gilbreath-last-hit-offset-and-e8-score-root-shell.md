@@ -1,0 +1,6 @@
+# 240: a last sieve offset and the E8 root shell
+
+- [Cap-ten Gilbreath sieve in Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797514004524769): a last-hit witness at **offset 240** certifies that the prime cutoff 227 is sharp through 10^25 for the divisibility sieve of the extremal tapes. This is an offset in the finite wheel replay, not a prime-pattern occurrence. [Pinned replay](https://github.com/eliottcassidy2000/math/blob/02dbe451ad771a4aa80035ba3558f3c7095e8c52/research/heraclitus-gilbreath-cap-ten-fold39-ordered-crt-through-1e25.md).
+- Unrelated archive occurrence: E8 has **240 roots**. In the archive's centered eight-vertex tournament score embedding, only the 70 half-coset roots with four minus signs are score-realizable at the near-regular shell. [Pinned score-lattice result](https://github.com/eliottcassidy2000/math/blob/fb6a21adc76eb761afe498c24cb8305a01435e44/01-canon/theorems/THM-868-e8-bridge-score-lattice.md).
+
+A marked translation offset is unrelated to the size of a root shell. The fact that both use the same integer is a cross-index, not a structural equivalence.
