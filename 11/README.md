@@ -165,3 +165,10 @@ The determinant-gap stability project certifies the sharp coefficient at vertex 
 - Shared numeral only; no proof relationship is claimed.
 
 <!-- provenance: slack-equation:1797490690.192519#11 -->
+
+## Rank-three Gaussian benchmark / 11
+<!-- provenance: slack-equation:1797543597.826649#11 -->
+
+- [Hadamard’s seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797543597826649): the number of reports in the length-six failure model.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/0ee1973baf8d56c3099f7652f3f236d6030daf99/05-knowledge/results/merge_18_19_11_22_collatz_hn_20261018.md): 11 is the radicand magnitude in the coefficient field built using √−11 for the Moser geometry.
+- Shared numeral only; no equivalence is claimed.
