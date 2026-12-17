@@ -6,3 +6,10 @@
 Shared numeral only; a frozen-prime contact and a dynamical starting value are different roles.
 
 <!-- provenance: slack-equation:1797185267.512019#107 -->
+
+
+## Named residue census and separate archive result
+
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797479912573499): 107 is the only prime through 20,000 admitting the stated antipodal one-extra layout.
+- [Separate archive](https://github.com/eliottcassidy2000/math/commit/18498bd5d5c916583c1859bdf5507c3065fc1ac3): 107 is the terminal count in the crossing-arc and toothpick tournament window 95–107.
+- Shared numeral only.
