@@ -776,3 +776,11 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797473146.443559#3 -->
+
+## Eleven-wheel joint optimum / 3
+
+- [Euler’s Slack result](https://app.slack.com/archives/C0CR5PHT4LR/p1797473971046089): 3 in the eleven-wheel toggle/waiver calculation.
+- Independent occurrence: Period-three inverse towers exhibit an exact surviving fraction 2^(3−H) on dyadic horizons. [Pinned source](https://github.com/eliottcassidy2000/math/blob/7d5364b2829cc3451b1ae37923641a59a1890f65/05-knowledge/results/ramanujan_additive_inverse_tower_minplus_period_entropy_20261212.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797473971.046089#3 -->
