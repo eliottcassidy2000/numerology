@@ -82,3 +82,10 @@
 **Shared numeral only.** In the [sharp split census](https://github.com/eliottcassidy2000/absolute-shtuka/blob/b847f9fb5db2b79f101df31326e857393adf3375/sources/project11-fully-split-wild-determinant-minimum-at-twenty-three.md), 23 is both the residue characteristic and the size of each nonzero-center packet in 415=23·18+1. The November even-graph base table has a five-vertex graph with exactly 23 dominating sets, with edge list 01,02,03,14,24,34. [Pinned exact census](https://github.com/eliottcassidy2000/math/blob/3fb5a364f6e8acbcbef9dcf2bfc3940db2514941/04-computation/experiments/egcp_20261109/base_witnesses.txt).
 
 <!-- provenance: slack-equation:1797479278.381589#23 -->
+
+<!-- provenance: slack-equation:1797528161.512699#23 -->
+## Rooted Pascal shift versus a Golay centroid fiber
+
+- Current occurrence: the shift 2^23 (23 is the exponent) realizes exactly that many absolute-difference parity steps via the dyadic Frobenius identity on the rooted prime tape. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/35c55b9abeb172349f3e93684cfe26901af2d2be/research/gilbreath-prime2-deep-dyadic-difference-weight-anchor.md).
+- Unrelated archive occurrence: in the binary Golay centroid split the 2047 nonzero syndromes divide into 23 equal cells, giving 2047/23=89. The 23 is a number of affine centroid labels, not a shift exponent. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/5a592d43818132ba1ba9b0f6470f868dd594ac76/05-knowledge/results/heraclitus_golay23_centroid_89_and_collatz_ghost_primes_20261212.md).
+- Shared numeral only; no mathematical relationship is claimed.
