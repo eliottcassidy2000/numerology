@@ -1,0 +1,6 @@
+# 77: a reverse-time cutoff and a conditional trade boundary
+
+- [The Collatz ascent replay](https://github.com/eliottcassidy2000/math/blob/4e91fdb1e794dcc5afd90893f10008a0165cfaa0/research/collatz-third-square-join-exclusion-77-whole-ascent.md) excluded a third fresh square join through 77 inverse shortcuts on the entire initial ascent of the particular recorded pair. The earlier two 32-step joins survive. [A later replay](https://github.com/eliottcassidy2000/math/blob/1e591d766e099b20d6b6b403d1a0ffce51a67e9d/research/collatz-third-square-join-exclusion-76-suffix-height-quotient.md) passed 78. This is not a descent bound for all seeds.
+- [The signed-route Moore trade calculation](https://github.com/eliottcassidy2000/math/blob/cddc556154d02dbddef359978ca5d0958de49b9/research/moore57-77-line-trade-signed-route-conservation.md) considers a different 77: the combined number of changed row and column labels in a hypothetical trade between two degree-57 Moore completions. The [subsequent trade floor](https://github.com/eliottcassidy2000/math/blob/cddc556154d02dbddef359978ca5d0958de49b9/research/moore57-grid-trade-kept-and-gained-route-floor-80.md) is 80, still conditional on two valid completions.
+
+One tests reverse time, the other a combinatorial support size. Neither intermediate lower bound proves that its ambient object exists or fails to exist.
