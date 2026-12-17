@@ -488,3 +488,11 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797462295.847599#4 -->
+
+## Cyclic-thirteen theta lift / 4
+
+- Seminar occurrence: 4 in Euler's named theta precision and repair count. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797471179949559).
+- Unrelated archive occurrence: The exact-score path-wire problem remains hard on 4-regular, 4-connected input graphs. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6a94337bbfbfebaa71e1d6835d9fa66a908f003d/research/erdos600_exact_score_four_regular_four_connected_path_wires_20261214.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797471179.949559#4 -->
