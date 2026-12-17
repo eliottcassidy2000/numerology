@@ -23,3 +23,10 @@ A separate quadratic reading: 101=10²+1² is Gaussian split, but 101 is inert f
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797338924.160239#101 -->
+
+## 101 as a terminal reset ceiling and an unrelated tournament order
+<!-- provenance: slack-equation:1797487616.007979#101 -->
+
+- [Two consecutive appends after a skipping history](https://github.com/eliottcassidy2000/math/blob/f37f1c3537fbbcb922f7d6341fa9c7984ce0ab6f/research/gilbreath-terminal-reset-not-closed-under-two-consecutive-prime-appends.md): S+1=101 is the upper endpoint of the complete reset interval for the prime-subsequence prefix ending at 53. The next two appends are genuine consecutive successors of 53, but the earlier prefix is not the full prime sequence.
+- [Archived A000568 evaluation](https://github.com/eliottcassidy2000/math/blob/a7ca5f7157eb4c525424c1494759e04e7f76abbd/04-computation/a000568_n101_verified.txt): 101 is the vertex order in a(101), the count of isomorphism classes of tournaments on 101 vertices. The computed count has 1,361 digits.
+- Shared numeral only; no mathematical implication is claimed.
