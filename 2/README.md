@@ -1364,3 +1364,11 @@ Shared numeral only.
 - Current occurrence: the exact phase period for a k-block Pascal window is the least power of two at least 2k−2. The coefficient 2 controls the carry threshold of the named high-address window. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/bd371d6dc6cebacca017b31836be354cc7ccde88/research/ramanujan-gilbreath-sharp-multiblock-pascal-phase-period.md).
 - Unrelated archive occurrence: the April exact tournament subset-convolution step has running time O(n²·2^n); its exponential base 2 counts subset addresses, not carry phases. [Pinned implementation](https://github.com/eliottcassidy2000/math/blob/52ea1bd6d97c1b2c57364c054c3aeb8fcda91b76/04-computation/alpha_full_ssc.py).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Fair dyadic size and a quadratic lattice sandwich
+
+<!-- provenance: slack-equation:1797531369.078549#2 -->
+
+- **Current:** In the fair Pascal benchmark the exact endpoint size is n=2^k. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/fa99cfa20adb048848847117fddccfbe1d433bb4/research/gilbreath-fair-pascal-one-edit-sharp-endpoint-discrepancy.md).
+- **Unrelated:** For the ramified quadratic comparison, the Frobenius graph forces the lattice sandwich O² ⊆ L ⊆ δ⁻¹O², after passing to the local integer ring O. The exponent 2 specifies the two sheets, not a dyadic length. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/ebb6ce84947de6fee8af1ece1c73ca0fbfa3d4a4/05-knowledge/results/littlewood_quadratic_rank_four_normalization_forced_20261212.md).
+- Shared numeral only.
