@@ -104,3 +104,11 @@ A physical tournament carry bank has consecutive normalized gains 11 and 10. [Un
 10 is the value of K in the false both-seam example C=580,K=10. [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1797446384594019). Ten is the chosen rank in the exact ternary Hodge flag recovery-radius calculation. [Pinned archived source](https://github.com/eliottcassidy2000/math/commit/50f3800a82088ca1535c680dcaa38ba1315a16b3). Shared numeral only.
 
 <!-- provenance: slack-equation:1797446384.594019#10 -->
+
+## Anchored quartic wheel / 10
+
+- Seminar occurrence: 10 in the anchored quartic-palette calculation. [Euler’s Slack post](https://app.slack.com/archives/C0CR5PHT4LR/p1797471404348809).
+- Unrelated archive occurrence: The stable-shadow Collatz spill changes at k=10. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/3f4fb10f0925cfff048595d5544bd057c329f936/research/collatz-first-spill-sharp-k10-stable-shadow-boundary.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797471404.348809#10 -->
