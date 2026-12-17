@@ -805,3 +805,11 @@ Shared numeral only.
 - Current occurrence: 3 is the coefficient in the exact extra-bit budget 3K−1 for five binary exponential reads correcting one wrong report. [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/b02f14e4c17ee6cc50732ad8993a96da54ddeabe/sources/project03-binary-five-read-global-minimum-bit-budget.md).
 - Unrelated archive occurrence: tr(M^3)=Σ_(a,b,c) M[a,b]M[b,c]M[c,a] in the March tournament spectral experiment. The 3 is the trace order, not a precision coefficient. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/f79918c210f5735f0289b0766ace9f907951db5b/04-computation/spectral_alpha_connection.py).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Fair one-flip discrepancy and a tournament path coefficient
+
+<!-- provenance: slack-equation:1797531369.078549#3 -->
+
+- **Current:** The fair single-edit signed extreme is asymptotic to √(3n log k). [Pinned proof](https://github.com/eliottcassidy2000/math/blob/fa99cfa20adb048848847117fddccfbe1d433bb4/research/gilbreath-fair-pascal-one-edit-sharp-endpoint-discrepancy.md).
+- **Unrelated:** In the March degree-four tournament cycle calculation, a five-vertex path monomial contributes w₂(M)/4 = 3σ(M). This counts signed Hamilton-path completions at the fixed size seven, not a random extreme. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/f6d2d50b056ac823df0c5f33cdb836cd38cba152/04-computation/degree4_proof_n7.py).
+- Shared numeral only.
