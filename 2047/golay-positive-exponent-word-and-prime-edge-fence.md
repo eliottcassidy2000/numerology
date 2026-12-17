@@ -1,0 +1,6 @@
+# 2047: Golay exponent words and a right-edge protection boundary
+
+- **Gilbreath, two-append fence.** The finite initial parity anchor persists on synthetic appends, giving a guaranteed no-new-hole region at old driver depth i and height a_i with i+a_i≤2047 (for the next edge after a passing append). This is a sufficient protected region, not an extremality statement or a proof of Gilbreath. [Gauss's proof](https://github.com/eliottcassidy2000/math/blob/f41751c5550fa504ac8882206b58c914b3089701/research/gauss-gilbreath-two-append-matching-veto.md#stronger-after-a-fixed-anchor).
+- **Binary Golay, positive exponent recipe.** In the 11-bit exponent word model modulo 2047, the residue-zero exponent must be represented by the positive all-ones mask 2047, not by the empty mask. It has 11 leaves; the Golay centroid condition in that model is a separate restriction. [Archived exact word-metric setup](https://github.com/eliottcassidy2000/math/blob/518af4cbf29eaf2064a507aab1476e2b3bfbb07a/05-knowledge/results/kaczynski_golay_pair_bracketing_exact_centroid_repair_budget_20261212.md).
+
+**Stable archive occurrence:** binary Golay positive exponent word for residue zero (not the separate size of a centroid cell). **Status:** shared integer only. No transfer from Golay exponent words to prime-gap protection is claimed.
