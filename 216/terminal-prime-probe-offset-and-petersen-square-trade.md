@@ -1,0 +1,6 @@
+# 216: a necessary terminal address and a conditional square count
+
+- **Finite Gilbreath core audit:** among the original eleven survivors after the two-free-tail cap-1000 sieve, the unique two-address terminal bank is {30,216}. This 216 is a wanted offset from the start; smaller final offsets are possible only with more reads on that frozen list. [Exact terminal frontier](https://github.com/eliottcassidy2000/math/blob/e97bf5f0cd3dc273e444b5cf9053e7e62e16c8b2/research/gilbreath-two-free-tail-cores-optimal-terminal-offset-frontier.md).
+- **Degree-57 Moore endpoint:** a legal nontrivial two-strip final repair at the prescribed endpoint has at least 216 squares immediately before it. Equality comes from a two-sheet transposition and recognizes an induced Petersen graph: the square formula gives 2(57−3)·2+0=216. This is conditional on the specified Moore endpoint, not a construction of a degree-57 Moore graph. [Endpoint trade proof](https://github.com/eliottcassidy2000/math/blob/b87b6d3064b51c6da32fc72f9993c0b5709adc6e/05-knowledge/results/moore_square_trades_20261129/ENDPOINT.md).
+
+**Numerical echo.** The first 216 is a physical test address fixed by a hitting problem; the second is a cycle count fixed by a local repair. Their equality does not identify the two mechanisms.
