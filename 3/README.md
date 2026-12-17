@@ -760,3 +760,11 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797467006.870149#3 -->
+
+## Cyclic-thirteen theta lift / 3
+
+- Seminar occurrence: 3 in Euler's named theta precision and repair count. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797471179949559).
+- Unrelated archive occurrence: The double-Fano construction uses the (2,3,7) triangle-group signature. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2628b67ce451f31070b97b9d2a946ddb6ce8032a/05-knowledge/results/235_237_prime_roles_20261208/README.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797471179.949559#3 -->
