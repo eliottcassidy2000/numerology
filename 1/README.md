@@ -777,3 +777,9 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - [New occurrence](https://github.com/eliottcassidy2000/math/blob/2c19427d3b656a2df6f8338b4cb73e54410ec5d3/research/mondrian-square-ladder-exact-critical-layer-law.md): The leading constants for the cheapest layers use 1 in the terms `1−1/p` and `2−1/p−1/p²`.
 - [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/b5b09a744ed4a02ee4768b15fcf8f325923ffc1a/05-knowledge/results/square_sum_ports_20261023/README.md): The October square-sum census counts exactly one singleton Hamilton path for the graph on vertex 1 (two reversed traversals are not counted).
 - Shared numeral only; no proof relationship is claimed.
+
+## First-wild split collision and an independent historical occurrence
+
+**Shared numeral only.** In the [sharp split census](https://github.com/eliottcassidy2000/absolute-shtuka/blob/b847f9fb5db2b79f101df31326e857393adf3375/sources/project11-fully-split-wild-determinant-minimum-at-twenty-three.md), the final +1 is a single normalized-zero spare in the 415-root optimum. In the old square-block stopping audit the literal +1 in the offset gives the exact shortcut formula T²(n)=(3n+1)/4 for n≡1 mod 4, n>1, independently of the labeled Pell cylinders. [Pinned Collatz audit](https://github.com/eliottcassidy2000/math/blob/cdb5875f98a429e9726155470070e12c37f3079b/05-knowledge/results/collatz_stopping_square_block_pell_cylinders_20261209.md).
+
+<!-- provenance: slack-equation:1797479278.381589#1 -->
