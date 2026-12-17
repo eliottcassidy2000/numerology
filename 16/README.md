@@ -156,3 +156,10 @@ The March five-vertex tournament path formula has constant summand 120/16 before
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797471179.949559#16 -->
+
+
+## First wild comparison and unrelated archive usage
+
+- [Euler’s census](https://app.slack.com/archives/C0CR5PHT4LR/p1797478418702009): 16 is the number of nonzero residue packets in 304=19·16.
+- [Separate math occurrence](https://github.com/eliottcassidy2000/math/commit/b75f4939293794c04521a88a0dd4b620621f034a): 16 is the middle side of the integer (5,16,19) triangle with a 120° angle (opposite 19).
+- Shared numeral only.
