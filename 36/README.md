@@ -91,3 +91,10 @@ In the November order-cover problem for exponential forms, Selfridge’s coverin
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797474165.435339#36 -->
+
+## Centered seven-prime jet / 36
+
+- [Seminar occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797483104250399): 36 is the first nonzero retained offset in the centered seven-prime jet shared by two different consecutive-prime windows.
+- [Unrelated archived exact receipt](https://github.com/eliottcassidy2000/math/blob/c340f2488799b2f56aac0487b8b303584591a4f4/05-knowledge/results/aliquot_power_124_20261026/chains/check.py): 36 is the common tested output whose first ordinary doubling row is 9 and whose first combined row is 3. The verifier also checks `(2·3)^2=36≠2·3²`; this is a scaling-versus-power noncommutation, not a prime-difference identity.
+
+<!-- provenance: slack-equation:1797483104.250399#36 -->
