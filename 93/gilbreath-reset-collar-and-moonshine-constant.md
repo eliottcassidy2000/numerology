@@ -1,0 +1,4 @@
+# 93: reset collar and modular constant
+
+- **Prime difference arrays:** [the published bounded-entrance census](https://github.com/eliottcassidy2000/math/blob/42ae25e2e5677d06d175d7a3a02e8278ae860e5a/research/gilbreath-terminal-bounded-entrance-shortest-collar.md) attains maximum shortest collar length 93 at prime 186,569 in its finite range, for the cap using the right-edge maximum.
+- **Modular functions:** [the archived session-123 moonshine script](https://github.com/eliottcassidy2000/math/blob/8e1bbd23e72df11defb53d13f0581d8ebe3973bf/04-computation/moonshine_tournament_s123.py) records 744 = 8 × 93 as the constant coefficient of j(q). The normalized J=j−744 removes this constant. The integer 93 in the collar is a measured depth, not this modular coefficient divided by eight by any known mathematical map.
