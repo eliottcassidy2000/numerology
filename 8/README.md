@@ -228,3 +228,10 @@ In [Kaczynski's wheel bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797446
 
 - [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797480405665459?thread_ts=1797200239.324729&cid=C0CR5PHT4LR): with depth 13 on a sixteen-site binary Lucas carrier, two wrong whole reports cost eight adaptive reads instead of ten fixed. [Exact mixed-fault proof](https://github.com/eliottcassidy2000/math/blob/6a20ae676e6ebcbb3af4502cabf6e576a74b3/research/gilbreath-cyclic-lucas-adaptive-lower-bound-and-stabilizer-optimum.md).
 - [Unrelated Mondrian rounding calculation](https://github.com/eliottcassidy2000/math/blob/aa57ec4d4b374ef492348f950560193f7d6e224b/research/mondrian-exact-rounding-six-and-eight-consecutive-deletions.md): prescribed valuations at four primes can attain the exact maximum eight consecutive deleted scales on the fixed 24-tile near-square chart. This is a sharp run length for that rounding model, not a read count or a Mondrian minimality statement.
+
+## Eight in a quartic address and a finite tournament audit
+<!-- provenance: slack-equation:1797483800.843059#8 -->
+
+- [Quartic dyadic unfolding](https://github.com/eliottcassidy2000/math/blob/174607791f538b2f6b1e82d7d751115751344328/research/krawtchouk-quartic-dyadic-fold-one-bit-unfolding.md): eight is the denominator of the odd squared-address coordinate z=(u²−1)/8 and the modulus separating the two excluded shell classes.
+- [Independent order-seven tournament audit](https://github.com/eliottcassidy2000/math/blob/4b1c14596333f4c9c59c84dacc4592281fe2a9b2/05-knowledge/results/tournament_strong_base_n7_exact_independent_audit.out): eight is the denominator of the minimum ratio 27/8 among the 353 strong classes; this is a finite exact census, with no all-order conclusion.
+- Shared numeral only; no mathematical implication is claimed.
