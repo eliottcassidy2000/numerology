@@ -1,0 +1,3 @@
+# 42: holes in the optimal carousel parity splits
+
+In the [pinned seven-read construction and proof](https://github.com/eliottcassidy2000/math/blob/1967bafe230cec6f56f87aa37f1f126eb5eb3296/research/heraclitus_carousel_parity_split_spectrum_at_42.md), all minority sizes through 21 fit except 14, 15, 17 and 18. This follows by projecting the parity sides onto Q6 and comparing their minimum external boundary with 64−42=22. Balanced 21+21 survives. This is a proved property of the named bypassed-ring repair model, not a consequence of unrelated occurrences of 42. See the [first-42 atlas](https://github.com/eliottcassidy2000/numerology/blob/c29ddf06b05ea138872ca40934e560acb12b5f81/atlases/heraclitus-first-42-naturals-proof-connections.md).
