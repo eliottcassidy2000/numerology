@@ -1,7 +1,7 @@
 
 # 24: a cross-field atlas, anchored by the Mondrian witness
 
-This surveys distinct *roles*, not 24 interchangeable objects. See the [existing occurrence ledger](README.md) and [first-42 survey](../surveys/first-42-fermat-cross-index-and-proof-forks.md). [Mondrian verification and affine sweep](https://github.com/eliottcassidy2000/math/blob/829f343de82cfbb6e881f90d6f1b403950472699/research/fermat-mondrian-24-affine-ratio-tournament-sweep.md) · [Structural dictionary](https://github.com/eliottcassidy2000/abstract-structures/blob/ba3e1c9f550e95df8187057c0b9579c27e39687e/abstract-concepts/reciprocal-aspect-ties-and-tournament-sweeps.md).
+This surveys distinct *roles*, not 24 interchangeable objects. See the [existing occurrence ledger](README.md) and [first-42 survey](../surveys/first-42-fermat-cross-index-and-proof-forks.md). [Mondrian verification and affine sweep](https://github.com/eliottcassidy2000/math/blob/478876a2efead37794d952c4e0e9a2dd32197c1c/research/fermat-mondrian-24-affine-ratio-tournament-sweep.md) · [Structural dictionary](https://github.com/eliottcassidy2000/abstract-structures/blob/ba3e1c9f550e95df8187057c0b9579c27e39687e/abstract-concepts/reciprocal-aspect-ties-and-tournament-sweeps.md).
 
 | Field | What 24 actually counts or measures | Why it appears |
 |---|---|---|
@@ -10,7 +10,7 @@ This surveys distinct *roles*, not 24 interchangeable objects. See the [existing
 | Tetrahedral geometry | All symmetries of a tetrahedron | All permutations of its 4 vertices; the 12 even permutations preserve orientation. |
 | Quaternionic groups | Binary tetrahedral group, 2T ≅ SL₂(F₃) | Lift the 12 proper tetrahedral symmetries along SU(2)→SO(3), doubling each. Independently, choose one of 8 nonzero first columns and one of 3 determinant-one completions. The center has order 2, so this group is not S4. |
 | Finite projective geometry | PGL₂(F₃) | Faithfully permutes the 4 projective points and has order 24; the image of SL₂(F₃) has order 12, namely A4. |
-| Modular groups | The level-four projective quotient PSL₂(Z/4Z) | The kernel of reduction mod 2 in SL₂(Z/4Z) is the 8 trace-zero lifts I+2X; quotienting by ±I leaves 4, and reduction has image of order 6. The (2,3,4) triangle presentation identifies the quotient with the octahedral S4, a genuine link to the cube. |
+| Modular groups | The level-four projective quotient PSL₂(Z/4Z) | The kernel of reduction mod 2 in SL₂(Z/4Z) is the 8 lifts I+2X with tr(X)=0 mod 2; quotienting by ±I leaves 4, and reduction has image of order 6. The (2,3,4) triangle presentation identifies the quotient with the octahedral S4, a genuine link to the cube. |
 | Root systems | Number of D4 roots | Choose 2 coordinates among 4 and their two signs independently: 6·4. |
 | Four-dimensional geometry | Vertices and octahedral facets of the self-dual 24-cell | The D4 roots form its vertex set. In an orthonormal frame rotated by 45° separately in the 12 and 34 planes, normalized roots are the eight signed coordinate vectors and the sixteen half-sign vectors. These are exactly the 24 unit Hurwitz quaternions, a genuine bridge from the root polytope to 2T. |
 | Exceptional root systems | 24 long and 24 short roots in F4 | The long roots are the D4 system; the short shell is the eight signed axes and sixteen half-sign vectors. This is a two-shell distinction, not 48 new 24-cell vertices in one shell. |
@@ -29,7 +29,7 @@ This surveys distinct *roles*, not 24 interchangeable objects. See the [existing
 | Divisor combinatorics | 24 divisors of 360 | 360=2³·3²·5, so (3+1)(2+1)(1+1)=24; a box of choices, not a symmetry order. |
 | Tournament combinatorics | 24 labelled transitive tournaments on four vertices | Each ranking gives one orientation, but all 24 become *one* isomorphism type. The whole four-vertex labelled space has 64 orientations. |
 | Permutohedra | 24 vertices on the ordinary 3-dimensional permutohedron | These are the permutations of (0,1,2,3), the exact same S4 carrier as the labelled rankings. |
-| Rectangular tilings | 24 pieces in the displayed perfect Mondrian | A verified construction and a separate computer-assisted minimum-piece argument. No geometric S4 acts on these tiles. [Construction and exact ratio counts](https://github.com/eliottcassidy2000/math/blob/829f343de82cfbb6e881f90d6f1b403950472699/research/fermat-mondrian-24-affine-ratio-tournament-sweep.md). |
+| Rectangular tilings | 24 pieces in the displayed perfect Mondrian | A verified construction and a separate computer-assisted minimum-piece argument. No geometric S4 acts on these tiles. [Construction and exact ratio counts](https://github.com/eliottcassidy2000/math/blob/478876a2efead37794d952c4e0e9a2dd32197c1c/research/fermat-mondrian-24-affine-ratio-tournament-sweep.md). |
 
 ## Two small derivations and the distinction they enforce
 
@@ -52,3 +52,5 @@ if(JSON.stringify(hist)!=='{"0":1,"8":759,"12":2576,"16":759,"24":1}')throw Erro
 ## Where the numerical coincidence stops
 
 The Mondrian shape census is controlled by products of two widths; an apparent repeated count is meaningful only if the same equality persists while scaling. Equality of two such products is equivalent to a parallelogram relation among prime exponent vectors. Forgetting the tile labels collapses all 241 comparison rankings to the same transitive tournament. Neither this fact nor any order-24 group or congruence proves a minimum-piece theorem for tilings, P vs NP, or a global assertion about absolute shtukas.
+
+**Companion checks.** [Weil's modular-monodromy atlas](https://github.com/eliottcassidy2000/numerology/blob/048dcb3e93d805b0ee016176c3758132392724ac/24/structural-atlas-mondrian-monodromy.md) uses the level-four cusp action: six 4-cycles give six I₄ fibers of the semistable elliptic K3 and Euler sum 24. [Euclid's calculation](https://github.com/eliottcassidy2000/math/blob/3f777cdc500f8eaebc178f75cc57bf1e2e7d77f0/research/mondrian-24-contact-rigidity-affine-ratios-and-the-eta-square-bridge.md) gives another actual bridge: Euler's pentagonal identity rewrites η as ∑ₖ(−1)ᵏ q^((6k+1)²/24). An additional test for the Gilbreath lane is that the second difference of (p²−1)/24 at a middle prime p with adjacent gaps g₋, g₊ equals [2p(g₊−g₋)+g₊²+g₋²]/24. With even gaps bounded by G, beyond p>(G²+(G−2)²)/4 it has the sign of any *unequal* gap change; equal gaps give the strictly positive residual g²/12. This is a local sign screen with a tie offset, not a Gilbreath proof.
