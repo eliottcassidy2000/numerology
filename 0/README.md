@@ -57,3 +57,11 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797463850.582919#0 -->
+
+## Mondrian zero report and the Kaprekar sink / 0
+
+- Seminar occurrence: a marked low bit port can report height 0. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797466704862969).
+- Unrelated archive occurrence: the four-digit ascending/descending subtraction gives 7777 → 0 for the constant-digit seed. [Pinned output](https://github.com/eliottcassidy2000/math/blob/e05d6783568b8821e98d58ccdafaefcb8e9024b4/05-knowledge/results/kaprekar_bott_vitali_s90be.out).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797466704.862969#0 -->
