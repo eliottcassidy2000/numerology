@@ -1,0 +1,6 @@
+# 11: trigram-alias width and a separate Fermat sieve prime
+
+* [Littlewood's Gilbreath order alias](https://github.com/eliottcassidy2000/math/blob/07537d57e0212366d3b74de95970f5d6ea633a47/research/littlewood-gilbreath-trigram-alias-common-all-prime-wheel.md) has eleven half-gaps. Exchanging two loops at one directed two-letter state keeps the trigram counts, span and pinned ends, but changes the first local failure from depth 4 to 7. The two windows are jointly wheel-admissible; actual consecutive-prime realization remains conditional. Eleven is a width, not a proven minimum.
+* In the [earlier Fermat mixed-rail calculation](https://github.com/eliottcassidy2000/math/blob/16f9cc8449a43a42d155d279da7265edf0b4c1db/research/fermat-mixed-rail-irreducible-pentagon-mod11.md), eleven is a residue-field size. Five square tests have root-pair graph a pentagon. Their product is minus a square and there is no simultaneous square witness, although every single deletion has a nonzero square witness that lifts through the prime powers.
+
+**Numerical echo.** A directed routing ambiguity and a joint square-mark obstruction are different mechanisms. One exchanges the order of two loops, while the other must keep all local tests at the same residue address.
