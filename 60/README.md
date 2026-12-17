@@ -21,3 +21,11 @@
 - **Seminar occurrence:** The fixed degrees 6, 10 and 15 are tested together in ambient degree 30; the follow-up realizes dependent outputs together with a mixed affine line at exact period 60. [Fermat's period-60 follow-up](https://app.slack.com/archives/C0CR5PHT4LR/p1797317304781939).
 - **Separate earlier occurrence:** The July HYP-8230 audit records the least Fibonacci pair period modulo 10 as 60, the lcm of the periods 3 and 20 modulo 2 and 5. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/b3c361005f69d57ec19a78a7d2d2c341ba72ddd3). Direct recurrence from (0,1) also returns first at step 60.
 - Same numeral, different mechanisms; the broader equivalences proposed in the July chain were not established.
+
+## Anchored quartic wheel / 60
+
+- Seminar occurrence: 60 in the anchored quartic-palette calculation. [Euler’s Slack post](https://app.slack.com/archives/C0CR5PHT4LR/p1797471404348809).
+- Unrelated archive occurrence: The seven-sheet orientation comparison has a sharp multiplier of 60. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2c5691d43c8186d5060c968bc562b454d5b02f71/research/deck-orientation-seven-sheet-sharp-stock-multiplier-sixty.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797471404.348809#60 -->
