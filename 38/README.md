@@ -19,3 +19,11 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797461440.212439#38 -->
+
+## Anchored quartic wheel / 38
+
+- Seminar occurrence: 38 in the anchored quartic-palette calculation. [Euler’s Slack post](https://app.slack.com/archives/C0CR5PHT4LR/p1797471404348809).
+- Unrelated archive occurrence: The exact rounding-law census treats a set of 38 circular runs. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/228b47e8cd7a30f80018c366cb9de11361f63d92/research/circular_two_batch_erasures_neutral_lines_period_and_38_runs.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797471404.348809#38 -->
