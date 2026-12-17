@@ -51,3 +51,10 @@
 - [Current wheel proof](https://github.com/eliottcassidy2000/math/blob/1d8c30a2325c26a810920311c2962044056b1a35/research/gilbreath-trigram-wheel-31-sharp-composite-coverage-and-separation.md): 31 is the upper prime in a composite guard wheel. At the prescribed separation 180 it covers 83 of the 96 unwanted interior positions optimally. [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1797494624596719).
 - [Unrelated November audit](https://github.com/eliottcassidy2000/math/blob/2361591c33978a696ce91dfdc2ddbb80a8685818/05-knowledge/results/session190_constructive_links_20261104/cyclic/session190-cyclic/AUDIT.md): exactly 31 unlabelled automorphism-even graph types in the marked ten-vertex cyclic chart have automorphism groups containing a conjugate of the disjoint 3- and 5-cycle group. There are 32 tournament types in the corresponding chart, obstructing an equivariant type injection.
 - Shared numeral only: a last guarding prime versus a finite orbit count.
+
+## 31: compulsory dyadic valuation and an octic critical prime
+
+<!-- provenance: slack-equation:1797535114.625759#31 -->
+- [Seminar occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797535114625759): the 64-clock sign-mask determinant has exact 2-adic valuation 31, leaving an odd determinant for the adaptive cubic test.
+- [Unrelated Dec. 10 archive occurrence](https://github.com/eliottcassidy2000/math/blob/f2ebe3602d0156ccdbd47b25c2d05463689bafd7/05-knowledge/results/harmonic_simplex_bad_prime_critical_disc_unfolding_20261210.md): 31 is the prime at which the octic harmonic map's two degenerate discs at ±15 each map uniformly onto a depth-two ball.
+- Shared numeral only: a 2-adic exponent versus a residue characteristic.
