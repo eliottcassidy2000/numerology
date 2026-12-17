@@ -1,0 +1,4 @@
+# 35: Pell phase rows and Fano triple orbits
+
+- **Collatz:** In the linked length-76 square test, the published prime-71 square clock has signed return period 35. It joins the mod-5 and mod-7 digits in the seven-prime bank, not arbitrary full Pell exponents. [Three-tape bank](https://github.com/eliottcassidy2000/math/blob/8dda9c4459a18777ad9e6c487c7ba9c1602c8660/research/collatz-length76-three-terminal-tapes-sharp-seven-prime-bank.md).
+- **Finite geometry and tournaments:** The [archived Fano three-port metagraph](https://github.com/eliottcassidy2000/math/blob/cddc556154d02dbddef359978ca5d0957a8e6799/05-knowledge/results/session321_selective_returns_and_fano_wiring_20261113/FANO_METAGRAPH.md) partitions the 35 triples of seven points into orbits of sizes 21,7,7 (transitive, Fano-line cyclic, nonline cyclic). This 35 is a count of triples, not the Pell period.
