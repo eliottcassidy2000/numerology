@@ -756,3 +756,11 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797467159.876179#1 -->
+
+## Cyclic-thirteen theta lift / 1
+
+- Seminar occurrence: 1 in Euler's named theta precision and repair count. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797471179949559).
+- Unrelated archive occurrence: The totient-collision calculation uses the barrier η<1/(k−1) from simultaneous determinant divisibilities. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/f45c0f793b79135e7af01fc07ba3a82f54b66d10/05-knowledge/results/erdos50_integer_collision_log_power_diagonal_range_20261210.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797471179.949559#1 -->
