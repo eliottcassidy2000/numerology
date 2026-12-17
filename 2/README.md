@@ -1336,3 +1336,10 @@ Shared numeral only.
 - New occurrence: two projective classes modulo 2 can be paired diagonally or off-diagonally with classes modulo 3, creating different signed mod-6 palettes with identical single-prime projections. [Pinned construction](https://github.com/eliottcassidy2000/absolute-shtuka/blob/b34118236e01d4687fc24f0fffe6f3cda2db25a1/sources/project03-programmable-two-sided-rational-denominator-spectra.md).
 - Unrelated archive occurrence: the June Lonely Runner sector experiment takes the exact map z↦2z mod 7, whose nonzero orbits are {1,2,4} and {3,6,5}. Here 2 is the multiplier, not a projective modulus. [Pinned replay](https://github.com/eliottcassidy2000/math/blob/858ac9a50d62af563120695e5d2cfb304d3cbce3/04-computation/lrc14_euler_dyadic_explore_kps.py).
 - Shared numeral only; no mathematical relationship is claimed.
+
+<!-- provenance: slack-equation:1797524214.461099#2 -->
+## Shallow-spine count transform versus a Camion congruence
+
+- Current occurrence: for the number N of pieces of the limiting shallow-spine partition, the exact count transform is E[2^(−N)] = 1/(c+2). [Pinned proof](https://github.com/eliottcassidy2000/math/blob/1c5641d7e3af62a99429e778ca8e5db6a3e54d15/research/heraclitus-project03-shrinking-spine-piece-count-mod-poisson.md).
+- Unrelated archive occurrence: in the October strong-tournament congruence s(m+p−1) ≡ (2/p)s(m) mod p, the numerator 2 belongs to a Legendre symbol. [Pinned theorem](https://github.com/eliottcassidy2000/math/blob/f002fc425336929fc598f6d304ae4a067d651f6c/01-canon/theorems/THM-4746-camion-pseudoprimes-strong-tournament-counts-are-quasi-periodic-mod-p-korselt-criterion-carmichael-numbers-and-the-triangle.md).
+- Shared numeral only; no mathematical relationship is claimed.
