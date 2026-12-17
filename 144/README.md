@@ -28,3 +28,9 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797468349.692749#144 -->
+
+## slack-1797475637384089 / 144
+
+- New occurrence: The first multiplier in Shannon’s sole candidate shape collision at the minimum gap. [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797475637384089).
+- Unrelated archive occurrence: F₁₂=144 is the square cited in the supersingularity reflection. [Pinned source](https://github.com/eliottcassidy2000/math/blob/2f848ee2a42f3ffd1964e0f6d47fa806a2cb6011/07-reflections/supersingularity-triples.md).
+- Shared numeral only; no mathematical identity is asserted.
