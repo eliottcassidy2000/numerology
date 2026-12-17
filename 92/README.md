@@ -9,3 +9,11 @@
 <!-- provenance: slack-equation:1797431195.793299#92 -->
 
 **Shared numeral only.** In an [aliquot affine ray](https://github.com/eliottcassidy2000/math/blob/8caf6610ce7544f6aaa9500807fb9fef3c6aa308/research/aliquot-collatz-shadow-prime-rays-and-phase-seams.md), the equation S(88p)=92p+180 uses 92 explicitly. Independently, The independently archived square-sum Hamilton cycle permutation W on [1,99] includes vertex 92; the consecutive sums including the closure edge check as squares. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b7daf83bacc9c26d4d93d3a4820b1434e38d2a79/05-knowledge/results/session330_hidden_composition_20261114/replay_square_quartets.py).
+
+## Alias certificate phase or count / 92
+
+- Seminar occurrence: 92 in Euler’s eight-phase interceptor certificate. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797471842017989).
+- Unrelated archive occurrence: The full Fibonacci block has a sharp weighted apex bank of 92 masks. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/527aa1e65fbeceeb480c6227f888bf81ecdb9833/05-knowledge/results/cauchy_weighted_universal_apex_bank_89_exact_92_20261212.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797471842.017989#92 -->
