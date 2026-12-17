@@ -752,3 +752,11 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797464033.799279#3 -->
+
+## Seam fiber count 3
+
+- [Seminar comparison](https://app.slack.com/archives/C0CR5PHT4LR/p1797467006870149): one parity class of reports has exactly 3 completions.
+- With one possible Collatz merger scale and one wrong physical bit, the exact adaptive budget is three reads. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/602cf8474111f99d54ea1da91598659ebaf9f9a3/research/collatz-hidden-scale-adaptive-one-bit-error-exact-budget.md)
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797467006.870149#3 -->
