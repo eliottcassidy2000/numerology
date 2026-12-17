@@ -47,3 +47,11 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797474459.840899#26 -->
+
+## December 17 observer and archive cross-index / 26
+
+- [Seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797483258031309): 26 is a surviving ambiguous shell at order 13 for the shared-amplitude read with weights 2,3,4.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/c340f2488799b2f56aac0487b8b303584591a4f4/research/mondrian-loaded-pocket-guillotine-obstruction.md): 26 is the second marked strip height in the left pocket of the Mondrian guillotine obstruction; at that height its width changes by another 36.
+- Shared numeral only; no implication between the models.
+
+<!-- provenance: slack-equation:1797483258.031309#26 -->
