@@ -1300,3 +1300,9 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797473146.443559#2 -->
+
+## slack-1797475265.582729 / 2
+
+- New occurrence: Euler's folded-normal fluctuation is one half of the absolute normal; two is the folding normalization. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797475265582729).
+- Unrelated archive occurrence: The Paley winding readout acts on two integral homology coordinates; at effective modulus ≥8 two primitive directions cannot vanish together. [Pinned record](https://github.com/eliottcassidy2000/math/blob/1927d6b7aba3d6a5c886eb3219130659a818eeda/research/paley-seven-selected-winding-all-integral-directions-and-large-moduli.md).
+- Shared numeral only; no identity of mechanisms is claimed.
