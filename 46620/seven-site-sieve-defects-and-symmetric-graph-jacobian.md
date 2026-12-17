@@ -1,0 +1,6 @@
+# 46,620: sieve defects and the exponent of a repaired graph Jacobian
+
+- **Sieve wheel.** The [fold-39 seven-deletion census](https://github.com/eliottcassidy2000/math/blob/1744cc46676ab9ebcb8bfe1df2e4de9dc15d5824/research/gilbreath-seven-large-primes-exact-fold39-magnitude-density.md) counts exactly 46,620 nonbinary seven-site masks across all base 7# phases. This is a count of masks, not a density or a count of primes; the density additionally accounts for multiple sieve primes hitting the same site.
+- **Integral graph.** In the [older independently audited six-edge symmetric repair](https://github.com/eliottcassidy2000/math/blob/8b5e43dd0ca7ce2b49c961506814727a0d66f2ff/05-knowledge/results/broad_geometry_reconstruction_20261019/review/independent_review.md), the repaired graph has critical group C₄ ⊕ C₄ ⊕ C₄₆₆₂₀. Thus 46,620 is the group's exponent, not its order: the latter is 745,920. It is not the corresponding invariant of the original graph, whose critical group was cyclic of order 74,748.
+
+**Numerical echo.** In both settings modifying a finite collection of sites changes an exact invariant, but a bad-mask count does not encode the invariant factors of a Laplacian. Neither calculation supplies a transfer to the other.
