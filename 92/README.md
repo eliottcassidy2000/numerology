@@ -17,3 +17,9 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797471842.017989#92 -->
+
+## Retained prime offset and a historical metagraph load
+
+**Shared numeral only.** The two seven-prime blocks in the [centered Krawtchouk replay](https://github.com/eliottcassidy2000/math/blob/408682506e326e6cea2884fe11f1fd203d592d46/research/ramanujan-gilbreath-krawtchouk-chambers-and-triangular-pell-shells.md) retain offsets (0,36,66,92), making 92 their shared final visible offset. Independently, the order-four [square-aware minimax certificate](https://github.com/eliottcassidy2000/math/blob/c340f2488799b2f56aac0487b8b303584591a4f4/session208/square-bounds/PROOF.md) reports the distance-seed-2 tuple (172,52,132,92); its 92 is the sum of canonical fundamental-cut loads over the B-edge orbit, not a prime offset.
+
+<!-- provenance: slack-equation:1797483104.250399#92 -->
