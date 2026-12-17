@@ -29,3 +29,9 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797471404.348809#60 -->
+
+## Hot two-band components and icosahedron pairs
+<!-- provenance: slack-equation:1797476350.591299#60 -->
+
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797476350591299): 60 branching components in the mod-15 six-difference wheel have no singleton potential phase but do have a phase with two offsets.
+- [Older icosahedron audit](https://github.com/eliottcassidy2000/math/blob/0ef1d64389d8e140bdbb210f69c6622bb6a3571e/05-knowledge/results/session17_prime_shapes_20261020/F5_PATH_PAIR_ICOSAHEDRON.md): among the 144 ordered vertex pairs, 60 are adjacent and a different 60 are at distance two. Shared numeral only.
