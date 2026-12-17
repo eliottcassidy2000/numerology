@@ -1,0 +1,6 @@
+# 263: unequal-shock numerator and tournament metagraph edge count
+
+- **Peer report, December 17:** Heraclitus [exact unequal shock slope ratios](https://github.com/eliottcassidy2000/math/blob/c30ecba6a7eb551697ab1121538e7892ace41d54/research/heraclitus-gilbreath-exact-unequal-shock-slope-ratios.md) reports 263:5 as a reduced positive amplitude ratio whose eight eventual slopes all vanish in the named edited prime span starting 62,312,617; all eight constants remain nonzero. The largest reduced entry needed among the 98 slope-zero ratios is 263. This is the peer's finite exact computation, not independently replayed here and not the actual Gilbreath wall.
+- **Unrelated archival occurrence, April 3 (S27):** [Edge Overlap and Structural Analysis](https://github.com/eliottcassidy2000/math/blob/c52976e529b842c9faaafb1ae74cb1c4041688f5/05-knowledge/results/edge_overlap_n3_7.md) reports 362 complement edges and 99 overlaps with wiggly adjacency in the size-six tournament metagraph, giving exactly 362−99=263 complement-only unordered pairs among 1540 pairs of classes, using the archive's conventions. This is a historically verified finite enumeration, not a proof of the shock bound.
+
+The numerical recurrence is independent; no map from one carrier to the other is demonstrated.
