@@ -1292,3 +1292,11 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797471179.949559#2 -->
+
+## Paley selective winding / 2
+
+- [Euler’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797473146443559) uses 2 in the selected-winding coefficient or physical read count.
+- The universal selector in the four-vertex tournament cube uses two disjoint arc toggles. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/009086e7a8ed83c8c9d55cef054cef18ea63371a/research/heraclitus_two_arc_selectors_toothpick_chirality_and_chan_pak_fixtures_20261215.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797473146.443559#2 -->
