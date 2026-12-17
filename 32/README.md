@@ -105,3 +105,11 @@ Under u=q², the polynomial 3u²+2u+3 has discriminant −32; this is a signed q
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797468131.211389#32 -->
+
+## Quartic checkpoint wheel / 32
+
+- Seminar occurrence: 32 in Euler's five-prime wheel calculation. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797470814411069).
+- Unrelated archive occurrence: The normalized determinant fingerprint on the conditional 90-site Moore layout uses 32 pooled bits. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6adeb37990ce6966c11705cf811b607704729298/research/moore57-support90-normalized-determinant-32-bit-cycle-fingerprint.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797470814.411069#32 -->
