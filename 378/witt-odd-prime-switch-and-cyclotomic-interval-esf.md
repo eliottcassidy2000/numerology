@@ -1,0 +1,5 @@
+# 378: a strict Witt switch and a cyclotomic interval coefficient
+
+Neményi's [exact odd-prime switch](https://github.com/eliottcassidy2000/absolute-shtuka/blob/9b78161832bb68503d313b848d786ec8857f4b9e/sources/effective-ridout-depth-three-sharp-odd-prime-order-switch.md), shared [in the proof thread](https://app.slack.com/archives/C0CR5PHT4LR/p1797490972332029), has ν=378 as the point where the extra integer degree first disappears on ν≡28 mod35. The [already indexed runner comparison](https://github.com/eliottcassidy2000/numerology/blob/main/378/20261217-witt-odd-prime-switch-and-lonely-runner-clearance.md) is a different archive match.
+
+The [interval Q-polynomial calculation](https://github.com/eliottcassidy2000/math/blob/16f9cc8449a43a42d155d279da7265edf0b4c1db/05-knowledge/results/esf_identification.out) records 378 as the thirteenth elementary symmetric coefficient for p=31 and m=15. It also follows from the interval coefficient pattern: the position two from the final coefficient is the binomial 28 choose 2 = 378. This is a cyclotomic interval coefficient, not a cutoff parameter or a claim of transfer into the Witt gate.
