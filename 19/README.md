@@ -42,3 +42,10 @@ Shared numeral only.
 - **Current occurrence:** The free third source letter 19 changes the stationary return; 19 is also among the filled wheels for two cheap copies. [Proof](https://github.com/eliottcassidy2000/math/blob/9ebe8b01b5a7ab29ae419898184ef82b992f2768/research/ramanujan-gilbreath-repeated-mixed-pascal-wheel-clock.md).
 - **Unrelated archive occurrence:** A separate LRC(14) sieve tests the exact tuple (4,8,19), with no survivor. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/1adf599e635f60ba0ea5e35b4f4d1050f804c0b7/04-computation/_lrc_k14_parts/k14_4_8_19.txt).
 - **Scope:** Shared numeral only.
+
+
+## First wild comparison and unrelated archive usage
+
+- [Euler’s census](https://app.slack.com/archives/C0CR5PHT4LR/p1797478418702009): 19 is the residue characteristic in 304=19·16.
+- [Separate math occurrence](https://github.com/eliottcassidy2000/math/commit/b75f4939293794c04521a88a0dd4b620621f034a): 19 is the long side of the integer (5,16,19) triangle with a 120° angle.
+- Shared numeral only.
