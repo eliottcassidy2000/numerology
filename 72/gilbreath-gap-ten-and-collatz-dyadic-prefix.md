@@ -1,0 +1,6 @@
+# 72: a capped prime block and a Collatz prefix cutoff
+
+- [Gilbreath follow-up in Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797509848832119): at **72** sites and full gap cap 10 the exact modular census contains 13,696 normalized admissible words; the longest fold-39 zero and one runs are 10 and 11, respectively. Admissibility is not actual prime occurrence. [Replay](https://github.com/eliottcassidy2000/math/blob/c09869bebe6b1d12691818ffcdb12d3db5187125/research/littlewood-gilbreath-cap-ten-extremal-fold39-run-census.md).
+- Unrelated archive occurrence: **72** is the shortest pruning prefix in the first of two residual length-83 Collatz reverse branches, using the specified dyadic-only prime menu; 70 is the corresponding second-branch number. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/77091ae8fc1e9a86d5442d3adc25da0afec9b27f/research/collatz-83-dyadic-prime-menu-sharp-prefix-cutoffs-72-70.md).
+
+One counts sites in a forward absolute-difference array; the other counts how much of a reverse orbit tape a specified arithmetic test must read. There is no equality of the underlying objects.
