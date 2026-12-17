@@ -1,0 +1,3 @@
+# 109: prime displacement and Hamiltonian paths
+
+[Euler's cap-12 prime wheel computation](https://app.slack.com/archives/C0CR5PHT4LR/p1797548169185369) has ceiling 109 for marked sign displacement. Separately, the [seven-vertex tournament census](https://github.com/eliottcassidy2000/math/blob/d25be8102395d74fe49c29f7460631f314f72f6f/05-knowledge/results/hardy_golay23_projective_centroids_pants_torsion_20261212.md) includes Hamiltonian-path count 109, one of the numbers in the decimal prime quartet. A signed cumulative displacement and a count of whole Hamiltonian paths are different quantities; there is no transfer theorem here.
