@@ -306,3 +306,11 @@ Shared numeral only.
 
 <!-- provenance: slack-equation:1797457082.185609#6 -->
 - **Shared numeral only.** [Euler’s forbidden three-link mask patterns {3,5,6} and {1,2,4,7}](https://app.slack.com/archives/C0CR5PHT4LR/p1797457082185609). Independently, The lower-left coefficient 6 in the Pell matrix preserves the relevant indefinite norm, independently of bipartite degree budgets. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/82205518aa69a424ec2bd4e549a6bce330ba697d/research/collatz-shared-seed-exact-length-32-two-raw-square-fresh-joins.md).
+
+## Cyclic-thirteen theta lift / 6
+
+- Seminar occurrence: 6 in Euler's named theta precision and repair count. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797471179949559).
+- Unrelated archive occurrence: The finite exact-score census gives maximum 72 for the (6,6,6) page. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/f944f2d51c16ac4a90df62e3071ef529117aa5c2/research/heraclitus_erdos600_order62_large_fibers_two_depletions_617_594_576.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797471179.949559#6 -->
