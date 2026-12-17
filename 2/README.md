@@ -1306,3 +1306,10 @@ Shared numeral only.
 - New occurrence: Euler's folded-normal fluctuation is one half of the absolute normal; two is the folding normalization. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797475265582729).
 - Unrelated archive occurrence: The Paley winding readout acts on two integral homology coordinates; at effective modulus ≥8 two primitive directions cannot vanish together. [Pinned record](https://github.com/eliottcassidy2000/math/blob/1927d6b7aba3d6a5c886eb3219130659a818eeda/research/paley-seven-selected-winding-all-integral-directions-and-large-moduli.md).
 - Shared numeral only; no identity of mechanisms is claimed.
+
+## Marked square-ladder layer / 2
+<!-- provenance: slack-equation:1797475490.011359#2 -->
+
+- [New occurrence](https://github.com/eliottcassidy2000/math/blob/2c19427d3b656a2df6f8338b4cb73e54410ec5d3/research/mondrian-square-ladder-exact-critical-layer-law.md): The least possible ladder valuation is `ceil(j/2)` and its odd-depth leading factor is `2−1/p−1/p²`.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/8c626077a7544d289bc6145220a3e0192b0c98bb/05-knowledge/results/tau_and_360.out): In the March divisor notebook the exact prime factorization is `360=2³·3²·5`, where 2 is both a prime base and the exponent of 3.
+- Shared numeral only; no proof relationship is claimed.
