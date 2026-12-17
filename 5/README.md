@@ -395,3 +395,11 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797471179.949559#5 -->
+
+## First-42 signless fault budget / 5
+
+- [Euler’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797474459840899) uses 5 in the anchored square-sum board read budget or count.
+- Independent occurrence: A Rule 30 ear comparison retains a separate 5-adic fold. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/4389e65ff4fc664093f9e23bcab1e18d6750c5f2/05-knowledge/results/hardy_rule30_ear_joint_235_cylinders_and_5adic_folds_20261211.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797474459.840899#5 -->
