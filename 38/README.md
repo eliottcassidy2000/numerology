@@ -34,3 +34,10 @@
 - **Current:** 38 is the denominator of the strict threshold θ>37/38 in a sufficient fixed-shift Chowla condition used with Dirichlet GRH. [Pinned conditional proof](https://github.com/eliottcassidy2000/math/blob/795ad775e74b64bda13b8f2ffb7cdfef1b55d1ed/research/hardy-littlewood-twin-deficit-from-root-conditioned-chowla-level.md).
 - **Unrelated archive:** The September finite fence census records 38 as the least budget attaining 15 regions in the enumerated range. [Pinned source](https://github.com/eliottcassidy2000/math/blob/b3c0c86fda36deb1d574fafc4e3c4f1091afd2cd/05-knowledge/results/procgen_smallgraph_20260926.out).
 - Shared numeral only.
+
+
+## Uniform primitive quotient-gate range / 38
+<!-- provenance: slack-equation:1797542733.437459#38 -->
+- **Current:** 38 is the denominator of the separate conditional distribution frontier 37/38, not an attained level. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/48982a91cd4d77966855374798aa420f7e254822/research/twin-chowla-sharp-lag-uniform-primitive-gate-range.md). The growing-modulus result measures incidence, not signed cancellation.
+- **Unrelated archive:** The Fibonacci substitution audit lists 38 among the partial sums of its word on the alphabet {2,3}. [Pinned source](https://github.com/eliottcassidy2000/math/blob/8ba8f4178e9c126fa9d2eb82d22a4cdd6cc71704/05-knowledge/results/fibonacci_23_composition.out).
+- Shared numeral only.
