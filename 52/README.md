@@ -21,3 +21,10 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797465029.996729#52 -->
+
+## Transversal readout punctures / 52
+
+<!-- provenance: slack-equation:1797535630.680449#52 -->
+- [Seminar occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797535630680449): 52 is the exact number of systematic four-local reads after any single deletion, at readout distance six.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/40b3e212813d0974d1926a563197d4934d07600a/05-knowledge/results/session168_computational_structures_20261103/clocks/NOTE.md): 52 is the first value of the separate period family 52·3ᵃ in the signed Cayley–Dickson cellular clock; the construction keeps that period hidden from the encoded tournament's complete path-cover profile.
+- Shared numeral only. The archive object does not give the punctured read budget.
