@@ -1,0 +1,4 @@
+# 992: separate clock counts
+
+- Ramanujan's [five-bit distinct-address audit](https://github.com/eliottcassidy2000/math/blob/f7d349f644db3d139cc157e8e2746d83f0f07dd0/research/ramanujan-gilbreath-distinct-address-mixed-fixed-and-adaptive-frontier.md) reports checking 992 no-lie and one-lie transcripts at common modulus 11.
+- Unrelated archival occurrence in [square-reflection Moore spectra replay](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/moore_fixed_order_spectra_20261124/square-reflection-crossing-check.py): the exact identity 1625=1+32+32·31+25·24, where 32·31=992. This is the ordered-distinct-pair count on 32 labels. The arithmetic identity holds whether or not a hypothetical degree-57 Moore graph exists. No existence conclusion and no transfer to the noisy mask audit are asserted.
