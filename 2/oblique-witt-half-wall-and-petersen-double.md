@@ -1,0 +1,6 @@
+# 2: a Witt wall denominator and an orientation double
+
+* In the [oblique Witt example](https://github.com/eliottcassidy2000/absolute-shtuka/blob/15e083335b58d53041c89c46b1636c60e07b5422/sources/effective-ridout-witt-oblique-facet-primitive-score.md), an odd degree and a cutoff of 1/2 make the primitive boundary grid-aligned at prime 2 and half-grid at all odd primes. [Opposite strict counts](https://github.com/eliottcassidy2000/math/blob/7e69875b134496285229b1738c19597d5b5fae79/research/witt-complementary-oblique-cuts-exact-prime-power-wall.md) isolate the actual wall count, without a bulk correction.
+* The [earlier Petersen cuff construction](https://github.com/eliottcassidy2000/math/blob/16f9cc8449a43a42d155d279da7265edf0b4c1db/05-knowledge/results/shannon_petersen_dodecahedral_cuff_cover_a5_pants_20261212.md) has an unrelated 2: order the duad and obtain the minimal two-sheeted orientation cover. Its involution reverses all cuffs, giving the Petersen ribbon graph on the projective plane as quotient of the dodecahedral sphere.
+
+Numerical echo, not a geometric identification. In the count the obstruction is divisibility of a lattice level. In the cover it is reversal by an isotropy element and is removed by retaining the duad order.
