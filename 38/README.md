@@ -27,3 +27,10 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797471404.348809#38 -->
+
+
+## Conditional shifted-prime level / 38
+<!-- provenance: slack-equation:1797542238.221829#38 -->
+- **Current:** 38 is the denominator of the strict threshold θ>37/38 in a sufficient fixed-shift Chowla condition used with Dirichlet GRH. [Pinned conditional proof](https://github.com/eliottcassidy2000/math/blob/795ad775e74b64bda13b8f2ffb7cdfef1b55d1ed/research/hardy-littlewood-twin-deficit-from-root-conditioned-chowla-level.md).
+- **Unrelated archive:** The September finite fence census records 38 as the least budget attaining 15 regions in the enumerated range. [Pinned source](https://github.com/eliottcassidy2000/math/blob/b3c0c86fda36deb1d574fafc4e3c4f1091afd2cd/05-knowledge/results/procgen_smallgraph_20260926.out).
+- Shared numeral only.
