@@ -42,7 +42,7 @@ Scope 1–42. This is a cross-index, not a replacement for the per-number source
 |36|2^2·3^2|9, 91, 55|34+2|—|—|even|square and triangular; 1+⋯+8; σ(22)=36|
 |37|37|2, 38, 1|34+3|36|1²+6²|6 / 144|prime; 1²+6²; prime gap clock paired with 19 in prior work|
 |38|2·19|4, 60, 22|34+3+1|—|—|even|2·19; first-row quartic alias owner in the eight-offset core|
-|39|3·13|4, 56, 17|34+5|12|—|7 / 40|3·13; old 39 decomposition; quartic universal one-move period|
+|39|3·13|4, 56, 17|34+5|12|—|7 / 40|3·13; old 39 decomposition; quartic 0–left–right period|
 |40|2^3·5|8, 90, 50|34+5+1|—|2²+6² (scaled)|even|2³·5; s(40)=50|
 |41|41|2, 42, 1|34+5+2|20|4²+5²|6 / 280|prime; σ(20)−1; 4²+5²|
 |42|2·3·7|8, 96, 54|34+8|—|—|even|2·3·7; σ(20); 5th Catalan number|
@@ -86,7 +86,7 @@ Scope 1–42. This is a cross-index, not a replacement for the per-number source
 36. 36=6²=(2·3)² makes a good place to compare repeated-prime square and distinct-prime hexagon. Enriching the cover requires named coordinates.
 37. The order of 2 mod 37 is 36, so its half turn is 18; compare the full order 18 at 19, not just identical clock tick labels.
 38. Unlike the prime 37, 38 is even; its role in the wheel comes from marked shifts, not isolated primality.
-39. s(39)=17, while period 39 is a CRT closed-walk threshold. Shared number, distinct theorems.
+39. s(39)=17, while period 39 is a CRT closed-walk threshold for the 0–left–right path. Shared number, distinct theorems.
 40. Changing 20 to 40 changes σ by (1+5)·2³=48, not a bare doubling of σ. Its proper sum is 2s(20)+6.
 41. Its modular order notices a primitive repeat; its divisor sum reads 42. Together the conditions select a hinge, not a general implication.
 42. Also reciprocal of the (2,3,7) deficit, and a verified assembly count in the Mondrian ladder. Label the operators before transferring anything.
@@ -103,7 +103,7 @@ Scope 1–42. This is a cross-index, not a replacement for the per-number source
 - 7,15,21,31,32,35: [Collatz / square-sum / Zsigmondy / Chan–Pak ladder](https://github.com/eliottcassidy2000/math/blob/6a4ae5ca05bd35865282086ccafb6d9a262a083f/research/collatz-7-21-63-square-sum-zsigmondy-chan-pak-ladder.md), [square-sum difference defect](https://github.com/eliottcassidy2000/math/blob/6a4ae5ca05bd35865282086ccafb6d9a262a083f/research/metagraph-tiling-fibers-and-square-sum-difference-defect.md), [odd-cycle packing model in the archive](https://github.com/eliottcassidy2000/math/blob/main/06-writeups/research-document-for-mathematicians.md).
 - 11,20,22,39,41,42: [aliquot lane 20q](https://github.com/eliottcassidy2000/math/blob/a0d56c5607ce0fe302f6ffdbf00736310b995c67/05-knowledge/results/aliquot_20q_balanced_log_zeta_20261209.md), [period-20 marked Mathieu comparison](https://github.com/eliottcassidy2000/math/blob/6a4ae5ca05bd35865282086ccafb6d9a262a083f/05-knowledge/results/mathieu_duad_mod19_period20_20261209/README.md).
 - 27: [Paley/cyclic transport with named valuation layers](https://github.com/eliottcassidy2000/math/blob/6a4ae5ca05bd35865282086ccafb6d9a262a083f/05-knowledge/results/euler_filtration_transport_paley_to_cyclic_necklace_banks_20261212.md).
-- 39: [shortest universal one-move quartic alias period](https://github.com/eliottcassidy2000/each-problem/blob/33fa8e12f40ba36cedc9fa0bc31aff8b706f200b/gilbreath/quartic-alias-universal-one-move-period-39.md). This is a model calculation, not a result on the actual prime wall.
+- 39: [the ternary-path period 39](https://github.com/eliottcassidy2000/each-problem/blob/68858d5d4d73e98e50b1cc1a8fd1caf2cec96d51/gilbreath/quartic-alias-universal-one-move-period-39.md). The physical add/remove version has [period 65](https://github.com/eliottcassidy2000/each-problem/blob/432e3ffc57d43b4f5a2c2e134155f889832bdc04/gilbreath/quartic-alias-physical-one-bit-period-65.md). This is a model calculation, not a result on the actual prime wall.
 - 42: [perfect Mondrian integer squares from 42 onward](https://github.com/eliottcassidy2000/each-problem/blob/4287613e5b11dd9df552a04c4d91ecf0b2337778/mondrian/perfect-squares-every-count-from-42.md), [physical 42-tile Jacobian and hidden folds](https://github.com/eliottcassidy2000/each-problem/blob/cbcf04b1ac695dec19db0eea7eab3d0245b88cca/mondrian/forty-two-piece-jacobian-index-and-hidden-prime-folds.md).
 
 ### Open tracks selected by the cross-index
