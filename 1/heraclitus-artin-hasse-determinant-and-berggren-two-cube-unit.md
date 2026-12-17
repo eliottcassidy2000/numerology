@@ -1,0 +1,3 @@
+# 1: an overlap determinant and a Pell unit norm
+
+**Coincidence.** The [Artin–Hasse overlap matrix](https://github.com/eliottcassidy2000/math/blob/c63411482b421c86199b281ace4c3fd8e7c6056c/research/project03-artin-hasse-residue-block-relative-smith.md) has determinant 1 even though its intersection with the marked tame lattice has nontrivial index. In the [Berggren two-cube Pell construction](https://github.com/eliottcassidy2000/math/blob/c2661ba60e67a568567e8fee859129e0b140f96a/01-canon/theorems/THM-3375-berggren-positive-two-cube-pell-ray.md), the unit 7775+312√621 has norm 1; its fifth powers preserve the norm of a seed on a ray supplying positive two-cube sums. Here 1 is a quadratic norm, not the determinant of the jet basis transition.
