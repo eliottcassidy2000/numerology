@@ -43,3 +43,11 @@ Shared numeral only.
 - Current occurrence: The two-error absolute-incidence packing certificate uses weighted demand \(8n\ge5\cdot37\). [Current proof](https://github.com/eliottcassidy2000/math/blob/5f85176a8e0f5cccbaa214a51edbf21fa05f35ee/research/heraclitus_collatz_thirty_wrap_absolute_two_fault_global_optimum_20261216.md).
 - Unrelated archive occurrence: At codegree cap five, the Schläfli-complement archive exhibits 37 simultaneous extra edges. [Edge insertion certificate](https://github.com/eliottcassidy2000/math/blob/84758b49f195ee9b79d2b9a2c6aa30b26cdc56a9/05-knowledge/results/euler_erdos600_schlafli_bulk_37_20261212.md).
 - Shared numeral only.
+
+## An exact toll and an excluded odd-graph count
+
+<!-- provenance: slack-equation:1797534916.048889#37 -->
+
+- **Current:** The sixth-read choice includes the cell (depth 4, column 152,065) = 37 in the five-bit Gilbreath certificate through five million. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/75de9cb35e02255a76257af47e48761fa2683f4f/research/gilbreath-five-bit-six-reads-through-five-million.md).
+- **Unrelated:** The odd-graph companion excludes the value 37 from the total dominating-set count spectrum d(G), as part of the exact exception set {1,5,37}. This is not a toll or a Pascal address. [Pinned archived theorem](https://github.com/eliottcassidy2000/math/blob/7e86bdf8f9f54304a1a5bdc3b82a52a01ea12e9e/01-canon/theorems/THM-5042-odd-graph-companion.md).
+- Shared numeral only.
