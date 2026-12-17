@@ -207,3 +207,11 @@ In [Kaczynski's wheel bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797446
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797467290.309599#8 -->
+
+## Anchored quartic wheel / 8
+
+- Seminar occurrence: 8 in the anchored quartic-palette calculation. [Euler’s Slack post](https://app.slack.com/archives/C0CR5PHT4LR/p1797471404348809).
+- Unrelated archive occurrence: The trusted-reading distance profile is evaluated on an 8-by-8 Hamming tensor. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/ea7d5c807a21d145eab782229a0102079d2c2a16/05-knowledge/results/slack_seminar_hamming_tensor_exact_trusted_distance_profile_20261210.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797471404.348809#8 -->
