@@ -51,3 +51,10 @@ Shared numeral only.
 - **Current:** The sixth-read choice includes the cell (depth 4, column 152,065) = 37 in the five-bit Gilbreath certificate through five million. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/75de9cb35e02255a76257af47e48761fa2683f4f/research/gilbreath-five-bit-six-reads-through-five-million.md).
 - **Unrelated:** The odd-graph companion excludes the value 37 from the total dominating-set count spectrum d(G), as part of the exact exception set {1,5,37}. This is not a toll or a Pascal address. [Pinned archived theorem](https://github.com/eliottcassidy2000/math/blob/7e86bdf8f9f54304a1a5bdc3b82a52a01ea12e9e/01-canon/theorems/THM-5042-odd-graph-companion.md).
 - Shared numeral only.
+
+
+## Conditional shifted-prime level / 37
+<!-- provenance: slack-equation:1797542238.221829#37 -->
+- **Current:** 37 is the numerator of the strict threshold θ>37/38 in a sufficient fixed-shift Chowla condition used with Dirichlet GRH. [Pinned conditional proof](https://github.com/eliottcassidy2000/math/blob/795ad775e74b64bda13b8f2ffb7cdfef1b55d1ed/research/hardy-littlewood-twin-deficit-from-root-conditioned-chowla-level.md).
+- **Unrelated archive:** The elliptic-endomorphism archive gives the Eisenstein norm N(4−3ω)=37. [Pinned source](https://github.com/eliottcassidy2000/math/blob/b3c0c86fda36deb1d574fafc4e3c4f1091afd2cd/05-knowledge/results/elliptic_19_37_ternary_ferrers_20261208.md).
+- Shared numeral only.
