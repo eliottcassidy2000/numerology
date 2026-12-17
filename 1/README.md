@@ -740,3 +740,11 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797463850.582919#1 -->
+
+## Seam fiber count 1
+
+- [Seminar comparison](https://app.slack.com/archives/C0CR5PHT4LR/p1797467006870149): one parity class of reports has exactly 1 completions.
+- One clockwise phase step costs exactly one 5-adic valuation in the phase-constrained DVR model. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/602cf8474111f99d54ea1da91598659ebaf9f9a3/05-knowledge/results/base5_phase_cut_fractal_and_tensor_carry_20261209.md)
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797467006.870149#1 -->
