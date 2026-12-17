@@ -50,3 +50,11 @@ Shared numeral only.
 - [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797453877970579): 25 is the denominator of the radius 46/25 ruled out by joint incompatible-lag energy.
 - Unrelated occurrence: The eight-plane Koszul calculation works in the Jacobian quotient modulo 25 to distinguish a lift invisible over the Fermat mod-five reduction. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/fc888711636ba493a6a9066a02b1120edf9282e6/research/hodge-eight-plane-mod25-koszul-invariant-lift.md).
 - Shared natural number only; no mathematical implication.
+
+## Minimum loaded Mondrian closure / 25
+
+- [Euler’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797466214022809): The narrow column at an earlier upper cut has only 25 tile-areas.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/bf32782d5465536e1c8311981d1add76f6c38c44/research/heraclitus_collatz_pell_two_physical_boards_feedback_past_25_centers.md): The Collatz/Pell feedback comparison crosses a boundary of 25 physical reflection centers.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797466214.022809#25 -->
