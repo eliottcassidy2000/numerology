@@ -411,3 +411,10 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - Shared numeral only; no proof relationship is claimed.
 
 <!-- provenance: slack-equation:1797490690.192519#5 -->
+
+## Endpoint-cycle signature and a 2-adic branch center
+<!-- provenance: slack-equation:1797516808.366989#5 -->
+
+- New occurrence: in the signed endpoint obstruction at p=31, one allowed triangle signature is (−2,−3,−5). The magnitude 5 is signed negative. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/d9eee02799ec60c08b9f04cc7feada75dc22d3d0/research/lonely-runner-p31-signed-endpoint-cycle-gates.md).
+- Unrelated archive occurrence: the October Collatz run-transparency lemma has c₃=1/5 as the center of its third affine branch. Here 5 is the denominator of the rational fixed point, not an endpoint signature. [Pinned statement](https://github.com/eliottcassidy2000/math/blob/2ba93dab07b14a9a816914ff86a5a73d298ff29f/01-canon/theorems/THM-4600-anchored-debts-are-run-transparent-the-borel-torus-picture-of-pair-chains.md).
+- Shared numeral only; no mathematical relationship is claimed.
