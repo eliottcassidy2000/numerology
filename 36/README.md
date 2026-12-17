@@ -83,3 +83,11 @@ In the November order-cover problem for exponential forms, Selfridge’s coverin
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797464033.799279#36 -->
+
+## Finite eleven-wheel deficit / 36
+
+- [Euler’s seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797474165435339) uses 36 as a phase index or finite-deficit constant.
+- Unrelated archive occurrence: The Beal-family Jacobian symmetry is presented by a 36-element group. [Pinned source](https://github.com/eliottcassidy2000/math/blob/f6993039995ab1d24f0a94655e5bc039b068c94e/research/heraclitus_beal_odd_table_node_lifts_aliquot_contacts.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797474165.435339#36 -->
