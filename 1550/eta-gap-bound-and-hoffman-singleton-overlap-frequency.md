@@ -1,0 +1,3 @@
+# 1550: two distinct uses
+
+The [second- and third-row eta comparison](https://github.com/eliottcassidy2000/math/blob/bd768d68efc8aff6566248a34d38f3b6eff070f4/research/gilbreath-eta-square-second-third-row-order-exact-64-bit.md) uses **1550** as a uniform bound on a prime-gap size in the 64-bit comparison reduction. In the earlier [Hoffman–Singleton optimum-bank intersection histogram](https://github.com/eliottcassidy2000/math/blob/cdb5875f98a429e9726155470070e12c37f3079b/research/hoffman-singleton-observation-banks-swap-gap-and-equiangular-cores.md), **1550** is the number of optimum banks whose complements meet a fixed optimum's complement in exactly eleven vertices. The first is a bound on lengths, the second an overlap frequency. No identification is claimed.
