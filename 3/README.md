@@ -813,3 +813,10 @@ Shared numeral only.
 - **Current:** The fair single-edit signed extreme is asymptotic to √(3n log k). [Pinned proof](https://github.com/eliottcassidy2000/math/blob/fa99cfa20adb048848847117fddccfbe1d433bb4/research/gilbreath-fair-pascal-one-edit-sharp-endpoint-discrepancy.md).
 - **Unrelated:** In the March degree-four tournament cycle calculation, a five-vertex path monomial contributes w₂(M)/4 = 3σ(M). This counts signed Hamilton-path completions at the fixed size seven, not a random extreme. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/f6d2d50b056ac823df0c5f33cdb836cd38cba152/04-computation/degree4_proof_n7.py).
 - Shared numeral only.
+
+
+## Uniform primitive quotient-gate range / 3
+<!-- provenance: slack-equation:1797542733.437459#3 -->
+- **Current:** 3 is the denominator in the growing-modulus exponent 2/3. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/48982a91cd4d77966855374798aa420f7e254822/research/twin-chowla-sharp-lag-uniform-primitive-gate-range.md). The growing-modulus result measures incidence, not signed cancellation.
+- **Unrelated archive:** The grid fixture census reports fields=3 for the unit 1×3 strip, with n=10 fence segments. [Pinned source](https://github.com/eliottcassidy2000/math/blob/b3c0c86fda36deb1d574fafc4e3c4f1091afd2cd/05-knowledge/results/procgen_smallgraph_20260926.out).
+- Shared numeral only.
