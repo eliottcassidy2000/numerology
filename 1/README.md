@@ -813,3 +813,10 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - **Current:** Distinct two-bit edit addresses sharing one digit have normalized fair residual correlation 1/3. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/fa99cfa20adb048848847117fddccfbe1d433bb4/research/gilbreath-fair-pascal-one-edit-sharp-endpoint-discrepancy.md).
 - **Unrelated:** The five-vertex tournament conflict-graph census gives I(G₅,−1)=1 for its independence polynomial. Here the positive 1 is the difference between the numbers of even and odd independent sets. [Pinned archival output](https://github.com/eliottcassidy2000/math/blob/78069e5df131424dc67258885ced4192647b27cb/05-knowledge/results/Gn_independence_poly_s170.out).
 - Shared numeral only.
+
+### Ragged Pascal gap address and a Collatz necklace run (2026-12-17)
+<!-- provenance: slack-equation:1797538845.400589#1 -->
+
+- [Ragged Pascal rank](https://github.com/eliottcassidy2000/math/blob/fd7b43f2582940a32c0a3f4a4a9aeeab7848b498/research/hardy-gilbreath-near-dyadic-ragged-gap-pascal-rank.md): the literal 1 is a named missing address in {0,1,4,5}; the two four-address banks have different conditional ranks.
+- [Unrelated pinned Collatz census](https://github.com/eliottcassidy2000/math/blob/cc602ccb8c0ffb2db2162830911916081cf5a8c6/05-knowledge/results/collatz_necklace_20260929_orderings_11_7.out#L4): the word `00010111111` records the run-length tuple (1, 1). This is an enumerated negative-sheet necklace fixture, not a prime-gap statement.
+- Shared numeral only; no mathematical equivalence is claimed.
