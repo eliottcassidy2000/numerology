@@ -1,0 +1,6 @@
+# 397: an omissible prime gate and a relative-homology sample count
+
+- In the [reported nineteen-runner release's numerical audit](https://github.com/eliottcassidy2000/math/blob/fc7defa583911d3cb7b94db1af9b01ef5bfc13ec/research/lonely-runner-nineteen-release-numeric-ledger-omission-audit.md), 397 is the largest listed prime gate that can be omitted individually if the cap is 609.3. The next listed prime 401 cannot be omitted. This is arithmetic for the last product contradiction only, not verification of any geometric input, prime certificate, or independence between certificates.
+- In the [earlier relative path-homology scan](https://github.com/eliottcassidy2000/math/blob/7407895d7f47dc0672da6cb15a5a06939833825a/05-knowledge/results/h4_rel_analysis.out), 397 of 400 selected eight-vertex tournament–vertex pairs have the recorded map ψ send the relative kernel into the ordinary boundary image after deleting that vertex. The remaining three escape this image by one dimension. This is a finite sample count, distinct from the earlier H=57 sample count in this directory.
+
+Numerical echo only: the index of one optional arithmetic certificate versus the frequency of an incidence between two path-chain subspaces.
