@@ -1357,3 +1357,10 @@ Shared numeral only.
 - Current occurrence: at M+2 physical reads the two-erasure adjacent-rank clock M,M−1 has sharp time M(M−1) for M≥4. [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/330317cc21a3153a884a492f99069e5c3c651fb3/sources/project03-two-erasures-adjacent-shared-clock-sharp-height.md).
 - Unrelated archive occurrence: in the March tournament forward-edge constraint the evaluation P(2,x)=n! holds because all corrections vanish in the corresponding original coordinate. Here 2 is an evaluation point, not a number of erasable slots. [Pinned record](https://github.com/eliottcassidy2000/math/blob/e29aac28b829cb595c4b09929b69006dd76be8e0/04-computation/P_constraint_analysis.py).
 - Shared numeral only; no mathematical relationship is claimed.
+
+<!-- provenance: slack-equation:1797528511.269109#2 -->
+## Pascal phase threshold versus tournament subset-convolution cost
+
+- Current occurrence: the exact phase period for a k-block Pascal window is the least power of two at least 2k−2. The coefficient 2 controls the carry threshold of the named high-address window. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/bd371d6dc6cebacca017b31836be354cc7ccde88/research/ramanujan-gilbreath-sharp-multiblock-pascal-phase-period.md).
+- Unrelated archive occurrence: the April exact tournament subset-convolution step has running time O(n²·2^n); its exponential base 2 counts subset addresses, not carry phases. [Pinned implementation](https://github.com/eliottcassidy2000/math/blob/52ea1bd6d97c1b2c57364c054c3aeb8fcda91b76/04-computation/alpha_full_ssc.py).
+- Shared numeral only; no mathematical relationship is claimed.
