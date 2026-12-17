@@ -36,3 +36,11 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797471404.348809#22 -->
+
+## Finite eleven-wheel deficit / 22
+
+- [Euler’s seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797474165435339) uses 22 as a phase index or finite-deficit constant.
+- Unrelated archive occurrence: The Latin carry decoder uses 22 prepared nonrepeating queries. [Pinned source](https://github.com/eliottcassidy2000/math/blob/ec40e5c15f03bd91a2bc5b7320dd3f0e130a5d9d/research/moore57-latin-one-error-twelve-queries-no-repeats.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797474165.435339#22 -->
