@@ -31,3 +31,9 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797471179.949559#81 -->
+
+## slack-1797475973.127699 / 81
+
+- New occurrence: Hadamard’s local comparison uses modulus 81 in the illustrated omitted-moment case. [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797475973127699).
+- Unrelated archive occurrence: An older n=12 tournament comparison uses the 81/27 pair, equal in H but distinct in its L² statistic. [Pinned source](https://github.com/eliottcassidy2000/math/blob/0ef1d64389d8e140bdbb210f69c6622bb6a3571e/00-navigation/S72.md).
+- Shared numeral only; no mathematical identity is asserted.
