@@ -321,3 +321,10 @@ Shared numeral only.
 - [Ragged Pascal rank](https://github.com/eliottcassidy2000/math/blob/fd7b43f2582940a32c0a3f4a4a9aeeab7848b498/research/hardy-gilbreath-near-dyadic-ragged-gap-pascal-rank.md): the literal 6 is a named missing address in {0,2,4,6}; the two four-address banks have different conditional ranks.
 - [Unrelated pinned Collatz census](https://github.com/eliottcassidy2000/math/blob/cc602ccb8c0ffb2db2162830911916081cf5a8c6/05-knowledge/results/collatz_necklace_20260929_orderings_11_7.out#L10): the word `00100111111` records the run-length tuple (6, 2). This is an enumerated negative-sheet necklace fixture, not a prime-gap statement.
 - Shared numeral only; no mathematical equivalence is claimed.
+
+## Rank-three Gaussian benchmark / 6
+<!-- provenance: slack-equation:1797543597.826649#6 -->
+
+- [Hadamard’s seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797543597826649): a shortest parity dependency of length six in the 11-report counterexample.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/0ee1973baf8d56c3099f7652f3f236d6030daf99/05-knowledge/results/rule30_orientation_reversing_one_column_genus_20261211.md): the Rule 30 ribbon carrier is a simple degree-six graph, a valency used to rule out two-faces.
+- Shared numeral only; no equivalence is claimed.
