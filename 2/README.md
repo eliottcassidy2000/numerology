@@ -1276,3 +1276,11 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797464033.799279#2 -->
+
+## Near-limit report stencil / 2
+
+- [Seminar formula](https://app.slack.com/archives/C0CR5PHT4LR/p1797467159876179): the maximal error-only setting is 2^r−1, where 2 is the Boolean base and 1 is the strict-margin decrement.
+- The determinant-cover calculation separates two levels of comparison, endpoint parity and the mixed intersection carry. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/7030ae5a10997a5a05c182e2370122b3520af5d1/research/eight-plane-determinant-ferrers-guarded-carry-intersections.md)
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797467159.876179#2 -->
