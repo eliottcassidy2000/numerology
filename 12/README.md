@@ -161,3 +161,11 @@ July's separate Lonely Runner argument has a terminal rank 12 target for bounded
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797473146.443559#12 -->
+
+## Logarithmic truncation and a runner Gram matrix
+
+<!-- provenance: slack-equation:1797532344.864039#12 -->
+
+- **Current:** At p=5 and N=12, the marked two-grade logarithmic lift has exact minimum coefficient heights on three axes. Here 12 is the truncation degree. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/c441e743fac95b89b926b87415efb4de5a84de89/research/project03-exact-height-two-grade-integral-witnesses.md).
+- **Unrelated:** The June Lonely Runner Gram audit includes the exact matrix-size input N=12 for its Toeplitz eigenvalue test. The eigenvalues in that output are numerical; the dimension is not. [Pinned archival output](https://github.com/eliottcassidy2000/math/blob/7f83a45fe9f53f3ceeb9b695bc7286b622a94c93/05-knowledge/results/lrc14_route_G_gram_pd.out).
+- Shared numeral only.
