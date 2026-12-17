@@ -15,3 +15,11 @@ Independently, the Burnside calculation for reversing every arc has 88 self-conv
 A [higher symplectic frieze pivot](https://github.com/eliottcassidy2000/math/blob/c5e5fea75f2157abff6e546136b650e7ff783cdb/research/frieze-higher-pivot-independent-completions-and-hidden-pairing.md) has **88 ordered two-port completions** over Z/4 instead of 256 independently chosen pairs: 12·4+3·8+16. [Seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797468322285129).
 
 Independently, the [Lonely Runner collar audit](https://github.com/eliottcassidy2000/math/blob/f3f57d660ecf65bb215971f185a3405a19107791/.scratch/thm2825_independent_audit_20260728/REPORT.md) found **88 of 193 cells** with a unit common mask in the signed group algebra for C₂ × C_(13^5); the other 105 fail the parity-difference character. This is a count of cells passing a signed invertibility test, not of symplectic completions. Both examples warn that a coarse aggregate misses a constrained part of a fiber, but no correspondence between the 88 objects is asserted.
+
+## Seminar occurrence / 88
+
+- The hidden-pairing count has a case with 88 pairs at final precision. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797468396990109).
+- The fixed eight-plane Hodge descent comparison has an 88-dimensional binary invariant space. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/f3f57d660ecf65bb215971f185a3405a19107791/research/eight-plane-fixed-node-binary-monodromy-detector.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797468396.990109#88 -->
