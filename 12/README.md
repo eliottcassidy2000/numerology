@@ -153,3 +153,11 @@ July's separate Lonely Runner argument has a terminal rank 12 target for bounded
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797471404.348809#12 -->
+
+## Paley selective winding / 12
+
+- [Euler’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797473146443559) uses 12 in the selected-winding coefficient or physical read count.
+- The arithmetic comparison studies distinct factor redundancy in collars of sizes six and twelve. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/7b19d7323abd300732f88778a60c24a366eed30b/research/gilbreath-six-twelve-collar-all-redundancy-primorial-law.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797473146.443559#12 -->
