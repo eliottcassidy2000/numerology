@@ -1,0 +1,6 @@
+# 512: rule count versus dyadic address
+
+- **Five-gram first-hit readout:** 512 is the number of period-15 slot-ten Boolean rules with just the exception at actual half-gap 2, counted up to a common output flip. Normalizing the bit at 10 leaves nine independent background bits, hence 512. [Exact classification](https://github.com/eliottcassidy2000/math/blob/06e299dfbb5a82f001d3e951a970979cd15f2dc4/research/gilbreath-fivegram-slot-ten-minimal-period-five-and-all-four-optimal-bits.md#all-period-15-one-exception-rules); [lifted periods](https://github.com/eliottcassidy2000/math/blob/0f835f27910d8a9d5ff80bdb3a7cab7d0905ed6c/research/gilbreath-fivegram-one-exception-period-lift-count.md).
+- **Collatz first-join cylinder:** the step-five analysis uses seeds x=507+512u. Here 512=2⁹ is the spacing of one specified seed address, not a number of admissible rules. On the named missed ternary phase the first fresh smaller source needs 49 inverse shortcuts. [Marked seed, proof and replay](https://github.com/eliottcassidy2000/math/blob/084b909fa280c9a04777ee3faa002c04f0209dcd/research/fermat-collatz-step-five-missed-ternary-cylinder-sharp-49.md).
+
+**Numerical echo.** One exponent nine counts free Boolean choices in a sensor. The other counts low seed bits fixed by a dyadic address. The carriers and their predicates are different; no bijection is asserted.
