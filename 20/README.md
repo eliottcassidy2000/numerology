@@ -43,3 +43,11 @@
 - Same numeral only; an orbit endpoint is not a seam height.
 
 <!-- provenance: slack-equation:1797466704.862969#20 -->
+
+## Quartic checkpoint wheel / 20
+
+- Seminar occurrence: 20 in Euler's five-prime wheel calculation. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797470814411069).
+- Unrelated archive occurrence: The Collatz splice is tested by a twenty-step reverse-receipt compiler. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b03818826c1012eddf27d1588c15c76eadcc6a2d/research/collatz-twenty-receipts-on-the-mod19-splice.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797470814.411069#20 -->
