@@ -35,3 +35,7 @@ The [strict 24-piece Mondrian witness](https://github.com/FreemanSlaughter/perfe
 - **Four-dimensional packing:** the 24-cell exhibits 24 kissing neighbors in dimension four. Optimality of 24 for the four-dimensional kissing number is a separate upper bound, not a consequence of counting those vertices. The 24-dimensional Leech kissing number is 196560 instead.
 
 Three different questions separate these appearances: what is being counted, what operation preserves it, and would it survive changing the input? The tetrahedral spin cover, Golay–Leech construction, and modular discriminant–K3 link all pass an explicit structural test. The tile count versus any of those group orders does not.
+
+## Another exact 24 inside the rectangle
+
+The primitive side lengths have gcd 24. [The budget-optimal aspect proof](https://github.com/eliottcassidy2000/math/blob/13233458fadfedad34ee536da844707ccd93402e/research/heraclitus_mondrian24_closest_aspect_budget_threshold.md) shows that starting at scale-product 43,225, the closest nonsquare aspect is always attained with that absolute side gap. This strengthens [the independently proved absolute gap](https://github.com/eliottcassidy2000/math/commit/f6616f9bb81cbb66e5ea6cbe0d92ad6d4eacec7b). The gap's gcd mechanism is not the piece-count mechanism.
