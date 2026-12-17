@@ -26,3 +26,10 @@ Shared numeral only.
 - [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797481893316989): 128 is the maximum period certified through 2,032 post-defect columns of moving Rule 30.
 - [Separate archive](https://github.com/eliottcassidy2000/math/commit/da48207a054bc9ea9148b85c75d5f1fd932d7166): 128 is the exact fixed antipodal blind-trade bank in the other observer model.
 - Shared numeral only.
+
+
+## Marked Pascal width and fractional simplex denominator
+<!-- provenance: slack-equation:1797506361.114129#128 -->
+- At lower width N=128 and coefficient budget 13, first nonproduct shapes survive to width 143. [Pinned support analysis](https://github.com/eliottcassidy2000/math/blob/2a3e78adf8f36909ee4e88125a24d2316c70218b/research/gilbreath-pascal-first-nonproduct-shape-truncation-lifetime.md).
+- In the March fractional simplex calculation, [x⁴](1−x)^(−1/2)=35/128 by the central-binomial formula. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/8391737ca96e0211ef6cb74f803c3c4e3f252ce6/04-computation/fractional_simplicial_s177.py).
+- Shared numeral only: ambient width versus a reduced rational denominator.
