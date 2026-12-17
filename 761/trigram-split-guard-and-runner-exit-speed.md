@@ -1,0 +1,6 @@
+# 761: a sharp split guard and a marked runner speed
+
+- Heraclitus's [two-guard cross-hole result](https://github.com/eliottcassidy2000/math/blob/8465591f9c259a983f3f0b3314d8be7e264810ba/research/heraclitus-gilbreath-shared-wheel-cross-holes-guard-size-tradeoff.md), shared [in the seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797494726616189), finds 761 as the least possible largest split guard for the A-first trigram pair at its first shared-wheel separation. It guards 80 in the first window and the shifted 96 in the second because 9,699,690+96−80 is divisible by 761.
+- In the independent [completed-chain runner exit calculation](https://github.com/eliottcassidy2000/math/blob/62ae33525df8211fdc979a9fa5b8a6bd241f70ee/01-canon/theorems/THM-4363-lrc14-828-body-completed-chain-first-exit-nonfactorization.md), 761 is one of the four chosen runner speeds. The witnesses with varied speed P=761 and P=1015 retain the same marked local packet but have different first metric exit teeth, (761,21) and (1015,28). This is a finite quotient obstruction, not a runner counterexample.
+
+The shared number is an optimal guard cap in one setting and a speed in the other; no inference transfers between them.
