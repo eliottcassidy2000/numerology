@@ -1,0 +1,4 @@
+# 92: a prime-gap shock size and an eight-queens count
+
+- The [single-shock calculation](https://github.com/eliottcassidy2000/abstract-structures/blob/3b8038403abc31b0f8fdb2808aeb7315c347bcdb/concepts/exact-vs-noisy-traces/gilbreath-prime-window-single-gap-shock-threshold.md) gives +92 as the first mod-4-preserving increase of one middle full gap that makes a nonzero entry in the second specified depth-128 window. This is an exact threshold on integer edits to a prime input, not an assertion that the edited tape is prime.
+- The [chessboard archive](https://github.com/eliottcassidy2000/math/blob/59762d8f38a09c9c13ee3aa5eb6dd79bb8ca6427/05-knowledge/results/glued_chessboard_rings_scaffolds_20261006.md) records 92 placements of eight nonattacking queens on the planar 8×8 board when distinct rotated or reflected placements are still counted separately. This is a configuration count rather than a difference threshold. The shared numeral gives no implication.
