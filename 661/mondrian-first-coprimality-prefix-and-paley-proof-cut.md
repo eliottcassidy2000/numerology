@@ -1,0 +1,6 @@
+# 661: a sharp coprimality prefix and a Paley proof threshold
+
+- [First-positive Mondrian Bézout candidates](https://github.com/eliottcassidy2000/math/blob/5c68d6315600768d1996b47b5948c02827c9cdb1/research/mondrian-first-positive-bezout-coprimality-prefix-obstruction.md): the longest prefix in which only the first candidate is noncoprime has length **661**. A common prime of the first pair divides a coordinate bounded by 672, and that prime forces a second noncoprime pair at its own index. Taking the largest prime at most 672 attains the bound.
+- [Earlier Paley holonomy split](https://github.com/eliottcassidy2000/math/blob/2f848ee2a42f3ffd1964e0f6d47fa806a2cb6011/research/paley-orbit-holonomy-bounded-step-split-blindness.md): **661** is the analytic cutoff beyond which the character-sum lower bound is positive; the proof handles the smaller eligible primes by exact replay. It is a cutoff for the proof method, not the first occurrence of all sixteen patterns or the smallest monotone threshold.
+
+Numerical echo only. Neither is the archived 661 Hamilton-path total or the wheel ratio already indexed here.
