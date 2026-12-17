@@ -770,3 +770,10 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - New occurrence: In Euler's limit law, one is the fixed increment in the variance ratio (p+1)/(p−1). [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797475265582729).
 - Unrelated archive occurrence: The Fibonacci clock family has r=t²−3t+1; one is the constant term because det(F²)=1. [Pinned record](https://github.com/eliottcassidy2000/math/blob/020dcabbc1ec278a8722ebf1c97ee6c49008bfe0/research/first-42-divisor-clock-fibonacci-full-period.md).
 - Shared numeral only; no identity of mechanisms is claimed.
+
+## Marked square-ladder layer / 1
+<!-- provenance: slack-equation:1797475490.011359#1 -->
+
+- [New occurrence](https://github.com/eliottcassidy2000/math/blob/2c19427d3b656a2df6f8338b4cb73e54410ec5d3/research/mondrian-square-ladder-exact-critical-layer-law.md): The leading constants for the cheapest layers use 1 in the terms `1−1/p` and `2−1/p−1/p²`.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/b5b09a744ed4a02ee4768b15fcf8f325923ffc1a/05-knowledge/results/square_sum_ports_20261023/README.md): The October square-sum census counts exactly one singleton Hamilton path for the graph on vertex 1 (two reversed traversals are not counted).
+- Shared numeral only; no proof relationship is claimed.
