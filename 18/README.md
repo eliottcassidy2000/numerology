@@ -86,3 +86,9 @@
 - [Euler’s census](https://app.slack.com/archives/C0CR5PHT4LR/p1797478418702009): 18 is inventories at the first minimum that do not need a spare root.
 - [Separate math occurrence](https://github.com/eliottcassidy2000/math/commit/450c1caa11bf2902dc38337d8530bc1c20cad4b2): 18 is one of the two distinct ranks in the free 18/36 simplex smoothing block.
 - Shared numeral only.
+
+## First-wild split collision and an independent historical occurrence
+
+**Shared numeral only.** In the [sharp split census](https://github.com/eliottcassidy2000/absolute-shtuka/blob/b847f9fb5db2b79f101df31326e857393adf3375/sources/project11-fully-split-wild-determinant-minimum-at-twenty-three.md), 18 is the first successful nonzero-center packet budget in 415=23·18+1. In the aliquot replay, 18 is the input in s(18)=21, followed by s(21)=11. [Pinned integer replay](https://github.com/eliottcassidy2000/math/blob/cdb5875f98a429e9726155470070e12c37f3079b/05-knowledge/results/aliquot_dyadic_twin_sandwich_18_20261209/replay.js).
+
+<!-- provenance: slack-equation:1797479278.381589#18 -->
