@@ -19,7 +19,7 @@ For a prime-run template supported at even offsets from an odd starting prime, C
 ## 3. Three 42s that should not be collapsed
 
 - (B_6=1/42), recoverable by the Bernoulli recursion; the archive verifies the prime test (p-1\mid6) giving 2,3,7. The (2,3,7) hyperbolic triangle has defect (1-1/2-1/3-1/7=1/42), by arithmetic alone. The same factors do not give a map between the Bernoulli calculation and triangulations.
-- The proper-divisor sum of 20 is 22, so (\sigma(20)=42). The inverse aliquot question for target 42 is different: there are no inputs in 1–42. This last conclusion can be checked directly in the column below; it does not identify the least input globally.
+- The proper-divisor sum of 20 is 22, so (\sigma(20)=42). The inverse aliquot question for target 42 is different: 30 is the unique input in 1–42, since its proper divisors sum to 1+2+3+5+6+10+15=42. The earlier inputs can be ruled out directly by the column below.
 - Under the archive's dyadic triangle viewpoint, 3,4,5 and 20,21,29 are Pythagorean triples. The square-sum graph uses a different map: an edge (i,j) has (i+j=r^2), so the index has edge 20–29 (sum 49), but not 20–21. Marks and operations, not the numerical overlap, distinguish the structures.
 
 Three sampled archive inputs: [THM-1176-seven-wall-slow-gap-harmonic-crowding.md](https://github.com/eliottcassidy2000/math/blob/cbb51e9e815d6635bcf4713171753caaec0b5353/01-canon/theorems/THM-1176-seven-wall-slow-gap-harmonic-crowding.md) · [385_49_11_complete_dyadic_triangle_and_projective_sequence_atlas_20261208.md](https://github.com/eliottcassidy2000/math/blob/cbb51e9e815d6635bcf4713171753caaec0b5353/05-knowledge/results/385_49_11_complete_dyadic_triangle_and_projective_sequence_atlas_20261208.md) · [bernoulli_42_and_padic_pole_correction_20260825.py](https://github.com/eliottcassidy2000/math/blob/cbb51e9e815d6635bcf4713171753caaec0b5353/04-computation/bernoulli_42_and_padic_pole_correction_20260825.py).
@@ -34,13 +34,13 @@ Three sampled archive inputs: [THM-1176-seven-wall-slow-gap-harmonic-crowding.md
 | 2 | 2 | 1 | 2 / 1 | 3 | 1 | 1 | 7, 14, 23, 34 | unique even prime |
 | 3 | 3 | 2 | 2 / 2 | 5 | 1 | 5 | 1, 6, 13, 22, 33 | triangular and prime |
 | 4 | 2^2 | 2 | 2 / 2 | 8 | 3 | 2 | 5, 12, 21, 32 | first proper square |
-| 5 | 5 | 4 | 2 / 2 | 9 | 1 | 4 | 4, 11, 20, 31 | first pentagon flip orbit count (labelled C₃) |
+| 5 | 5 | 4 | 2 / 2 | 9 | 1 | 4 | 4, 11, 20, 31 | five labelled pentagon triangulations (C₃) |
 | 6 | 2·3 | 2 | 4 / 2 | 15 | 6 | 6 | 3, 10, 19, 30 | perfect; triangular; tetrahedral |
 | 7 | 7 | 6 | 2 / 2 | 13 | 1 | 11 | 2, 9, 18, 29, 42 | Fano point count; first prime polygon in the first-42 Catalan line with six rotational classes |
 | 8 | 2^3 | 4 | 2 / 4 | 20 | 7 | 3 | 1, 17, 28, 41 | cube; 2-adic square screen; twin-prime-sandwich candidate 8 fails at 9 |
 | 9 | 3^2 | 6 | 2 / 2 | 21 | 4 | 13 | 7, 16, 27, 40 | square; larger Catalan consecutive power |
 | 10 | 2·5 | 4 | 4 / 2 | 27 | 8 | 5 | 6, 15, 26, 39 | triangular; tetrahedral; 2·5=3+7 |
-| 11 | 11 | 10 | 2 / 2 | 21 | 1 | 10 | 5, 14, 25, 38 | prime; 11² is 121 |
+| 11 | 11 | 10 | 2 / 2 | 21 | 1 | 10 | 5, 14, 25, 38 | prime; 11²=121 |
 | 12 | 2^2·3 | 4 | 4 / 4 | 40 | 16 | 7 | 4, 13, 24, 37 | first abundant integer; σ(12)=28 |
 | 13 | 13 | 12 | 2 / 2 | 25 | 1 | 7 | 3, 12, 23, 36 | hypotenuse of (5,12,13); 13-cycle frieze lane |
 | 14 | 2·7 | 6 | 4 / 2 | 39 | 10 | 12 | 2, 11, 22, 35 | first Catalan number strictly above 5; σ(14)=24 |
