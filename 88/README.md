@@ -23,3 +23,11 @@ Independently, the [Lonely Runner collar audit](https://github.com/eliottcassidy
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797468396.990109#88 -->
+
+## Alias certificate phase or count / 88
+
+- Seminar occurrence: 88 in Euler’s eight-phase interceptor certificate. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797471842017989).
+- Unrelated archive occurrence: An exact rival Collatz path has length 88 and admits a marked 41–641 page. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/1525d14f1dfc56ddce03682f5e9e03ace6c48152/research/collatz-88-rival-shared-41-641-page-and-lift-split.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797471842.017989#88 -->
