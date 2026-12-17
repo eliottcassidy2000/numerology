@@ -1,0 +1,3 @@
+# 2: a dyadic endpoint and a swapped pair of angles
+
+**Coincidence, not an implication.** The endpoint size in the [fair Pascal extreme calculation](https://github.com/eliottcassidy2000/math/blob/fa99cfa20adb048848847117fddccfbe1d433bb4/research/gilbreath-fair-pascal-one-edit-sharp-endpoint-discrepancy.md) is n=2^k, where the base indexes a Boolean cube. In a separate [tiling reflection calculation](https://github.com/eliottcassidy2000/math/blob/d1a5f9c58a054ce21517a577a596021492482398/05-knowledge/results/tournament_fifteen_boundary_20261205/README.md), the symmetric pentagon tiling reflection interchanges the two right angles at a fixed seam. That two-element orbit is a reflection invariant, not the radix of an iterated cube.
