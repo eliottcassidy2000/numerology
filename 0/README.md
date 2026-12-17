@@ -65,3 +65,11 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797466704.862969#0 -->
+
+## Cyclic-thirteen theta lift / 0
+
+- Seminar occurrence: 0 in Euler's named theta precision and repair count. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797471179949559).
+- Unrelated archive occurrence: The inert-prime cubic local universality test includes the (0,1,1) valuation pattern, where 0 denotes a unit coefficient. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/14043ae088133ba03890b40ad84b508971ef05e9/05-knowledge/results/harmonic_ternary_cubic_local_universality_euler_product_20261210.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797471179.949559#0 -->
