@@ -170,3 +170,11 @@ The March five-vertex tournament path formula has constant summand 120/16 before
 - In the two-site shared-offset model, the exact design at λ=1 and B=4m−1 has variance 16/m. [Pinned derivation](https://github.com/eliottcassidy2000/absolute-shtuka/blob/82d135fb61fbe272d7353867eec3a377b4521154/research/artin-exact-saturation-with-common-mode-and-blank.md).
 - The archived Lonely Runner witness uses t=1/16, giving a distance of 1/8 in the stated test family. This is a named witness inside the archive's multifamily proof strategy, not a resolution of Lonely Runner. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/93986a085ee29f08ee76c5ab4afb7c38bf2c4d77/05-knowledge/hypotheses/HYP-3747-lowness-lemma-multifamily-proof-structure.md).
 - Shared numeral only: variance numerator versus time denominator.
+
+## Joint stationary drift and tournament switching fibers
+
+<!-- provenance: slack-equation:1797532189.397429#16 -->
+
+- **Current:** With pair frequencies exactly fair, decreasing both 0010 and 0100 by ε costs 16ε/3 in the small-budget stationary model. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/b341f7fc028ea9b32f7dcc2dc9fac13bd2734c42/research/gilbreath-stationary-fair-context-drift-polytope.md).
+- **Unrelated:** A fixed complete triangle-XOR signature on a labeled five-vertex tournament has a fiber of size 2^(5−1)=16, obtained by switching across vertex cuts. This is a group-action count, not a stationary drift cost. [Pinned archival proof](https://github.com/eliottcassidy2000/math/blob/289b3bc2fcdd89f0ad2d9c3df92e4fe1256b1e11/research/tournament-triangle-parity-entropy-switching-gilbreath-circuit.md).
+- Shared numeral only.
