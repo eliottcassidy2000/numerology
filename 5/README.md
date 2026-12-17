@@ -403,3 +403,11 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797474459.840899#5 -->
+
+### Depth-three Witt switch and an independent 5
+
+- [Exact local dimension comparison](https://github.com/eliottcassidy2000/absolute-shtuka/blob/3773c1e96d75077ee2624a3193dc6b2184e459bd/sources/effective-ridout-depth-three-exact-prime-two-switch.md): The sooner residue-class case requires `ν≥5`.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/16f9cc8449a43a42d155d279da7265edf0b4c1db/05-knowledge/results/seven_point_pencil_fano_and_converse_gluck_20261021.md): The converse-Gluck audit names the circulant tournament on `Z/5` with positive steps 1 and 2 among the exceptional primitive cases.
+- Shared numeral only; no proof relationship is claimed.
+
+<!-- provenance: slack-equation:1797490690.192519#5 -->
