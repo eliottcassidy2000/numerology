@@ -1,0 +1,6 @@
+# 39: reflection repair numerator and soluble twists outside a height box
+
+- **Cyclic tournament repair.** For the two reflection arcs (1,−1) and (2,−2) about 0, the persistent rational modifications are (−39/5,−13). In the same two-edit model the integer height lower bound at precision 13^e, e≥2, is (13^e−39)/7. This does not constrain repairs with additional changed entries. [Pinned repair proof and coefficient table](https://github.com/eliottcassidy2000/math/blob/f6a3f00a3e67fb29466bd6f97141d6dbefca379d/research/cyclic-thirteen-optimal-reflection-lifts-rational-and-integer-height.md).
+- **Independent Diophantine occurrence.** In the archived hourglass central-line conic test, 465 of the 504 twists agree between the local criterion and the height-40 point search; the remaining 39 are soluble cases missed by the small search box, and have explicit lifts up to height 625. [Pinned census, section 2(B)](https://github.com/eliottcassidy2000/math/blob/82ea2d435a87dd8c7c4723a881a4e7b4a469a049/05-knowledge/results/pythagorean_hourglass_census_tower_20261025.md).
+
+The shared number is a coincidence: one is a coefficient numerator and height-bound constant, the other a count of soluble twists.
