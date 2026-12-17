@@ -1,0 +1,3 @@
+# 3: a residue-block cutoff and an octahedral multiplier
+
+**Coincidence.** The [first Artin–Hasse overlap calculation](https://github.com/eliottcassidy2000/math/blob/c63411482b421c86199b281ace4c3fd8e7c6056c/research/project03-artin-hasse-residue-block-relative-smith.md) classifies the range through degree 3(p−1). The [platonic multiplier dictionary](https://github.com/eliottcassidy2000/math/blob/c2661ba60e67a568567e8fee859129e0b140f96a/05-knowledge/results/platonic_multiplier_dictionary_octahedral_dodecahedral_20261210.md) separately gives the exact octahedral multiplier t=3 primitive candidate (u,v)=(3,2) with squared scale 1/2. The multiplier concerns a cubic figurate equality rather than the number of residue-block grades.
