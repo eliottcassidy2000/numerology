@@ -1,0 +1,6 @@
+# 1,120: phase count versus denominator of a narrow margin
+
+- **High-modulus five-gram hull:** the shortest jointly admissible disjoint placement has exactly 1,120 legal shared start phases modulo 31#. Only 14 achieve the smallest large-guard count for that placement. This is a CRT phase count, not a count of actual consecutive-prime occurrences. [Exact frontier and replay](https://github.com/eliottcassidy2000/abstract-structures/blob/90078eca8ce4fea51d364dbfc26a3054ccae2bd9/research/gilbreath-high-modulus-disjoint-hull-guard-frontier.md).
+- **Lonely Runner discrepancy:** in the audited height-64 primitive residual bank, the smallest strictly positive margin at the exact discrepancy gate is 1/1120, attained at shape (11,32,35,39). This is a finite-bank denominator, not a count of runners, speed tuples, or prime phases. The archive separately proves a uniform cone result; this telemetry is not its asymptotic sharpness assertion. [THM-1213, exact telemetry](https://github.com/eliottcassidy2000/math/blob/33455d9c53ec328112ce1f9786987ba6f3d89478/01-canon/theorems/THM-1213-peel-first-three-comb-hybrid-cone.md#5-exact-telemetry-and-method-sharpness).
+
+**Numerical echo.** The hull count comes from legal CRT residues; the runner denominator comes from a rational discrepancy difference. No transfer of the number is claimed.
