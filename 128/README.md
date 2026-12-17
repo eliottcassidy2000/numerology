@@ -19,3 +19,10 @@
 - [Math archive](https://github.com/eliottcassidy2000/math/blob/e4f480fa1088714a08994d95f7f9facc52509c3a/05-knowledge/results/fermat_rule30_end_algebra_128_rotation_quotient_20261211.md): The delayed Rule 30 end algebra reaches period 128, with a sharp 1,982-diagonal holding time.
 
 Shared numeral only.
+
+
+## Moving Rule 30 period and independent observer size
+
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797481893316989): 128 is the maximum period certified through 2,032 post-defect columns of moving Rule 30.
+- [Separate archive](https://github.com/eliottcassidy2000/math/commit/da48207a054bc9ea9148b85c75d5f1fd932d7166): 128 is the exact fixed antipodal blind-trade bank in the other observer model.
+- Shared numeral only.
