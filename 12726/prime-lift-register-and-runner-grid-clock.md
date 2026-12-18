@@ -1,0 +1,6 @@
+# 12,726: a bounded prime lift register and a runner grid
+
+- The [cap-210 extremal exclusion through 10²⁹](https://github.com/eliottcassidy2000/math/blob/91820fc941ff9e7b622674506820489ebd83bb61/research/gilbreath-cap210-extremal-starts-excluded-10e29.md) represents 12,726 possible shifts of each base CRT residue with a bit register. Periodic prime vetoes empty the register for two specified 80-gap tapes. This is a bounded-height exclusion, not an all-height bound.
+- The earlier [Lonely Runner minimum-tree replay](https://github.com/eliottcassidy2000/math/blob/572182fe2ac12eb611305b61dd380e9575fba742/05-knowledge/results/continuing8_20260906_lrc_minimum_tree.out) has a row at grid clock 12,726 with 221 checked words, minimum margin 560 and no surviving profiles. The [theorem](https://github.com/eliottcassidy2000/math/blob/572182fe2ac12eb611305b61dd380e9575fba742/05-knowledge/results/continuing8_20260906_lrc_minimum_tree.md) defines that clock as the number of sample positions on a translated unit circle grid, within its specified connected-graph reduction.
+
+Numerical echo only: a finite number of CRT lifts and a translated grid size play different roles despite both computations retaining named positions.
