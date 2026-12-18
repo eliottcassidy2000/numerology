@@ -11,7 +11,7 @@ Index key: `slack-equation:1797494672.535029#512`.
 ## 1797610241.945279 / 512
 
 - Current occurrence: 512 candidate even seam triples at width four. [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797610241945279).
-- Unrelated archive occurrence: At tournament order six, 512 is the non-self-converse paired contribution to the 544 isomorphism classes in the metagraph census. [Pinned source](https://github.com/eliottcassidy2000/math/blob/e534d3e271e80e9cecd05ce7a20e43933f183e6e/05-knowledge/results/radix9_64_two_twenty_reports_aliquot_metagraph_20261209.md).
+- Unrelated archive occurrence: At tournament order six, the 34 merged metagraph nodes refine to 512 single-flip response classes after one round, then to 544 after two. [Pinned source](https://github.com/eliottcassidy2000/math/blob/e534d3e271e80e9cecd05ce7a20e43933f183e6e/05-knowledge/results/radix9_64_two_twenty_reports_aliquot_metagraph_20261209.md).
 - Shared numeral only; no theorem connecting the occurrences is claimed.
 
 <!-- provenance: slack-equation:1797610241.945279#512 -->
