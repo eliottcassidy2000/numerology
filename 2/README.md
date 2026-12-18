@@ -1460,3 +1460,10 @@ Shared numeral only.
 - Independent [March Collatz archive](https://github.com/eliottcassidy2000/math/blob/27d79dd1377286b77802aa263851ddedc0f64096/04-computation/collatz_rapidity_s116n.py): the Cayley rapidity of a positive integer is `ρ(n)=arctanh((n−1)/(n+1))=(1/2) log n`. Here 2 rescales time-additive logarithmic displacement; it is not a sieve density.
 
 <!-- provenance: slack-equation:1797587736.057029#2 -->
+
+### 2 in a shared repair increment and a tournament leg defect
+
+- [Finite-wheel mask-preserving repair](https://app.slack.com/archives/C0CR5PHT4LR/p1797587842635719?thread_ts=1797200239.324729&cid=C0CR5PHT4LR): each gap in a block moves by `2(z_(i+1)−z_i)`, so the gaps remain even.
+- Unrelated [tournament archive](https://github.com/eliottcassidy2000/math/blob/655e1169ff6d404b7bd459935447089d01a308db/04-computation/leg_law_referee_opus_S305.py): the leg law adds the signed centered-score defects `(−2,+2)` at the two terminal vertices after reversal. Those are score corrections, not restrictions on gap parity.
+
+<!-- provenance: slack-equation:1797587842.635719#2 -->
