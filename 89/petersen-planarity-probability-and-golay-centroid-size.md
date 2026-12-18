@@ -1,0 +1,5 @@
+# 89: a reduced reliability numerator and a Golay fiber size
+
+In the [Petersen deletion census](https://github.com/eliottcassidy2000/math/blob/b649aaa66099779a7954438293d84d63f384e8ab/research/hardy-petersen-minimal-planar-deletion-sets-and-reliability.md), 445 of 455 three-edge deletions give a planar graph. Reducing 445/455 gives 89/91. The number 89 is a numerator, not a count of successful labeled repairs. If one additionally asks for connectivity and no bridge, the corresponding [count](https://github.com/eliottcassidy2000/math/blob/8d02025ac26785de63e59cc3077186400bac2499/research/petersen-planar-integral-bridgeless-repair-reliability.md) is 145/455=29/91.
+
+In the [binary Golay centroid atlas](https://github.com/eliottcassidy2000/math/blob/2c035de497e953a56b7be9239c218f62542b176a/05-knowledge/results/lagrange_golay_89_mathieu_centroid_prime_torsion_seam_20261212.md), each of 23 centers contains exactly 89 nonzero error syndromes. It is a full fiber count, 2047/23, and has an intrinsic 55+34 split by the types of errors. The two 89s come from different counts and denominators; the Petersen reduction supplies no Golay orbit map.
