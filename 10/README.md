@@ -112,3 +112,11 @@ A physical tournament carry bank has consecutive normalized gains 11 and 10. [Un
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797471404.348809#10 -->
+
+## Phase-erasure counterexample parameter and an unrelated tournament audit
+
+<!-- provenance: slack-equation:1797606984.958129#10 -->
+- [Phase-erasure test](https://github.com/eliottcassidy2000/math/blob/fc45141205e66261707be370f85fb290b0110b07/research/weil-phase-erasure-exact-discrete-convex-cost-test.md): in the explicit counterexample at grid size `10q+6`, 10 is the coefficient of the baseline gap parameter.
+- [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/34e5d28116bb305ad2caf92e23914f22d8d0e342/05-knowledge/results/tournament_fingerprint.out): Tournament order ten is a named input size in an archived fingerprint benchmark. The reported timing is historical, not a guarantee.
+
+Shared numeral only; no structural implication.
