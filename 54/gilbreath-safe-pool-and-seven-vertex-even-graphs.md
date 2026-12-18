@@ -1,0 +1,7 @@
+# 54: a finite pool and the seven-vertex even-graph metagraph
+
+The [first Gilbreath join's safe-region certificate](https://github.com/eliottcassidy2000/math/blob/9ea8ba8af6a63995ec394a2a1d2d1ceb1ddb48e8/research/gilbreath-first-join-optimal-finite-additive-pools.md) needs 54 outcomes in a fixed finite abelian additive pool. The model has no requirement to distinguish two rejected triples. With feedback, [the two-stage modular cost](https://github.com/eliottcassidy2000/math/blob/73c72fb2fb2e5e555f197cee24b2a31b8c5f5070/research/gilbreath-first-join-adaptive-cyclic-pool-alphabet-budgets.md) changes.
+
+Independently the [July 2026 even-graph metagraph archive](https://github.com/eliottcassidy2000/math/blob/437de6075206ad3b6d638b4ea3af39e0b8871444/agents/broadcast/MSG-2694-from-death-star-2026-07-21-death-star-s81-pell-supersymm.md) records 54 isomorphism classes of simple graphs on seven vertices in which every degree is even. Independently checked by choosing any subset of the 15 edges among the first six vertices, forcing the seven-vertex completion by the other vertices' degree parities, and partitioning all 32,768 masks under all 5,040 relabelings. That gives exactly 54 orbits.
+
+This is a numerical echo, not a shared quotient: one number is a minimum label-separating alphabet, the other is an orbit count under vertex relabeling.
