@@ -855,3 +855,10 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - [Separate math occurrence](https://github.com/eliottcassidy2000/math/blob/b7ae0863fa97cd95c70bc152c05228ab4d02579a/research/erdos_straus_antipodal_divisor_graph_20261213.md): the example `p=797, d=7, x=201` has divisor states `{1,3,4,5} mod 7`. Here `1` is the multiplicative identity. The antipodal pair is `3,4`, so the completion works even though `−1` is not in the state set. The shared numeral is not a proof connection.
 
 <!-- provenance: slack-equation:1797583778.840739#1 -->
+
+### 1 as the empty forest term and as a tournament transfer coefficient
+
+- [Split-Witt cycle ledger](https://app.slack.com/archives/C0CR5PHT4LR/p1797587297309509?thread_ts=1797299067.437509&cid=C0CR5PHT4LR): in the factor ∏ᵢ(1+cᵢ)−∏ᵢcᵢ, the 1 in each parenthesis is the weight of declining that chord.
+- Unrelated archive occurrence: [November two-port transitive tournament transfer](https://github.com/eliottcassidy2000/math/blob/7297af7bf922cc49e713c1861f82648ed95dcdce/04-computation/experiments/seam_gadget_density_20261104/transitive_two_port.py#L4-L8) has exact H-row `(1, −[u=k−1], 2^(k−1−u))`. Here the first 1 is the coefficient transferring the incoming H coordinate, not a forest weight.
+
+<!-- provenance: slack-equation:1797587297.309509#1 -->
