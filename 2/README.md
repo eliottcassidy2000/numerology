@@ -1432,3 +1432,10 @@ Shared numeral only.
 - [Seminar expression](https://app.slack.com/archives/C0CR5PHT4LR/p1797580238573979): 2 is the base in L=⌊log₂ Q⌋ and the factor in the generator cutoff 2Q.
 - [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/50435ca181a7f210909b9f7d010efd02bb05fa38/05-knowledge/results/modular_789_bridge_20261116/WHEEL_AND_COVERS.md): 2 is the dyadic iteration base in the rational Collatz return denominator D=2^b−3^a for a prescribed parity word.
 - Shared numeral only.
+
+## Sharp near-range fold factor / 2
+<!-- provenance: slack-equation:1797580609.618089#2 -->
+
+- [Seminar formula](https://app.slack.com/archives/C0CR5PHT4LR/p1797580609618089): 2 sets the cutoff d≥2 and divides the lower Pascal index in binom(d−1,⌊(d−1)/2⌋).
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/ca2fec598803db7bd37e4734e50fd3cf378edb4d/05-knowledge/results/chanpak_busch_stability_20261115/verify.js): 2 is the exponential base of the baseline (2^(p−1)+1)(2^(q−1)+1) subtracted from the Hamilton-path count in the finite Busch two-cycle experiment.
+- Shared numeral only.
