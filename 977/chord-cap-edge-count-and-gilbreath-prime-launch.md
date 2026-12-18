@@ -1,0 +1,4 @@
+# 977: a chord-cap edge count and a Gilbreath launch prime
+In the [rounded-octant chord cap](https://github.com/eliottcassidy2000/math/blob/127db08eebb8f35ea43b02ed39850b813028b037/research/first-25-chord-cap-square-sum-signed-collatz-density.md) of radius 1,440 there are exactly 977 square-sum edges. In an [earlier screened Gilbreath cubic](https://github.com/eliottcassidy2000/math/blob/ad891bf8e7c3bf0e3cadebd7c0e7f53a0699090c/research/gilbreath_prime_wheel_linearizes_screened_cubic_carry.md), 977 instead begins the actual consecutive-prime window 977–1019 realizing the binary state 101. The other surviving state is realized at 6977–7019. This concerns the pinned wheel chart, not a global prime-wall result.
+
+One number measures the size of an edge set, the other names the start of a specific prime tape. The transferable check is to retain the witness itself when moving from a count to a local transition.
