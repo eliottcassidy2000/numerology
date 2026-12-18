@@ -1392,3 +1392,10 @@ Shared numeral only.
 
 <!-- provenance: slack-equation:1797550175.498949#2 -->
 - **Shared numeral only.** In the [synthetic prime-statistics separation](https://github.com/eliottcassidy2000/math/blob/4f5f64ed94b32db29d0a10758a9706f02f1436b8/research/fermat-hardy-littlewood-gap-moments-residue-normality-twin-rate-separation.md), gap-square sums can have leading coefficient 2 in 2N(log N)² while the twin rate varies. Independently, a cut meeting the shores of a complete bipartite graph in x and y vertices crosses n(x+y)−2xy edges, so the overlap is subtracted with coefficient 2. [Pinned cut calculation](https://github.com/eliottcassidy2000/math/blob/198c6bc5c94560de475a39de59696b5890dc392f/research/odd-bipartite-traversal-parity-repair-without-longer-routes.md). No implication between the results.
+
+<!-- provenance: slack-equation:1797561632.227999#2 -->
+### Depth-three Witt cancellation / 2
+
+- New occurrence: Heraclitus fixes exponent e = 2 in the example where two order-50 terms cancel and the corrected coordinate has raw order 75. [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/8383e2be21273facf92cdd0b1a78efcfe56d2db1/sources/heraclitus-original-witt-depth-three-local-normal-form.md).
+- Unrelated archive occurrence: For a single arc flip among labeled four-vertex tournaments the archive enumerates 48 incidences each for ΔH = +2 and ΔH = −2. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/30c931d145aa0ecf08d9707aba388349da24f89a/05-knowledge/results/equidecomposability_s90k.out).
+- Shared numeral only; neither statement implies the other.
