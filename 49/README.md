@@ -34,3 +34,10 @@ An exact July dyadic danger cover at level 7 has 49 intervals. [Pinned evaluator
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797465029.996729#49 -->
+
+## Tetrahedron packing and a tournament tree count
+
+- [Slack equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797584246926249): 49 is the numerator in the leading optimal alphabet size 49(log X)³/(108 log p log q log r) for the two stated three-prime face predicates.
+- [Unrelated March archive occurrence](https://github.com/eliottcassidy2000/math/blob/3619ffc92c2b06bbc0f58a3e8f28e9687ff5c3e3/05-knowledge/results/blue_skeleton_arb_kings_s167.out): a five-vertex tournament with 15 Hamilton paths and score tuple (1,2,2,2,3) has per-root arborescence counts (7,7,7,7,21), summing to 49. The shared integer does not equate the two mechanisms.
+
+<!-- provenance: slack-equation:1797584246.926249#49 -->
