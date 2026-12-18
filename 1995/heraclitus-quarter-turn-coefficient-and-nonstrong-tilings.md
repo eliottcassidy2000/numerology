@@ -1,0 +1,3 @@
+# 1995: reflected endpoint polynomial versus nonstrong tilings
+
+1995 multiplies (k+1)(k+2) in [Cauchy's reflected quarter-turn endpoint formula](https://github.com/eliottcassidy2000/math/blob/01ceb0d912a665d77ddaaa912d270dfb1ff4ba1b/research/gilbreath-all-wheel-eighth-turn-reflection-clock.md). Independently, [the archived staircase enumeration](https://github.com/eliottcassidy2000/math/blob/42fc908f4bd8e3072b8bd5a50169182e0fd827f8/05-knowledge/results/oeis_lookup_s3.out) lists 1995 as the fifth term of its sequence counting tilings whose tournaments are not strongly connected. A polynomial coefficient and a finite tiling count are distinct mechanisms; this is a numerical coincidence, not an implication.
