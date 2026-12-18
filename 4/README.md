@@ -539,3 +539,10 @@ Shared numeral only.
 - In the [affine Hasse dual-support formula](https://github.com/eliottcassidy2000/math/blob/6f5cd6102be9e60e085033d7a009c182d3c25211/research/riemann-witt-two-block-dual-supports-after-subline-plateau.md), 4 is the additive offset in the exact support size j+4 after the subline plateau.
 - In the unrelated [Gilbreath pair-XOR fault-bank construction](https://github.com/eliottcassidy2000/math/blob/38038c1b512c481603fad93b7425d179b676c05d/research/riemann-gilbreath-pair-xor-balanced-even-deficit-second-band.md), 4 occurs in the required cut distance k=4s−4−b for two balanced shores.
 - Shared numeral only.
+
+## Fibonacci verifier support budget / 4
+<!-- provenance: slack-equation:1797580014.718259#4 -->
+
+- [Seminar expression](https://app.slack.com/archives/C0CR5PHT4LR/p1797580014718259): 4 is the coefficient of n in the original 4n+2 probe budget for the exponential transient.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/50435ca181a7f210909b9f7d010efd02bb05fa38/05-knowledge/results/modular_789_bridge_20261116/WHEEL_AND_COVERS.md): 4 is the factor in the height strip K<x<4K for rational, nonintegral Collatz cycles that pass the prescribed wheel.
+- Shared numeral only.
