@@ -195,3 +195,11 @@ The March five-vertex tournament path formula has constant summand 120/16 before
 
 - In the [ordered distance tuple](https://app.slack.com/archives/C0CR5PHT4LR/p1797602126200089), 16 is the order-four lower bound in that certificate; 18 was established in a subsequent certificate.
 - Independently, the [older Kaprekar calculation](https://github.com/eliottcassidy2000/math/commit/e89779b8236a0820b2b4a718ae8919429fc995fe) takes radix \(b=16\): the two-digit gap map \(g\mapsto |2g-17|\) has cycle \(3,11,5,7,3\). The match is between a distance bound and a digit radix, not an implication.
+
+## 1797609489.900919 / 16
+
+- Current occurrence: 16 antipodal half-banks = 6 coordinate faces + 8 stars + 2 parity tetrahedra. [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797609489900919).
+- Unrelated archive occurrence: The Petersen priority-orientation probe has 16 acyclic universal preferences, partitioned into two independent three-bit cubes. [Pinned source](https://github.com/eliottcassidy2000/math/blob/08ffa7b858a900c26c33c265ba8c5a31ee9bc154/research/petersen-priority-orientation-two-cubes-sharp-probe-budget.md).
+- Shared numeral only; no theorem connecting the occurrences is claimed.
+
+<!-- provenance: slack-equation:1797609489.900919#16 -->
