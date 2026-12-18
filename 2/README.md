@@ -1481,3 +1481,10 @@ Shared numeral only.
 - Independent [tournament archive](https://github.com/eliottcassidy2000/math/blob/9a5098c5b5103bdc100bf0992a221ce233fb25ac/04-computation/n17_alpha2.py): the tournament cycle-collection polynomial has coefficient weights `1,2,4,8,16,32`, with 2 weighting one selected cycle, not doubling the available shore.
 
 <!-- provenance: slack-equation:1797591238.682809#2 -->
+
+### 2 in two Latin blocks and a tournament metagraph coefficient
+
+- [Affine-plane contact dictionary](https://app.slack.com/archives/C0CR5PHT4LR/p1797591570607449?thread_ts=1797299067.437509&cid=C0CR5PHT4LR): `55,296²` counts two independently chosen ternary Latin tables in the sixteen-cube.
+- Independent [March metagraph archive](https://github.com/eliottcassidy2000/math/commit/78069e5df131424dc67258885ced4192647b27cb): `I(G₅,x)=1+12x+36x²+38x³+16x⁴+2x⁵`. Here the coefficient 2 counts maximum independent sets of size five, not a product of independent choices.
+
+<!-- provenance: slack-equation:1797591570.607449#2 -->
