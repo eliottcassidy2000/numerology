@@ -1,0 +1,8 @@
+# Root-digit bottleneck counts and two pair-bank counts
+
+- **27** is the number of residue labels in [Hadamard's first-layer Hasse example](https://app.slack.com/archives/C0CR5PHT4LR/p1797566611943129). Independently [an old Hamilton-count obstruction audit](https://github.com/eliottcassidy2000/math/blob/74afbf6d719578a4dc3d292eddf58834b645c9fd/04-computation/h_gap_above_27.py) uses 27 as the threshold at which a coefficient tracking three vertex-disjoint odd cycles can be nonzero; the file analyzes why its earlier exclusion does not extend above that threshold.
+- **10** is a sharp nonzero bottleneck support size in that report. Independently [a chart-to-fiber algebraic geometry replay](https://github.com/eliottcassidy2000/math/blob/74afbf6d719578a4dc3d292eddf58834b645c9fd/04-computation/experiments/logic4_20261012/audit_C_fibres.out) verifies a comparison on ten sample points, not on an RS support.
+- **23** is the [sharp balanced XOR omission count at shore size six and deficit seven](https://app.slack.com/archives/C0CR5PHT4LR/p1797566092785059). Independently it is a speed in the surviving branch prefix (3,9,23) of [a bounded fourteen-runner search](https://github.com/eliottcassidy2000/math/blob/74afbf6d719578a4dc3d292eddf58834b645c9fd/04-computation/_lrc_k14_parts/k14_3_9_23.txt).
+- **39** is the omission count in the same report for shores of size eight at deficit nine. Separately 39 is the vertex order of the [exact tournament count replay](https://github.com/eliottcassidy2000/math/blob/74afbf6d719578a4dc3d292eddf58834b645c9fd/04-computation/a000568_n39_verified.txt).
+
+These are independent archive occurrences, not proof transfers.
