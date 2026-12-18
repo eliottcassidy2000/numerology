@@ -40,3 +40,10 @@ Shared numeral only.
 - **Unrelated archive occurrence:** 30 is the least new gap that works in the stated three-letter wheel model. [Pinned source](https://github.com/eliottcassidy2000/math/blob/853c2e16af08ea18fada1beda302bab9ec4eabcc/research/littlewood-gilbreath-wheel-single-added-gap-30-not-24.md).
 
 Shared numeral only; no theorem connecting the occurrences is claimed.
+
+## 30: the critical Selberg sampling estimates
+
+<!-- provenance: slack-equation:1797610177.153939#30 -->
+**Shared numeral only.** In the conditional reconstruction at degree 60/13 the prime cells have critical length X^(17/30); the endpoint prime lower bound remains unproved in the note. [Pinned derivation](https://github.com/eliottcassidy2000/math/blob/90d94b52ddc9af57468c8a9a4e283567d32b66a8/research/hardy-selberg-critical-sampling-endpoint-schur.md).
+
+Unrelated occurrence: The Fibonacci recurrence modulo 30 has minimal period π(30)=120 in the archived finite replay. This is a periodic sequence identity, not a short-prime-interval statement. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/534f76cfbc630c2a3d49af11328775f4256701b0/05-knowledge/results/fibonacci_petersen_bridge.out).
