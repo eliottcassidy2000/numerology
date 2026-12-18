@@ -1,0 +1,6 @@
+# 1831: an auxiliary residue sensor and a Giuga factor
+
+- **Wheel-phase sensor:** at auxiliary prime 1831, the order-six character readings of (2,3,5) are (1,1159,1). Direct modular exponentiation gives these values by raising to 305; 1159 has exact order six (its square and cube are not one). This is an auxiliary character report, not a prime from the observed gap tape. [Public classification](https://github.com/eliottcassidy2000/math/blob/645173cd8e90934dd90e3029de60ea9addb4af41/research/gilbreath-signed-shell-even-kummer-exact-obstruction.md) · [discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1797583976877429).
+- **Independent archive occurrence:** 1831 is a factor of the Giuga integer 1910667181420507984555759916338506. The pinned factor row is 2,3,7,43,1831,138683,2861051,1456230512169437. The archived check verifies primality of the factors; independent integer arithmetic verifies the product and Σ(N/p)−N=1. [Archive replay](https://github.com/eliottcassidy2000/math/blob/d06400e3848df20d82abd5475d2fcc024c3fa80c/04-computation/experiments/giuga_korselt_20261014/giuga_twins.py).
+
+These are different roles for the same prime; no relation between Giuga integers and sign sensing is asserted.
