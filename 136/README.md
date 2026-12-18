@@ -16,3 +16,9 @@
 - New occurrence: The vertical square root at Shannon’s minimum gap. [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797475637384089).
 - Unrelated archive occurrence: The archived A000568 computation counts tournament isomorphism classes at 136 vertices. [Pinned source](https://github.com/eliottcassidy2000/math/blob/2f848ee2a42f3ffd1964e0f6d47fa806a2cb6011/04-computation/a000568_n136_verified.txt).
 - Shared numeral only; no mathematical identity is asserted.
+
+<!-- provenance: slack-equation:1797607009.399539#136 -->
+- **Gilbreath block census:** 136 binary masks work at length 16. [Seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797607009399539).
+- **Unrelated archive occurrence:** 136 bounded signed Collatz parameter proposals are authenticated by a separate guard. [Pinned source](https://github.com/eliottcassidy2000/math/blob/853c2e16af08ea18fada1beda302bab9ec4eabcc/05-knowledge/results/collatz_guard_cover_defects_20261007e.md).
+
+Shared numeral only; no theorem connecting the occurrences is claimed.
