@@ -1,0 +1,5 @@
+# 32,400: a matching loss and a tournament normalization
+
+- The [public split-tree calculation](https://github.com/eliottcassidy2000/math/blob/de0c5faaa542dc46fa7747fad0edebdc544c7b70/research/gilbreath-ideal-moment-alias-prime-power-splitting-tree.md#the-later-actual-width-seven-pair) gives a coherence loss of 32,400 for two width-seven actual-prime windows when one common matching must replace separate optimal local matchings ([discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1797565874664819)).
+- In the [earlier tournament fourth-moment derivation](https://github.com/eliottcassidy2000/math/blob/1c57c70210b839d62119fe159971ed117902d7a7/05-knowledge/results/e4_formula_derive_89.out), the displayed denominator at order 6 is 144·binom(6,4)^2 = 32,400, and the corresponding numerator is 60·6+360 = 720. This is an unreduced normalization, not a matching loss.
+- The [existing Lonely Runner match](https://github.com/eliottcassidy2000/numerology/blob/main/32400/actual-prime-matching-loss-and-lonely-runner-owner-words.md) is a separate archive occurrence.
