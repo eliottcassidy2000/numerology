@@ -1,0 +1,3 @@
+<!-- provenance: slack-equation:1797620563.629279#50 -->
+- [Erdos square-mark budget](https://github.com/eliottcassidy2000/math/blob/875b0aa59474ecbf034cfd668d17e4d43f78f2f9/research/erdos-collatz-two-reset-sources-sharp-1067.md): 50 is the price of an odd step in 50k+76h>=1067m.
+- [October two-grid norm theorem](https://github.com/eliottcassidy2000/math/commit/a29feb4ac6e6337f7ad87ccbd93c892b10630fef): norm 50 belongs to the half-shifted ideal grid of Z[sqrt(-5)] in the normalized form 2x^2+2xy+3y^2 (take x=5,y=0). The norm-grid mark alternates for 5,10,25,50,100. No price correspondence claimed.
