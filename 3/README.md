@@ -851,3 +851,10 @@ Shared numeral only.
 - Independent [math archive](https://github.com/eliottcassidy2000/math/blob/881e849eec0a4a57e055cfb1c4ea2c9b5f526fcf/04-computation/packing_both_directions.py): the March simplex–cuboid transform uses the exact binomial identity `Σ_k C(n,k)(−1)^(n−k)3^k=2^n`. Here 3 is a signed binomial evaluation point, not a width tariff.
 
 <!-- provenance: slack-equation:1797591745.127619#3 -->
+
+### 3 in a shared-clock bound and in a separate tournament moment
+
+- [Diagonal clock budget](https://app.slack.com/archives/C0CR5PHT4LR/p1797594868429569?thread_ts=1797299067.437509&cid=C0CR5PHT4LR): the three-ray bound lowers the band coefficient to π/(3L).
+- Independent [March tournament archive](https://github.com/eliottcassidy2000/math/commit/603406c1bb3b4c7d1bd3f6eb7ba4ef67b5bfce3b): the March tournament forward-arc distribution has `κ₃=0`: reversal sends the forward count to its complement about the mean. Here three is a cumulant order, not a number of tested seams.
+
+<!-- provenance: slack-equation:1797594868.429569#3 -->
