@@ -1,0 +1,8 @@
+# Exact overlap literals with unrelated archive coordinates
+
+[Euler's cap-99 alternating overlap](https://app.slack.com/archives/C0CR5PHT4LR/p1797560490124429) supplies the probe (99,96,93,90,3,2), far echoes (96,94), shift 776, and mod-7 exclusion for the other ordering. Independent occurrences below are indexing coincidences, not a derivation of the overlap.
+
+* **2, 3, 93, 94, 96.** The [factorial nondivisor polygon calculation](https://github.com/eliottcassidy2000/math/blob/9f792f66b2e72fc6f2f01d08fc4741e69be3abf3/01-canon/theorems/THM-3483-factorial-nondivisor-residue-digit-pair-compiler.md) places (3,2), (93,90) and (94,90) in the degree/valuation hulls in (23). The 96 immediately above is a local degree-set size in (18). None is a half-gap or an output echo.
+* **7 and 90.** The [rapidity ledger](https://github.com/eliottcassidy2000/math/blob/9f792f66b2e72fc6f2f01d08fc4741e69be3abf3/05-knowledge/results/rapidity_numbertheory_s116b.out) records the least positive quadratic nonresidues modulo 7 as 3,5,6. Their integer product is 90. The overlap proof uses 7 as a missing-residue obstruction, not as a product of nonresidues.
+* **99.** The same [rapidity ledger](https://github.com/eliottcassidy2000/math/blob/9f792f66b2e72fc6f2f01d08fc4741e69be3abf3/05-knowledge/results/rapidity_numbertheory_s116b.out) has the rational entry 99/70, a convergent to √2. The 99 is its numerator, not a cap.
+* **776.** The [Paley W4 census](https://github.com/eliottcassidy2000/math/blob/9f792f66b2e72fc6f2f01d08fc4741e69be3abf3/05-knowledge/results/paley_W4_charsum_20261014.out) reports W/(q−1)=776 at q=107 (82256/106). This is a normalized character count in a finite field, not a start displacement.
