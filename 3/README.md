@@ -864,3 +864,10 @@ Shared numeral only.
 
 - **Clock occurrence:** On the 3m²-state clock for {0,…,2m−1}, the local report bank has size [3(3m²−1)+e]/2, where e=3 for even m and e=0 otherwise. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797595465588589) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/ec74e0d4726d8c5a2edc41ff573c3a5ac3becd24/research/artin-odd-harmonic-clock-exact-local-report-budget.md).
 - **Unrelated archive occurrence:** The transitive tournament transfer matrix at n=3 has determinant magnitude 3, the first entry of the archived Fibonacci determinant sequence. [Pinned source](https://github.com/eliottcassidy2000/math/commit/f278136069cb2bae4cbd3dcc820c2359a84a9f48).
+
+## 3: permutation trades and a marked tournament tensor
+
+<!-- provenance: slack-equation:1797609639.274219#3 -->
+**Shared numeral only.** A 3×3 permutation board gives a balanced six-slot trade with no four-slot trade in a full CRT unit-core construction. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/05c65f5f9195d87ddabaecfa9f8f32e881bfc5df/research/littlewood-pollock-ferrers-threshold-and-six-slot-permutation-trade.md).
+
+Unrelated occurrence: the marked upper-triangular tournament contraction admits a witness on three slices of 3×3 matrices. There the commutator is an integral unit, certifying rank and geometric border rank four, independently of CRT trades. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/4ccf6bedd07d8657238a94e1825db3be44105cca/05-knowledge/results/cauchy_tournament_tiling_triangular_tensor_integral_border_rank_20261212.md).
