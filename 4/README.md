@@ -546,3 +546,10 @@ Shared numeral only.
 - [Seminar expression](https://app.slack.com/archives/C0CR5PHT4LR/p1797580014718259): 4 is the coefficient of n in the original 4n+2 probe budget for the exponential transient.
 - [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/50435ca181a7f210909b9f7d010efd02bb05fa38/05-knowledge/results/modular_789_bridge_20261116/WHEEL_AND_COVERS.md): 4 is the factor in the height strip K<x<4K for rational, nonintegral Collatz cycles that pass the prescribed wheel.
 - Shared numeral only.
+
+## An affine discriminant and a tournament degree
+
+- [Slack equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797584010205449): the phase-zero endpoint discriminant is Δ(A)=(B−4h)²−16hA, with 4 in the linear coefficient before squaring.
+- [Unrelated March archive occurrence](https://github.com/eliottcassidy2000/math/blob/0979d968b6d52186e71f026113b8e97042bd8894/05-knowledge/results/tiling_labeled_szele_s286.out): 4 is the last outdegree in the sorted five-vertex score tuple (1, 1, 2, 2, 4). The tabulated class has five directed Hamilton paths. Shared numeral, not an identification of the discriminant with a tournament invariant.
+
+<!-- provenance: slack-equation:1797584010.205449#4 -->
