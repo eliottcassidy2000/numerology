@@ -1,0 +1,4 @@
+# 1024: lifted marks and a nonconcatenable split-pair test
+
+- [Euler’s dimension-doubling result](https://app.slack.com/archives/C0CR5PHT4LR/p1797591113401549) gives 1024 marks by lifting an 8-mark cube witness with fiber multiplicity 128. [Saturated-block continuation](https://github.com/eliottcassidy2000/math/blob/734a3e0b28a519aea7b5dea7aae5f78c18d443b1/research/split-witt-saturated-block-lifts-and-flip-registers.md) preserves the matching but can vary the flip labels.
+- [March 6 archive, S25c](https://github.com/eliottcassidy2000/math/commit/62f8c8225f68bc1765266472e36d1cf70107f128) tested a signed consecutive-placement formula over 1024 labelled five-vertex tournaments. In 64 position-uniform cases it holds; outside that subfamily the archived obstruction is a nonconcatenable pair, not a mark deficit. The common cardinality is an index, not a proof connection.
