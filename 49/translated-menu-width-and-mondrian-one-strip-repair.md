@@ -1,0 +1,6 @@
+# 49: translation-closed menu width and a Mondrian square repair
+
+- **Combinatorics:** [49 is the exact width under cyclic target translations](https://github.com/eliottcassidy2000/math/blob/7e47c78ee1da319edb5c601b4a53da7bb8dc2119/research/septenary-anchored-rainbow-46-and-exact-translation-49.md) for anchored balanced seven-symbol menu covers. Seven complete translation families suffice and six do not. Without the symmetry, the same note gives 46 matching coordinates.
+- **Geometry:** the [49-tile one-strip Mondrian square](https://github.com/eliottcassidy2000/math/blob/2ed8ba1af416883384c00f5a7983ae5ae952598a/research/mondrian-24-two-copy-obstruction-and-single-strip-square-repair.md) uses two 24-tile panels and one repair rectangle. [The sharp side-length result](https://github.com/eliottcassidy2000/math/blob/95a57d6c993815b602ae8184707a709488998dda/research/mondrian-49-two-panel-one-strip-complete-slicing-census.md) is within the two-panel slicing grammar, not a universal minimum tile count.
+
+Both examples distinguish a restricted construction grammar from the unrestricted problem. Their numerical coincidences do not identify the carriers.
