@@ -107,3 +107,9 @@ The [older McKay exploration](https://github.com/eliottcassidy2000/math/blob/c06
 - In the unrelated geometric refinement calculation, one direction of recovering a route from the other requires 27 individual fine triangle reads per parent; its reverse requires only 3. [Pinned local-mask census](https://github.com/eliottcassidy2000/math/blob/8ea507f37b1784ab2bac996ee4af89e3f7ef59c4/research/geodesic-two-route-exact-single-triangle-read-cost.md). Shared numeral, different resource.
 
 <!-- provenance: slack-equation:1797539481.693839#27 -->
+
+<!-- provenance: slack-equation:1797565253.895059#27 -->
+
+- In the [width-six Gilbreath moment collision](https://github.com/eliottcassidy2000/math/blob/e1956704f637a89c930e83fc6eb512dca7461033/research/heraclitus-gilbreath-moment-hierarchy-width-five-six.md), 27 is a free cumulative offset in one of the two triples. This is an integer template, not a claim about actual primes.
+- In the unrelated [pinned archive](https://github.com/eliottcassidy2000/math/blob/73daec099cef3fda09d5f14e4be0aa60c1239c90/01-canon/theorems/THM-658-chi-c-GW-below-14-linearization-fails.md), a verified (27,2)-coloring bounds the circular chromatic number of the Goddyn–Wong graph by 27/2.
+- Shared numeral only.
