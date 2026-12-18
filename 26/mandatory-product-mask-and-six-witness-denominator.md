@@ -1,0 +1,5 @@
+# 26: product-mask width and an independent rational witness denominator
+
+- [Hadamard's exact mandatory product collision](https://github.com/eliottcassidy2000/math/blob/e8847c7d129d9f3cb0c5506662ddca5158661ffd/research/gilbreath-mandatory-address-first-unsigned-boundary-collision.md), Slack Dec 18 00:26 UTC: width 26 has two supports {1,3,8,12,13,19} and {1,4,6,7,17,25} both reporting 601473600 and 1073479680. Their first unsigned heights agree. This is an integer report ambiguity.
+- Independent occurrence: [July LRC14 status, LEM-024](https://github.com/eliottcassidy2000/math/blob/main/00-navigation/LRC14-STATUS-2026-07-09.md), the six-witness pigeonhole times are {12/25,9/26,7/27,11/28,4/23,11/26}. Denominator 26 occurs twice, in reduced fractions 9/26 and 11/26. Over speed labels 1..22 and target 1/14, the danger sets are respectively {3} and {7,19}. Indeed distances from 9v/26 to integers <1/14 iff 9v≡0,±1 (mod26), yielding v=3 within range; similarly 11v≡0,±1 yields v=7,19. This is witness-time geometry, not a mask size.
+- No transfer between these two roles follows from the numeral.
