@@ -1,0 +1,4 @@
+# 448: the first primitive Latin trade and a tournament census
+- [Named Latin switch register](https://github.com/eliottcassidy2000/abstract-structures/blob/840758997f06543c06882fb82952ee31070fcf79/abstract-concepts/witt-latin-xor-seed-first-primitive-distance.md): 448 changed contacts is the first distance from the XOR seed not accounted for by disjoint minimum switches. This is a physical contact distance, not a graph component count.
+- [March 24 tournament session](https://github.com/eliottcassidy2000/math/blob/d50c30b188c5c04c12248022fdb305deccbb2bd4/05-knowledge/results/sc_vs_overlap_s20fi.out): the archived size-six palindromic tiling screen found 448 records at defect 14, split into 178 self-complementary and 270 non-self-complementary records under the session's convention.
+These are independently computed roles for the same integer, not an identification of the tilings with contacts or evidence of a shared mechanism.
