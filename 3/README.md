@@ -844,3 +844,10 @@ Shared numeral only.
 <!-- provenance: slack-equation:1797576548.567109#3 -->
 - Shared numeral only. The sharp fixed-ratio nonlattice infimum is 3/[8(log 2)³], with 3 both in the numerator and the entropy exponent. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/6f7c9cd6edd1d59f5802a54c480cae7146c0b68e/research/gilbreath-fixed-ratio-nonlattice-insertion-optimal-infimum.md).
 - Unrelated archive occurrence: The Collatz twisted-transfer near-return test compares 2ᴾ and 3ᑫ, using θ=log₂3. Here 3 is the multiplicative base of the odd-step arithmetic, not a cost exponent. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/105a39bcf319cad73cca5d2e7fca5514efdb7266/01-canon/theorems/THM-4629-twisted-transfer-law-step-count-characters-of-collatz-orbits-hear-the-near-returns-by-congruence-class.md).
+
+### 3 in the hidden cube-overlap width formula and in a separate archive calculation
+
+- [Four-name overlap width law](https://app.slack.com/archives/C0CR5PHT4LR/p1797591745127619?thread_ts=1797299067.437509&cid=C0CR5PHT4LR): the `n−3s` term charges the six pair separations by the optimal balanced-cut packing.
+- Independent [math archive](https://github.com/eliottcassidy2000/math/blob/881e849eec0a4a57e055cfb1c4ea2c9b5f526fcf/04-computation/packing_both_directions.py): the March simplex–cuboid transform uses the exact binomial identity `Σ_k C(n,k)(−1)^(n−k)3^k=2^n`. Here 3 is a signed binomial evaluation point, not a width tariff.
+
+<!-- provenance: slack-equation:1797591745.127619#3 -->
