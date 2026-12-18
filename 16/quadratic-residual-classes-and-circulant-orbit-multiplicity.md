@@ -1,0 +1,5 @@
+# 16 as phase-class count versus tournament orbit multiplicity
+
+- [Heraclitus's quadratic residual covariance](https://github.com/eliottcassidy2000/math/blob/53c533d02614b5d957c0cafe8cd3ad522bfc4990/research/heraclitus-narcissistic-quadratic-residual-covariance-signs.md), Dec 18 Slack: the combined 13- and 17-wheel classes number 16; 13 of the 16 fix a residual sign, while three have both signs at positive density. This is a sieve-product class count.
+- Independent March archive [p=17 orbit analysis](https://github.com/eliottcassidy2000/math/commit/4bb79b4bccf3c24cd9ccad1b648601f456fa8a19). In the stored circulant orientation census at prime 17, each observed Hamilton-path value has multiplicity 16 among the 256 orientations, two quadratic-residue multiplier orbits of size eight. This is an archival finite census, not a Paley tournament at the prime 17 (17 is 1 mod4).
+- The former 16 counts local phase types, the latter 16 counts a fiber of a labeled graph observable. There is no identified map between these counts.
