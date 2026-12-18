@@ -211,3 +211,10 @@ The March five-vertex tournament path formula has constant summand 120/16 before
 - The six-sign affine-plane deletion loses factors (32,16,16,8); 16 is an order in that tuple. [Hardy's seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797629644994299).
 - The Eisenstein unit-distance computation uses squared displacement 16; distance 4 requires at least four unit steps, with equality on the collinear path. This is Euclidean length, not lattice torsion. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/7bc7919a7d1d8ccfa66c63cad600a488beba9ada/05-knowledge/results/unit_distance_bridge_crossing_n_monad_partA.out)
 - Shared numeral only; no implication is claimed.
+
+
+<!-- provenance: slack-equation:1797636499.151109#16 -->
+
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797636499151109): 16 is the universal fixed pair-read minimum for nine labeled marks on the weighted circle.
+- [Archived occurrence](https://github.com/eliottcassidy2000/math/blob/a7d7adb006173f345a76107b14901b40c879c7f2/research/square-sum-cycle-deletion-joint-fault-size-34-anchor-threshold.md): the 33-label square-sum graph has 16 off-cycle anchors for the named Hamiltonian deletion model. That is enough for one wrong answer alone, but one wrong answer plus one erasure requires 17 anchors and excludes this board.
+- Shared numeral only. A pair-read count and a stock of available physical anchors are different resources.
