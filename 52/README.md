@@ -28,3 +28,9 @@
 - [Seminar occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797535630680449): 52 is the exact number of systematic four-local reads after any single deletion, at readout distance six.
 - [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/40b3e212813d0974d1926a563197d4934d07600a/05-knowledge/results/session168_computational_structures_20261103/clocks/NOTE.md): 52 is the first value of the separate period family 52·3ᵃ in the signed Cayley–Dickson cellular clock; the construction keeps that period hidden from the encoded tournament's complete path-cover profile.
 - Shared numeral only. The archive object does not give the punctured read budget.
+
+<!-- provenance: slack-equation:1797565253.895059#52 -->
+
+- The two free triples in the [width-six Gilbreath template](https://github.com/eliottcassidy2000/math/blob/e1956704f637a89c930e83fc6eb512dca7461033/research/heraclitus-gilbreath-moment-hierarchy-width-five-six.md) both sum to 52.
+- In the unrelated [July tiling census](https://github.com/eliottcassidy2000/math/blob/d089e52f4a59b9cff95d02e8b1b45df58dde76c0/05-knowledge/results/selfline_sequence_atlas_kps_S128c15.out), the corrected size-five self-converse tiling fiber mass is 52 = 64 − 12.
+- Shared numeral only.
