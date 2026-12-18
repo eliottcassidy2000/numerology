@@ -1,0 +1,7 @@
+# Euler's last-receipt mirror and independent tournament/lattice occurrences
+
+[Seminar source: Euler's last-receipt mirror](https://app.slack.com/archives/C0CR5PHT4LR/p1797556295654199): at append 50 the four mismatches at depths 65, 67, 69 and 71 are 0 versus 2; entering carry 1 erases them on append 51. These are depth, time and height labels, not Hamilton counts.
+
+The [session-197 converse spectrum](https://github.com/eliottcassidy2000/math/blob/13ec264c611d55b938f02aefab29cb7bec6094c2/session197/orbit-wildcard/EVEN_CONVERSE.md) supplies unrelated meanings for 51, 65, 67, 69, and 71. All five occur as exact Hamilton-path counts of self-converse tournaments in the reported bounded census; among these five only 65 can occur at even order, by the global 1 mod 4 restriction (and 65 occurs in the explicit order-eight spectrum). In §1 of that source, 0 is the number of anti-involution-invariant odd directed cycles at even order, 1 is the forced Hamilton-count residue modulo four, and the 2 in the odd-cycle coefficient is the weight attached to a one-cycle collection. Those three readings are not counts of folds, and the congruence is not an expression of the numerical mirror at height 1.
+
+For 50 the independent [Gaussian norm ledger](https://github.com/eliottcassidy2000/math/blob/13ec264c611d55b938f02aefab29cb7bec6094c2/05-knowledge/results/theta_lattice_tournament.out) records N(5−5i)=50. The residue-depth data in the Slack message implies nothing about this norm or the self-converse tournament spectrum.
