@@ -347,3 +347,11 @@ Shared numeral only.
 - **Unrelated archive occurrence:** six visible directions first require aspect threshold √8 in the six-address lattice fan. [Pinned source](https://github.com/eliottcassidy2000/math/blob/2c035de497e953a56b7be9239c218f62542b176a/05-knowledge/results/nemenyi_erdos699_six_address_fan_law_20261211.md).
 
 Shared numeral only; no theorem connecting the occurrences is claimed.
+
+## Phase-erasure counterexample parameter and an unrelated tournament audit
+
+<!-- provenance: slack-equation:1797606984.958129#6 -->
+- [Phase-erasure test](https://github.com/eliottcassidy2000/math/blob/fc45141205e66261707be370f85fb290b0110b07/research/weil-phase-erasure-exact-discrete-convex-cost-test.md): in the explicit counterexample at grid size `10q+6`, 6 is the additive offset.
+- [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/ca16a242a6b065d02e98b0f9839b1274d2eb0538/01-canon/theorems/THM-098-pfaffian-betti-separation.md): At tournament order `n=6`, the archived exhaustive audit separates the two stated nonzero Betti regimes by disjoint Pfaffian value sets.
+
+Shared numeral only; no structural implication.
