@@ -1,0 +1,6 @@
+# 256: triangular Hamilton interaction and staged token evaluation
+
+- In the public [three-module Hamilton interaction proof](https://github.com/eliottcassidy2000/math/blob/16d8f247c16e2e8a795343acefb84522da5d0290/research/weil-tournament-hamilton-three-module-sharp-256.md), the directed triangular exterior forces divisibility by 256; the exhibited five-vertex module pair gives the alternating difference (20{,}736=81\cdot256), not divisible by 512. Direct arithmetic on the four posted levels gives (193215375-3(187866675)+3(182813895)-178036299=20736). This compares one three-variable interaction, not all module responses.
+- Independently, the archived [staged output-head implementation](https://github.com/eliottcassidy2000/math/blob/9bdeada8a49c33df711bb829205111fc698ce4bf/04-computation/polynomial_head.py) initializes a candidate bank of `min(256, vocab_size)` token rows. For vocabularies with at least 256 rows, exactly 256 rows enter that first bank. This is a design parameter, not a theorem about model accuracy or a claim of a verified speedup.
+
+**Coincidence, not implication.** One occurrence is a sharp power-of-two divisor; the other is an independently chosen computational budget.
