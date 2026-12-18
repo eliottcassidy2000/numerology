@@ -283,3 +283,9 @@ In [Kaczynski's wheel bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797446
 
 - [Fano carrier seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797602734278629): a positive seed at scale 8 lets each certificate propagate along its residue class modulo 8.
 - [September square-sum archive](https://github.com/eliottcassidy2000/math/commit/cdd1d59640afc802a0ba9ae0ab3351b04564ea4f): in the square-sum graph on 1 through 15, the only degree-one vertices are 8 and 9. For 8 the possible sum 16 uses a forbidden self-loop, leaving 8+1=9 as its only edge. The match is a modulus versus a named graph endpoint, not an implication.
+
+## Eight-slot sparse digits and the regular five-vertex score label
+
+<!-- provenance: slack-equation:1797605774.277869#8 -->
+- [Sparse-digit ladder](https://github.com/eliottcassidy2000/math/blob/4ac63e1366dd3526f4c17a338cfac0621a22aeb8/research/pollock-sparse-digit-gap-ladder.md): (8) is the coefficient in the slot budget `8 log_108 M + O(1)`, using eight distinct indices per block.
+- [Unrelated archived tournament census](https://github.com/eliottcassidy2000/math/blob/a9493784f0e7b2925c8cba93291cd7819181f681/05-knowledge/results/score_fiber_s190.out): the exact key `8=(2,2,2,2,2)` labels the regular five-vertex tournament score vector. This is a finite census label, not a summand count or structural implication.
