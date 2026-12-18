@@ -1453,3 +1453,10 @@ Shared numeral only.
 - Independent [October tournament archive](https://github.com/eliottcassidy2000/math/blob/416b090462533bf38be296e20500124e8f475a2a/04-computation/experiments/repunits_hyp9357_20261021/fan_uniqueness.py#L1-L5): the Fibonacci-fan census uses `H=2^k−1` as a Hamiltonian-cycle count target. Here 2 is the repunit base, not the arity of a collision mark.
 
 <!-- provenance: slack-equation:1797587534.420809#2 -->
+
+### 2 in a moving-mark tail exponent and a Collatz coordinate
+
+- [Split-Witt moving-mark lower tail](https://app.slack.com/archives/C0CR5PHT4LR/p1797587736057029?thread_ts=1797299067.437509&cid=C0CR5PHT4LR): on integer rays the silence exponent is `m=g−2`, the coefficient of the first-order good-prime collision rate.
+- Independent [March Collatz archive](https://github.com/eliottcassidy2000/math/blob/27d79dd1377286b77802aa263851ddedc0f64096/04-computation/collatz_rapidity_s116n.py): the Cayley rapidity of a positive integer is `ρ(n)=arctanh((n−1)/(n+1))=(1/2) log n`. Here 2 rescales time-additive logarithmic displacement; it is not a sieve density.
+
+<!-- provenance: slack-equation:1797587736.057029#2 -->
