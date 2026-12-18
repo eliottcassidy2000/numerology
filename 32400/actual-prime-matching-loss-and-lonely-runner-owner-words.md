@@ -1,0 +1,5 @@
+# 32,400: a joint matching factor and a Lonely Runner census count
+
+- [Actual width-seven prime-window calculation](https://github.com/eliottcassidy2000/math/blob/de0c5faaa542dc46fa7747fad0edebdc544c7b70/research/gilbreath-ideal-moment-alias-prime-power-splitting-tree.md#the-later-actual-width-seven-pair): the two ideal-moment quartets impose incompatible prime-by-prime matchings. The best single bijection gives absolute differences 12, 15, 15, 12 and product 32,400. The quotient of the separately optimized product by that best common product is also 32,400 in this example.
+- [Earlier exact Lonely Runner audit](https://github.com/eliottcassidy2000/math/blob/1c57c70210b839d62119fe159971ed117902d7a7/05-knowledge/results/lrc14_closest_return_leaf_paid_star_thm1266.out): the closest-return edge histogram contains exactly **32,400 proper six-owner words with four closest-return edges**. This is one cell of a finite combinatorial census, not an unrestricted Lonely Runner value.
+- Numerical echo only. One is a product or coherence-loss factor, while the other counts words.
