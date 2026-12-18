@@ -247,3 +247,9 @@ Seven is one of the four arguments in Lagrange's width-eight dyadic tiling log t
 - New occurrence: For p ≥ 7 two translates of the squares cannot cover the prime wheel. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/fdc9b36522b6d3db89ae0eeeb5b3d0522673b248/abstract-concepts/gilbreath-quadratic-binary-site-infinite-admissible-plateaus.md).
 - Unrelated archive occurrence: the stationary vector of the corrected unit-13 Lonely Runner parity-alias system is (1/7, 1/7, 5/7). [Pinned exact audit](https://github.com/eliottcassidy2000/math/blob/960711975cfb2938e7ab5da7d452978467b4f1a5/05-knowledge/results/lrc14_depth_three_parity_alias_correction_thm2254.out).
 - Shared numeral only; neither statement implies the other.
+
+<!-- provenance: slack-equation:1797565253.895059#7 -->
+
+- In the [width-six Gilbreath moment collision](https://github.com/eliottcassidy2000/math/blob/e1956704f637a89c930e83fc6eb512dca7461033/research/heraclitus-gilbreath-moment-hierarchy-width-five-six.md), 7 is a free cumulative offset in one of the two triples. This is an integer template, not a claim about actual primes.
+- In the unrelated [pinned archive](https://github.com/eliottcassidy2000/math/blob/944fe0536fbcf85ddb5d2b540c837811ed286e22/01-canon/theorems/THM-174-pfaffian-determinant-identity.md), the size-seven computation tests the skew-adjugate square identity for odd tournaments.
+- Shared numeral only.
