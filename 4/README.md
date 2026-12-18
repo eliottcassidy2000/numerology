@@ -580,3 +580,9 @@ Shared numeral only.
 - **Unrelated archive occurrence:** the 64 equivariant nearest-neighbor orientations split into four rotation classes. [Pinned source](https://github.com/eliottcassidy2000/math/blob/7f7ff96be551de558a7f53d910550735aafac252/research/luminet-dodecahedral-tournament-64-orientations-and-sheet-holonomy.md).
 
 Shared numeral only; no theorem connecting the occurrences is claimed.
+
+<!-- provenance: slack-equation:1797606505.697559#4 -->
+- **Petersen energy:** both witness flows give energy 4 at every named contraction. [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797606505697559).
+- **Unrelated archive occurrence:** 4 is the degree of the absolutely irreducible auxiliary curve for the fixed-length narcissistic estimate. [Pinned source](https://github.com/eliottcassidy2000/math/blob/2c035de497e953a56b7be9239c218f62542b176a/research/weil-narcissistic-fixed-length-all-radix-power-saving.md).
+
+Shared numeral only; no theorem connecting the occurrences is claimed.
