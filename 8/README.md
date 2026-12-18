@@ -255,3 +255,10 @@ In [Kaczynski's wheel bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797446
 <!-- provenance: slack-equation:1797576354.041239#8 -->
 - Shared numeral only. The first log-bin deadline compression guarantee bounded capacity loss by δ²/8 nats; the sharper constant was obtained separately. [Pinned bound](https://github.com/eliottcassidy2000/math/blob/e73337bf26ef264e99e4cd217b6c895ae9abd841/research/gilbreath-deadline-capacity-sparse-menu.md).
 - Unrelated archive occurrence: The order-12 two-cycle tournament census has a segment-swap size triple (1,3,8), observed in 932 classes. Here 8 is the length of one of the three segments between changed arcs. [Pinned census](https://github.com/eliottcassidy2000/math/blob/5f8d3c79e51be5514e4a239a28d7950385652ac6/05-knowledge/results/two_cycle_tournaments_gluing_20261104/README.md).
+
+## Quartic verifier example / 8
+<!-- provenance: slack-equation:1797580442.083539#8 -->
+
+- [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797580442083539): 8 is the common parameter in a=b=8 for the quartic-onset bank with one-read gaps.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/31c118ba7e12c021de9912e80764c3641164828f/04-computation/experiments/restore_depth_prereg_20261026.md): 8 is the tournament order in the registered guard experiment; the marked carrier has M=(n−1)(n−2)/2=21 free pairs at n=8. This occurrence uses the exact carrier formula, not the registered restoration-depth prediction.
+- Shared numeral only.
