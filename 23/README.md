@@ -103,3 +103,11 @@
 - Shared numeral only; no theorem connecting the occurrences is claimed.
 
 <!-- provenance: slack-equation:1797609868.894579#23 -->
+
+## Unrestricted four-site chart constant and an independent echo
+
+- The [seminar formula](https://app.slack.com/archives/C0CR5PHT4LR/p1797617724544519) gives `(23/96)n²/log n` as the leading cost of an unrestricted four-site chart bank on consecutive addresses. [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/6694e59ba6d5292b127aa59d690ad3048b5f1d0a/notes/unrestricted-all-prime-four-site-chart-bank-23-over-96.md).
+- [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/663eb4b8a3546949272e0067e1dfaaf0aabce2ec/05-knowledge/results/homotopy_species_23.out): The homotopy archive lists the odd Quillen group K_23(F₂) as cyclic of order 4095=2¹²−1. The 23 is the K-theory degree, not a chart coefficient.
+- Shared numeral only; no proof transfer.
+
+<!-- provenance: slack-equation:1797617724.544519#23 -->
