@@ -71,3 +71,11 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - [Seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797613711299639): The odd affine multiplier 31 gives a maximal minimal ascent obstruction of size 43.
 - [Independent archive](https://github.com/eliottcassidy2000/math/blob/41127e2f7ad39a85c018a5267cc8f0ae619d5c44/04-computation/a000568_n31_verified.txt): 31 is the input order of the A000568 unlabeled tournament enumeration.
 - Shared numeral only; this does not identify either counting mechanism.
+
+
+<!-- provenance: slack-equation:1797632581.247109#31 -->
+## 31: Mersenne fault clock and an exceptional Pell lift
+
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797632581247109): 31 is the number of physical sites in the five-layer Mersenne clock, with 1,240 commuting and 930 carry four-fault patterns invisible to the first two checks.
+- [Archived occurrence](https://github.com/eliottcassidy2000/math/blob/448c0d367e6f68329d1a5986501b5a824730fcec/01-canon/theorems/THM-4656-wall-sun-sun-golden-orbit-explosion.md): 31 is a split Pell Wall–Sun–Sun prime in the archive's finite unit-action census, giving 64 orbits where the ordinary split lift gives 4.
+- Shared numeral, not a transferred theorem. The first 31 is the full site count; the second is the residue characteristic of a prime-square lift. Both suggest testing whether a coarse residue record retains positions, but the two orbit problems are distinct.
