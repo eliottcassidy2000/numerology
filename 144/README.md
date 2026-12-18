@@ -40,3 +40,8 @@ Shared numeral only.
 - **Unrelated archive occurrence:** 144 is the lower bound on the largest gap in the induced rainbow twelve-cycle model. [Pinned source](https://github.com/eliottcassidy2000/math/blob/853c2e16af08ea18fada1beda302bab9ec4eabcc/research/gilbreath-induced-twelve-cycle-forced-middle-gap-bound-144.md).
 
 Shared numeral only; no theorem connecting the occurrences is claimed.
+
+## 144 and 1,440: a marked Collatz return test
+- On a two-halving square-sum mark with an odd predecessor, the exact equation is 7x+1=144v². The [old divisor-sum fiber](https://github.com/eliottcassidy2000/math/blob/ae7c073e864d05be74fed85ba0a2bc164e026a6d/05-knowledge/results/session83_aliquot_divisor_grammar_20261028/CARRIER_AND_144_BRIDGE.md) and the [144-wrap Petersen read](https://github.com/eliottcassidy2000/math/blob/b9cd08d7f8eb0035949191e5927f56954004bbe1/research/collatz-petersen-quarter-phase-144-wrap-sixteen-raw.md) have different observables; the exact transfer is to retain the predecessor of the marked edge, not only its square total.
+- Used as an ordinary-move test budget, 144 cannot contain a twelve-move square gap under the stated minimum-height hypothesis. The [return-product test](https://github.com/eliottcassidy2000/math/blob/a575487bf8bc31ac0f82f3101b8023dc67f7cdf6/research/cauchy-collatz-144-1440-cheap-gap-global-return-charge.md) charges the whole cycle. This is not an open-period exclusion.
+- [Companion 1,440 entry](../1440/README.md).
