@@ -1,0 +1,7 @@
+# 26: seam dimension, a synthetic minimum, and a tiling size
+
+- **Regular-factor seam:** at n=9 the all-anchor quotient has binary dimension 9(9−3)/2−1=26. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/0bcab61219a88574e2e0674ec19881c51747a89e/research/project-zeros-regular-factor-integral-gluing-all-orders.md) · [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797628898741419).
+- **Gilbreath depth 118:** 26 is the minimax loss on the original 24-site synthetic layout bank, not the minimum when re-sieving is allowed after scaling. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/7b507ba10dbe47ef605633d48ef1b924bd365d56/research/littlewood-gilbreath-depth118-resieve-first-unit-optimum.md) · [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797628966240689).
+- **Independent archive occurrence:** at n=26 tiles, the horizontal-first and vertical-first alternating Mondrian strip orders both give perfect squares, with exact minimum grid-side ratio 1200. This is the first size where the note compares the two alternating ladders, not a claim that smaller perfect tilings cannot exist. [Pinned grid-ratio calculation](https://github.com/eliottcassidy2000/math/blob/272aa181326e4f9f3a5f10d6329575b3511ddec4/research/mondrian-two-alternating-ladders-sharp-grid-ratio.md).
+
+These are respectively a quotient dimension, a minimum integer output, and a number of tiles. No common counting identity is asserted.
