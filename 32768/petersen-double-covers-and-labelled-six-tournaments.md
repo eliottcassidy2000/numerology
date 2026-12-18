@@ -1,0 +1,5 @@
+# 32,768: independent choices in repair portfolios and in tournaments
+
+[The Petersen uniform-cover classification](https://github.com/eliottcassidy2000/math/blob/83a05217ca32bf298f04e088245769d45d77a859/research/petersen-uniform-crossing-covers-fifteen-independent-switches.md) finds exactly 32,768 distinct optimal-scheme double covers. There are fifteen tiles; either of two checkerboards in each tile gives the same coverage, independently, and the choices exhaust the double covers in the stated model.
+
+[The archived labelled six-tournament enumeration](https://github.com/eliottcassidy2000/math/blob/853c2e16af08ea18fada1beda302bab9ec4eabcc/04-computation/n6_gaps_verify.py) enumerates the same number, but each independent binary choice is the orientation of one of the fifteen vertex pairs. Both counts literally arise from a 15-dimensional choice cube. That common counting mechanism gives a bijection after selecting an arbitrary matching of the coordinates, but does not identify the Petersen repair readout with tournament isomorphism, arc flips, or the Hamiltonian-count invariant in the enumeration.
