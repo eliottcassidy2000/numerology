@@ -355,3 +355,10 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/ca16a242a6b065d02e98b0f9839b1274d2eb0538/01-canon/theorems/THM-098-pfaffian-betti-separation.md): At tournament order `n=6`, the archived exhaustive audit separates the two stated nonzero Betti regimes by disjoint Pfaffian value sets.
 
 Shared numeral only; no structural implication.
+
+
+<!-- provenance: slack-equation:1797636203.658839#6 -->
+
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797636203658839): with trace 3 and a unit marked entry, six is the least period spacing returning at four binary digits (trace 7 needs only three).
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/a7d7adb006173f345a76107b14901b40c879c7f2/research/erdos242_collision_11_23_sharp_six_floor_20261214.md): six is the sharp minimum number of unordered denominator pairs in the designated first-denominator row of the simultaneous 11/23 Erdős–Straus residue class, attained at prime 383,041.
+- Shared numeral only. The first six is a shortest recurrence return; the second counts inverse-paired divisors in a fixed Egyptian-fraction slice.
