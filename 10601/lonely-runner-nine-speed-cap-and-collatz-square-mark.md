@@ -1,0 +1,6 @@
+# 10,601: a nine-speed measure numerator and a Collatz budget coefficient
+
+- **Archive, 1 July 2026.** The [exact cap ladder, row j=9](https://github.com/eliottcassidy2000/math/blob/dff3bfe394c442226797775198e4908c35ba39d0/05-knowledge/hypotheses/HYP-3837-exact-cap-ladder-nest-decomposition.md#hyp-3837-the-exact-cap-ladder) gives the minimum good-time measure at radius 1/14 over nine-element subsets of {1,...,13} as 10601/114660, attained at {1,2,3,5,7,8,9,11,13}. Here 10,601 is a reduced numerator. The archive computes the caps by exact interval arithmetic and inclusion–exclusion.
+- **New occurrence.** The [selective mod-7 Collatz lift](https://github.com/eliottcassidy2000/math/blob/80636e93b264c30580ac500044fea1e78d0cec06/research/collatz-square-mark-mod7-breaks-the-530-face.md#certificate) proves the necessary cycle inequality 500k+760h ≥ 10601m, with k odd steps, h halvings and m square-sum marks. Here 10,601 is a scaled per-mark price, obtained by charging strict progress on a tight-transition DAG.
+
+**What transfers.** Both calculations must preserve the sites or transitions attaining equality, not just the optimum value. The match of the integers itself gives no map between circular interval measure and cycle cost and does not transfer either bound.
