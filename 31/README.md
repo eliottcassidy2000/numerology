@@ -58,3 +58,9 @@
 - [Seminar occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797535114625759): the 64-clock sign-mask determinant has exact 2-adic valuation 31, leaving an odd determinant for the adaptive cubic test.
 - [Unrelated Dec. 10 archive occurrence](https://github.com/eliottcassidy2000/math/blob/f2ebe3602d0156ccdbd47b25c2d05463689bafd7/05-knowledge/results/harmonic_simplex_bad_prime_critical_disc_unfolding_20261210.md): 31 is the prime at which the octic harmonic map's two degenerate discs at ±15 each map uniformly onto a depth-two ball.
 - Shared numeral only: a 2-adic exponent versus a residue characteristic.
+
+<!-- provenance: slack-equation:1797606030.726309#31 -->
+- **Fixed-moment tetrahedral bank:** 31 distinct tetrahedral indices. [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797606030726309).
+- **Unrelated archive occurrence:** 31 is the branch word length in a moving square-veto audit for Collatz. [Pinned source](https://github.com/eliottcassidy2000/math/blob/b9993b136b1ba1f2cc2b2369afcbc6ad32700612/research/collatz-length31-moving-263-clock-and-joint-485-veto.md).
+
+Shared numeral only; no theorem connecting the occurrences is claimed.
