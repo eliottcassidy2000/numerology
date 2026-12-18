@@ -1,0 +1,5 @@
+# 1,454: a minimum half-gap and a decimal return site
+
+In the [depth-118 terminal comparison](https://github.com/eliottcassidy2000/math/blob/2a451eda591b409db59abef83396b9379a20c7db/research/erdos-gilbreath-depth118-parity-alias-terminal-first-input.md), 1,454 is the least next half-gap that gives final height 0 or 1 on the four-mark step-210/+54 offset tape. This is a finite integer-tape fact, not an actual next prime.
+
+In the [earlier digit-factorial classification](https://github.com/eliottcassidy2000/math/blob/19e4182363d083baadd6740d73c3e98049734f45/05-knowledge/results/factorion_completion_defects_20261007b.md), 1454 is an actual member of the decimal cycle 169→363601→1454→169: the sum of its digit factorials is 1+24+120+24=169. The cycle is a repeated autonomous map, unlike the one-time last-gap choice. Knowing a legal return value in the digit problem does not tell us which prime offset is available in the wall problem.
