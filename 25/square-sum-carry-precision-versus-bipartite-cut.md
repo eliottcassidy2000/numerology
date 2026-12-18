@@ -1,0 +1,3 @@
+# 25: two repairs, opposite ports
+
+[Exact result](https://github.com/eliottcassidy2000/math/blob/98a504d3ac452ddcf76cfd6caf8805b2bdef4f5d/research/hardy-square-sum-25-bipartite-carry-pareto.md): normalized Pascal precision mod 32 selects just the exit from 24 to 1; the cheapest bipartite repair selects the exit to 12. Counting the binary exponent and deletions from the original graph gives the two minimal pairs (5,5) and (6,2). A five-edge cut connects the colorings, but it is not the truncation map. See also [the norm-25 Farey faces](https://github.com/eliottcassidy2000/abstract-structures/blob/078b33e1862c40fccaf4f055cb854fefd151a270/abstract-concepts/hardy-farey-gaussian-length-triangle-gluing.md), which use area 1/2 rather than a carry test.
