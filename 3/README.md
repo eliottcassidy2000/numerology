@@ -838,3 +838,9 @@ Shared numeral only.
 - In the [binary repunit multiplicity formula](https://github.com/eliottcassidy2000/math/blob/f268e3efcc866ecbf454353a1e9fa070a11e6da0/research/riemann-repunit-two-block-central-mass-run-versus-alternation.md), 3 occurs as the denominator 3 in the balanced one-run asymptotic.
 - In the [unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/944fe0536fbcf85ddb5d2b540c837811ed286e22/05-knowledge/results/pfaffian_gap_structure.out), the four-vertex tournament with H=5 and Pf=−1 gives gap Q=3.
 - Shared numeral only.
+
+### 3: Nested deadline penalty and a Collatz return base
+
+<!-- provenance: slack-equation:1797576548.567109#3 -->
+- Shared numeral only. The sharp fixed-ratio nonlattice infimum is 3/[8(log 2)³], with 3 both in the numerator and the entropy exponent. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/6f7c9cd6edd1d59f5802a54c480cae7146c0b68e/research/gilbreath-fixed-ratio-nonlattice-insertion-optimal-infimum.md).
+- Unrelated archive occurrence: The Collatz twisted-transfer near-return test compares 2ᴾ and 3ᑫ, using θ=log₂3. Here 3 is the multiplicative base of the odd-step arithmetic, not a cost exponent. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/105a39bcf319cad73cca5d2e7fca5514efdb7266/01-canon/theorems/THM-4629-twisted-transfer-law-step-count-characters-of-collatz-orbits-hear-the-near-returns-by-congruence-class.md).
