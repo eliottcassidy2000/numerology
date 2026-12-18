@@ -19,3 +19,9 @@
 - **Unrelated archive occurrence:** 45 is the maximum realized Hamiltonian path count at tournament order six. [Pinned source](https://github.com/eliottcassidy2000/math/blob/2c035de497e953a56b7be9239c218f62542b176a/session207/size-spectrum/PROOF.md).
 
 Shared numeral only; no theorem connecting the occurrences is claimed.
+
+<!-- provenance: slack-equation:1797606695.834799#45 -->
+- **Petersen portfolio:** the crossing-to-repair matrix has rational rank 45. [Seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797606695834799).
+- **Unrelated archive occurrence:** 45 is the truncation depth yielding four all-prime admissible height-two paths. [Pinned source](https://github.com/eliottcassidy2000/math/blob/853c2e16af08ea18fada1beda302bab9ec4eabcc/research/gilbreath-gap10-depth45-four-sharp-witnesses.md).
+
+Shared numeral only; no theorem connecting the occurrences is claimed.
