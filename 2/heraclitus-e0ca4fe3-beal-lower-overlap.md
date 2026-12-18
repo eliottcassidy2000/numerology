@@ -1,0 +1,3 @@
+# 2 in 1/2: two independent appearances
+
+The [two-star entropy law](https://github.com/eliottcassidy2000/math/blob/e0ca4fe34e10de52841cec00008dd5dc0acf9ecc/research/singleton-two-star-cover-entropy-limits.md) uses 1/2 nat as the mean of the normalized log fiber for uniformly sampled gap residues. The [archived Beal scalar overlap calculation](https://github.com/eliottcassidy2000/math/blob/79775b78b7478fdcda1b9d63d25ac763d76136fe/research/beal-cayley-node-clock-aliquot-forty-and-general-monodromy.md) instead gets 1/2 as the lower overlap contribution on the dyadic fundamental interval with measure du/u²; the other contribution is 3/20. One is a uniform entropy expectation and the other a geometric overlap term, with no transfer between them.
