@@ -1,0 +1,5 @@
+# 63: sharp offset span, signed-table ladder, and binary support
+
+- [Gilbreath moment observer](https://github.com/eliottcassidy2000/math/blob/78f22f3875ac0b13fc267f57108dfebcfbb97962/research/hardy-gilbreath-width-seven-sharp-span-and-mod-four.md): 63 is the least span with two distinct width-seven apex values after reporting the three pinned offsets, the first three moments, and every comparison sign including ties. Exactly two unordered pairs appear at 63, related by reflection. The values 1 and 7 agree in parity.
+- [Collatz/relabeling session](https://app.slack.com/archives/C0CR5PHT4LR/p1797458440429269): 63=7·3² is the third 7,21,63 rung. The arithmetic identity for the associated pairs is `{(7·3^j−1)/2,(7·3^j+1)/2}`. This recovers {3,4}, {10,11}, {31,32}; it does not explain why the Gilbreath minimum is 63.
+- Binary square and tournament dictionary: the six independent bits of a zero-diagonal 3×3 binary matrix are two three-bit tournament masks. Exactly `2^6−1=63` of the joint masks are nonzero. This has an exact set bijection (the two strict triangles), but no identified action taking those masks to the minimum-span witnesses.
