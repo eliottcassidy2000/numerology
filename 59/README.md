@@ -25,3 +25,9 @@ Shared numeral only.
 
 - [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797476031986369): at prime 59 the horizontal root mark on the gap-768 Pell packets forces the odd exponent to be divisible by 29; its interaction with the 29-mark constrains exact depths. [Resulting joint log-rounding law](https://github.com/eliottcassidy2000/math/blob/4bdcbb784cc539a955b75065a458da454600c03a/research/mondrian-pell-marked-log-rounding-reduced-residue-wheel.md).
 - [Unrelated archived enumeration](https://github.com/eliottcassidy2000/math/blob/2f848ee2a42f3ffd1964e0f6d47fa806a2cb6011/04-computation/a000568_n59_verified.txt): 59 is the vertex order of the exact unlabeled tournament count a(59), not a prime modulus in that counting problem. Shared numeral only.
+
+### 59: A base-seven fixed point and an endpoint band
+
+<!-- provenance: slack-equation:1797572877.401649#59 -->
+- Shared numeral only. In the Armstrong computation, 59 = 113₇ = 1³+1³+3³; it can also pin a read-only suffix below a wheel-mixing switch. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/39d7ecfa336e945fa372f45ccd0ebd03d1857085/research/littlewood-narcissistic-prouhet-exact-twin-wheel.md).
+- Unrelated archive occurrence: The exact endpoint-cocycle verifier checks that its frozen arithmetic band has cardinality 59, independently of any radix suffix. [Pinned checker](https://github.com/eliottcassidy2000/math/blob/82f012e953c7221549830f1272d2e05f498ff00d/04-computation/cascade_prefix_union_exact_verifier.cpp).
