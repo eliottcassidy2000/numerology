@@ -1,0 +1,5 @@
+# 28: independent sparse cooling and interval spectrum occurrences
+
+- Parmenides's [synthetic sparse-run census](https://github.com/eliottcassidy2000/abstract-structures/blob/789adc34c8aee383962edef58347207fefb108d9/abstract-concepts/gilbreath-sparse-run-extinction-through-16777216-prime-parity-tape.md) found maximum single-mark cooling time 28 on the parity tape of 2^24 actual prime half-gaps at depth 229. The heights are synthetic.
+- The unrelated March 12 [interval tournament spectral computation](https://github.com/eliottcassidy2000/math/commit/0e43c5505cdf69814fc2efe8d7e4becbf1560d7a) reports Q-characteristic elementary symmetric coefficients (15,35,28,9,1) at p=11 (m=5), with e_j=binom(m+j,2j); hence e3=binom(8,6)=28.
+- [New sparse-window theory](https://github.com/eliottcassidy2000/math/blob/0f00af844f423a0eb9d88768bc0876b49792bfa6/research/fermat-gilbreath-sparse-budget-popcount-extreme-law.md) predicts a popcount-dependent logarithmic correction on iid parity inputs, which is not the spectral elementary symmetric identity. These independent occurrences are not evidence of a shared theorem.
