@@ -1,0 +1,6 @@
+# 59 in a parity-read price and a lonely-runner endpoint census
+
+- **Gilbreath-derived comparison model.** In the fixed mod-20 bank, the exact cost for distance (D) is `f(D)=ceil(59D/42)` for every nonnegative integer (D). Equivalently a 42-unit increase in required distance adds exactly 59 reads. See the [all-distance ceiling law and replay](https://github.com/eliottcassidy2000/math/blob/d44da444d802ef49b5909a6e0dc2ca107de10ca7/research/gilbreath-mod-twenty-all-distance-ceiling-law.md). This is a readout model, not a bound for the original prime wall.
+- **Independent archived occurrence.** The [fixed-band endpoint-cocycle cascade](https://github.com/eliottcassidy2000/math/blob/82f012e953c7221549830f1272d2e05f498ff00d/01-canon/theorems/THM-4254-fixed-ceiling-band-signed-endpoint-cocycle-cascade.md) has exactly 59 ordered parameter pairs in the specified finite band satisfying its Haar-safe mass threshold of (4/63). The archived theorem lists the pairs and audits their finite rational endpoint checks. This is a census for a scoped lonely-runner subproblem, not a proof of LRC(14).
+
+The first 59 is a cost increment and the second is a finite cardinality. This is a cross-index, not an implication.
