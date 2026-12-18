@@ -1,0 +1,3 @@
+<!-- provenance: slack-equation:1797620739.459029#42 -->
+- [Named shared minus edge](https://github.com/eliottcassidy2000/abstract-structures/blob/c6cfab2eae7f55d84ca74db5e06ae92ddd9aa6d2/abstract-concepts/collatz-144-1440-shortest-join-one-shared-step-square-exit.md): 1283+481=42². [Further two-mark result](https://github.com/eliottcassidy2000/math/blob/c3b86163bd1db37a73c9691ce54605c39ed5b5dc/research/fermat-collatz-minus-square-mark-two-band-exit-and-three-band-seven-step-pell.md).
+- [July Paley bridge](https://github.com/eliottcassidy2000/math/commit/3cb9a3f662390f5416f5346f9964758ebbd131a8): exactly 42 of the 78 pairs on the observer-free AP {1,...,13} have nonunit differences modulo 14. This is a CRT defect count, not a square root.
