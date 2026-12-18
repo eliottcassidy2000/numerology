@@ -51,3 +51,9 @@
 - [Seminar occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797535630680449): 81 is the exact number of systematic three-local reads after deleting two flags from one shore, at distance nine.
 - [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/d89ccb2529539bc88430a072ebb7bc96ef3279ed/research/tournament-simplex-three-ternary-planes-cyclic-13-stabilizer.md): 81 is the common-neighborhood size of the marked dependent nonorthogonal triple in the ternary symplectic projective chart; the independent triple instead has 108 neighbors.
 - Shared numeral only. The archive object does not give the punctured read budget.
+
+### 81: Cyclic board count and a carousel-fiber multiplicity
+
+<!-- provenance: slack-equation:1797573509.105969#81 -->
+- Shared numeral only. The exact blind cyclic budget is 81 boards for three effective groups modulo 9 with arbitrary surviving unit multipliers. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/8cd7f66a37100ab3776e705ecf6a2c95dcaed45f/research/prouhet-blind-cyclic-wheel-unknown-unit-weights.md).
+- Unrelated archive occurrence: In the order-12 carousel line-partner census, the multiplicity histogram has an entry 81:11282, meaning 11,282 partner classes each arise from 81 presentations. [Pinned census](https://github.com/eliottcassidy2000/math/blob/8e6652f7f4f9ade465fdd130fe6c51a6306163e1/04-computation/experiments/carousel_line_partners_20261026_m3.out).
