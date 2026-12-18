@@ -37,3 +37,10 @@ Here too the shared integer does not identify the carriers.
 - [Older Pythagorean tree archive](https://github.com/eliottcassidy2000/math/blob/9da898f637e9c48c726105b7de2331c3130c596f/05-knowledge/results/unit_path_ring_kuratowski_pythagorean_yang_mills_20261018.md): 56 is the long leg of the primitive triple (33,56,65) in the alternating C,A branch from (3,4,5), an exact instance of the near-60-degree Pell family.
 
 Shared numeral only; neither construction gives the other count.
+
+
+<!-- provenance: slack-equation:1797633080.674999#56 -->
+
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797633080674999): 56 signature multisets survive per rotation of the saturated deficiency profile (0,5,5).
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/cbfdb1af52c45e4b945cb45ac076f0d22b5f5339/research/cauchy-square-sum-three-seam-first-root-defect-cycle.md): At k=6 the shortest permitted winding word in the three-seam square-sum argument has length 56. The old board has only 48 non-leaf vertices for it, so that word is not a simple cycle there.
+- Shared numeral only; neither finite check transfers to the other problem.
