@@ -1,0 +1,6 @@
+# 196,608: a Collatz slope and a rooted-tournament census
+In the [144/1,440 first-hit test](https://github.com/eliottcassidy2000/math/blob/1110f3a1a878eda456fd695b47cc00154b327e49/research/littlewood-collatz-144-1440-exact-first-hit-wall.md), 196608=3·2^16 is the slope of the marked minimum m(s)=25339+196608s, not a number of orbit steps. The comparison retains that exact minimum while sweeping the parity prefix.
+
+In the archived [six-vertex relative homology run](https://github.com/eliottcassidy2000/math/blob/b65126477f87476addc619cf3850613a50b4e5ef/05-knowledge/results/beta2_h2rel_n6.out), 196,608 is 6·2^15: all 32,768 labelled six-vertex tournaments, each with one marked vertex. The run checks the relative H₂ formula on those pairs. Here the power of two is the number of arc assignments and the additional factor counts marks after allowing six choices.
+
+These are independent meanings. The marked quantity cannot be inferred from the common factorization. It is useful to check what the test is varying (a root versus a starting integer) before carrying over an enumeration or a threshold.
