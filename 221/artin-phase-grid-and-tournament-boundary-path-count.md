@@ -1,0 +1,4 @@
+# 221: a clock phase grid and a tournament path count
+- [Three-harmonic common-grid clock](https://github.com/eliottcassidy2000/math/blob/7390c8e690f51d00ade71cfd84d9b16bad2111f3/research/artin-three-harmonics-221-phase-positive-clock.md): the mesh has 221 phases; the certified time horizon is 562π/221. The support uses 30 states, so the modulus is not the support size.
+- [Older tournament boundary experiment](https://github.com/eliottcassidy2000/math/blob/96d6a863941698740632680e5f8983a7365522e5/05-knowledge/results/boundary_structure.out): the raw path list in the selected Ω₄ calculation has 221 entries, split as 78 old and 143 new relative to one deleted vertex. The reported Ω₄ dimension is 41, not 221.
+The same integer marks a cyclic phase count and an unrelated raw path count. Neither is a cohomology rank or a shared mechanism.
