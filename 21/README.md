@@ -46,3 +46,11 @@ The arithmetic order-21 board supports the full two-bit isogeny square, unlike t
 <!-- provenance: slack-equation:1797254177.567999#21 -->
 
 - [Euler's guard calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797254177567999) counts 21 directed arcs of Paley(7). The [older harmonic-annulus construction](https://github.com/eliottcassidy2000/math/blob/16244232cc558eb79a50539e80dbde6559bedcb3/research/farey_optimal_sections_harmonic_annuli_20261213.md) independently counts 21 optimal Farey sections. Shared numeral only.
+
+## Gilbreath chain and Collatz root requests
+
+- In the [actual-prime Gilbreath replay](https://github.com/eliottcassidy2000/abstract-structures/blob/0e419047335d335df8b4fd62564afe742234dea8/research/gilbreath-packed-15-phase-fault-prime-chain-through-2999999.md), 21 touching receipts cover 190,819 appends under a single 15-phase-fault budget. [Seminar cue](https://app.slack.com/archives/C0CR5PHT4LR/p1797553533981529).
+- In the unrelated [October Collatz inductive-floor archive](https://github.com/eliottcassidy2000/math/blob/437de6075206ad3b6d638b4ea3af39e0b8871444/05-knowledge/results/collatz_inductive_floor_receipts_20261005.md), at local cap 1, 21 is the number of ROOT-grounded requests alongside 127 checked descent receipts.
+- Shared numeral, not a shared bound or a proof of either conjecture.
+
+<!-- provenance: slack-equation:1797553533.981529#21 -->
