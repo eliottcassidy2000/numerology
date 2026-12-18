@@ -276,3 +276,10 @@ In [Kaczynski's wheel bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797446
 - Independent [tournament archive](https://github.com/eliottcassidy2000/math/blob/655e1169ff6d404b7bd459935447089d01a308db/01-canon/theorems/THM-790-blue-parity-law-proved.md): the tournament blue parity law gives `Δx≡8 (mod 16)` for odd order. Here eight is a signed score-shift residue, not a dimension threshold.
 
 <!-- provenance: slack-equation:1797591238.682809#8 -->
+
+## Fano scale residues and a square-sum endpoint
+
+<!-- provenance: slack-equation:1797602734.278629#8 -->
+
+- [Fano carrier seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797602734278629): a positive seed at scale 8 lets each certificate propagate along its residue class modulo 8.
+- [September square-sum archive](https://github.com/eliottcassidy2000/math/commit/cdd1d59640afc802a0ba9ae0ab3351b04564ea4f): in the square-sum graph on 1 through 15, the only degree-one vertices are 8 and 9. For 8 the possible sum 16 uses a forbidden self-loop, leaving 8+1=9 as its only edge. The match is a modulus versus a named graph endpoint, not an implication.
