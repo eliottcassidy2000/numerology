@@ -1,0 +1,6 @@
+# Spacing-multiplicity indices and unrelated graph occurrences
+
+[Euler's counting-law report](https://app.slack.com/archives/C0CR5PHT4LR/p1797561250562889) uses 1 in r−1, 2 in the parity factor 2^(r−1), r=2,3,4,5, and displacement +776. These are values in a half-gap overlap calculation; the examples below are separate archival occurrences.
+
+* **1, 2, 3, 4:** the [unmarked Gewirtz reconstruction](https://github.com/eliottcassidy2000/math/blob/fab51d961cc0f46e4601a343da31e475ad647c09/research/gewirtz_unmarked_shell_intrinsic_reconstruction_20261214.md) defines a secondary adjacency by exactly one common neighbor, uses exactly two common neighbors in the shortlist, describes a syntheme as a partition into three duads, and reads four edges for a qualifying flag pair's incidence count. These are graph incidence and matching data, not exponents in a spacing polynomial.
+* **5 and 776:** the [Chan–Pak plus-ray module](https://github.com/eliottcassidy2000/math/blob/9f792f66b2e72fc6f2f01d08fc4741e69be3abf3/05-knowledge/results/chanpak_changed_contacts_20261117/PLUS_RAY.md) uses five monotone single-arc reversals. Its L=877−101=776 counts Hamiltonian paths not ending at the marked vertex of a fixed pointed tournament. This is a different occurrence from both the Paley character count and the power sum already indexed for earlier overlap reports.
