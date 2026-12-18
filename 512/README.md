@@ -7,3 +7,11 @@
 Independently, [the archived arithmetic replay](https://github.com/eliottcassidy2000/math/blob/62ae33525df8211fdc979a9fa5b8a6bd241f70ee/04-computation/amm12592_r512_ruleA_D01_boxeph.py) uses the assignment `R,D0 = 512,1` for its Rule A Fibonacci/Lucas floor profile (finite computational setup, not a general result).
 
 Index key: `slack-equation:1797494672.535029#512`.
+
+## 1797610241.945279 / 512
+
+- Current occurrence: 512 candidate even seam triples at width four. [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797610241945279).
+- Unrelated archive occurrence: At tournament order six, 512 is the non-self-converse paired contribution to the 544 isomorphism classes in the metagraph census. [Pinned source](https://github.com/eliottcassidy2000/math/blob/e534d3e271e80e9cecd05ce7a20e43933f183e6e/05-knowledge/results/radix9_64_two_twenty_reports_aliquot_metagraph_20261209.md).
+- Shared numeral only; no theorem connecting the occurrences is claimed.
+
+<!-- provenance: slack-equation:1797610241.945279#512 -->
