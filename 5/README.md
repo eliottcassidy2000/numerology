@@ -452,3 +452,10 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - In the [tame Hasse Smith profile](https://github.com/eliottcassidy2000/math/blob/bd824b3ebf6bed21733e606653c5f2e592b09914/research/witt-many-center-tame-hasse-smith-by-jet-histogram.md), 5 is the last loss in the explicit profile (0,0,1,2,4,5), in units of the common depth.
 - In the unrelated [July Lonely Runner resonance audit](https://github.com/eliottcassidy2000/math/blob/80bab00db2072d099a46dff6d6ed0efd3e1678d0/05-knowledge/results/lrc_gmc2_resonance_unification_deathstar_S102.out), 5 is one of the marked speeds in the Sidon example {1,2,5,11} used to contrast resonance behavior with an arithmetic progression.
 - Shared numeral only.
+
+### 5 in the two-lie code obstruction and in a tournament count
+
+- [Determinant squareclass feedback](https://app.slack.com/archives/C0CR5PHT4LR/p1797587980880049?thread_ts=1797299067.437509&cid=C0CR5PHT4LR): the proposed `[15,8,5]` code would require minimum distance five.
+- Independent [tournament archive](https://github.com/eliottcassidy2000/math/blob/f6817eaba23e582b3f6a0cbddff0fcfdd8d0973f/04-computation/principal_line_s20cp.py): the five-vertex tournament Hamilton-cycle enumeration divides the rooted traversals by five because each cycle has five starting vertices. Here five is the size of a cyclic marking fiber, not a separation between reports.
+
+<!-- provenance: slack-equation:1797587980.880049#5 -->
