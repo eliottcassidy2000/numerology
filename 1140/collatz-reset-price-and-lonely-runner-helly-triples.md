@@ -1,0 +1,6 @@
+# 1,140: a reset price and a Helly census
+
+- [Collatz reset](https://github.com/eliottcassidy2000/math/blob/ff2028fc22975684b25da466193a9173f26b4582/research/collatz-sixth-reset-named-landing-1140-mod64-81.md): 1,140 is an exclusive threshold below which the specified sixth reset cannot reach its named destination. This is not a proved best threshold; the actual first feasible price may be larger. The proof tracks which of 37 named words survive the two local tests, mod 64 and 81.
+- [Earlier Lonely Runner Helly audit](https://github.com/eliottcassidy2000/math/blob/83973c6a756b8381d3c0f84c9b6627941a41f582/04-computation/helly_integer_criterion_klein.py): all 1,140 triples of distinct speeds in 1–20 were checked. This count is exactly C(20,3), the 18th tetrahedral number; the one-dimensional Helly criterion works for a specified common tuple of interval centers, not for an arbitrary selection of three pairwise coincidences.
+
+**Transfer:** retain the word or the center tuple as the common identity while combining tests. A set system can have a passing example for each local condition without having a single example passing all of them. This is a useful under-the-hood comparison with the earlier simplex/polygonal study, not a Collatz argument derived from a tetrahedral count.
