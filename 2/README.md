@@ -1474,3 +1474,10 @@ Shared numeral only.
 - Unrelated [tournament archive](https://github.com/eliottcassidy2000/math/blob/25965fe8d4e374befb84ea01ae69fc9adf5481d1/04-computation/packing_hierarchy.py): the March tournament packing dictionary evaluates the independence polynomial `H=I(Ω,2)` for the verified small orders; 2 weights a selected constituent of an odd-cycle packing rather than counting directions.
 
 <!-- provenance: slack-equation:1797591156.950149#2 -->
+
+### 2 in two-hole completion and in a tournament count
+
+- [Hamming parity completion](https://app.slack.com/archives/C0CR5PHT4LR/p1797591238682809?thread_ts=1797299067.437509&cid=C0CR5PHT4LR): the completion frontier includes `2N−5` and `2N−6`.
+- Independent [tournament archive](https://github.com/eliottcassidy2000/math/blob/9a5098c5b5103bdc100bf0992a221ce233fb25ac/04-computation/n17_alpha2.py): the tournament cycle-collection polynomial has coefficient weights `1,2,4,8,16,32`, with 2 weighting one selected cycle, not doubling the available shore.
+
+<!-- provenance: slack-equation:1797591238.682809#2 -->
