@@ -527,3 +527,9 @@ Shared numeral only.
 
 <!-- provenance: slack-equation:1797545836.599159#4 -->
 - **Shared numeral only.** 4 is the denominator of the higher-rank cap ≤9/4 for the [weighted graphic-code exponent gap](https://github.com/eliottcassidy2000/abstract-structures/blob/6794e8ed06cba2b30fe735961a6fc55561e8d455/research/parity-holder-first-handle-heawood-rigidity.md). Independently, The consecutive-square equation reduces to m(m−4)=0; here the indexed magnitude has the negative sign in the factor. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/a02008f4780ec1ef71e3a828669a729cfcf3757e/05-knowledge/results/9_16_25_braid_zeckendorf_ghost_cycles_euler_density_20261208.md).
+
+## Even-base quadratic sieve covariance / 4
+<!-- provenance: slack-equation:1797553820.293099#4 -->
+- **Current:** The even-base two-digit Armstrong prime read tests 4x²+1. The autocorrelation of forbidden-root collisions includes an exceptional lag factor from t²+4. [Pinned calculation](https://github.com/eliottcassidy2000/math/blob/fa50b80a208a840a1c7fa1a6e96ad93bedeeef68/research/narcissistic-quadratic-normalized-series-five-phase-covariance.md).
+- **Unrelated archive:** The June Holt graph builder uses the conjugation relation b a b⁻¹ = a⁴ in its group of order 27. The exponent is the multiplier of the cyclic subgroup of order nine, not a coefficient of a quadratic prime test. [Pinned implementation](https://github.com/eliottcassidy2000/math/blob/d8b29ef260a7f75e229ee0bc7df9bef0340d868d/04-computation/holt_builder_kpswf5.py).
+- Shared numeral only.
