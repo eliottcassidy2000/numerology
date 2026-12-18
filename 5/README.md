@@ -439,3 +439,10 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - New occurrence: Heraclitus fixes characteristic p = 5 in the example where two order-50 terms cancel and the corrected coordinate has raw order 75. [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/8383e2be21273facf92cdd0b1a78efcfe56d2db1/sources/heraclitus-original-witt-depth-three-local-normal-form.md).
 - Unrelated archive occurrence: The positive widths of the two complete square-sum rail matchings start (5, 120, 2760, 63365, …), from the Pell equation in the proof. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6f9c5d59b0d4a5616397be00f4a08edda15f4d17/05-knowledge/results/first25_spread_target_returns_20261116/QUINTILES.md).
 - Shared numeral only; neither statement implies the other.
+
+<!-- provenance: slack-equation:1797562534.204609#5 -->
+### Periodic quadratic prime-gap plateaus / 5
+
+- New occurrence: The binary-decorated quadratic construction permits an arbitrary positive plateau height at all depths d ≥ 5. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/fdc9b36522b6d3db89ae0eeeb5b3d0522673b248/abstract-concepts/gilbreath-quadratic-binary-site-infinite-admissible-plateaus.md).
+- Unrelated archive occurrence: the stationary vector of the corrected unit-13 Lonely Runner parity-alias system is (1/7, 1/7, 5/7). [Pinned exact audit](https://github.com/eliottcassidy2000/math/blob/960711975cfb2938e7ab5da7d452978467b4f1a5/05-knowledge/results/lrc14_depth_three_parity_alias_correction_thm2254.out).
+- Shared numeral only; neither statement implies the other.
