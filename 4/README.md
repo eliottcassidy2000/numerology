@@ -553,3 +553,10 @@ Shared numeral only.
 - [Unrelated March archive occurrence](https://github.com/eliottcassidy2000/math/blob/0979d968b6d52186e71f026113b8e97042bd8894/05-knowledge/results/tiling_labeled_szele_s286.out): 4 is the last outdegree in the sorted five-vertex score tuple (1, 1, 2, 2, 4). The tabulated class has five directed Hamilton paths. Shared numeral, not an identification of the discriminant with a tournament invariant.
 
 <!-- provenance: slack-equation:1797584010.205449#4 -->
+
+### 4 in the contact-direction exponent and a tournament spectral quotient
+
+- [Saturated eight-cube contact classification](https://app.slack.com/archives/C0CR5PHT4LR/p1797591156950149?thread_ts=1797299067.437509&cid=C0CR5PHT4LR): the direction count is `2^(4−d)`; four is the shore code dimension before intersecting direction spaces.
+- Unrelated [tournament archive](https://github.com/eliottcassidy2000/math/blob/0547dcce6f981ebb15b8449e688113387fca7246/01-canon/theorems/THM-1935-the-invariant-monoid-orbit-dictionary.md): the July orbit-quotient audit places the first cospectral nonisomorphic tournament pair at `n=4`. Here four is a threshold vertex count, not a vector-space dimension.
+
+<!-- provenance: slack-equation:1797591156.950149#4 -->
