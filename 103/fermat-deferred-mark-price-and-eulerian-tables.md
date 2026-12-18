@@ -1,0 +1,3 @@
+<!-- provenance: slack-equation:1797620632.283319#103 -->
+- [Deferred square-gap successor exclusion](https://github.com/eliottcassidy2000/abstract-structures/blob/defe06d647479262bf70ac53e514696dcf916af1/abstract-concepts/collatz-cheap-square-gap-successor-excludes-through-108.md) yields k+h≥13m+103r, conditional on the specified marks in an ordinary cycle.
+- [March Euler graph tables](https://github.com/eliottcassidy2000/math/commit/1bc5169c0a254365ea48232be70e2a018a7248b5): A002854 and A003049 tables each extend to 103 terms. Enumeration horizon, not cost per mark.
