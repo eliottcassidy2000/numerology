@@ -13,3 +13,9 @@
 - [Growing rational parity loop](https://github.com/eliottcassidy2000/math/blob/db6ee2de8d276d38a24d8efd3fa18b351ca0f37f/research/collatz-rational-parity-loops-and-ordered-many-arm-first-joins.md): −3767/139 is the fixed point of the affine return of a marked eleven-step Collatz parity word. The formal fixed point need not be an integer for prescribed positive arms to meet.
 - [Earlier Bernoulli fixed-point study](https://github.com/eliottcassidy2000/math/blob/cddc556154d02dbddef359978ca5d0957a8e6799/07-reflections/bernoulli-fixed-point.md): 139 is a prime factor of 1807=13·139 and fails the divisor admission test 138∣1806 (the remainder is 12). It enters the arithmetic product test as a candidate, not a dynamical fixed-point denominator.
 - Shared numeral only; no mathematical implication is claimed.
+
+<!-- provenance: slack-equation:1797599026.021909#139 -->
+### Minimal six-return hub obstruction
+
+- **Hub occurrence:** 139 is a member of the minimal inconsistent prime bank {139,193,199}. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797599026021909) · [Pinned replay](https://github.com/eliottcassidy2000/math/blob/5ba221c4bb3b8310c4b0508476c79d98aa8f633c/research/gilbreath-hub-minimum-prime-banks-depth4-7-decision-diagram.md).
+- **Unrelated archive occurrence:** In the archived E₇ heptagon classification, two complementary classes have 139 entries each (139=139). [Pinned source](https://github.com/eliottcassidy2000/math/commit/ebe6716654ab961c7a5c465630560bec9d6a6214).
