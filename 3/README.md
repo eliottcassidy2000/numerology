@@ -820,3 +820,9 @@ Shared numeral only.
 - **Current:** 3 is the denominator in the growing-modulus exponent 2/3. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/48982a91cd4d77966855374798aa420f7e254822/research/twin-chowla-sharp-lag-uniform-primitive-gate-range.md). The growing-modulus result measures incidence, not signed cancellation.
 - **Unrelated archive:** The grid fixture census reports fields=3 for the unit 1×3 strip, with n=10 fence segments. [Pinned source](https://github.com/eliottcassidy2000/math/blob/b3c0c86fda36deb1d574fafc4e3c4f1091afd2cd/05-knowledge/results/procgen_smallgraph_20260926.out).
 - Shared numeral only.
+
+## Exact Gilbreath edge-register collision / 3
+<!-- provenance: slack-equation:1797553759.136979#3 -->
+- **Current:** After the same actual half-gap append, the outgoing maximum/last-depth pairs are (4,3) and (3,0), despite matching old registers, full old edge parity, and both apex values. The numeral 3 is a depth in one pair and a height in the other. [Pinned prime replay](https://github.com/eliottcassidy2000/math/blob/0bc58ff7fa31d05852815c3bbade2087f474af24/research/gilbreath-two-register-exit-not-autonomous-actual-primes.md).
+- **Unrelated archive:** The September Collatz dip-spectrum atlas identifies the rate tilt as λ* = log₃(1/log₂(3/2)), from the stationary equation for the two-branch exponential average. Here 3 is a logarithm base and an arithmetic factor, not a boundary address. [Pinned source](https://github.com/eliottcassidy2000/math/blob/b1bcb1b8c300b51bbbc46c8acffe12c0c344617d/05-knowledge/results/collatz_dipspectrum_20260926_entropy_curve.md).
+- Shared numeral only.
