@@ -58,3 +58,9 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797461440.212439#47 -->
+
+<!-- provenance: slack-equation:1797598884.184449#47 -->
+### First physical word in an eight-return wheel witness
+
+- **Hub occurrence:** 47 is the first zero-based word ID in (47,81,101,101,59,106,93,104), which passes the depth-eight individually permissive prime bank. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797598884184449) · [Pinned endpoint check](https://github.com/eliottcassidy2000/math/blob/b7268a506245af7d0c26b4ffc94a8a1e2b167987/research/gilbreath-hub-depth8-10-full-bank-reentry.md).
+- **Unrelated archive occurrence:** The March inverse-Euler computation for the A246107 diagonal extended the range to n=47. [Pinned computation](https://github.com/eliottcassidy2000/math/commit/3cab5e3b2ac11c6dc908db73baa5e53cb200b4fb).
