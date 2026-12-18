@@ -1,0 +1,5 @@
+# 15: a strict Gilbreath wheel and a near-optimal runner window
+
+- For Weil's specific width-nine moment-collision family with the final unit slide, the two marked prime patterns are jointly admissible exactly when `15 | M`, where M is the common offset dilation. The undilated marked union fills the residues mod 3 and mod 5; the other wheels introduce no further condition. This is not a prime-realization claim. [Pinned construction](https://github.com/eliottcassidy2000/math/blob/13df7f427af06e65d4e4bf16cede15c4748586dc/research/weil-gilbreath-width-nine-strict-five-moment-unit-apex.md).
+- For the independently derived two-window runner law with coprime ratio A/B=3/2, the stated exact interval description applies at tolerance `0 ≤ ε < 1/15`: this is ((B/A)/(2(A+B))). [Pinned runner calculation, section 2](https://github.com/eliottcassidy2000/math/blob/52e108f2aff6e97eb3e2ee158f2fb4073dc1ad8f/05-knowledge/results/aliquot_mahler_exponent_sieve_20261130/README.md#2-exact-near-optimal-runner-windows).
+- Shared integer only: no implication between the local prime wheel and this real tolerance.
