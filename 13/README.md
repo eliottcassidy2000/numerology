@@ -160,3 +160,11 @@ The unrelated March circulant experiment reports an empirical positive correlati
 **Shared numeral only.** In the conditional reconstruction at degree 60/13 the prime cells have critical length X^(17/30); the endpoint prime lower bound remains unproved in the note. [Pinned derivation](https://github.com/eliottcassidy2000/math/blob/90d94b52ddc9af57468c8a9a4e283567d32b66a8/research/hardy-selberg-critical-sampling-endpoint-schur.md).
 
 Unrelated occurrence: The corrected circulant chart at n = 13 uses step set {1,2,3,4,5,6}; using all quadratic residues modulo 13 instead makes a digraph, not a tournament, because the residue set contains opposite steps. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/c41e3a06224915595d73d83133a333a4fffdb088/04-computation/nonham_vanish_n13_corrected.py).
+
+## 1797610734.407759 / 13
+
+- Current occurrence: 13 is the exponent in the local Euler-product correction bound 2⁻¹³. [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797610734407759).
+- Unrelated archive occurrence: The Pythagorean-twisted hourglass census lists (5,12,13) as a lifted triangle; 13 is its hypotenuse. [Pinned source](https://github.com/eliottcassidy2000/math/blob/f155940d12450601fafa2629b551b0abe7a84114/05-knowledge/results/pythagorean_hourglass_census_tower_20261025.md).
+- Shared numeral only; no theorem connecting the occurrences is claimed.
+
+<!-- provenance: slack-equation:1797610734.407759#13 -->
