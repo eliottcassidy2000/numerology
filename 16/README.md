@@ -188,3 +188,10 @@ The March five-vertex tournament path formula has constant summand 120/16 before
 - Unrelated [tournament archive](https://github.com/eliottcassidy2000/math/blob/9a5098c5b5103bdc100bf0992a221ce233fb25ac/04-computation/n17_alpha2.py): in the order-17 tournament computation the type `3+3+5+5=16` uses sixteen vertices, leaving one outside the four disjoint cycles. Here 16 measures support, not a boundary increment.
 
 <!-- provenance: slack-equation:1797587842.635719#16 -->
+
+## Width-39 transport and a Kaprekar radix
+
+<!-- provenance: slack-equation:1797602126.200089#16 -->
+
+- In the [ordered distance tuple](https://app.slack.com/archives/C0CR5PHT4LR/p1797602126200089), 16 is the order-four lower bound in that certificate; 18 was established in a subsequent certificate.
+- Independently, the [older Kaprekar calculation](https://github.com/eliottcassidy2000/math/commit/e89779b8236a0820b2b4a718ae8919429fc995fe) takes radix \(b=16\): the two-digit gap map \(g\mapsto |2g-17|\) has cycle \(3,11,5,7,3\). The match is between a distance bound and a digit radix, not an implication.
