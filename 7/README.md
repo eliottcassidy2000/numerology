@@ -259,3 +259,9 @@ Seven is one of the four arguments in Lagrange's width-eight dyadic tiling log t
 <!-- provenance: slack-equation:1797569824.436059#7 -->
 - Shared numeral only. Numerator 7 in the limiting central carry fraction 7/36 for one singleton run and three growing runs. [Pinned carry note](https://github.com/eliottcassidy2000/abstract-structures/blob/2516b3e06b6a1fd6919903f9ea63b9e4a3382229/abstract-concepts/repunit-central-carry-one-short-run-exact-limit.md).
 - Unrelated archive occurrence: The pinned-triangle energy identity was audited on the circulant tournament order list beginning at p=7. Here 7 is a vertex count in the finite audit, not a carry coefficient. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/55adc78f5d73ef4e9aebb2b9b2317e4ef57e5ac4/05-knowledge/hypotheses/HYP-1804-j3-energy-axis.md).
+
+<!-- provenance: slack-equation:1797605774.277869#7 -->
+- **Pollock interval ladder:** 7 log₆₉.₅ M uses 7 as a slot count. [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797605774277869).
+- **Unrelated archive occurrence:** at depth nine, 7 is a marked start in the optimal 14-return packing schedule. [Pinned source](https://github.com/eliottcassidy2000/math/blob/9c49adda362c61a793c15657eff560b747bae533/research/gilbreath-hub-exact-depth-eight-nine-packing-densities.md).
+
+Shared numeral only; no theorem connecting the occurrences is claimed.
