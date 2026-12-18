@@ -53,3 +53,10 @@
 The unrelated October Kepler-polygon calculation lists 17 among the observed record values of the least polygonal order N_min for runner pairs (1,m). [Pinned archive](https://github.com/eliottcassidy2000/math/commit/96fddc0b3a4128c5219a58cd177b8c0229a16b70)
 
 <!-- provenance: slack-equation:1797446099.759719#17 -->
+
+## 17: the critical Selberg sampling estimates
+
+<!-- provenance: slack-equation:1797610177.153939#17 -->
+**Shared numeral only.** In the conditional reconstruction at degree 60/13 the prime cells have critical length X^(17/30); the endpoint prime lower bound remains unproved in the note. [Pinned derivation](https://github.com/eliottcassidy2000/math/blob/90d94b52ddc9af57468c8a9a4e283567d32b66a8/research/hardy-selberg-critical-sampling-endpoint-schur.md).
+
+Unrelated occurrence: The archived n=7 exact coefficient computation uses the constant term −17/4 in its formula for w₀, verified by the script on the checked tournament family. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/5c9acb587273c8e5bf62c2620b713070094ee1a8/04-computation/w0_n7_exact_v2.py).
