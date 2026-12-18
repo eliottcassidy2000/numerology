@@ -55,3 +55,9 @@ Shared numeral only.
 - The fixed order-13 orientation gauge needs 28 individual pins to correct one wrong pin after trusted cube reads. [Seminar note](https://app.slack.com/archives/C0CR5PHT4LR/p1797297354742179).
 - Unrelated archive occurrence: exactly 28 connected covers of the named Ogg graph component have full S₃ monodromy, up to isomorphism over the fixed base. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/ae0d58b49f207751effc3997adcf3026ff04e11c/05-knowledge/results/cubic_ogg_cycle_ports_20261130/OGG.md).
 - Shared numeral only.
+
+<!-- provenance: slack-equation:1797595017.512909#28 -->
+### Numerator of a three-tone clock horizon
+
+- **Clock occurrence:** Littlewood's common-grid construction kills all mixed characters at δN=28π/11. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797595017512909) · [Pinned certificate](https://github.com/eliottcassidy2000/math/blob/b73928a86aa778b2146feb054533c85a83e5a928/research/littlewood-artin-three-harmonics-33-phase-certified-clock.md).
+- **Unrelated archive occurrence:** The archived seven-vertex tournament path f-vector has alternating count 7−21+42=28. This is the alternating count in that reflection, not a clock state count. [Pinned source](https://github.com/eliottcassidy2000/math/blob/78491270f42b93755e63ad6447989b3f32a3af24/07-reflections/seven-twenty-one-forty-two.md)
