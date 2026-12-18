@@ -41,3 +41,8 @@ Shared numeral only.
 
 <!-- provenance: slack-equation:1797559019.778129#29 -->
 - **Shared numeral only.** In the [sharp width-eight Gilbreath observer](https://github.com/eliottcassidy2000/math/blob/4978bf4cb6b88c9618a4145887abcff1c7d29905/research/gilbreath-width-eight-fixed-cap-and-bounded-lookahead-staircases.md), 29 occurs in the winning alternating-parity probe word (29,8,17,10,29,16,7). In an unrelated [March tournament enumeration](https://github.com/eliottcassidy2000/math/commit/fccde21cdb9d1a76dfb64da84b9272548581f197), 29 is a reported lower bound for the number of Hamiltonian paths at n=7 in the enumerated K₆−2e subclass. The two uses are a probe height and a path-count bound, respectively.
+
+
+<!-- provenance: slack-equation:1797613672.748349#29 -->
+- [Hadamard's skipped-terminal alias](https://github.com/eliottcassidy2000/math/blob/48003eac53d23558faa036ae466bfccad1f8fa37/research/gilbreath-prime-terminal-aliases-all-dyadic-precision-mixed-ledger.md) has apex 29 in place of 1 at the genuine prefix ending 139991, upon appending 153059 instead of 139999. Difference 28 is seven multiples of 4.
+- [July HYP-7955](https://github.com/eliottcassidy2000/math/commit/42dc07e9b4e53eb3cdf3192f9b702845670c3500) reports a perfect seven-danger-AP tiling at p=29, and the minimum is nine for the next tested prime p=43. This is an independent finite Lonely Runner coverage measurement, not a prime-gap claim. The seven units of modular excess in the alias and the seven APs in the tiling are different carriers; both motivate checking exact capacity and not just a total count.
