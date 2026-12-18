@@ -862,3 +862,10 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - Unrelated archive occurrence: [November two-port transitive tournament transfer](https://github.com/eliottcassidy2000/math/blob/7297af7bf922cc49e713c1861f82648ed95dcdce/04-computation/experiments/seam_gadget_density_20261104/transitive_two_port.py#L4-L8) has exact H-row `(1, −[u=k−1], 2^(k−1−u))`. Here the first 1 is the coefficient transferring the incoming H coordinate, not a forest weight.
 
 <!-- provenance: slack-equation:1797587297.309509#1 -->
+
+### 1 in two-hole completion and in a tournament count
+
+- [Hamming parity completion](https://app.slack.com/archives/C0CR5PHT4LR/p1797591238682809?thread_ts=1797299067.437509&cid=C0CR5PHT4LR): the full one-shore size is `N=2^(d−1)/d`; one removes a parity bit before taking the packing quota.
+- Independent [tournament archive](https://github.com/eliottcassidy2000/math/blob/416b090462533bf38be296e20500124e8f475a2a/04-computation/experiments/repunits_hyp9357_20261021/fan_uniqueness.py): the Fibonacci-fan cycle census reads `H=2^k−1`. Here subtracting one gives a Mersenne cycle-count target, not a dimension reduction.
+
+<!-- provenance: slack-equation:1797591238.682809#1 -->
