@@ -1,0 +1,6 @@
+# 13: exact Witt tensor terms versus a Collatz controller coefficient
+
+- **Witt product carry.** At digit degree m=8 with t=4 positive-degree factors, the exact rank formula (t−1)(m−t)+1 gives 13 terms. The limiting formula needs five; those five are not an exact decomposition at the collapsed point. [Exact and border-rank calculation](https://github.com/eliottcassidy2000/math/blob/ddd51ebf32ce55ac7bd9b835f70d38db5be7fe4d/research/littlewood-witt-product-carry-exact-higher-tensor-rank.md).
+- **Independent Collatz occurrence.** The archived variable-length controller on the negative inverse tree produces a ternary-unit block with 6E−13h+φ(y)≤φ(x), where E counts shortcut steps and h counts odd inversions. Telescoping gives the constructive upper rate 13/6 with 23 known ternary digits. The result is not a lower bound or a claim about the unrestricted positive Collatz dynamics. [Pinned controller and exact replay](https://github.com/eliottcassidy2000/math/blob/8928774afdb8d83ffb75d343017621b3811dfb88/research/collatz-negative-tree-variable-length-thirteen-sixths-policy.md).
+
+This equality is a coincidence: a tensor decomposition length is not a coefficient in a dynamical stopping-time budget.
