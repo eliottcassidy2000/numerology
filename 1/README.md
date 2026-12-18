@@ -835,3 +835,9 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - In the [fixed-histogram selector](https://github.com/eliottcassidy2000/math/blob/2a5113782edfa2fc00830d4f7ad107955237a256/research/weil-hardy-littlewood-fixed-histogram-periodic-wheel-cube-and-mass.md), 1 is subtracted in the exact divisibility condition m | b^j−1.
 - In the unrelated [October Collatz trajectory audit](https://github.com/eliottcassidy2000/math/blob/f38a9fb64a372a0340dfac241c3d1d4b951f5ac7/05-knowledge/results/preprint_connections_checks_20261017.out), the signed magnitude −1 is the base in the checked character identity (−1)^σ_T(n) = ∏(u/3) along a shortcut orbit.
 - Shared numeral only.
+
+### 1: A string resolvent and a square-sum root address
+
+<!-- provenance: slack-equation:1797576803.312719#1 -->
+- Shared numeral only. The inverse trace uses the transformed squared correlation λ/(1−λ); the constant 1 is the resolvent shift. [Pinned inverse](https://github.com/eliottcassidy2000/math/blob/8c91bbc9870e2259108ddeb437811e14ce2ece8f/research/gilbreath-deadline-string-three-trace-inverse.md).
+- Unrelated archive occurrence: The square-sum ternary depth decoder separates the root address (1,3) from its positive-depth quadratic branches. Here 1 is the first coordinate of the fixed seed. [Pinned decoder](https://github.com/eliottcassidy2000/math/blob/a13180d984378ae72c217c09ee4acc53b21e7c79/05-knowledge/results/chanpak_graceful_ternary_20261115/DISCRIMINANT.md).
