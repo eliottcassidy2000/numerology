@@ -1,0 +1,5 @@
+# 4,096: distinguishable buffers and the exact modulus for one signed word
+
+The [row-twelve prime-parity test](https://github.com/eliottcassidy2000/math/blob/aada3b88fd3dc79c2f11c696670594f6aec6c5bc/research/gilbreath-row-twelve-4096-buffer-classes-pair-specific-futures.md) distinguishes all 4,096 buffer classes via pair-specific futures on the tested tape. This proves a lower bound for compressions of the exact-lookahead shift register, not for all history-dependent machines at width twelve.
+
+The unrelated [December golden two-mirror calculation](https://github.com/eliottcassidy2000/math/blob/663eb4b8a3546949272e0067e1dfaaf0aabce2ec/05-knowledge/results/petersen_golden_seams_20261203/ARITHMETIC.md) uses 4,096 as the modulus of the signed Collatz scalar starting congruence for one circuit of the word at −17. Eleven halvings plus oddness of the endpoint require one more bit. This is an integer congruence for a fixed word, not a count of independent Collatz states. The common binary width suggests trying to retain carry data in a two-ended read, but the finite prime-tape separator gives no Collatz orbit theorem.
