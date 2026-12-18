@@ -28,3 +28,10 @@
 - Shared numeral, not an identification of an arithmetic invariant with the loop rank.
 
 <!-- provenance: slack-equation:1797538963.684199#42 -->
+
+## Oriented square exit and the Bernoulli denominator
+
+- The [seminar exit](https://app.slack.com/archives/C0CR5PHT4LR/p1797614216890279) is `1685 + 79 = 42²`, with the left label actually mapping to the right on the plus rail. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/fad0a42191c29b810309febf88ad00426e0e1141/research/collatz-two-mark-square-sum-exits-sharp-signed-classification.md).
+- In the unrelated [March Bernoulli computation](https://github.com/eliottcassidy2000/math/blob/c7b590f155d03b51bb3c91250d7a6e3e3a3738bd/04-computation/bernoulli_42_s116n.py), `B_6=1/42`. Von Staudt–Clausen uses the primes 2, 3, 7, exactly those whose predecessor divides 6. Here 42 is the denominator of a rational invariant, not an orbit label.
+
+<!-- provenance: slack-equation:1797614216.890279#42 -->
