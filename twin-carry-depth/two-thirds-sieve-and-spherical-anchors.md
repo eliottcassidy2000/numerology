@@ -1,0 +1,5 @@
+# The two-thirds exponent and a spherical two-thirds
+
+[Euler's pointwise subpower carry estimate](https://github.com/eliottcassidy2000/math/blob/0e6d8459306f46666c077c6ecce3ff2192eb66c7/research/hardy-littlewood-subpower-short-window-carry-normalization.md) uses γ>2/3 for twins when log H=(log X)^γ. The index is a sufficient balance from a three-form upper sieve. [The signed-pool reduction](https://github.com/eliottcassidy2000/math/blob/82d1d2c4d2312f1200ed395e01791baf576b8a68/research/hardy-littlewood-logarithmic-windows-single-signed-carry-pool.md) avoids that pointwise threshold by changing the required kind of information to a translated logarithmic mean, not by meaninglessly setting γ=0 in the pointwise inequality.
+
+The [older spherical/Platonic audit](https://github.com/eliottcassidy2000/math/blob/9f52b740e18438cfd426c80cc55d88c4c79d90b6/05-knowledge/results/platonic_primes_s90bm.out) has the literal 2/3 as 1/3+1/3 in the tetrahedral Schläfli type {3,3}, compared against 1/2 to decide spherical versus flat or hyperbolic. This is an unrelated geometric fraction, not a substitution for the logarithmic sieve exponent.
