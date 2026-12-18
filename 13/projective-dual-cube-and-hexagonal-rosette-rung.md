@@ -1,0 +1,7 @@
+# 13: independent marked-frame, prime-wheel and lattice occurrences
+
+- In the [depth-six gap-cap-100 saturated-window wheel](https://github.com/eliottcassidy2000/abstract-structures/blob/55d4952f42f691abfbfbde1232e98ae43b2bf05d/abstract-concepts/gilbreath-depth-six-gap100-full-phase-wheel-cap.md), adding prime 13 leaves the named 17-gap masks on four height pairs. They are admissible candidates, not actual runs.
+- [New marked-frame repair](https://github.com/eliottcassidy2000/absolute-shtuka/blob/41d933ae099fb93c4fda66d332f51acc2685d85e/sources/fermat-all-prime-projective-one-erasure-dual-cube-optimum.md): coefficient rank 9 needs exactly 13 named covectors for an all-prime one-erasure projective frame (dual rank 4; 9+4≤15 and 9+3>7). Also rank three projective distance five needs exactly 13 marks.
+- Independent archive: [Moser ladder Gauss-circle corollary](https://github.com/eliottcassidy2000/math/commit/f03a5eab443eb242df1e9f007382c1795fbf6028) has a record rosette rung at t=13 with 24 unit directions, from 12+r_E(13)=12+12 in the stated ladder model. This uses the splitting of 13 in the Eisenstein lattice, not binary matroid deletion or wheel admissibility.
+
+Shared numeral only; none of these exact counts implies either other mechanism.
