@@ -262,3 +262,10 @@ In [Kaczynski's wheel bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797446
 - [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797580442083539): 8 is the common parameter in a=b=8 for the quartic-onset bank with one-read gaps.
 - [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/31c118ba7e12c021de9912e80764c3641164828f/04-computation/experiments/restore_depth_prereg_20261026.md): 8 is the tournament order in the registered guard experiment; the marked carrier has M=(n−1)(n−2)/2=21 free pairs at n=8. This occurrence uses the exact carrier formula, not the registered restoration-depth prediction.
 - Shared numeral only.
+
+### 8 in the two-lie code obstruction and in a tournament count
+
+- [Determinant squareclass feedback](https://app.slack.com/archives/C0CR5PHT4LR/p1797587980880049?thread_ts=1797299067.437509&cid=C0CR5PHT4LR): the proposed `[15,8,5]` code would encode eight native bits.
+- Independent [tournament archive](https://github.com/eliottcassidy2000/math/blob/1038f495ca33ed0db1723e4d891c3cbdbbc130fd/07-reflections/interleaved-staircase-binary-grid.md): the interleaved staircase at `n=2k=8` yields 16 different tournament isomorphism classes. Here eight is the vertex set, not an information dimension.
+
+<!-- provenance: slack-equation:1797587980.880049#8 -->
