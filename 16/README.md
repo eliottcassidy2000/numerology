@@ -181,3 +181,10 @@ The March five-vertex tournament path formula has constant summand 120/16 before
 
 <!-- provenance: slack-equation:1797545836.599159#16 -->
 - **Shared numeral only.** 16 is the numerator of the sharp torus ratio 16/7 for the [weighted graphic-code exponent gap](https://github.com/eliottcassidy2000/abstract-structures/blob/6794e8ed06cba2b30fe735961a6fc55561e8d455/research/parity-holder-first-handle-heawood-rigidity.md). Independently, The neighboring-swap identity uses the amplitude parameter 16, with Zeckendorf address 16=F₇+F₄. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/a02008f4780ec1ef71e3a828669a729cfcf3757e/05-knowledge/results/9_16_25_braid_zeckendorf_ghost_cycles_euler_density_20261208.md).
+
+### 16 as a boundary displacement and a cycle packing size
+
+- [Finite-wheel mask-preserving repair](https://app.slack.com/archives/C0CR5PHT4LR/p1797587842635719?thread_ts=1797200239.324729&cid=C0CR5PHT4LR): the endpoints move by `16z_i`. For eight gaps, the common even increment sums to that physical scale.
+- Unrelated [tournament archive](https://github.com/eliottcassidy2000/math/blob/9a5098c5b5103bdc100bf0992a221ce233fb25ac/04-computation/n17_alpha2.py): in the order-17 tournament computation the type `3+3+5+5=16` uses sixteen vertices, leaving one outside the four disjoint cycles. Here 16 measures support, not a boundary increment.
+
+<!-- provenance: slack-equation:1797587842.635719#16 -->
