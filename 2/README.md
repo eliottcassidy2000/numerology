@@ -1425,3 +1425,10 @@ Shared numeral only.
 <!-- provenance: slack-equation:1797573719.314639#2 -->
 - Shared numeral only. The nonzero dying-mask weight bound on dyadic lengths is L/2^floor(log₂ D). [Pinned proof](https://github.com/eliottcassidy2000/math/blob/4fe69430fc5aee8bdca41ed50821451c19f2feb2/research/hardy-gilbreath-cap-two-extreme-run-minimum-weight.md).
 - Unrelated archive occurrence: At the signed evaluation point x=−2, the odd-cycle incompatibility polynomial of a tournament equals a reciprocal determinant quotient in the nilpotent vertex algebra. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/d6d9df2f24ad66bc5274157714802923bda12c18/01-canon/theorems/THM-467-negative-ocf-evaluation.md).
+
+## Bounded-edit description family / 2
+<!-- provenance: slack-equation:1797580238.573979#2 -->
+
+- [Seminar expression](https://app.slack.com/archives/C0CR5PHT4LR/p1797580238573979): 2 is the base in L=⌊log₂ Q⌋ and the factor in the generator cutoff 2Q.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/50435ca181a7f210909b9f7d010efd02bb05fa38/05-knowledge/results/modular_789_bridge_20261116/WHEEL_AND_COVERS.md): 2 is the dyadic iteration base in the rational Collatz return denominator D=2^b−3^a for a prescribed parity word.
+- Shared numeral only.
