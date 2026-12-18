@@ -253,3 +253,9 @@ Seven is one of the four arguments in Lagrange's width-eight dyadic tiling log t
 - In the [width-six Gilbreath moment collision](https://github.com/eliottcassidy2000/math/blob/e1956704f637a89c930e83fc6eb512dca7461033/research/heraclitus-gilbreath-moment-hierarchy-width-five-six.md), 7 is a free cumulative offset in one of the two triples. This is an integer template, not a claim about actual primes.
 - In the unrelated [pinned archive](https://github.com/eliottcassidy2000/math/blob/944fe0536fbcf85ddb5d2b540c837811ed286e22/01-canon/theorems/THM-174-pfaffian-determinant-identity.md), the size-seven computation tests the skew-adjugate square identity for odd tournaments.
 - Shared numeral only.
+
+### 7: Central repunit carry and an unrelated archive occurrence
+
+<!-- provenance: slack-equation:1797569824.436059#7 -->
+- Shared numeral only. Numerator 7 in the limiting central carry fraction 7/36 for one singleton run and three growing runs. [Pinned carry note](https://github.com/eliottcassidy2000/abstract-structures/blob/2516b3e06b6a1fd6919903f9ea63b9e4a3382229/abstract-concepts/repunit-central-carry-one-short-run-exact-limit.md).
+- Unrelated archive occurrence: The pinned-triangle energy identity was audited on the circulant tournament order list beginning at p=7. Here 7 is a vertex count in the finite audit, not a carry coefficient. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/55adc78f5d73ef4e9aebb2b9b2317e4ef57e5ac4/05-knowledge/hypotheses/HYP-1804-j3-energy-axis.md).
