@@ -169,3 +169,10 @@ July's separate Lonely Runner argument has a terminal rank 12 target for bounded
 - **Current:** At p=5 and N=12, the marked two-grade logarithmic lift has exact minimum coefficient heights on three axes. Here 12 is the truncation degree. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/c441e743fac95b89b926b87415efb4de5a84de89/research/project03-exact-height-two-grade-integral-witnesses.md).
 - **Unrelated:** The June Lonely Runner Gram audit includes the exact matrix-size input N=12 for its Toeplitz eigenvalue test. The eigenvalues in that output are numerical; the dimension is not. [Pinned archival output](https://github.com/eliottcassidy2000/math/blob/7f83a45fe9f53f3ceeb9b695bc7286b622a94c93/05-knowledge/results/lrc14_route_G_gram_pd.out).
 - Shared numeral only.
+
+## Kummer character penalty and recurrence difference
+
+- [Slack occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797583976877429): for support {2,3,5}, the marked-character penalty occurs exactly when `12 | m`. The order exposed on 3 is then at most `m/2`.
+- [Unrelated March archive occurrence](https://github.com/eliottcassidy2000/math/blob/2f00a40de4ca00cd5fd56fa906716ceb722fb497/05-knowledge/results/tau_and_360.out): at the common index 12 the tabulated recurrence values differ by `T(12)−F(12)=504−144=360`, where T and F are the Tribonacci and Fibonacci sequences with the archive's indexing. Shared integer, distinct mechanism.
+
+<!-- provenance: slack-equation:1797583976.877429#12 -->
