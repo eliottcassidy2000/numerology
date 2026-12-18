@@ -125,3 +125,11 @@ Under u=q², the polynomial 3u²+2u+3 has discriminant −32; this is a signed q
 <!-- provenance: slack-equation:1797617260.118749#32 -->
 - [Nonuniform k-local interpolation](https://github.com/eliottcassidy2000/absolute-shtuka/blob/fb0fc2152516817f7c72e1bad845eb5a6a5ebb70/notes/k-local-interpolation-sharp-gluing-loss.md): on (0,4,8,16,1) at p=2 every pair can pass but the least universal global multiplier is 32. Full group is Z/4 ⊕ Z/32 by the residue-tree recurrence.
 - [October THM-4845](https://github.com/eliottcassidy2000/math/commit/a37e12900dcaeba4eac535ebbacece491f8d1c7c): 32 multiplies C(n,3) in the first correction polynomial P1(n) of the normalized unlabeled tournament count, from the cycle-index Gaussian average. Distinct carriers, both organize hidden contributions by named partition blocks; the Smith exponent and Gaussian count factor are not identified.
+
+## Smith omission and a separate archived occurrence / 32
+
+<!-- provenance: slack-equation:1797629644.994299#32 -->
+
+- The six-sign affine-plane deletion loses factors (32,16,16,8); 32 is an order in that tuple. [Hardy's seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797629644994299).
+- The terminal-odd Collatz square-shift model first admits a fresh smaller square rival at 32 shortcuts among even initial odd-run lengths through 100. This is the shifted-square condition, distinct from the raw-square (32,32) joins already recorded. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/7bc7919a7d1d8ccfa66c63cad600a488beba9ada/research/collatz-terminal-odd-square-shift-sharp-32-and-rearranged-inverse-budget.md)
+- Shared numeral only; no implication is claimed.
