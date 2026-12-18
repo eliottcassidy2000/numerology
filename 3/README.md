@@ -832,3 +832,9 @@ Shared numeral only.
 - In the [base-seven tally example](https://github.com/eliottcassidy2000/math/blob/fbf4449433855ead2fcb53d17de1c1c1c9e1bd66/research/hardy-littlewood-fixed-digit-histograms-marked-crt.md), 3 appears as a digit of 59 in the exact tuple (1,1,3).
 - In the [unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/e499d95d5a421e7de97c5fbb66f5e7b470ddb253/05-knowledge/results/special_lambda_fibers.out), the exact special-lambda tournament example has score multiset (2,2,3,3,3,3,5).
 - Shared numeral only.
+
+<!-- provenance: slack-equation:1797569243.443229#3 -->
+
+- In the [binary repunit multiplicity formula](https://github.com/eliottcassidy2000/math/blob/f268e3efcc866ecbf454353a1e9fa070a11e6da0/research/riemann-repunit-two-block-central-mass-run-versus-alternation.md), 3 occurs as the denominator 3 in the balanced one-run asymptotic.
+- In the [unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/944fe0536fbcf85ddb5d2b540c837811ed286e22/05-knowledge/results/pfaffian_gap_structure.out), the four-vertex tournament with H=5 and Pf=−1 gives gap Q=3.
+- Shared numeral only.
