@@ -19,3 +19,10 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797465950.014459#79 -->
+
+## Oriented square exit and unit-demand routing
+
+- The [seminar’s first plus-rail square exit](https://app.slack.com/archives/C0CR5PHT4LR/p1797614216890279) has `1685+79=42²` and exact halving exponent 6. [Pinned Collatz proof](https://github.com/eliottcassidy2000/math/blob/fad0a42191c29b810309febf88ad00426e0e1141/research/collatz-two-mark-square-sum-exits-sharp-signed-classification.md).
+- In the unrelated [November 6 core-geometry review](https://github.com/eliottcassidy2000/math/blob/c7b590f155d03b51bb3c91250d7a6e3e3a3738bd/session208/core-geometry/REVIEW.md), the numerator 79 in the exact unit-demand routing lower bound `158/72=79/36` comes from total path incidence on the 72-edge tournament-design core. The lower bound was independently replayed, not claimed attained.
+
+<!-- provenance: slack-equation:1797614216.890279#79 -->
