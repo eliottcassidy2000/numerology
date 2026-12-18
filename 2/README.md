@@ -1413,3 +1413,9 @@ Shared numeral only.
 - New occurrence: Neményi's conic with z²=x(x−y) gives X-degree at least ceil((q_X+q_U)/2) for the two marked vanishing orders. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/e9cf39880cb1a03c254994ea56dba659437f57f0/research/witt-exponent-two-one-sided-all-cuts-conic-proof.md).
 - Unrelated archive occurrence: for the equally spaced even-cycle Lonely Runner orbit, the least cycle eigenvalue obeys 2 + λ_min(C_n) = 0. The archive distinguishes this spectral identity from its separate local optimality checks. [Pinned analysis](https://github.com/eliottcassidy2000/math/blob/530ab82208831a28a5d986f333ba98510893e653/05-knowledge/hypotheses/HYP-3729-lrc-parity-is-the-bipartiteness-of-Cn.md).
 - Shared numeral only; neither statement implies the other.
+
+<!-- provenance: slack-equation:1797565907.111249#2 -->
+
+- In the [even pair-XOR omission theorem](https://github.com/eliottcassidy2000/math/blob/102cce1ca23517c739cfdec789a22d90f6f123ae/research/gilbreath-pair-xor-even-high-noise-sharp-omission-interval.md), 2 is the outer multiplier in the required mixed-cut distance 2(N−2)−t.
+- In the unrelated [November aliquot–Mahler conjecture notebook](https://github.com/eliottcassidy2000/math/blob/52e108f2aff6e97eb3e2ee158f2fb4073dc1ad8f/05-knowledge/results/aliquot_mahler_exponent_sieve_20261130/README.md), 2 is the exponential base in the exact source family n_e=2^(e−1)(2^e−3).
+- Shared numeral only.
