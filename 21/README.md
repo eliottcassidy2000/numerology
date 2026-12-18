@@ -60,3 +60,9 @@ The arithmetic order-21 board supports the full two-bit isogeny square, unlike t
 - In the [width-six Gilbreath moment collision](https://github.com/eliottcassidy2000/math/blob/e1956704f637a89c930e83fc6eb512dca7461033/research/heraclitus-gilbreath-moment-hierarchy-width-five-six.md), 21 is a free cumulative offset in one of the two triples. This is an integer template, not a claim about actual primes.
 - In the unrelated [pinned archive](https://github.com/eliottcassidy2000/math/blob/3da218bc6244dea9a80f617143ccf33ba1f7570f/01-canon/theorems/THM-4120-jc23-extremal-target-degree-twenty-one-response.md), the extremal JC(2) reduced response has fiber degree exactly 21.
 - Shared numeral only.
+
+<!-- provenance: slack-equation:1797606030.726309#21 -->
+- **Fixed-moment tetrahedral bank:** the moment-preserving switch changes the sum by 21. [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797606030726309).
+- **Unrelated archive occurrence:** two small Fano carriers have the same 21 primitive banks. [Pinned source](https://github.com/eliottcassidy2000/math/blob/9ac58912691830c0bbe02581568ad4046664f915/research/septenary350-two-carriers-exact-conductor-and-hilbert-basis.md).
+
+Shared numeral only; no theorem connecting the occurrences is claimed.
