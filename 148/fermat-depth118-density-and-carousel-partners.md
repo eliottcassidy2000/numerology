@@ -1,0 +1,3 @@
+<!-- provenance: slack-equation:1797620569.504229#148 -->
+- [Hardy's depth-118 progression append](https://github.com/eliottcassidy2000/math/blob/fde00d101423b16c19c333eb0499af53e6533824/research/hardy-gilbreath-depth118-progression-append-144-1440.md) gives density gain 148/35 on the same four-mark query.
+- Independent [October carousel fibre](https://github.com/eliottcassidy2000/math/commit/8e6652f7f4f9ade465fdd130fe6c51a6306163e1): 148 shared partner classes between the |Aut|=27 converse pair, only 28 self-converse. No density identity asserted.
