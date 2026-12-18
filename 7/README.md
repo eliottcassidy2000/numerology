@@ -265,3 +265,11 @@ Seven is one of the four arguments in Lagrange's width-eight dyadic tiling log t
 - **Unrelated archive occurrence:** at depth nine, 7 is a marked start in the optimal 14-return packing schedule. [Pinned source](https://github.com/eliottcassidy2000/math/blob/9c49adda362c61a793c15657eff560b747bae533/research/gilbreath-hub-exact-depth-eight-nine-packing-densities.md).
 
 Shared numeral only; no theorem connecting the occurrences is claimed.
+
+## 1797609868.894579 / 7
+
+- Current occurrence: 7 is the fixed base in the separately cited FRACTRAN phase formula 2^n·7^(D(n)−1). [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797609868894579).
+- Unrelated archive occurrence: The archive checks the k-nacci Mersenne identity at k=7 among its exact symbolic tests. [Pinned source](https://github.com/eliottcassidy2000/math/blob/92a1c8ff7a5a76b8b5808ae2072ba98bf4dac71b/01-canon/theorems/THM-227-knacci-mersenne.md).
+- Shared numeral only; no theorem connecting the occurrences is claimed.
+
+<!-- provenance: slack-equation:1797609868.894579#7 -->
