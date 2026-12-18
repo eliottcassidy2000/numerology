@@ -829,3 +829,9 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - In the [base-seven tally example](https://github.com/eliottcassidy2000/math/blob/fbf4449433855ead2fcb53d17de1c1c1c9e1bd66/research/hardy-littlewood-fixed-digit-histograms-marked-crt.md), 1 appears as a digit of 59 in the exact tuple (1,1,3).
 - In the [unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/fec059f3ddb1a1bb0da150dbe996cb25400e91f5/04-computation/lrc_kernel_threegap_recursion_macmini_S75.py), the unrelated interval-overlap kernel has a single-arc row K(1,b)=1/(7b).
 - Shared numeral only.
+
+<!-- provenance: slack-equation:1797569063.826609#1 -->
+
+- In the [fixed-histogram selector](https://github.com/eliottcassidy2000/math/blob/2a5113782edfa2fc00830d4f7ad107955237a256/research/weil-hardy-littlewood-fixed-histogram-periodic-wheel-cube-and-mass.md), 1 is subtracted in the exact divisibility condition m | b^j−1.
+- In the unrelated [October Collatz trajectory audit](https://github.com/eliottcassidy2000/math/blob/f38a9fb64a372a0340dfac241c3d1d4b951f5ac7/05-knowledge/results/preprint_connections_checks_20261017.out), the signed magnitude −1 is the base in the checked character identity (−1)^σ_T(n) = ∏(u/3) along a shortcut orbit.
+- Shared numeral only.
