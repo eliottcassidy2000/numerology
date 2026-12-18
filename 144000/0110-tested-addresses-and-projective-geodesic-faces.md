@@ -1,0 +1,9 @@
+# 144,000: tested addresses and projective geodesic faces
+
+**Collatz role.** [The exact 60-bit / 30-step continuation census](https://github.com/eliottcassidy2000/math/blob/ddc5518b372812fe3e74372ec1a6fb41f0e042f5/research/hardy-collatz-0110-height-693-first-million-joint-survivors.md) tests the first 144,000 ordered CRT survivors as actual integer addresses, not just residues. Each fails the stated bounded-height test within 105 shortcuts. The count is the tested prefix size, not a period.
+
+**Independent historical role.** [The archived Golden Geodesic face law](https://github.com/eliottcassidy2000/math/blob/f59a7549b08467551bab01b099de3c546d04d1f9/research/golden-geodesic-dyadic-refresh-and-sharp-coarse-leakage.md) gives 10 f² quotient triangles at frequency f: each of the 20 old faces contributes f², and the antipodal quotient pairs them. At frequency 120, this is 144,000. There are 143,999 independent face boundaries over F₂, because summing every face boundary is the one relation. This is a mathematical mesh count, not an empirical statement about a device.
+
+**Transfer to try.** The mesh count comes with a one-relation control: losing one named face does not lose the rank. The Collatz prefix length alone comes with no equivalent control. For a bank of literal continuations, keep the exact failing inequality and the first failing site as well as the yes/no result. Then test whether a subset of shared failures covers a whole CRT cylinder, rather than merely a long prefix. The equality of counts suggests the audit; it does not identify the spaces or prove any cycle result.
+
+The requested numbers 144 and 1,440 divide 144,000 with quotients 1,000 and 100 respectively. On the geometric side 144 appears in the squared frequency, 120²=100·144. The Collatz prefix-size divisibility has no established dynamical interpretation.
