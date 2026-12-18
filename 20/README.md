@@ -51,3 +51,9 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797470814.411069#20 -->
+
+<!-- provenance: slack-equation:1797606030.726309#20 -->
+- **Fixed-moment tetrahedral bank:** 20 is the constant subtracted in 24R³−20. [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797606030726309).
+- **Unrelated archive occurrence:** a marked Gray cycle supports an exact 20-phase first-return clock. [Pinned source](https://github.com/eliottcassidy2000/math/blob/9ac58912691830c0bbe02581568ad4046664f915/05-knowledge/results/aliquot_20_metagraph_10_radix9_64_first_return_20261209.md).
+
+Shared numeral only; no theorem connecting the occurrences is claimed.
