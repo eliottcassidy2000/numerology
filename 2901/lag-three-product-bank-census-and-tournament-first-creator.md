@@ -1,0 +1,5 @@
+# 2901: a bank census and a tournament path count
+
+- [Exact lag-three observer census](https://github.com/eliottcassidy2000/abstract-structures/blob/a69425e950cf5516fdb2584508ea3c28475d0315/abstract-concepts/hardy-littlewood-twin-product-lag-three-cells-10-12-14.md): precisely 2901 labelled cubic graphs satisfy the lag-three edge restriction on fourteen ordered blocks, before the one-lie screen. Of these, 1385 survive the screen. The 2901 is a candidate graph count, not a prime statistic.
+- [Earlier exact order-ten to order-eleven tournament extension audit](https://github.com/eliottcassidy2000/math/blob/7dce0d34437968464af6e39b186c75c02ac4ae3f/05-knowledge/results/first_creator_generation_20261108/order11_summary.txt): the order-ten tournament with code 35572154624 has Hamiltonian-path count H=2901 and 564 fertile extensions, attaining the audited minimum number of fertile extensions among first creators at that level. Here 2901 labels the path count of an individual parent, not the number of extension patterns.
+- Numerical echo only: a number of allowable labelled banks and an individual parent's Hamiltonian-path count.
