@@ -1,0 +1,5 @@
+# 113: strict collision span and an erasure-sharp runner speed
+
+- [Width-seven tetrahedral census](https://github.com/eliottcassidy2000/math/blob/c7118e8c263bdbc4f2529b433fe2e1cd8f7d6767/research/gilbreath-width-seven-strict-span-113.md): 113 is the least cumulative span with two different apices sharing the pinned gaps, first three exact moments, and all strict comparison signs. This is a template minimum; the minimizers encounter a full small-prime residue wheel and are not actual consecutive-prime windows.
+- [Earlier normalized Lonely Runner erasure calculation](https://github.com/eliottcassidy2000/math/blob/1c57c70210b839d62119fe159971ed117902d7a7/research/lonely-runner-fifth-grid-one-erasure-sharp-margin-fifty.md): 113 is a **speed** in the explicit coherent lift proving the fifth-grid one-erasure upper margin. Removing time numerator 69 leaves no time pair attaining margin 39/512 for that lift. This is a finite-grid statement, not an unrestricted loneliness bound.
+- Numerical echo only: a least span and a component of a fixed speed vector.
