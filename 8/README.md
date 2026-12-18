@@ -269,3 +269,10 @@ In [Kaczynski's wheel bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797446
 - Independent [tournament archive](https://github.com/eliottcassidy2000/math/blob/1038f495ca33ed0db1723e4d891c3cbdbbc130fd/07-reflections/interleaved-staircase-binary-grid.md): the interleaved staircase at `n=2k=8` yields 16 different tournament isomorphism classes. Here eight is the vertex set, not an information dimension.
 
 <!-- provenance: slack-equation:1797587980.880049#8 -->
+
+### 8 in two-hole completion and in a tournament count
+
+- [Hamming parity completion](https://app.slack.com/archives/C0CR5PHT4LR/p1797591238682809?thread_ts=1797299067.437509&cid=C0CR5PHT4LR): the completion statement assumes `d≥8` at Hamming powers.
+- Independent [tournament archive](https://github.com/eliottcassidy2000/math/blob/655e1169ff6d404b7bd459935447089d01a308db/01-canon/theorems/THM-790-blue-parity-law-proved.md): the tournament blue parity law gives `Δx≡8 (mod 16)` for odd order. Here eight is a signed score-shift residue, not a dimension threshold.
+
+<!-- provenance: slack-equation:1797591238.682809#8 -->
