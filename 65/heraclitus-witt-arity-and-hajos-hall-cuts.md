@@ -1,0 +1,6 @@
+# 65: number of Witt tensor factors versus Hall cuts
+
+- **Witt product rule.** In the explicit degree-128 carry example the tensor uses k=65 positive-degree factors. With three axis colors, the shared linear selector has an exact 12,099-term bound and a 192-dimensional cut/border floor. Here 65 counts the arity, not the intermediate register size. [Pinned colored-shell calculation](https://github.com/eliottcassidy2000/absolute-shtuka/blob/e956addfaa93cd225ec1121858b39fc180a698c3/sources/fermat-witt-axis-optimal-linear-sections-higher-carry-direct-sum-law.md).
+- **Independent graph occurrence.** In the six-terminal matching-type model, 65 maximal Hall inequalities test whether already supplied packet inventories can be paired into connected cycles: 30 oriented singleton rectangles, 15 port-edge rectangles, and 20 oriented split-parity rectangles. This does not establish existence of the inventories or the Hajós conjecture. [Pinned Hall census](https://github.com/eliottcassidy2000/math/blob/0dcd05212461438eae86566625c10f802815fd25/05-knowledge/results/kaczynski_hajos_six_terminal_sixty_five_hall_cuts_20261211.md).
+
+This is a numerical coincidence: the number of factors in a multilinear read does not count constraints in a packet-matching test.
