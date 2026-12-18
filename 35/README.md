@@ -33,3 +33,9 @@ In the October linear-forest cluster audit, 35 is the order of the regular circu
 - The quartic island test fixes a 35-lane driver bank. [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797294085681649).
 - A doubly markable Erdős–Straus primitive rectangle on the second Pell ray has sides (6,35); the ray contains (1,6), (6,35), (35,204). [Pinned math source](https://github.com/eliottcassidy2000/math/blob/ae0d58b49f207751effc3997adcf3026ff04e11c/research/erdos-straus-shared-primitive-rectangles-pell-rays.md).
 - Shared numeral only; a rectangle coordinate is not a driver-bank cardinality.
+
+<!-- provenance: slack-equation:1797599771.033419#35 -->
+### Single-pair signature count and an AP84 floor count
+
+- **Module occurrence:** The size-five entry in the contextual mod-32 difference tuple (1,1,3,5,35,64,128) is 35. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797599771033419) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/b60fb17be9d85b9f4f8e7cd9c56ed1eb9abfa673/research/tournament-module-mod32-single-pair-saturation-all-sizes.md).
+- **Unrelated archive occurrence:** The AP84 computation splits its floor count modulo 35. It is a modulus, not a number of tournaments. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/c2969b5e503af56c360a83167def2eae6448da9d).
