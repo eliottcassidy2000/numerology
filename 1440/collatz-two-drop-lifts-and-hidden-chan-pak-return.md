@@ -1,0 +1,5 @@
+# 1440: two Collatz lifts and a named interface return
+
+**Arithmetic.** The positive odd Collatz map has exactly two edges dropping by 1440: 5761→4321 with two halvings, and 1589→149 with five. This follows by factoring 3·1440+1=4321=29·149 and checking divisors of the form 2^a−3. The underlying square 144=12² is the second Pell minimum of the integral four-ray frieze; it has only the two-halving lift, 577→433. Every frieze minimum is vetoed as an edge sum, although every one is realized as a drop. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/3b4fb21f6583bc5e8b6de895555f10c8f6b79d0f/research/littlewood-collatz-pell-frieze-144-and-1440-signed-marks.md).
+
+**Separate archived occurrence.** The [Chan–Pak next interface](https://github.com/eliottcassidy2000/math/blob/e80bae02d406cef5f7f00f7dad8a73a6bc38c769/05-knowledge/results/chanpak_next_interface_bits_20261115/README.md) exhibits the first later-slot separation 1440 for an even-order module pair. Retaining the marked return distinguishes lifts in both problems; the integers arise by different mechanisms (a divisor screen versus a factorial divisibility law).
