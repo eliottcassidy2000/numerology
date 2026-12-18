@@ -1,0 +1,4 @@
+# 1,283: a signed trajectory source and a Chan–Pak clock prime
+The [cap census](https://github.com/eliottcassidy2000/math/blob/127db08eebb8f35ea43b02ed39850b813028b037/research/first-25-chord-cap-square-sum-signed-collatz-density.md) marks 1283→481 on the minus rail, with three halvings and square sum 42². In the [earlier fourteen-prime graft theorem](https://github.com/eliottcassidy2000/math/blob/22334daa7eddbbd35bab90bfec6ee5ab14c78fe9/05-knowledge/results/cauchy_chan_pak_graft_trace_criterion_fourteen_prime_clock_20261210.md), 1283 is instead one of the filter primes at which a fixed graft orbit realizes compatible finite congruence cylinders of its Hamiltonian path counts.
+
+A single witnessed odd-to-odd transition is not a modulus, and congruence-cylinder coverage is not exact integer attainment. Combining the tests would require a rule that chooses the prime from a marked transition before using it to read the tournament.
