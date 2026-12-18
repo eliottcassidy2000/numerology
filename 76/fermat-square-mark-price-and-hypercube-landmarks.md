@@ -1,0 +1,3 @@
+<!-- provenance: slack-equation:1797620563.629279#76 -->
+- [Erdos square-mark budget](https://github.com/eliottcassidy2000/math/blob/875b0aa59474ecbf034cfd668d17e4d43f78f2f9/research/erdos-collatz-two-reset-sources-sharp-1067.md): 76 is the halving price in 50k+76h>=1067m.
+- [September audited hypercube landmark theorem](https://github.com/eliottcassidy2000/math/commit/df034bbaca9e943ffa43ab6c3c19341cfc9e1468): explicit 76-vertex landmark set resolves every edge of the 12-cube by edge-distance multiset. Upper bound, not minimality. Shared numeral only.
