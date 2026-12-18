@@ -863,4 +863,4 @@ Shared numeral only.
 ### Odd-harmonic minimum report bank
 
 - **Clock occurrence:** On the 3m²-state clock for {0,…,2m−1}, the local report bank has size [3(3m²−1)+e]/2, where e=3 for even m and e=0 otherwise. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797595465588589) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/ec74e0d4726d8c5a2edc41ff573c3a5ac3becd24/research/artin-odd-harmonic-clock-exact-local-report-budget.md).
-- **Unrelated archive occurrence:** The transitive tournament transfer matrix at n=3 has determinant magnitude 3, the first entry of the archived Fibonacci determinant sequence. [Pinned source](https://github.com/eliottcassidy2000/math/blob/bebac65a80e228cf659b5903f5fe2f0fbcc66e59/00-navigation/TANGENTS.md).
+- **Unrelated archive occurrence:** The transitive tournament transfer matrix at n=3 has determinant magnitude 3, the first entry of the archived Fibonacci determinant sequence. [Pinned source](https://github.com/eliottcassidy2000/math/commit/f278136069cb2bae4cbd3dcc820c2359a84a9f48).
