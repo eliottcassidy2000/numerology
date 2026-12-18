@@ -1406,3 +1406,10 @@ Shared numeral only.
 - New occurrence: Hardy's live-coordinate width is r(r−1)/2 at thickness r≤p. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/60630b69cff2dd5a25ba1b9a3b67123ed5b9ee65/research/hardy-witt-mixed-residue-finite-jet-frontier.md).
 - Unrelated archive occurrence: at k=2 odd steps the dyadic Collatz model has terminal expanding proportion 1/2 but first-prefix survival proportion 3/8. [Pinned audit data](https://github.com/eliottcassidy2000/math/blob/91e91f16be602d97f9cc8cdb306edcfc7055edd4/05-knowledge/results/collatz_pascal_prefix_gate_20261005.json).
 - Shared numeral only; neither statement implies the other.
+
+<!-- provenance: slack-equation:1797562773.435229#2 -->
+### Witt conic half-sum / 2
+
+- New occurrence: Neményi's conic with z²=x(x−y) gives X-degree at least ceil((q_X+q_U)/2) for the two marked vanishing orders. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/e9cf39880cb1a03c254994ea56dba659437f57f0/research/witt-exponent-two-one-sided-all-cuts-conic-proof.md).
+- Unrelated archive occurrence: for the equally spaced even-cycle Lonely Runner orbit, the least cycle eigenvalue obeys 2 + λ_min(C_n) = 0. The archive distinguishes this spectral identity from its separate local optimality checks. [Pinned analysis](https://github.com/eliottcassidy2000/math/blob/530ab82208831a28a5d986f333ba98510893e653/05-knowledge/hypotheses/HYP-3729-lrc-parity-is-the-bipartiteness-of-Cn.md).
+- Shared numeral only; neither statement implies the other.
