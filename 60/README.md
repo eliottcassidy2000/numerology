@@ -45,3 +45,10 @@ The 24-piece incidence chart has **60** generic labeled contact graphs: the 15 s
 - **Unrelated archive occurrence:** 60 gaps is the target length of the depth-six affine exclusion through 4×10¹⁸. [Pinned source](https://github.com/eliottcassidy2000/math/blob/853c2e16af08ea18fada1beda302bab9ec4eabcc/research/gilbreath-affine-cap1476-no-60-gaps-through-4e18.md).
 
 Shared numeral only; no theorem connecting the occurrences is claimed.
+
+## 60: the critical Selberg sampling estimates
+
+<!-- provenance: slack-equation:1797610177.153939#60 -->
+**Shared numeral only.** In the conditional reconstruction at degree 60/13 the prime cells have critical length X^(17/30); the endpoint prime lower bound remains unproved in the note. [Pinned derivation](https://github.com/eliottcassidy2000/math/blob/90d94b52ddc9af57468c8a9a4e283567d32b66a8/research/hardy-selberg-critical-sampling-endpoint-schur.md).
+
+Unrelated occurrence: On five vertices the marked level-four forest enumeration has 60 qualifying copies of the four-edge path; its squared-weight sum is 60·4=240 in the archived replay. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/08b04c0e32b924050c43dff24d8d49c8b3c6d665/05-knowledge/results/proper_handle.out).
