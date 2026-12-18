@@ -560,3 +560,10 @@ Shared numeral only.
 - Unrelated [tournament archive](https://github.com/eliottcassidy2000/math/blob/0547dcce6f981ebb15b8449e688113387fca7246/01-canon/theorems/THM-1935-the-invariant-monoid-orbit-dictionary.md): the July orbit-quotient audit places the first cospectral nonisomorphic tournament pair at `n=4`. Here four is a threshold vertex count, not a vector-space dimension.
 
 <!-- provenance: slack-equation:1797591156.950149#4 -->
+
+### 4 in the hidden cube-overlap width formula and in a separate archive calculation
+
+- [Four-name overlap width law](https://app.slack.com/archives/C0CR5PHT4LR/p1797591745127619?thread_ts=1797299067.437509&cid=C0CR5PHT4LR): the ambiguity bound is `4 min(⌊n/4⌋, n−3s)`; four is the physical XOR change per parity bank.
+- Independent [math archive](https://github.com/eliottcassidy2000/math/blob/27d79dd1377286b77802aa263851ddedc0f64096/04-computation/collatz_rapidity_s116n.py): the Collatz odd shortcut is upward for inputs `n≡3 (mod 4)`, when `v₂(3n+1)=1`. Four labels the parity branch, not a bank size.
+
+<!-- provenance: slack-equation:1797591745.127619#4 -->
