@@ -233,3 +233,10 @@ Seven is one of the four arguments in Lagrange's width-eight dyadic tiling log t
 
 <!-- provenance: slack-equation:1797545836.599159#7 -->
 - **Shared numeral only.** 7 is the denominator of the sharp torus ratio 16/7 for the [weighted graphic-code exponent gap](https://github.com/eliottcassidy2000/abstract-structures/blob/6794e8ed06cba2b30fe735961a6fc55561e8d455/research/parity-holder-first-handle-heawood-rigidity.md). Independently, The named Bott bank census has n=7 as the first argument in its equal consecutive-order counts (1365,1365). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/72989bdba148eb4688f72f8330353584cc9c123e/research/bott-optimal-fixed-probe-bank-labeled-census.md).
+
+<!-- provenance: slack-equation:1797562020.611089#7 -->
+### First Witt shear specialization / 7
+
+- New occurrence: At Tℓ = 7, Euler computed rank 39,153 for the first e=2 shear specialization; it is not the rank of the full higher-order test. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/b5a9342f9f728d3daa1b4d799fecff23f7f70b6e/research/witt-original-shear-diagonal-contact-and-two-exact-kernels.md).
+- Unrelated archive occurrence: the signed tournament deletion ledger has Pfaffian vector (−7,1,3,−7,−1,−3,1) in its first named example; 7 is the magnitude of two Pfaffian coordinates. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/ecbc1e1bf0b1a9a0e7f5d4c46f9289951ade671d/05-knowledge/results/matching_cycle_duality.out).
+- Shared numeral only; neither statement implies the other.
