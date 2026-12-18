@@ -1,0 +1,5 @@
+# 253: conic-order relations and a Pollock tube orbit
+
+- [Marked conic normal cone](https://github.com/eliottcassidy2000/abstract-structures/blob/5978178bb72e032edfb191241806a9ccabe7dc20/abstract-concepts/witt-marked-conic-normal-cone-exact-relations.md): the three-mark associated graded algebra requires exactly 253 minimal defining relations in plane weight four. They come from redistributing marks among two conic factors, not from the boundary Veronese relations.
+- [Earlier Pollock phase replay](https://github.com/eliottcassidy2000/math/blob/dbc9db9e7febbc595ff29d6ae595a7c768ad8859/05-knowledge/results/pollock_5988_rotating_centers_20261203/phase_check.py): for the particular quadratic map (x²−29)/4 modulo 23³, a 759-point tube cycle splits into three fixed mod-23 phase slices. Inside one slice, the 23 translations and 11 complement moves give a free 253-point orbit. This is an exact finite orbit count, not a bound on Pollock representations.
+- The equal numeral links a presentation-rank defect to a group-action orbit cardinality only as an echo.
