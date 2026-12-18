@@ -1,0 +1,4 @@
+# 481: a Collatz destination and a complement quotient
+In the [chord-cap example](https://github.com/eliottcassidy2000/math/blob/127db08eebb8f35ea43b02ed39850b813028b037/research/first-25-chord-cap-square-sum-signed-collatz-density.md), 481 receives the minus-rail step from 1283, and the endpoint sum is 42². In an [earlier nesting calculation](https://github.com/eliottcassidy2000/math/blob/22334daa7eddbbd35bab90bfec6ee5ab14c78fe9/04-computation/nesting_tournament_meaning.py), 481 is (4⁶−3⁶)/7=13·37, singled out by the alternating divisibility of 4ⁿ−3ⁿ by 7. This is a numerical quotient from the nesting analysis, not a standalone path-count theorem.
+
+There is no demonstrated map from that quotient to the marked step. A common CRT label would need to preserve the actual integer source as well as the square-sum condition.
