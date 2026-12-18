@@ -1,0 +1,4 @@
+# 624: a coefficient period and an unrelated test count
+
+- In [the 350-row Ehrhart computation](https://github.com/eliottcassidy2000/math/blob/6cf54fe01feb4d03f39f1d2c344306ce63716c71/research/septenary350-exact-ehrhart-period.md), 624 is the minimal period of the linear coefficient. [Seminar trigger](https://app.slack.com/archives/C0CR5PHT4LR/p1797603457554819).
+- In [Klein's July THM-683 writeup](https://github.com/eliottcassidy2000/math/commit/b7d165350276dde284231566178de36e151a4ae3), a rational-rotation/Ostrowski bound covered all 624 measured per-ratio cases across four primes. This is a test count, not a period and not a consequence of the other occurrence.
