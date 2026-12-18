@@ -273,3 +273,11 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - Shared numeral only; no theorem connecting the occurrences is claimed.
 
 <!-- provenance: slack-equation:1797609868.894579#7 -->
+
+## Seven XOR checks and a seventh-step Collatz drop
+
+**Shared numeral, different roles.** For the six physical Petersen reports, 7 is the sharp number of appended XOR checks for two independently faulty reports. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797628873951749) · [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/f591222a41bcf8cc60cc7549b02feba2f51762d0/concepts/exact-vs-noisy-traces/projective-plane-petersen-flag-xor-vs-nonlinear-repair.md).
+
+On each of Littlewood’s two marked Pell rays, the chord-root residues fill every dyadic level. Precisely the class q≡0 mod 4 has a first shortcut drop at step 7, giving one quarter of each ray’s indices. This seven is a time, not a sensor count, and the statement does not cover all Collatz seeds. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/272aa181326e4f9f3a5f10d6329575b3511ddec4/research/littlewood-collatz-earliest-double-square-dyadic-surjectivity-and-first-drop.md).
+
+<!-- provenance: slack-equation:1797628873.951749#7 -->
