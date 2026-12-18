@@ -1,0 +1,6 @@
+# 17: a binary pulse period and a square-sum difference threshold
+
+- In the [three-slot zero-run strip](https://github.com/eliottcassidy2000/math/blob/d9b5b55c677308f5377dcf5d185eabb1a720b780/research/weil-gilbreath-zero-run-drive-sharp-crossing.md), the stride-eight read has minimum long-run pulse density 3/17. [Equality classification](https://github.com/eliottcassidy2000/abstract-structures/blob/1135b9ed655a315d4c8d03585a8bdd1ccf9082ac/abstract-concepts/gilbreath-zero-run-density-equality-rigidity.md): 17 is 2·8+1, the forced least period at equality; up to shift the read support is {0,3,6}.
+- Independently, in the [square-sum / tiling archive](https://github.com/eliottcassidy2000/math/blob/d50c30b188c5c04c12248022fdb305deccbb2bd4/research/metagraph-tiling-fibers-and-square-sum-difference-defect.md), the square-sum graph on 1 through 17 has a Hamilton path realizing every allowed unsigned edge difference. One path is 17,8,1,15,10,6,3,13,12,4,5,11,14,2,7,9,16; its difference set is {1,2,3,4,5,6,7,8,9,10,12,14}, exactly the differences of edges whose endpoint sum is 4, 9, 16, or 25 within this graph. (No edge has sum 36.)
+
+This is a cross-index, not a map between the read clock and the Hamilton paths.
