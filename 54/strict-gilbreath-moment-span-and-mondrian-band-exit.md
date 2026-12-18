@@ -1,0 +1,5 @@
+# 54: a strict moment collision and a Mondrian shape-check exit
+
+- [Exact Gilbreath template search](https://github.com/eliottcassidy2000/math/blob/e1956704f637a89c930e83fc6eb512dca7461033/research/heraclitus-gilbreath-moment-hierarchy-width-five-six.md): 54 is the minimum cumulative span of a width-six template pair with the same pinned data, first two exact moments, and a common strict comparison tape but differing apices. This is a minimum among integer templates, not a span claim on actual consecutive primes.
+- [Earlier Mondrian closure ladder](https://github.com/eliottcassidy2000/math/blob/1c57c70210b839d62119fe159971ed117902d7a7/research/mondrian-infinite-three-tile-closure-ladder.md): the original tile pair (4,26) leaves the exceptional product band when the tiling reaches 54 tiles, the first exit among the three original pairs in the band. That is a tile count on the certified 42+3j ladder, not a minimum tile count for partitioning a square.
+- Numerical echo only: the first 54 measures offset span, and the second counts tiles at a shape-safety checkpoint.
