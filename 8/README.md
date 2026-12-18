@@ -249,3 +249,9 @@ In [Kaczynski's wheel bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797446
 - [Hadamard’s seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797543597826649): a proven sufficient dependency length eight, also the length of the single longer dependency in the witness.
 - [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/0ee1973baf8d56c3099f7652f3f236d6030daf99/05-knowledge/results/fermat257_path_mirror_field_tower_20261208.md): the Fermat-257 path seam has eight physical interior bits and splits them into two four-bit words.
 - Shared numeral only; no equivalence is claimed.
+
+### 8: Deadline compression and a two-cycle tournament segment
+
+<!-- provenance: slack-equation:1797576354.041239#8 -->
+- Shared numeral only. The first log-bin deadline compression guarantee bounded capacity loss by δ²/8 nats; the sharper constant was obtained separately. [Pinned bound](https://github.com/eliottcassidy2000/math/blob/e73337bf26ef264e99e4cd217b6c895ae9abd841/research/gilbreath-deadline-capacity-sparse-menu.md).
+- Unrelated archive occurrence: The order-12 two-cycle tournament census has a segment-swap size triple (1,3,8), observed in 932 classes. Here 8 is the length of one of the three segments between changed arcs. [Pinned census](https://github.com/eliottcassidy2000/math/blob/5f8d3c79e51be5514e4a239a28d7950385652ac6/05-knowledge/results/two_cycle_tournaments_gluing_20261104/README.md).
