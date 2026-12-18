@@ -533,3 +533,9 @@ Shared numeral only.
 - **Current:** The even-base two-digit Armstrong prime read tests 4x²+1. The autocorrelation of forbidden-root collisions includes an exceptional lag factor from t²+4. [Pinned calculation](https://github.com/eliottcassidy2000/math/blob/fa50b80a208a840a1c7fa1a6e96ad93bedeeef68/research/narcissistic-quadratic-normalized-series-five-phase-covariance.md).
 - **Unrelated archive:** The June Holt graph builder uses the conjugation relation b a b⁻¹ = a⁴ in its group of order 27. The exponent is the multiplier of the cyclic subgroup of order nine, not a coefficient of a quadratic prime test. [Pinned implementation](https://github.com/eliottcassidy2000/math/blob/d8b29ef260a7f75e229ee0bc7df9bef0340d868d/04-computation/holt_builder_kpswf5.py).
 - Shared numeral only.
+
+<!-- provenance: slack-equation:1797569417.241909#4 -->
+
+- In the [affine Hasse dual-support formula](https://github.com/eliottcassidy2000/math/blob/6f5cd6102be9e60e085033d7a009c182d3c25211/research/riemann-witt-two-block-dual-supports-after-subline-plateau.md), 4 is the additive offset in the exact support size j+4 after the subline plateau.
+- In the unrelated [Gilbreath pair-XOR fault-bank construction](https://github.com/eliottcassidy2000/math/blob/38038c1b512c481603fad93b7425d179b676c05d/research/riemann-gilbreath-pair-xor-balanced-even-deficit-second-band.md), 4 occurs in the required cut distance k=4s−4−b for two balanced shores.
+- Shared numeral only.
