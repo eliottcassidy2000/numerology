@@ -98,3 +98,10 @@ In the March degree-two tournament cancellation the archived coefficient is 15âˆ
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797471842.017989#15 -->
+
+### 15 in the two-lie code obstruction and in a tournament count
+
+- [Determinant squareclass feedback](https://app.slack.com/archives/C0CR5PHT4LR/p1797587980880049?thread_ts=1797299067.437509&cid=C0CR5PHT4LR): the proposed `[15,8,5]` linear code would have length 15.
+- Independent [tournament archive](https://github.com/eliottcassidy2000/math/commit/603406c1bb3b4c7d1bd3f6eb7ba4ef67b5bfce3b): the order-six tournament fourth-forward-moment formula has cycle coefficients `82/15, 2/15, 4/15`. Here 15 is the denominator in a normalized count over vertex orders, not a code length.
+
+<!-- provenance: slack-equation:1797587980.880049#15 -->
