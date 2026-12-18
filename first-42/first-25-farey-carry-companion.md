@@ -1,0 +1,3 @@
+# First-25 Farey and carry companion
+
+[Full table and proof on math/main](https://github.com/eliottcassidy2000/math/blob/7850aa17f6956bea33bf1ab95cace53e2a236c93/research/first-25-farey-perspectives-frobenius-prufer-carries.md). For a rational chord of determinant n, keep the relative unit k mod n. Endpoint swap is −k⁻¹; reflection is −k. The same unit acts on the marked Frobenius coordinate, with exact separating precision. In particular 24 needs depth 5 and 25 needs depth 6; the first rooted-tree digit carry is at degree 1 and degree 4 respectively. Equal counts do not imply equal group addition.
