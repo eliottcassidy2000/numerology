@@ -1,0 +1,5 @@
+# 103: last four-square-translate wheel and base-14 census
+
+- [Exact quadratic-wheel proof](https://github.com/eliottcassidy2000/abstract-structures/blob/90ab22a3963bf7f812a2fa231d95f9956f5534fb/abstract-concepts/gilbreath-quadratic-three-four-rail-wheel-elliptic-thresholds.md): 103 is the largest prime at which four translates of the square residues can cover the field; the centers {0,1,46,56} attain it. This is an obstruction at a finite sieve wheel, not a count of primes or a bound on actual prime gaps.
+- [Earlier radix fixed-point census](https://github.com/eliottcassidy2000/math/blob/dbc9db9e7febbc595ff29d6ae595a7c768ad8859/research/fermat-narcissistic-circle-split-shell-twin-deficit.md): there are 103 positive base-14 narcissistic numbers, comprising 13 one-digit positives and 90 positives of at least three digits (the two-digit case is empty).
+- This is a numerical echo. The first 103 is a field characteristic; the second is a cardinality, and the two enumerations impose different conditions.
