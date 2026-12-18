@@ -98,3 +98,9 @@ In the November order-cover problem for exponential forms, Selfridge’s coverin
 - [Unrelated archived exact receipt](https://github.com/eliottcassidy2000/math/blob/c340f2488799b2f56aac0487b8b303584591a4f4/05-knowledge/results/aliquot_power_124_20261026/chains/check.py): 36 is the common tested output whose first ordinary doubling row is 9 and whose first combined row is 3. The verifier also checks `(2·3)^2=36≠2·3²`; this is a scaling-versus-power noncommutation, not a prime-difference identity.
 
 <!-- provenance: slack-equation:1797483104.250399#36 -->
+
+### 36: Central repunit carry and an unrelated archive occurrence
+
+<!-- provenance: slack-equation:1797569824.436059#36 -->
+- Shared numeral only. Denominator 36 in the limiting central carry fraction 7/36 for one singleton run and three growing runs. [Pinned carry note](https://github.com/eliottcassidy2000/abstract-structures/blob/2516b3e06b6a1fd6919903f9ea63b9e4a3382229/abstract-concepts/repunit-central-carry-one-short-run-exact-limit.md).
+- Unrelated archive occurrence: The three-dimensional permutohedron has f-vector (24,36,14). Here 36 counts edges. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/206f582e4573991d52b9715dc11f008d4309837e/05-knowledge/results/cell24_permutohedron_s179.out).
