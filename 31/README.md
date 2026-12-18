@@ -64,3 +64,10 @@
 - **Unrelated archive occurrence:** 31 is the branch word length in a moving square-veto audit for Collatz. [Pinned source](https://github.com/eliottcassidy2000/math/blob/b9993b136b1ba1f2cc2b2369afcbc6ad32700612/research/collatz-length31-moving-263-clock-and-joint-485-veto.md).
 
 Shared numeral only; no theorem connecting the occurrences is claimed.
+
+## Maximal ascent obstruction and tournament order
+<!-- provenance: slack-equation:1797613711.299639#31 -->
+
+- [Seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797613711299639): The odd affine multiplier 31 gives a maximal minimal ascent obstruction of size 43.
+- [Independent archive](https://github.com/eliottcassidy2000/math/blob/41127e2f7ad39a85c018a5267cc8f0ae619d5c44/04-computation/a000568_n31_verified.txt): 31 is the input order of the A000568 unlabeled tournament enumeration.
+- Shared numeral only; this does not identify either counting mechanism.
