@@ -1,0 +1,5 @@
+# 1664: clustered Witt density and a tournament census
+
+In [the two-jet mixed-window derivation](https://github.com/eliottcassidy2000/absolute-shtuka/blob/e0ff192cae6e77b29eaf137ec0fbf184eed645f9/sources/frobenius-witt-two-jet-clustered-density-threshold.md), the critical slope for eigenvalues 0, 3, 6 is 1664/27.
+
+Independently, [Session197's reviewed clone-length verifier](https://github.com/eliottcassidy2000/math/blob/6718371db4f2b9e63cacc922bec26f405b25a302/session197/converse-clone-lengths/receipt.txt) reports 1664 rooted labelled sources in the zero-length-count bin of its finite self-converse clone-length histogram. The [packet](https://github.com/eliottcassidy2000/math/blob/6718371db4f2b9e63cacc922bec26f405b25a302/session197/converse-clone-lengths/README.md) defines a clone as a nonempty transitive chain, so “zero” here means no qualifying positive lengths, not an empty clone graph. A rational density coefficient and a finite tournament count are distinct mechanisms. This is a numerical coincidence, not an implication.
