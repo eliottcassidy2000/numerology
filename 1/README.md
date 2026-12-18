@@ -848,3 +848,10 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - [Seminar expressions](https://app.slack.com/archives/C0CR5PHT4LR/p1797580663465839): 1 is the excess in cost 2T+1 and the first exact-level generator's offset from 2T in ⟨2T+1,2T+2⟩.
 - [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/4f3ace9cb5c1b7966f355d90c574dab026c17daf/research/erdos_straus_cubic_cutoff_equality_landau_prime_rigidity_20261214.md): 1 is the additive offset in q=t²+1 for the exact equality case of the separate Erdős–Straus Type II cubic cutoff.
 - Shared numeral only.
+
+### 1 in a wheel-shell threshold and an unrelated unit-group collision
+
+- [Slack equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797583778840739): the two-prime thin-shell count changes behavior at the reciprocal exponent `1/τ` (strict powers on either side).
+- [Separate math occurrence](https://github.com/eliottcassidy2000/math/blob/b7ae0863fa97cd95c70bc152c05228ab4d02579a/research/erdos_straus_antipodal_divisor_graph_20261213.md): the example `p=797, d=7, x=201` has divisor states `{1,3,4,5} mod 7`. Here `1` is the multiplicative identity. The antipodal pair is `3,4`, so the completion works even though `−1` is not in the state set. The shared numeral is not a proof connection.
+
+<!-- provenance: slack-equation:1797583778.840739#1 -->
