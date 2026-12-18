@@ -5,3 +5,9 @@
 - **Unrelated archive occurrence:** In `a(108)` for A000568, 108 is the vertex count, and the value counts tournament isomorphism classes. [Verified archive value](https://github.com/eliottcassidy2000/math/blob/6b484f7fe412defac7ad1ed5217860cd56c5cdc5/04-computation/a000568_n108_verified.txt).
 
 Shared numeral only; no structural implication.
+
+<!-- provenance: slack-equation:1797605774.277869#108 -->
+- **Pollock interval ladder:** 8 log₁₀₈ M uses 108 as an effective radix. [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797605774277869).
+- **Unrelated archive occurrence:** there are 108 named return words in the cap-291 hub. [Pinned source](https://github.com/eliottcassidy2000/math/blob/97d9112c5e8921cc5d35df01e1e93cdf74ef31e0/research/gilbreath-cap291-hub-five-blocks-exact-next-prime-clock.md).
+
+Shared numeral only; no theorem connecting the occurrences is claimed.
