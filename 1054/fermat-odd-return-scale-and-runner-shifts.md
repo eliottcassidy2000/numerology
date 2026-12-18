@@ -1,0 +1,3 @@
+<!-- provenance: slack-equation:1797620535.382229#1054 -->
+- [Riemann signed gap return](https://github.com/eliottcassidy2000/abstract-structures/blob/597ec8ef6796ad929ddcd456ab2a21e596f36b16/abstract-concepts/collatz-signed-gap-return-144-1440.md): (665,1054) is the upper-endpoint near-resonant exponent pair on the odd/halving compass.
+- [July THM-617](https://github.com/eliottcassidy2000/math/commit/6631c630eb98fe489242354b014a073c3fa0d6fe) reports zero implication failures in 1054 verified cases of a multi-tightener shift-pigeonhole theorem. Same integer, different role.
