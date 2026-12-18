@@ -1495,3 +1495,10 @@ Shared numeral only.
 - Independent [math archive](https://github.com/eliottcassidy2000/math/blob/5a943c3e015675f4c65f53f4e2bc9cbb1bd32a5d/05-knowledge/results/gaussian_permanent_poset_cycle_signal_20261130/FOLLOWUP.md): the real Gaussian shift comparison gives total variation `2Φ(u/2)−1`. Here 2 comes from the midpoint likelihood threshold and normal-tail reflection, not Hamming parity.
 
 <!-- provenance: slack-equation:1797591745.127619#2 -->
+
+### 2 in a shared-clock bound and in a separate tournament moment
+
+- [Diagonal clock budget](https://app.slack.com/archives/C0CR5PHT4LR/p1797594868429569?thread_ts=1797299067.437509&cid=C0CR5PHT4LR): the two-axis estimate allowed π/(2L) before adding the summed ray.
+- Independent [March tournament archive](https://github.com/eliottcassidy2000/math/commit/183e90f71a443bf03cbf9c6fe5376187104f2d11): the March tournament expansion has `[t₃]D₂=2(n−3)!(n−2)`. The factor 2 is a coefficient of a triangle count, not a partition of the observation window.
+
+<!-- provenance: slack-equation:1797594868.429569#2 -->
