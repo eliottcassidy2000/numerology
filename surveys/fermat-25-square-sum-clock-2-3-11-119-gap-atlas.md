@@ -1,0 +1,14 @@
+# The 25-square clock: 2,3,11; 9,16; 119,144,60
+
+Companion to [Henriksson equation atlas](https://github.com/eliottcassidy2000/numerology/blob/f942e890aa6df866a28f20be69a46bf77f455ead/surveys/fermat-henriksson-selberg-25-equation-constants-and-aliquot-atlas.md). This time the matches are joined by explicitly constructed arithmetic and graph maps, not just placed side by side.
+
+- {2,3,11}: exactly the odd-square internal-multiple primes; select one root in each path of Q12. The same dimensions cut Q16's pentagon into 2+3 and its bridge bank has 11 edges. Hence 16=2+3+11.
+- 3,4,5: sizes of the Q12 forest paths; after the reflected 16/17/18 leaves are attached, the *edges* give 3,4,5. The old root-value map and marked appended edge differences give a unimodular address conversion.
+- 9,16,25: Q12 edge count 9, Q16 edge count 16; 25 is the orthogonal direct-sum clock state count. The two-port switch at the 9/16 seam gives 1−tX^9+tX^16−X^25, and moving the switch to 1/24 gives Henriksson's original factor. In the four-packet clock the composite (2,9) and singleton (11) are genuinely equal weighted returns, producing indistinguishable spectra with different marked signs.
+- 11/20,9/16,23/40: actual clock packet sums; the central comparison minus lower bound is (9*20−11*16)/(16*20)=2²/320=1/80, the rectangle's half-width.
+- 12,144: the 12-node mark squares to the first double representation exponent of the two-clock semigroup (lcm(9,16)=144).
+- 119,25: Frobenius gap 144−9−16=119=7*17, s(119)=1+7+17=25. In the archive square-sum graph 1−8−17 is a two-edge path with sums 9 and 25; collapse endpoints gives 18, which is the scar partner of 7. This connects the proper divisors by a literal graph operation to the odd-square seam. 119/80 is an equation constant from Henriksson's Cauchy estimate; 119 is our clock's extreme gap.
+- 60,132: the 60 gaps of the 9/16 clock fold to a 15×4 lattice rectangle. Its radix split explicitly matches the 3×2×10 product (F2²\\{0})×F3^××F11^×, the signed divisor transform cardinality T(2²*3*11)=60. This joins the former signed aliquot 132 example to a clock gap count by a named bijection.
+- 288: positive-switch phase period lcm(9,32), whereas the negative-switch coefficient grows by a sign every 144 ticks. The double root is on the unit circle; unit root bounds alone cannot distinguish these registers.
+
+[Proof, full graph maps, and Pell check](https://github.com/eliottcassidy2000/math/blob/7370058893142cccffa3561bfa6fc720e2986ce0/research/fermat-square-sum-odd-shell-primes-degree-25-euler-clock.md). Archive sources inside the proof include the September bracket theorem and October square-sum graph census. The structural dictionary supplies a mathematical alternative to isolated numerical matches, without implying that Henriksson's analytic proof needs all these same constructions.
