@@ -172,3 +172,10 @@ The determinant-gap stability project certifies the sharp coefficient at vertex 
 - [Hadamard’s seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797543597826649): the number of reports in the length-six failure model.
 - [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/0ee1973baf8d56c3099f7652f3f236d6030daf99/05-knowledge/results/merge_18_19_11_22_collatz_hn_20261018.md): 11 is the radicand magnitude in the coefficient field built using √−11 for the Moser geometry.
 - Shared numeral only; no equivalence is claimed.
+
+## Critical Armstrong twin quartet / 11
+<!-- provenance: slack-equation:1797577140.721389#11 -->
+
+- [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797577140721389): 11 is the first entry in (11,13,17,19) and the carry prime in 11 | 33.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/6fd269e259f20017664a092cf4c3f2fe98bc3201/05-knowledge/results/collatz_lucas_monotile_discrepancy_20260930.md): the sporadic negative Collatz cycle's ratio has numerator 11, written (3+8)/(2+5)=11/7=L₅/L₄ in the Lucas comparison.
+- Shared numeral only.
