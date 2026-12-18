@@ -1,0 +1,6 @@
+# 12: a Paley collision register and a uniform-moment denominator
+
+- [Two Fano shores of Paley(7)](https://github.com/eliottcassidy2000/abstract-structures/blob/3db5ad7e803d832dc84e00f0b58d2431c1f1a786/abstract-concepts/paley-two-fano-shores-shared-witt-collision-quotient.md): 12 is the least common quotient dimension preserving all fourteen directed cubic marks over F₂. [Associated graded classification](https://github.com/eliottcassidy2000/math/blob/6f6dfbc5b25aa015fef314cc882c6cb4ec589ca1/research/paley-seven-two-optimal-witt-graded-quotients.md) exhibits two types at that dimension.
+- [Independent archived uniform-interval moment test](https://github.com/eliottcassidy2000/math/blob/f69581e0002b6133bb02d2b923cdf82eac3983e9/05-knowledge/hypotheses/HYP-9078-exponential-integral-nonvanishing-and-the-fc-moment-bridge.md): for the moments w_j=1/(j+1), the two-slot quadratic witness at exponents 0 and 1 is Q_w(0,1)=w₂−w₁²=1/12, the variance of the uniform distribution on [0,1]. This is an exact local calculation in the archive, not a claim about its open exponential-integral bridge.
+
+Shared numeral only. One is an algebra dimension; the other is a reduced denominator in a real moment computation.
