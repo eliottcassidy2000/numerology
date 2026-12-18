@@ -1,0 +1,5 @@
+# 179: a short-product ratio and a finite norm value
+
+- In [Hardy's two-base narcissistic calculation](https://github.com/eliottcassidy2000/math/blob/3485aa2503eb3878e2ceb3507651362d6076abaa/research/hardy-narcissistic-two-base-short-divisor-triangle-main-term.md), the short-product mean constant at base shift eight is 179/170 times the generic constant. That factor comes from the shared prime 17. [Slack reference](https://app.slack.com/archives/C0CR5PHT4LR/p1797573894519759).
+- In the unrelated [level-five degree-243 chart audit](https://github.com/eliottcassidy2000/math/blob/cfaf5f7f1612ce8d3755df5266a8f3a55f06f195/01-canon/theorems/THM-3525-level-five-degree243-separability-and-discriminant-square-class.md), 179 is the value P₅(0) in the finite field of order 251. An 81-dimensional multiplication determinant gives the same value as the iterated cubic relative norm. Negating the audited term changes the value to 72, as expected in odd dimension.
+- These are separate carriers: one integer is the numerator of a rational Euler factor; the other is a representative of a field element. No shared theorem follows.
