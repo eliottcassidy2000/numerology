@@ -328,3 +328,9 @@ Shared numeral only.
 - [Hadamard’s seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797543597826649): a shortest parity dependency of length six in the 11-report counterexample.
 - [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/0ee1973baf8d56c3099f7652f3f236d6030daf99/05-knowledge/results/rule30_orientation_reversing_one_column_genus_20261211.md): the Rule 30 ribbon carrier is a simple degree-six graph, a valency used to rule out two-faces.
 - Shared numeral only; no equivalence is claimed.
+
+<!-- provenance: slack-equation:1797565253.895059#6 -->
+
+- In the [width-six Gilbreath moment collision](https://github.com/eliottcassidy2000/math/blob/e1956704f637a89c930e83fc6eb512dca7461033/research/heraclitus-gilbreath-moment-hierarchy-width-five-six.md), 6 is a free cumulative offset in one of the two triples. This is an integer template, not a claim about actual primes.
+- In the unrelated [pinned archive](https://github.com/eliottcassidy2000/math/blob/944fe0536fbcf85ddb5d2b540c837811ed286e22/05-knowledge/results/pfaffian_gap_structure.out), the size-six tournament census records the exact Hamilton-path and signed Pfaffian gap Q = ab/2.
+- Shared numeral only.
