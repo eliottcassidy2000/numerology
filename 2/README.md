@@ -1439,3 +1439,10 @@ Shared numeral only.
 - [Seminar formula](https://app.slack.com/archives/C0CR5PHT4LR/p1797580609618089): 2 sets the cutoff d≥2 and divides the lower Pascal index in binom(d−1,⌊(d−1)/2⌋).
 - [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/ca2fec598803db7bd37e4734e50fd3cf378edb4d/05-knowledge/results/chanpak_busch_stability_20261115/verify.js): 2 is the exponential base of the baseline (2^(p−1)+1)(2^(q−1)+1) subtracted from the Hamilton-path count in the finite Busch two-cycle experiment.
 - Shared numeral only.
+
+## A binary Sidon bound and a tournament evaluation point
+
+- [Slack equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797584667633059): the binary dual bank for three erased lines must satisfy 1+N+binom(N,2)≤2^r; 2 labels both the pair count and the binary base.
+- [Unrelated March archive occurrence](https://github.com/eliottcassidy2000/math/blob/b5972508ee48a462691034f18b8cace290934ded/05-knowledge/results/two_and_three_universality.out): 2 is the evaluation point in H=I(CG,2)=Σ α_k 2^k, where H counts directed Hamilton paths and I(CG,x) is the archived cycle-conflict independence polynomial. The shared numeral does not reduce one result to the other.
+
+<!-- provenance: slack-equation:1797584667.633059#2 -->
