@@ -334,3 +334,10 @@ Shared numeral only.
 - In the [width-six Gilbreath moment collision](https://github.com/eliottcassidy2000/math/blob/e1956704f637a89c930e83fc6eb512dca7461033/research/heraclitus-gilbreath-moment-hierarchy-width-five-six.md), 6 is a free cumulative offset in one of the two triples. This is an integer template, not a claim about actual primes.
 - In the unrelated [pinned archive](https://github.com/eliottcassidy2000/math/blob/944fe0536fbcf85ddb5d2b540c837811ed286e22/05-knowledge/results/pfaffian_gap_structure.out), the size-six tournament census records the exact Hamilton-path and signed Pfaffian gap Q = ab/2.
 - Shared numeral only.
+
+### 6 in two-hole completion and in a tournament count
+
+- [Hamming parity completion](https://app.slack.com/archives/C0CR5PHT4LR/p1797591238682809?thread_ts=1797299067.437509&cid=C0CR5PHT4LR): six prescribed marks give `2N−6` centers.
+- Independent [tournament archive](https://github.com/eliottcassidy2000/math/commit/603406c1bb3b4c7d1bd3f6eb7ba4ef67b5bfce3b): at `n=6` the fourth moment of forward arcs under a random vertex order has normalized terms `619/10 + 82t₃/15 + 2t₅/15 + 4α₂/15`; six is the tournament order.
+
+<!-- provenance: slack-equation:1797591238.682809#6 -->
