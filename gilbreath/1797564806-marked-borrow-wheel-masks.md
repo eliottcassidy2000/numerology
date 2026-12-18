@@ -11,7 +11,7 @@
 | 4 | Matched total borrow count in the second comparison | Exactly four [pressure-loop reads](https://github.com/eliottcassidy2000/math/commit/092ad1cd1509176674a32afd2edfeaeef9305c71) suffice for one erased read. |
 | 5 | An odd wheel modulus | Ambient field exponent in the [ternary Golay cyclic chart](https://github.com/eliottcassidy2000/math/commit/ad78c83844227163f92d8b3a9e74e7526a0c5e8e). |
 | 7 | An odd wheel modulus | Maximum simple-loop bank size in the [three-puncture pressure register](https://github.com/eliottcassidy2000/math/commit/092ad1cd1509176674a32afd2edfeaeef9305c71). |
-| 8 | Modulus for the ordered gap residues | The independent [graph doubling archive](https://github.com/eliottcassidy2000/math/commit/5528638aca20fdd694e28333f4ec9f3ca29569e8) reaches clique number 8 on the second doubling of the order-13 Paley graph. |
+| 8 | Modulus for the ordered gap residues | The independent [graph doubling archive](https://github.com/eliottcassidy2000/math/commit/5528638aca20fdd694e28333f4ec9f3ca29569e8) reaches separable-template statistic 8 on the second doubling of the order-13 Paley graph. |
 | 11 | Larger wheel modulus | Order of the cyclic chart element in the [ternary Golay calculation](https://github.com/eliottcassidy2000/math/commit/ad78c83844227163f92d8b3a9e74e7526a0c5e8e). |
 | 13 | Larger wheel modulus | Order of the Paley seed graph in the [graph-doubling archive](https://github.com/eliottcassidy2000/math/commit/5528638aca20fdd694e28333f4ec9f3ca29569e8). |
 
