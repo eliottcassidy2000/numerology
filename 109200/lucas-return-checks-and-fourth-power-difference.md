@@ -1,0 +1,3 @@
+# 109,200: finite checks and an integer fourth difference
+- [Hadamard's Lucas return ladder](https://github.com/eliottcassidy2000/math/blob/2dc92442669ba68cb9d3e9cce855f1bb68e637f8/research/tournament-clock-prime-power-return-exact-lucas-lifting.md) reports 109,200 exact checks of the marked line return law.
+- The earlier [simplex/cuboid finite-difference table](https://github.com/eliottcassidy2000/math/blob/a7d7adb006173f345a76107b14901b40c879c7f2/05-knowledge/results/packing_both_directions.out) contains Δ⁴ of the seventh powers starting at 3: 7^7−4·6^7+6·5^7−4·4^7+3^7=109,200. This is an exact finite-difference value, not a replay count. The coincidence does not transfer the return theorem.
