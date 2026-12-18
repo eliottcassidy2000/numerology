@@ -1,0 +1,5 @@
+# 512: a state lower bound and a tournament search ratio
+
+The [prime parity memory audit](https://github.com/eliottcassidy2000/math/blob/cbf57d0593505d2d1df3543ea715812606053194/research/weil-gilbreath-actual-prime-state-width-ten-optimized-common-suffix.md) uses a common nine-bit future to attain the 512-state bound by prime 19,404,443. The input bits vary while that future is held fixed.
+
+In the older [order-eight grid-symmetry audit](https://github.com/eliottcassidy2000/math/blob/663eb4b8a3546949272e0067e1dfaaf0aabce2ec/05-knowledge/results/speedup_ideas.md), the full marked tiling space has 21 free arc bits, and the grid-symmetric sector 12. The ratio 2^(21−12)=512 compares candidate counts before canonicalization for the stated self-converse search, not measured times and not the separately archived 512 fixed tilings at order seven. The tournament proof removes nine degrees of freedom by a justified restriction; the prime witness shows why nine recent input bits cannot be removed in a different observation problem.
