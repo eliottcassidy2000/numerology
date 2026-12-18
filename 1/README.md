@@ -875,3 +875,9 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 
 - **Clock occurrence:** On the 3m²-state clock for {0,…,2m−1}, the local report bank has size [3(3m²−1)+e]/2, where e=3 for even m and e=0 otherwise. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797595465588589) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/ec74e0d4726d8c5a2edc41ff573c3a5ac3becd24/research/artin-odd-harmonic-clock-exact-local-report-budget.md).
 - **Unrelated archive occurrence:** At k=11, the archived truncation table lists −1807627677927630720 and 1807627677927630721; their signed sum equals 1. [Pinned source](https://github.com/eliottcassidy2000/math/blob/c7fbf36ac7bd604997968a2696e60f9e45db4993/01-canon/theorems/THM-217-binomial-truncation.md).
+
+<!-- provenance: slack-equation:1797605774.277869#1 -->
+- **Pollock interval ladder:** 1+W/g starts with the unit contribution from the old interval. [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797605774277869).
+- **Unrelated archive occurrence:** d=1 is the first infeasible scale in the Singer-normalizer symmetric permutation problem. [Pinned source](https://github.com/eliottcassidy2000/math/blob/5a24d6c29418f50290fbbcd25c100048c235313e/research/septenary39-singer-normalizer-all-scales-from-three.md).
+
+Shared numeral only; no theorem connecting the occurrences is claimed.
