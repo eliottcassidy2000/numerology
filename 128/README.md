@@ -33,3 +33,6 @@ Shared numeral only.
 - At lower width N=128 and coefficient budget 13, first nonproduct shapes survive to width 143. [Pinned support analysis](https://github.com/eliottcassidy2000/math/blob/2a3e78adf8f36909ee4e88125a24d2316c70218b/research/gilbreath-pascal-first-nonproduct-shape-truncation-lifetime.md).
 - In the March fractional simplex calculation, [x⁴](1−x)^(−1/2)=35/128 by the central-binomial formula. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/8391737ca96e0211ef6cb74f803c3c4e3f252ce6/04-computation/fractional_simplicial_s177.py).
 - Shared numeral only: ambient width versus a reduced rational denominator.
+
+<!-- provenance: slack-equation:1797558249.699449#128 -->
+- **Shared numeral only.** The [Witt colored-shell example](https://github.com/eliottcassidy2000/absolute-shtuka/blob/e956addfaa93cd225ec1121858b39fc180a698c3/sources/fermat-witt-axis-optimal-linear-sections-higher-carry-direct-sum-law.md) uses degree m=128 across 65 positive factors. The [March tournament counting session](https://github.com/eliottcassidy2000/math/commit/281fc0d684462d950fae9d73f3f85307e0a029cc) independently records E[t₇]=binom(n,7)·720/128: each of the 720 oriented cyclic orders on seven specified vertices requires seven prescribed independent arc orientations. This denominator is a probability normalization, not coefficient precision.
