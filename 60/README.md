@@ -39,3 +39,9 @@
 ## Sixty Mondrian contact graphs from a Ferrers interval
 
 The 24-piece incidence chart has **60** generic labeled contact graphs: the 15 shuffles of four lower and two upper breakpoints, times four height-sign choices. A seam crossing adds or deletes one square in a 2×4 Ferrers diagram. The labels have a 2-subset action of S6 and two separate C2 switches, not an A5 interpretation. The icosahedral rotation group also has order 60, but its mechanism is unrelated. [Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/27240133a6600790e8d06e10fd77875122d0194b/research/mondrian-24-ferrers-contact-atlas-and-binary-read-budgets.md).
+
+<!-- provenance: slack-equation:1797606695.834799#60 -->
+- **Petersen portfolio:** there are 60 optimal drawing schemes. [Seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797606695834799).
+- **Unrelated archive occurrence:** 60 gaps is the target length of the depth-six affine exclusion through 4×10¹⁸. [Pinned source](https://github.com/eliottcassidy2000/math/blob/853c2e16af08ea18fada1beda302bab9ec4eabcc/research/gilbreath-affine-cap1476-no-60-gaps-through-4e18.md).
+
+Shared numeral only; no theorem connecting the occurrences is claimed.
