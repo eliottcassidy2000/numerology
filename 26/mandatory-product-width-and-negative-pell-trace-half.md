@@ -1,0 +1,5 @@
+# 26: mandatory-product collision width and a Pell trace half
+
+* Gilbreath product readout: the two full-guard mandatory rows already alias at width 26, even with the first unsigned boundary behavior pinned in the displayed example. The supports are {1,3,8,12,13,19} and {1,4,6,7,17,25}. [Exact collision](https://github.com/eliottcassidy2000/math/blob/e8847c7d129d9f3cb0c5506662ddca5158661ffd/research/gilbreath-mandatory-address-first-unsigned-boundary-collision.md).
+* Unrelated archive occurrence: the [negative Pell depth experiment](https://github.com/eliottcassidy2000/math/blob/437de6075206ad3b6d638b4ea3af39e0b8871444/04-computation/lrc14_negative_pell_three_adic_depth_sieve_20260823.py) verifies the third transition matrix is ((26,45),(15,26)). Independently, (2+√3)^3=26+15√3, and its norm is 26²−3·15²=1. Here 26 is half the matrix trace, not a number of bits.
+* The two roles are not equivalent. The Pell trace remembers an eigenvalue pair, while the product readout can forget an ordered hidden support. This is a numerical cross-index, not a transfer.
