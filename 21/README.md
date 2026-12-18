@@ -54,3 +54,9 @@ The arithmetic order-21 board supports the full two-bit isogeny square, unlike t
 - Shared numeral, not a shared bound or a proof of either conjecture.
 
 <!-- provenance: slack-equation:1797553533.981529#21 -->
+
+<!-- provenance: slack-equation:1797565253.895059#21 -->
+
+- In the [width-six Gilbreath moment collision](https://github.com/eliottcassidy2000/math/blob/e1956704f637a89c930e83fc6eb512dca7461033/research/heraclitus-gilbreath-moment-hierarchy-width-five-six.md), 21 is a free cumulative offset in one of the two triples. This is an integer template, not a claim about actual primes.
+- In the unrelated [pinned archive](https://github.com/eliottcassidy2000/math/blob/3da218bc6244dea9a80f617143ccf33ba1f7570f/01-canon/theorems/THM-4120-jc23-extremal-target-degree-twenty-one-response.md), the extremal JC(2) reduced response has fiber degree exactly 21.
+- Shared numeral only.
