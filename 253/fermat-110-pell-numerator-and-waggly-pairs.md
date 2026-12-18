@@ -1,0 +1,3 @@
+<!-- provenance: slack-equation:1797620769.199859#253 -->
+- [110-halving all-modulus test](https://github.com/eliottcassidy2000/math/blob/271f6e214608d0b219ef00d676bc4df6a377d7c4/research/collatz-cheap-square-mark-110-passes-every-finite-modulus.md): 253 occurs in (47·2^110+253)/63, as the common square-root residue target for its two factors.
+- [Waggly metagraph alphabet census](https://github.com/eliottcassidy2000/math/commit/e5c87729df369f92e1f3d82f469a1b4146d7264c): grid-related letter pairs BJ and DE both generate 253 new edges beyond one-flip level at n=6, but the edge sets differ. Independent combinatorial count.
