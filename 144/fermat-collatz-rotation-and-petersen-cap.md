@@ -1,0 +1,5 @@
+# 144: rotation cap and quarter-phase square
+
+- The 144-site all-band reciprocal cap for an actual non-descending odd Collatz orbit is 104.763320995615, rounded upward. It is a named block used in the [paired trajectory fence](https://github.com/eliottcassidy2000/math/blob/dfb2c5675c22359eb3c97c62c80ef26c75727bfa/research/fermat-collatz-fifth-split-depth35-and-all-band-11349-merge-fence.md).
+- Independent occurrence: the [Petersen multiplication-table quarter-phase bank](https://github.com/eliottcassidy2000/math/commit/b9cd08d7f8eb0035949191e5927f56954004bbe1) has wrap cap 144 from 4*2124/59; 16 raw reads correct one wrong cell.
+- Exact link to the adjacent requested number: the quartic tournament coefficient extraction lattice with rows (x,x²,x³,x⁴), x=2,3,4,5, has Smith list (1,2,6,120). Its mod-144 kernel has size 288, whereas mod-1440 kernel has size 1440; only mod 5 adds information loss. The wrap and rotation counts themselves are distinct. [March archive](https://github.com/eliottcassidy2000/math/commit/5bcc7ebe62f460e4aa72673f31bf336915da6b26).
