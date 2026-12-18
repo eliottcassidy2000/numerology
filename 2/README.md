@@ -1502,3 +1502,9 @@ Shared numeral only.
 - Independent [March tournament archive](https://github.com/eliottcassidy2000/math/commit/183e90f71a443bf03cbf9c6fe5376187104f2d11): the March tournament expansion has `[t₃]D₂=2(n−3)!(n−2)`. The factor 2 is a coefficient of a triangle count, not a partition of the observation window.
 
 <!-- provenance: slack-equation:1797594868.429569#2 -->
+
+<!-- provenance: slack-equation:1797595465.588589#2 -->
+### Odd-harmonic bank denominator
+
+- **Clock occurrence:** The local report bank has size [3(3m²−1)+e]/2. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797595465588589) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/ec74e0d4726d8c5a2edc41ff573c3a5ac3becd24/research/artin-odd-harmonic-clock-exact-local-report-budget.md).
+- **Unrelated archive occurrence:** In the exact near-transitive tournament characteristic polynomial λ^n+λ^(n−2)−(1+λ)^(n−2), 2 is the degree shift of the first lower term. [Pinned source](https://github.com/eliottcassidy2000/math/commit/dc318274e8a5c263daf5a09b47364407144b79fa).
