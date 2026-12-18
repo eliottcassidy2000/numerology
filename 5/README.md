@@ -432,3 +432,10 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - [Ragged Pascal rank](https://github.com/eliottcassidy2000/math/blob/fd7b43f2582940a32c0a3f4a4a9aeeab7848b498/research/hardy-gilbreath-near-dyadic-ragged-gap-pascal-rank.md): the literal 5 is a named missing address in {0,1,4,5}; the two four-address banks have different conditional ranks.
 - [Unrelated pinned Collatz census](https://github.com/eliottcassidy2000/math/blob/cc602ccb8c0ffb2db2162830911916081cf5a8c6/05-knowledge/results/collatz_necklace_20260929_orderings_11_7.out#L5): the word `00011011111` records the run-length tuple (5, 3). This is an enumerated negative-sheet necklace fixture, not a prime-gap statement.
 - Shared numeral only; no mathematical equivalence is claimed.
+
+<!-- provenance: slack-equation:1797561632.227999#5 -->
+### Depth-three Witt cancellation / 5
+
+- New occurrence: Heraclitus fixes characteristic p = 5 in the example where two order-50 terms cancel and the corrected coordinate has raw order 75. [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/8383e2be21273facf92cdd0b1a78efcfe56d2db1/sources/heraclitus-original-witt-depth-three-local-normal-form.md).
+- Unrelated archive occurrence: The positive widths of the two complete square-sum rail matchings start (5, 120, 2760, 63365, …), from the Pell equation in the proof. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6f9c5d59b0d4a5616397be00f4a08edda15f4d17/05-knowledge/results/first25_spread_target_returns_20261116/QUINTILES.md).
+- Shared numeral only; neither statement implies the other.
