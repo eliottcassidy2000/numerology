@@ -66,3 +66,9 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797468503.448319#25 -->
+
+<!-- provenance: slack-equation:1797565253.895059#25 -->
+
+- In the [width-six Gilbreath moment collision](https://github.com/eliottcassidy2000/math/blob/e1956704f637a89c930e83fc6eb512dca7461033/research/heraclitus-gilbreath-moment-hierarchy-width-five-six.md), 25 is a free cumulative offset in one of the two triples. This is an integer template, not a claim about actual primes.
+- In the unrelated [pinned archive](https://github.com/eliottcassidy2000/math/blob/3255fd1cf88b391761a00d0e1f522f119d57fef9/05-knowledge/results/lrc_gauntlet_k1wall_kps_S42.out), the twelve-speed family (1,…,11,24) attains the exact Lonely Runner margin 2/25.
+- Shared numeral only.
