@@ -1,0 +1,3 @@
+<!-- provenance: slack-equation:1797620569.504229#35 -->
+- [Hardy's depth-118 progression append](https://github.com/eliottcassidy2000/math/blob/fde00d101423b16c19c333eb0499af53e6533824/research/hardy-gilbreath-depth118-progression-append-144-1440.md): denominator 35 in density gain 148/35.
+- [October two-port bisimulation](https://github.com/eliottcassidy2000/math/commit/7d5c27c1f53ef90f2da1efad4793b90f53a75cd5): exactly 35 strong atoms at n=6 and 547 joint rooted targets, with 35 response histograms. Distinct roles.
