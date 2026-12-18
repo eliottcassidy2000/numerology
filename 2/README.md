@@ -1446,3 +1446,10 @@ Shared numeral only.
 - [Unrelated March archive occurrence](https://github.com/eliottcassidy2000/math/blob/b5972508ee48a462691034f18b8cace290934ded/05-knowledge/results/two_and_three_universality.out): 2 is the evaluation point in H=I(CG,2)=Σ α_k 2^k, where H counts directed Hamilton paths and I(CG,x) is the archived cycle-conflict independence polynomial. The shared numeral does not reduce one result to the other.
 
 <!-- provenance: slack-equation:1797584667.633059#2 -->
+
+### 2 in a quartet collision footprint and a tournament repunit
+
+- [Anchor-star signed quartet code](https://app.slack.com/archives/C0CR5PHT4LR/p1797587534420809?thread_ts=1797299067.437509&cid=C0CR5PHT4LR): in the distance `C(n−2,2)−C(n−k−2,2)`, two names initiate the isolated collision and two further names complete a physical quartet.
+- Independent [October tournament archive](https://github.com/eliottcassidy2000/math/blob/416b090462533bf38be296e20500124e8f475a2a/04-computation/experiments/repunits_hyp9357_20261021/fan_uniqueness.py#L1-L5): the Fibonacci-fan census uses `H=2^k−1` as a Hamiltonian-cycle count target. Here 2 is the repunit base, not the arity of a collision mark.
+
+<!-- provenance: slack-equation:1797587534.420809#2 -->
