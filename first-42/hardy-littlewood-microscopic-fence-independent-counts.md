@@ -1,0 +1,8 @@
+# Microscopic pool-fence literals and a separate surface lattice
+
+[Scale fence](https://app.slack.com/archives/C0CR5PHT4LR/p1797551979908499) and [conditional moment gap](https://app.slack.com/archives/C0CR5PHT4LR/p1797552090945259). The independent occurrences below are numerical adjacencies, not an identification of twin-prime blocks with surface intersections.
+
+- [0](../0/README.md): the unoccupied block in 011. Independently, [a zero Walsh eigenvalue in the boundary-quartic Gram matrix](https://github.com/eliottcassidy2000/math/blob/b719f4e0154d58dddd3000934df4715798d9c264/research/hodge-eight-plane-boundary-quartic-fiber-lattice.md).
+- [1](../1/README.md): the positive entry in 011 and numerator at the apparent lattice exception. Independently, [the Hamming distance at which two sign planes meet in a line](https://github.com/eliottcassidy2000/math/blob/b719f4e0154d58dddd3000934df4715798d9c264/research/hodge-eight-plane-boundary-quartic-fiber-lattice.md).
+- [2](../2/README.md): the radicand in the exception and numerator in the calibration boundary. Independently, [the coefficient in K_S=2H for the residual surface](https://github.com/eliottcassidy2000/math/blob/b719f4e0154d58dddd3000934df4715798d9c264/research/hodge-eight-plane-boundary-quartic-fiber-lattice.md).
+- [3](../3/README.md): the length of the periodic pattern and the number of reports a single block touches. Independently, [the number of bit directions in the boundary-quartic cube](https://github.com/eliottcassidy2000/math/blob/b719f4e0154d58dddd3000934df4715798d9c264/research/hodge-eight-plane-boundary-quartic-fiber-lattice.md).
