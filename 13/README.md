@@ -153,3 +153,10 @@ The unrelated March circulant experiment reports an empirical positive correlati
 
 - [All-row Fano scale post](https://app.slack.com/archives/C0CR5PHT4LR/p1797603595422489): 13 is one generator in the offset semigroup ⟨4,7,13⟩.
 - [Unrelated July clean-ruler proof](https://github.com/eliottcassidy2000/math/commit/23177eac8aa947d2675f85063961456927e93510): when no speed is divisible by 13, the ruler modulus q=13 is clean. This is a modular condition in the runner argument, not a Fano scale generator.
+
+## 13: the critical Selberg sampling estimates
+
+<!-- provenance: slack-equation:1797610177.153939#13 -->
+**Shared numeral only.** In the conditional reconstruction at degree 60/13 the prime cells have critical length X^(17/30); the endpoint prime lower bound remains unproved in the note. [Pinned derivation](https://github.com/eliottcassidy2000/math/blob/90d94b52ddc9af57468c8a9a4e283567d32b66a8/research/hardy-selberg-critical-sampling-endpoint-schur.md).
+
+Unrelated occurrence: The corrected circulant chart at n = 13 uses step set {1,2,3,4,5,6}; using all quadratic residues modulo 13 instead makes a digraph, not a tournament, because the residue set contains opposite steps. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/c41e3a06224915595d73d83133a333a4fffdb088/04-computation/nonham_vanish_n13_corrected.py).
