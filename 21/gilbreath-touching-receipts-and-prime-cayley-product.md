@@ -1,0 +1,6 @@
+# 21: touching receipts and a finite prime product
+
+- **Gilbreath:** The [packed exact certificate](https://github.com/eliottcassidy2000/abstract-structures/blob/0e419047335d335df8b4fd62564afe742234dea8/research/gilbreath-packed-15-phase-fault-prime-chain-through-2999999.md) uses 21 touching receipts through 2,999,999. Here 21 counts the selected blocks on a finite chain; changing the horizon or certificate policy can change the count.
+- **Earlier archive:** The [exact finite Cayley-factor replay](https://github.com/eliottcassidy2000/math/blob/437de6075206ad3b6d638b4ea3af39e0b8871444/04-computation/prime_telescope_21.py) computes the product of (p+1)/(p−1) for primes p≤19 as 21. All odd integers 3 through 19 give the telescoping product 10; remove 9 and 15, whose product of factors is 10/7, and reinsert the p=2 factor 3. This gives 3·10/(10/7)=21.
+
+These are independent occurrences. The product cancels factors by exact multiplicative inverses; touching prime receipts preserve transition data at shared endpoints rather than canceling it.
