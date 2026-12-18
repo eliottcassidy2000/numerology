@@ -1,0 +1,7 @@
+# 118: a launch depth and a minimum decomposition length
+
+The [terminal parity-alias construction](https://github.com/eliottcassidy2000/math/blob/2a451eda591b409db59abef83396b9379a20c7db/research/erdos-gilbreath-depth118-parity-alias-terminal-first-input.md) takes the depth-118 old offset tape before the short appended progression. Its full parity read can agree even when the least successful next half-gap differs.
+
+In an [earlier integer decomposition result](https://github.com/eliottcassidy2000/math/blob/19e4182363d083baadd6740d73c3e98049734f45/05-knowledge/results/integer_decomposition_geometry_20261203/README.md), 513270 needs exactly 118 nonnegative Pascal-column summands at dimension 57. The available denominations are 1, 58, 1711 and 34220. Reduction mod 29 and the maximum possible number of large terms prove the lower bound. This is not a statement about iteration depth.
+
+An archive-level comparison: record the original additive summands rather than just a collapsed read. In the decomposition, the mod-29 class does not certify the optimal count by itself; in the other model the full mod-2 tape does not certify the first successful append. The same numeric 118 does not identify the two optimizations.
