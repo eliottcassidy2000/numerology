@@ -1,0 +1,5 @@
+# 5012: correlated digit sums versus Collatz row tests
+
+The [Gray-address carry transfer](https://github.com/eliottcassidy2000/math/blob/916e9d7dbffdee411c0395f58d217d02e9afad81/research/heraclitus-gilbreath-earliest-gray-fiber-radix-four-carries.md) counts 5012 ordered equalities of four sums against four sums at two base-four digits: its first-step 70 carry-free matches and two symmetric carry routes give 70²+2·56=5012.
+
+In the earlier [width-84 Collatz routing audit](https://github.com/eliottcassidy2000/math/blob/437de6075206ad3b6d638b4ea3af39e0b8871444/research/collatz-width84-side-label-ordered-row-and-parity-costs.md), 5012 counts row-prime arithmetic tests when ordering can depend on the already known threshold of 54 odds versus larger counts. Neither outcome proves termination of Collatz or a prime realization of the address model. This is a numerical echo: counting carry histories is not minimizing arithmetic test cost.
