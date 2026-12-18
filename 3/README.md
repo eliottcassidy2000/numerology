@@ -826,3 +826,9 @@ Shared numeral only.
 - **Current:** After the same actual half-gap append, the outgoing maximum/last-depth pairs are (4,3) and (3,0), despite matching old registers, full old edge parity, and both apex values. The numeral 3 is a depth in one pair and a height in the other. [Pinned prime replay](https://github.com/eliottcassidy2000/math/blob/0bc58ff7fa31d05852815c3bbade2087f474af24/research/gilbreath-two-register-exit-not-autonomous-actual-primes.md).
 - **Unrelated archive:** The September Collatz dip-spectrum atlas identifies the rate tilt as λ* = log₃(1/log₂(3/2)), from the stationary equation for the two-branch exponential average. Here 3 is a logarithm base and an arithmetic factor, not a boundary address. [Pinned source](https://github.com/eliottcassidy2000/math/blob/b1bcb1b8c300b51bbbc46c8acffe12c0c344617d/05-knowledge/results/collatz_dipspectrum_20260926_entropy_curve.md).
 - Shared numeral only.
+
+<!-- provenance: slack-equation:1797568901.751229#3 -->
+
+- In the [base-seven tally example](https://github.com/eliottcassidy2000/math/blob/fbf4449433855ead2fcb53d17de1c1c1c9e1bd66/research/hardy-littlewood-fixed-digit-histograms-marked-crt.md), 3 appears as a digit of 59 in the exact tuple (1,1,3).
+- In the [unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/e499d95d5a421e7de97c5fbb66f5e7b470ddb253/05-knowledge/results/special_lambda_fibers.out), the exact special-lambda tournament example has score multiset (2,2,3,3,3,3,5).
+- Shared numeral only.
