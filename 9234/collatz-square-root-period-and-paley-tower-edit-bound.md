@@ -1,0 +1,7 @@
+# 9234: a square-root phase modulus and a tournament edit bound
+
+In the [220-halving live Collatz cube](https://github.com/eliottcassidy2000/math/blob/0527392f8c8b6fad1777c54e7de813c955ee41d7/research/littlewood-collatz-220-halving-live-cube-square-sum-exit.md), the four-halving square-sum exits have positive root representatives 3102, 3216, 6018 and 6132 modulo 9234. The modulus is 2·243·19: even parity, the two allowed ternary lift residues modulo 243, and the two square roots modulo 19 (the exit denominator 16+3).
+
+In the unrelated [October Paley versus C3 tower session](https://github.com/eliottcassidy2000/math/blob/a41ab049ddca30d80460e6f6a1acdf5a57c8fdd2/05-knowledge/results/session75_overnight_black_root_spectral_20261027/session75-spectral/RESULT.md), any relabeling at order 243 needs at least 9234 arc flips. The spectral formula gives 243·(242−90)/4=243·38, not an attained edit distance. The two tournaments are regular, so degree scores alone have no detecting power. Here 243=3⁵ comes from the five levels of a ternary tower and 38 comes from a spectral deficit, not square-root branches.
+
+Numerical echo with a useful structural question: the CRT side decomposes into a ternary phase and two independent smaller moduli; on the tournament side the same factorization is only a lower-bound product. Can an actual minimizing relabeling distribute the forced discrepancy uniformly over vertices, or must it concentrate in some rooted cuts? Answering that would require a stronger edit-distance argument, not the CRT calculation.
