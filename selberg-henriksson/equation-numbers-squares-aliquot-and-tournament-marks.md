@@ -13,3 +13,7 @@ Primary source: [Hexagon 2612.03876v1](https://hexagonmath.org/pdf/2612.03876v1)
 | 64, 63, 2^(-13) | An error norm below 1/64 leads to a Neumann norm at most 64/63; the local high-power coefficient is bounded relative to the prime coefficient by 2^(-13). | 64 is a tolerance inverse here, not the number of archived tournament tilings or dyadic wall addresses. |
 
 A literal structural connection is the divisor indicator in the trace of a cyclic permutation; the Pythagorean grouping and aliquot collisions above are explicitly numerical comparisons, not implications for zeros.
+
+## Recombined with the original square-sum and 2–3–11 definitions
+
+The [Pythagorean packet family](https://github.com/eliottcassidy2000/math/blob/dbb89564a0f8cd4c5ecec9815caf6c36d315c107/research/henriksson-pythagorean-square-sum-rotation-packet-family.md) gives 9/16 a shared interpretation: it is both the wrap fraction of the archived rotation and the packet's model zero center. The same construction applies to primitive triples (a,b,c) with 1/2 < a²/b² < 3/5. It also ties the historical meaning of {2,3,11} (2p below the next odd square above p) to the first three square-sum components: the primes pick exactly one node in each, and their three reflection edges are 2–7, 3–6, 11–14. The last edge is one of the welds that completes connectivity. The same 25 reflection later gives the two end repairs and the failed interior attachment at 16,17,18.
