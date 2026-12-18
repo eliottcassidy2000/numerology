@@ -13,3 +13,9 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797461056.198769#45 -->
+
+<!-- provenance: slack-equation:1797606595.478619#45 -->
+- **Octahedral ladder:** 45 is an exact missing-value count between selected rungs. [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797606595478619).
+- **Unrelated archive occurrence:** 45 is the maximum realized Hamiltonian path count at tournament order six. [Pinned source](https://github.com/eliottcassidy2000/math/blob/2c035de497e953a56b7be9239c218f62542b176a/session207/size-spectrum/PROOF.md).
+
+Shared numeral only; no theorem connecting the occurrences is claimed.
