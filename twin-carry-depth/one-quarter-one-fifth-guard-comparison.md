@@ -1,0 +1,5 @@
+# One quarter and one fifth: two different cutoffs
+
+[Euler's finite carry-depth ledger](https://github.com/eliottcassidy2000/math/blob/e80ba5092acd0cf239dd558ff252a0d3aba4fa64/research/hardy-littlewood-short-window-finite-carry-depth-budget.md) uses the interval exponents 1/4 and 1/5 for two and three retained prime-radix depths. [The reciprocal-phase refinement](https://github.com/eliottcassidy2000/math/blob/929a28258f64e08b49ade3cb8a42f309e04185d6/research/hardy-littlewood-reciprocal-phase-carry-depth-thresholds.md) lowers those sufficient exponents to 7/39 and 7/48, without turning either into a necessary bound.
+
+The same old fractions occur together in [Ramanujan's finite Erdős #25 fractional pair guards](https://github.com/eliottcassidy2000/math/blob/c14c8e5d9df68edcfbb0e1504635c9d650ca194f/research/ramanujan_erdos25_sharp_fractional_pair_guard_diffuseness_20261214.md). There 1/4 and 1/5 govern diffuseness of finite positive weights, not width exponents in a prime sum. The useful common question is which discarded contributions can be charged to a finite marked budget, not equality of the two mechanisms.
