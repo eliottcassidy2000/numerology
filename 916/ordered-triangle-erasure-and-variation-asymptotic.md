@@ -1,0 +1,4 @@
+# 916: ordered erasure weight and an asymptotic numerator
+- [Ternary rank-four ordered triangle bank](https://github.com/eliottcassidy2000/math/blob/1b2cfc8b236b1a9a0e53fb8dde612d133f719448/research/split-witt-odd-prime-triangle-generalized-weights-and-second-shell.md): the fourth erasure weight is 916, from 4(3·81−5)−6 binom(4,2). Physically merging proportional reports instead gives [454](https://github.com/eliottcassidy2000/math/blob/67e59a270904ca81bca62e9014094866cec6ad93/research/split-witt-merged-odd-prime-triangle-generalized-weights.md).
+- [Earlier GK asymptotics archive](https://github.com/eliottcassidy2000/math/blob/27034ee395303d7d3ea35781eb4c991c6c31f061/05-knowledge/results/gk_asymptotics_s112.out): the exact coefficient of n^−5 in the squared coefficient-of-variation expansion is −916/15. Here 916 is the absolute numerator of a reduced rational coefficient, not a count.
+These are separate roles, with no shared mathematical mechanism asserted.
