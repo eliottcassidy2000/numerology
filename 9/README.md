@@ -201,3 +201,10 @@ Each exterior row in the fixed Moore completion sees exactly nine matched pairs.
 
 <!-- provenance: slack-equation:1797545836.599159#9 -->
 - **Shared numeral only.** 9 is the numerator of the higher-rank cap ≤9/4 for the [weighted graphic-code exponent gap](https://github.com/eliottcassidy2000/abstract-structures/blob/6794e8ed06cba2b30fe735961a6fc55561e8d455/research/parity-holder-first-handle-heawood-rigidity.md). Independently, The 9–16–25 relay has the exact Zeckendorf address 9=F₆+F₂. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/a02008f4780ec1ef71e3a828669a729cfcf3757e/05-knowledge/results/9_16_25_braid_zeckendorf_ghost_cycles_euler_density_20261208.md).
+
+
+<!-- provenance: slack-equation:1797636091.178299#9 -->
+
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797636091178299): the corrected return spacing of the dark-pole example is nine sites, not three. Its three-site transfer makes the marked zero state return after three periods.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/a7d7adb006173f345a76107b14901b40c879c7f2/research/collatz-even-root-second-cooling-unique-shortest-square-phases.md): nine is the least reverse length for a smaller square rival in the even-root second-cooling family, and all such shortest rivals occupy two exact Pell phases.
+- Shared numeral only. A Floquet return length is not a Collatz inverse-word length.
