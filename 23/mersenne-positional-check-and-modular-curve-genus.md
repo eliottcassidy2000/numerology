@@ -1,0 +1,3 @@
+# 23: positional checksum modulus and modular curve level
+- [Hardy's four-fault checksum](https://github.com/eliottcassidy2000/math/blob/c7decf3464ce5ffd8872e460e19bc514b30d1676/research/hardy-mersenne-four-fault-positional-check-exact-modulus.md): q=23 suffices for the 2047-site clock since 2^11=2048≡1 mod 23 and ord_23(2)=11.
+- Unrelated earlier [modular/elliptic census](https://github.com/eliottcassidy2000/math/blob/9af02ec8077156eb1944b99daca203e0b9767a4a/05-knowledge/results/elliptic_classfield_23.out) lists g(X_0(23))=2. For prime level 23, index=24, two cusps, no elliptic points of order 2 or 3 (23≡3 mod4, 23≡2 mod3); genus=1+24/12−2/2=2. Here 23 indexes the modular curve, not the checksum. Both are exact but neither implies the other.
