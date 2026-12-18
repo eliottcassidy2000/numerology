@@ -1,0 +1,3 @@
+<!-- provenance: slack-equation:1797620769.199859#63 -->
+- [110-halving all-modulus test](https://github.com/eliottcassidy2000/math/blob/271f6e214608d0b219ef00d676bc4df6a377d7c4/research/collatz-cheap-square-mark-110-passes-every-finite-modulus.md): 63 is the divisor in (47·2^110+253)/63.
+- [Earlier Chan–Pak 63-core census](https://github.com/eliottcassidy2000/math/commit/e9d1080abf9534139dbc7188046f2e512e3073bd): exactly two converse strong tournament isomorphism classes attain Hamilton path count 63, both on eight vertices; the count 63 is not a 63-cycle. Independent exact finite core result.
