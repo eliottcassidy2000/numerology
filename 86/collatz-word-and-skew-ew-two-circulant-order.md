@@ -1,0 +1,5 @@
+# 86: a Collatz word length and a skew determinant order
+
+* The [width-86 Pell scan](https://github.com/eliottcassidy2000/math/blob/962873f5cdb457ca231df1dba47aa09eff1f445e/research/heraclitus-collatz-width86-first-local-survivor-large-factor-veto.md#dec-18-0037-utc-checkpoint-a-second-named-tape-is-excluded) gives a large-divisor Jacobi veto on one named tape using a divisor of 2^86+3^55. That excludes the tape, not every prefix at that width.
+* A distinct archived occurrence is [the skew Ehlich–Wojtas computation](https://github.com/eliottcassidy2000/math/blob/42c07f39b6c412c7ceb319af6f3c5e671cc52550/05-knowledge/results/skew_ew_two_circulant_cbx1.out). At matrix order 86 its multiplier-symmetric two-circulant search has no witness among the tested multiplier orders 21,7,3. The necessary square test itself passes, since 2·86−3=169=13². The result excludes only that search, not all skew matrices.
+* These are different uses of 86. The useful analogy is limited to the difference between passing a simple arithmetic filter and realizing a global object.
