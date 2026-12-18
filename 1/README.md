@@ -823,3 +823,9 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 
 <!-- provenance: slack-equation:1797557999.550789#1 -->
 - **Shared numeral only.** In the [Witt product-rule calculation](https://github.com/eliottcassidy2000/absolute-shtuka/blob/585e57c6be2006213c30032574eabcb60a2293ea/sources/heraclitus-witt-higher-precision-exact-tensor-carry.md), the pure next-digit coefficient has mixed rank \(p^r-1\): the two endpoint terms have been excluded. An unrelated occurrence is the explicit numerator \(1/n!\) in the [March unlabeled 3-uniform hypergraph Burnside enumerator](https://github.com/eliottcassidy2000/math/blob/d917f1ee3775eb9ab1f74876f2e992a13a10afb3/04-computation/a000665_enum.py), from averaging fixed configurations over vertex permutations. No implication connects the two appearances.
+
+<!-- provenance: slack-equation:1797568901.751229#1 -->
+
+- In the [base-seven tally example](https://github.com/eliottcassidy2000/math/blob/fbf4449433855ead2fcb53d17de1c1c1c9e1bd66/research/hardy-littlewood-fixed-digit-histograms-marked-crt.md), 1 appears as a digit of 59 in the exact tuple (1,1,3).
+- In the [unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/fec059f3ddb1a1bb0da150dbe996cb25400e91f5/04-computation/lrc_kernel_threegap_recursion_macmini_S75.py), the unrelated interval-overlap kernel has a single-arc row K(1,b)=1/(7b).
+- Shared numeral only.
