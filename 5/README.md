@@ -446,3 +446,9 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - New occurrence: The binary-decorated quadratic construction permits an arbitrary positive plateau height at all depths d ≥ 5. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/fdc9b36522b6d3db89ae0eeeb5b3d0522673b248/abstract-concepts/gilbreath-quadratic-binary-site-infinite-admissible-plateaus.md).
 - Unrelated archive occurrence: the stationary vector of the corrected unit-13 Lonely Runner parity-alias system is (1/7, 1/7, 5/7). [Pinned exact audit](https://github.com/eliottcassidy2000/math/blob/960711975cfb2938e7ab5da7d452978467b4f1a5/05-knowledge/results/lrc14_depth_three_parity_alias_correction_thm2254.out).
 - Shared numeral only; neither statement implies the other.
+
+<!-- provenance: slack-equation:1797566279.276159#5 -->
+
+- In the [tame Hasse Smith profile](https://github.com/eliottcassidy2000/math/blob/bd824b3ebf6bed21733e606653c5f2e592b09914/research/witt-many-center-tame-hasse-smith-by-jet-histogram.md), 5 is the last loss in the explicit profile (0,0,1,2,4,5), in units of the common depth.
+- In the unrelated [July Lonely Runner resonance audit](https://github.com/eliottcassidy2000/math/blob/80bab00db2072d099a46dff6d6ed0efd3e1678d0/05-knowledge/results/lrc_gmc2_resonance_unification_deathstar_S102.out), 5 is one of the marked speeds in the Sidon example {1,2,5,11} used to contrast resonance behavior with an arithmetic progression.
+- Shared numeral only.
