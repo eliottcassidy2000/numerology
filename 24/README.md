@@ -105,3 +105,9 @@ The 24-piece chart also has **24** feasible words for Euler’s five selected co
 
 - In the [shared-shift comparison](https://app.slack.com/archives/C0CR5PHT4LR/p1797602979597319) the covariance is −h²/24 when the reduced aligned widths have opposite parity.
 - The [June eta-discriminant archive](https://github.com/eliottcassidy2000/math/commit/623cb7dd93f66d7266e3ddaf0c9c08783addaeee) uses 24 as the exponent in Δ=η²⁴ in the Type II code-enumerator bridge. This is a modular-form exponent, not a covariance denominator.
+
+<!-- provenance: slack-equation:1797606030.726309#24 -->
+- **Fixed-moment tetrahedral bank:** 24 is the leading coefficient in 24R³−20. [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797606030726309).
+- **Unrelated archive occurrence:** 24 equal-area tiles supply the named edges of a dyadic rigidity example. [Pinned source](https://github.com/eliottcassidy2000/math/blob/9ac58912691830c0bbe02581568ad4046664f915/research/mondrian-24-dyadic-paired-circuits-and-rigidity.md).
+
+Shared numeral only; no theorem connecting the occurrences is claimed.
