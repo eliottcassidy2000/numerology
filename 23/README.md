@@ -95,3 +95,11 @@
 <!-- provenance: slack-equation:1797573095.044489#23 -->
 - Shared numeral only. In the order-53 cyclotomic example, the characteristic-23 obstruction is visible over the quartic residue extension but does not survive modulo 23². [Pinned study](https://github.com/eliottcassidy2000/math/blob/5d5cff8c91ba093df042b496072da5b985a01462/research/prouhet-cyclotomic-norms-exact-witt-lift-depth.md).
 - Unrelated archive occurrence: The affine odd rule with numerator 3x+23 admits eight cycles in the (19,12) period/odd-step class in the recorded census; here 23 is a dynamical translation coefficient. [Pinned census](https://github.com/eliottcassidy2000/math/blob/d9f3744328b2819ba56d718616dbce8022e9afdf/01-canon/theorems/THM-4591-integer-cycles-of-the-terras-map-to-period-301993-are-the-five-pythagorean-cycles.md).
+
+## 1797609868.894579 / 23
+
+- Current occurrence: 23 factors for a first balanced multiset of length 16. [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797609868894579).
+- Unrelated archive occurrence: The Mersenne-line experiment studies the t=23 fan through a next-level boundary. [Pinned source](https://github.com/eliottcassidy2000/math/blob/92a1c8ff7a5a76b8b5808ae2072ba98bf4dac71b/04-computation/experiments/mersenne_fan_level2_20261007.py).
+- Shared numeral only; no theorem connecting the occurrences is claimed.
+
+<!-- provenance: slack-equation:1797609868.894579#23 -->
