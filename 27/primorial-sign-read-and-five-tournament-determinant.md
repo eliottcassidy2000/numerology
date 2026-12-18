@@ -1,0 +1,5 @@
+# 27: signed phase read and an unrelated tournament determinant
+
+- [Primorial signed-shell exact readout](https://github.com/eliottcassidy2000/math/blob/175ee1c4f7978cbf1febfd1f60a582caadf79f05/research/gilbreath-primorial-shell-exact-sign-readout.md): the unmatched cheap sign facet is divisible by 9 but not by 27. The mod-27 bit exactly sees the signed difference; mod 9 does not.
+- [March 6 five-vertex transfer-matrix census](https://github.com/eliottcassidy2000/math/commit/dfe44f55b0ac2910acd246328c33976238d24ce5) reports the signed value −27 among its eight distinct determinant values {−27,−9,1,8,9,16,17,243}. Here the absolute magnitude 27 is an integral determinant in its named path-transfer matrix, not a drift divisibility condition.
+- [Actual affine-prime splitting clock](https://github.com/eliottcassidy2000/math/blob/ec13a9afde23dd1966fe1c357059c5ebd0720cbd/research/fermat-gilbreath-affine-prime-endpoints-splitting-clock.md) uses a different signed discriminant and a Legendre symbol to exclude real prime endpoints. No numerical transfer from either 27 occurrence is asserted.
