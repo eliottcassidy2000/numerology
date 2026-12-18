@@ -1,0 +1,4 @@
+# 55: a Collatz exponent and a triangular–Fibonacci address
+
+* In the [named width-86 Pell veto](https://github.com/eliottcassidy2000/math/blob/962873f5cdb457ca231df1dba47aa09eff1f445e/research/heraclitus-collatz-width86-first-local-survivor-large-factor-veto.md#dec-18-0037-utc-checkpoint-a-second-named-tape-is-excluded), 55 is the exponent in 3^55, part of the integer 2^86+3^55 from which the named divisor is taken.
+* In the [archived Fano/affine chart](https://github.com/eliottcassidy2000/math/blob/42c07f39b6c412c7ceb319af6f3c5e671cc52550/05-knowledge/results/f64_56_63_64_paley_and_fibonacci_fano_20261204/README.md), 55 is a triangular value at rank 10 and the Fibonacci value F_10. It has residue 7 mod 8 and selects the entry ((55−1)/2 mod 2,(55²−1)/8 mod 2)=(1,0). The other chart values 1,3,21 occupy the other three distinct pairs. This occurrence is the triangular/Fibonacci address, not the length of a Collatz tape.
