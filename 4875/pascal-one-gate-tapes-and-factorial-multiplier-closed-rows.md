@@ -1,0 +1,6 @@
+# 4,875: one-gate tapes and closed multiplier rows
+
+- **Pascal cone.** For the 128-site two-choice Pascal path model, exactly 4,875 binary tapes admit a path with one active gate and none with zero. This is the dyadic specialization of the exact translation count over the unique active interval. It does not count integer lifts. [Proof and exhaustive small replay](https://github.com/eliottcassidy2000/math/blob/cac8aeef373d25ae5a37613d52ab4c651f88e302/research/gilbreath-one-active-pascal-gate-exact-binomial-census.md).
+- **Factorial multipliers.** An earlier computational classification of the factorial multiplier's ten-double overlap records 4,875 closed rows out of 4,920 cells in its bounded census (prime \(11\le p<1000\), exponent \(1\le k\le30\)). This is a reported finite classification count, not a count of primes, an asymptotic, or an unrestricted multiplier theorem. [Archived output, lines 8–9](https://github.com/eliottcassidy2000/math/blob/ea720f8020b2b6a2a41c68983c67e060df600cde/05-knowledge/results/factorial_multiplier_ten_double_overlap_thm4243.out#L8-L9).
+
+**Numerical echo.** The first counts distinct binary tapes surviving a path test; the second closes cases in a two-parameter arithmetic census. Counting paths or prime powers in place of those respective objects would change the question. No bijection is claimed.
