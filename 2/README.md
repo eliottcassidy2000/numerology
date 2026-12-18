@@ -1488,3 +1488,10 @@ Shared numeral only.
 - Independent [March metagraph archive](https://github.com/eliottcassidy2000/math/commit/78069e5df131424dc67258885ced4192647b27cb): `I(G₅,x)=1+12x+36x²+38x³+16x⁴+2x⁵`. Here the coefficient 2 counts maximum independent sets of size five, not a product of independent choices.
 
 <!-- provenance: slack-equation:1797591570.607449#2 -->
+
+### 2 in the hidden cube-overlap width formula and in a separate archive calculation
+
+- [Four-name overlap width law](https://app.slack.com/archives/C0CR5PHT4LR/p1797591745127619?thread_ts=1797299067.437509&cid=C0CR5PHT4LR): the minimum pair distance is `2s`, and one hidden bank pays two of those distance units to every pair.
+- Independent [math archive](https://github.com/eliottcassidy2000/math/blob/5a943c3e015675f4c65f53f4e2bc9cbb1bd32a5d/05-knowledge/results/gaussian_permanent_poset_cycle_signal_20261130/FOLLOWUP.md): the real Gaussian shift comparison gives total variation `2Φ(u/2)−1`. Here 2 comes from the midpoint likelihood threshold and normal-tail reflection, not Hamming parity.
+
+<!-- provenance: slack-equation:1797591745.127619#2 -->
