@@ -1,0 +1,5 @@
+# 29: binary padding width and a six-prime Hamilton-path count
+
+* A width-29 padded mandatory-product collision still agrees at its first append and splits at its second. For the same first appended gap 1, the safe ceilings reported by the two tapes are 21 and 15. [Exact binary exit replay](https://github.com/eliottcassidy2000/math/blob/95548a747f71ceb0be144eb41ef857515ed0ac46/research/heraclitus-gilbreath-binary-exit-state-two-append-identifiability.md).
+* Unrelated archive occurrence: in the [Heegner tournament selector](https://github.com/eliottcassidy2000/math/blob/437de6075206ad3b6d638b4ea3af39e0b8871444/05-knowledge/results/chanpak_heegner_selector_20261122/HEEGNER.md), the Legendre tournament on {3,11,19,43,67,163} has 29 directed Hamilton paths. Direct replay: for each of the 6! permutations, accept iff for every consecutive pair (q,p) there is an a modulo p with a²≡q mod p. Exactly 29 accept; restoring the seventh prime 7 changes the count to 71.
+* The shared number marks a padded dimension in one model and an ordered path count in the other. No assertion of common dynamics.
