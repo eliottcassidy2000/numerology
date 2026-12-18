@@ -203,3 +203,11 @@ The March five-vertex tournament path formula has constant summand 120/16 before
 - Shared numeral only; no theorem connecting the occurrences is claimed.
 
 <!-- provenance: slack-equation:1797609489.900919#16 -->
+
+## Smith omission and a separate archived occurrence / 16
+
+<!-- provenance: slack-equation:1797629644.994299#16 -->
+
+- The six-sign affine-plane deletion loses factors (32,16,16,8); 16 is an order in that tuple. [Hardy's seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797629644994299).
+- The Eisenstein unit-distance computation uses squared displacement 16; distance 4 requires at least four unit steps, with equality on the collinear path. This is Euclidean length, not lattice torsion. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/7bc7919a7d1d8ccfa66c63cad600a488beba9ada/05-knowledge/results/unit_distance_bridge_crossing_n_monad_partA.out)
+- Shared numeral only; no implication is claimed.
