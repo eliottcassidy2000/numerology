@@ -341,3 +341,9 @@ Shared numeral only.
 - Independent [tournament archive](https://github.com/eliottcassidy2000/math/commit/603406c1bb3b4c7d1bd3f6eb7ba4ef67b5bfce3b): at `n=6` the fourth moment of forward arcs under a random vertex order has normalized terms `619/10 + 82t₃/15 + 2t₅/15 + 4α₂/15`; six is the tournament order.
 
 <!-- provenance: slack-equation:1797591238.682809#6 -->
+
+<!-- provenance: slack-equation:1797606505.697559#6 -->
+- **Petersen energy:** one witness gives energy 6 at the branched exit. [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797606505697559).
+- **Unrelated archive occurrence:** six visible directions first require aspect threshold √8 in the six-address lattice fan. [Pinned source](https://github.com/eliottcassidy2000/math/blob/2c035de497e953a56b7be9239c218f62542b176a/05-knowledge/results/nemenyi_erdos699_six_address_fan_law_20261211.md).
+
+Shared numeral only; no theorem connecting the occurrences is claimed.
