@@ -1467,3 +1467,10 @@ Shared numeral only.
 - Unrelated [tournament archive](https://github.com/eliottcassidy2000/math/blob/655e1169ff6d404b7bd459935447089d01a308db/04-computation/leg_law_referee_opus_S305.py): the leg law adds the signed centered-score defects `(−2,+2)` at the two terminal vertices after reversal. Those are score corrections, not restrictions on gap parity.
 
 <!-- provenance: slack-equation:1797587842.635719#2 -->
+
+### 2 in coordinate multiplicity and a tournament polynomial evaluation
+
+- [Saturated eight-cube contact classification](https://app.slack.com/archives/C0CR5PHT4LR/p1797591156950149?thread_ts=1797299067.437509&cid=C0CR5PHT4LR): the contact frequencies are powers of two: `2^(4−d)` directions, used `2^d` times each.
+- Unrelated [tournament archive](https://github.com/eliottcassidy2000/math/blob/25965fe8d4e374befb84ea01ae69fc9adf5481d1/04-computation/packing_hierarchy.py): the March tournament packing dictionary evaluates the independence polynomial `H=I(Ω,2)` for the verified small orders; 2 weights a selected constituent of an odd-cycle packing rather than counting directions.
+
+<!-- provenance: slack-equation:1797591156.950149#2 -->
