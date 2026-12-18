@@ -1,0 +1,5 @@
+# 108: a Pollock radix and an unlabeled tournament order
+
+[The sparse Pollock chain](https://github.com/eliottcassidy2000/math/blob/4ac63e1366dd3526f4c17a338cfac0621a22aeb8/research/pollock-sparse-digit-gap-ladder.md) starts with eight distinct centered indices at fixed first and second moments. A chain spans 963 and has maximum gap 9, so the interval-growth radix is exactly 1+963/9=108. [A complete threshold scan](https://github.com/eliottcassidy2000/math/blob/d012944b5149c8a3dc272349a80206e862c3d730/research/pollock-interleaved-two-fiber-ladders.md) makes this sharp on that named single bank, not over all moments or fused banks.
+
+In the [archive's A000568 computation](https://github.com/eliottcassidy2000/math/blob/05d03d909b4dfc75c271d3d8a716c8f0c8274494/04-computation/a000568_n108_verified.txt), 108 is the number of vertices whose unlabeled tournament classes are counted. The resulting count has 1,566 decimal digits; 108 is its argument, not its value or radix. This is a numerical echo only. The interval-chain calculation neither takes an orbit quotient nor counts tournaments.
