@@ -1,0 +1,9 @@
+# 25 in Henriksson’s full-Selberg-class preprint
+
+[Source PDF, §§2–6](https://hexagonmath.org/pdf/2612.03876v1) · [Full equation index, archive bridges, and replay](https://github.com/eliottcassidy2000/math/blob/7b5c23dde0e26184093f7db47666515348cd0a11/research/hardy-henriksson-degree-25-orthogonal-clock-and-number-index.md)
+
+- **Mechanism.** A 25-state real orthogonal clock has the local characteristic denominator from the paper. Its first 23 power sums are t^k, indistinguishable from one marked state. The 24th detects t≠0 and the 25th detects t=0. At t=−1 the clock is a positive 24-cycle plus one negative loop.
+- **Fourier numbers.** 25=2·11+3 explains the power 11 of the first-coordinate sphere density; radius dimension 25 separately determines gamma slope 25/2 and a Jacobian exponent 24. The 11 in the box endpoint 11/20 is instead a margin.
+- **Squares.** 9+16=25 and 9/16=(3/4)² are the 3–4–5 numerical echoes. The proof uses the count N^9 near N^16 and the truncation at N^25, not Pythagorean geometry.
+- **Aliquot.** s(24)=36=6², s(25)=6, and s(11²)=12. Separately σ(33²)=13·133=1729. These are exact arithmetic connections outside the proof. [Older Vieta/aliquot carrier](https://github.com/eliottcassidy2000/math/blob/5d30998d85d21fc990caf5bc5dc71fc310b04005/04-computation/vieta_perfect_aliquot_carriers_s644.py) distinguishes keeping all divisor data from keeping just the scalar carrier.
+- **Tournament bridge.** The Mellin denominator s(s+1) recurs in the [primitive-cube GRH ramp](https://github.com/eliottcassidy2000/math/blob/5d30998d85d21fc990caf5bc5dc71fc310b04005/05-knowledge/results/primitive_cube_tournament_grh_20261208.md). The numerator and sign differ: section 6 produces a positive midpoint tent for unsigned prime counts, while the older project needs signed cancellation for Dirichlet characters. The paper’s reported Lean claim concerns the full Selberg class, not Dirichlet GRH.
