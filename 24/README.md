@@ -98,3 +98,10 @@ The 24-piece chart also has **24** feasible words for Euler’s five selected co
 - In the [balanced repunit residue law](https://github.com/eliottcassidy2000/math/blob/9b519b4aceea64e9121c759321771777ee4fbfb8/research/hardy-mersenne-sharp-total-variation-constant-and-carry-variance.md), 24 is the coefficient of πL in the square-root denominator of the sharp total-variation asymptotic.
 - In the unrelated [October Fibonacci audit](https://github.com/eliottcassidy2000/math/blob/f38a9fb64a372a0340dfac241c3d1d4b951f5ac7/05-knowledge/results/preprint_connections_checks_20261017.out), 24 is the length of the Fibonacci cycle mod 9, whose second half is the negative of the first.
 - Shared numeral only.
+
+## Rounding covariance and the eta exponent
+
+<!-- provenance: slack-equation:1797602979.597319#24 -->
+
+- In the [shared-shift comparison](https://app.slack.com/archives/C0CR5PHT4LR/p1797602979597319) the covariance is −h²/24 when the reduced aligned widths have opposite parity.
+- The [June eta-discriminant archive](https://github.com/eliottcassidy2000/math/commit/623cb7dd93f66d7266e3ddaf0c9c08783addaeee) uses 24 as the exponent in Δ=η²⁴ in the Type II code-enumerator bridge. This is a modular-form exponent, not a covariance denominator.
