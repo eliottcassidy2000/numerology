@@ -1,0 +1,6 @@
+# 48: the fifth dyadic digit and two equal panels
+In the [Farey repair threshold](https://github.com/eliottcassidy2000/math/blob/44d99eb715463d28a3e9071929a0ffa7e2265248/research/first-25-farey-repair-sharp-digit-threshold-1440.md), an equally weighted ray multiset first forces the fifth binary digit at 48; arbitrary weights change the threshold dramatically.
+
+The earlier [two-panel Mondrian construction](https://github.com/eliottcassidy2000/math/blob/195ca804eb00ef9c769931b6907f80a21ad43132/research/mondrian-two-24-panels-alternating-spines-all-counts.md) also treats 48 as the exact size of a degenerate construction: two copies of its specified 24-piece panel cannot alone give a perfect square in the stated equal-area slicing grammar. A single further tile allows a repair, and the same grammar realizes every count from 49. This is not a 48-piece nonexistence claim for unrestricted tilings.
+
+**Transfer:** a Boolean inventory is not enough to compare the scaling transition. The geometric analogue to try is to retain each normalized slice width as a rational mark before taking the union of the panels, and compare which width collision is broken when an extra tile changes the rescaling. There is no common dyadic threshold implied by the echo.
