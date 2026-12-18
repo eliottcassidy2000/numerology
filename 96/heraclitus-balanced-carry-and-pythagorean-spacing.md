@@ -1,0 +1,6 @@
+# 96: a carry denominator and a sharp square-sum spacing divisor
+
+- **Carry expansion.** The [balanced binary repunit calculation](https://github.com/eliottcassidy2000/math/blob/0cde8bf488718364b08276dc36e6dd3e9febe729/research/littlewood-mersenne-central-collision-second-coefficient.md) obtains 139/96 as the coefficient of L⁻² in the chi-square defect of the central two-block residue law. This is an integer-fiber result, not an asymptotic for actual twin primes.
+- **Unrelated occurrence.** In [the square-sum graph AP classification](https://github.com/eliottcassidy2000/math/blob/e8de425104edc21bbec2c6f085d81befee8afc5a/05-knowledge/results/ap_square_pythagorean_20261019.md), a base arithmetic-progression triangle from an ordered primitive Pythagorean triple (A,B,C) has spacing 8AB. The even leg is a multiple of four and one leg is a multiple of three, forcing 96 to divide the spacing. The universal divisor is exactly 96: (40,9,41), (60,11,61), and (63,16,65) each satisfy A/B>2+√3 and yield spacings divided by 96 of 30, 55, and 84, with gcd 1.
+
+The 96 in one setting is a reduced denominator of a fluctuation coefficient; in the other it follows from local leg divisibility. Neither transfers to the other.
