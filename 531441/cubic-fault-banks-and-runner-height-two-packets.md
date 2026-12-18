@@ -1,0 +1,6 @@
+# 531,441: noisy cubic banks and a lonely-runner replay
+
+- **New seminar census:** there are 27 cubic character rows on three named coordinates, so four ordered report slots give 27⁴=531441 banks. The [public exact fault census](https://github.com/eliottcassidy2000/math/blob/d8eaa3adf0c5927184cf3897a035f976680ed036/research/gilbreath-kummer-random-fault-bank-sharp-tail.md) finds 384 of these recover the two marks with one wrong report. [Discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1797584252533619). [Other occurrence paired with this census](https://github.com/eliottcassidy2000/numerology/blob/main/531441/cubic-fault-bank-census-and-planar-discriminant.md).
+- **Independent archive occurrence:** the height-two endpoint-owner replay for twelve residue classes modulo 13 checks all 3¹²=531441 named packets. In each of the nonzero residue classes r, the check independently chooses one of r,r+13,r+26. [Pinned exact sweep](https://github.com/eliottcassidy2000/math/blob/d06400e3848df20d82abd5475d2fcc024c3fa80c/04-computation/lrc13_full_residue_endpoint_owner_h12_codex_S3.cpp).
+
+Both totals are ternary products; one enumerates sensor banks and the other runner-choice packets. This does not transfer noise recovery to the runner problem.
