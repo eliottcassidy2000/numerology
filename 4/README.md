@@ -567,3 +567,10 @@ Shared numeral only.
 - Independent [math archive](https://github.com/eliottcassidy2000/math/blob/27d79dd1377286b77802aa263851ddedc0f64096/04-computation/collatz_rapidity_s116n.py): the Collatz odd shortcut is upward for inputs `n≡3 (mod 4)`, when `v₂(3n+1)=1`. Four labels the parity branch, not a bank size.
 
 <!-- provenance: slack-equation:1797591745.127619#4 -->
+
+### 4 in a signed two-report shift and in rooted tournament perspectives
+
+- [Two hidden cube XORs](https://app.slack.com/archives/C0CR5PHT4LR/p1797591885815069?thread_ts=1797299067.437509&cid=C0CR5PHT4LR): the shifts `(−4,−4)` and `(−4,+4)` have the same absolute values, but the latter separates the free name from the anchor without a further cut.
+- Independent [March dark-tournament archive](https://github.com/eliottcassidy2000/math/blob/78fa76a76850ea11c24ebb2bbd96463a51ae0abf/05-knowledge/results/dark_tournaments_s20ga.out): `P(3)=4` counts four rooted three-vertex isomorphism classes, from the three root positions on the transitive type and one on the directed cycle. Here four counts discrete perspectives, not a report shift.
+
+<!-- provenance: slack-equation:1797591885.815069#4 -->
