@@ -1,0 +1,7 @@
+# 23: two Selberg readings and an unrelated Golay occurrence
+
+**In the paper.** The [Henriksson preprint](https://hexagonmath.org/2612.03876v1) sets the right Rouché guard at 23/40=46/80, one unit of 1/80 right of the center 9/16=45/80. This is a real-part window for a reported full-Selberg-class construction, not an assertion about Dirichlet GRH.
+
+**A derived, separate appearance.** At the model zero 9/16+iτ use the archived tournament Cayley address with anchor 2+iτ. The image is −23/25, and the reflected model point maps to −25/23. Here 23 comes from 2−9/16, not the guard line. The [technical note](https://github.com/eliottcassidy2000/math/blob/9493affd859a0caf8a317f4974c666db64da4ae9/research/littlewood-henriksson-selberg-grh-constants-signed-packets-and-tournament-cayley.md) keeps the corresponding pole rate and the signed-prime-packet stability finite and conditional on the source construction.
+
+**Unrelated archive occurrence.** The [Golay centroid analysis](https://github.com/eliottcassidy2000/math/blob/5d30998d85d21fc990caf5bc5dc71fc310b04005/05-knowledge/results/heraclitus_golay23_centroid_89_and_collatz_ghost_primes_20261212.md) has 23 centroid cells for 2047 nonzero binary Golay syndromes, 89 per cell. Here 23 is the code length and the translation modulus. No equality of groups, finite-field transport, or arithmetic implication connects it to the Rouché guard or the Cayley numerator.
