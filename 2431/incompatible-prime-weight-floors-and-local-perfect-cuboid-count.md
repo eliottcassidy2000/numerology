@@ -1,0 +1,5 @@
+# 2431: tradeoff numerator and local perfect-cuboid count
+
+- [Span-65 low-weight frontier](https://github.com/eliottcassidy2000/math/blob/6689ad9bb0f79f90b3c00d8b896ced4cdf421f24/research/littlewood-gilbreath-span65-low-weight-tail-dependence.md): the ratio of the smallest joint singular-series product to the product of the separate floors is **2431/245**. Eight incompatible local choices create the ratio. These are marked-site weight infima, not observed prime-run frequencies.
+- [Earlier Euler-product cuboid computation](https://github.com/eliottcassidy2000/math/blob/acee7c87c0ddf5f77c7f16c3be9843bc248f5eae/05-knowledge/results/cuboid_euler_s90cu.out): exactly 2431 ordered triples of residues modulo 31 (allowing zero entries) have all three pairwise sums of squares and their total sum of squares square modulo 31. Directly testing the 31³ triples gives the archived count; the local density is 2431/29791. This is not an integer perfect-cuboid construction.
+- Numerical echo only. The first 2431 is a numerator after comparing two prime-wheel objectives, and the second is a local solution count for four square tests.
