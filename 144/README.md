@@ -34,3 +34,9 @@ Shared numeral only.
 - New occurrence: The first multiplier in Shannon’s sole candidate shape collision at the minimum gap. [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797475637384089).
 - Unrelated archive occurrence: F₁₂=144 is the square cited in the supersingularity reflection. [Pinned source](https://github.com/eliottcassidy2000/math/blob/2f848ee2a42f3ffd1964e0f6d47fa806a2cb6011/07-reflections/supersingularity-triples.md).
 - Shared numeral only; no mathematical identity is asserted.
+
+<!-- provenance: slack-equation:1797606905.816419#144 -->
+- **Petersen priority census:** 144 minimizing marked one-center configurations. [Seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797606905816419).
+- **Unrelated archive occurrence:** 144 is the lower bound on the largest gap in the induced rainbow twelve-cycle model. [Pinned source](https://github.com/eliottcassidy2000/math/blob/853c2e16af08ea18fada1beda302bab9ec4eabcc/research/gilbreath-induced-twelve-cycle-forced-middle-gap-bound-144.md).
+
+Shared numeral only; no theorem connecting the occurrences is claimed.
