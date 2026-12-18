@@ -1,0 +1,7 @@
+# Reset-budget coefficients 2, 3, 4
+
+[Euler's seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797557262556799) has the bounded-menu repeatable whole-edge fault budgets 4t+2e+2 (fixed) and 3t+e+2 (adaptive). The numbers below link independent objects; they do not derive either bound.
+
+* **2:** [Elliptic archive, Part 1](https://github.com/eliottcassidy2000/math/blob/5f84e223f4dce71ee5a0bab6974e178f007e2a8a/05-knowledge/results/elliptic_classfield_23.out): the generic characteristic-zero elliptic curve has two origin-preserving automorphisms, the identity and negation. This matches a budget coefficient numerically, not a fault-tolerance mechanism.
+* **3:** [Braid-three modular central pullback, equation (1)](https://github.com/eliottcassidy2000/math/blob/5f84e223f4dce71ee5a0bab6974e178f007e2a8a/01-canon/theorems/THM-2646-braid-three-modular-central-pullback-and-full-twist-knot-fibre.md): the central full twist is the cube of the product of the two standard generators. That exponent records a central lift, not the adaptive cost.
+* **4:** [Flat-to-spherical symbol atlas](https://github.com/eliottcassidy2000/math/blob/5f84e223f4dce71ee5a0bab6974e178f007e2a8a/05-knowledge/results/three_to_five_duality_berggren_platonic_petersen_faces_20261208.md): the planar square has Schläfli symbol (4,4); each square face has four sides and four faces meet at each vertex. This uses geometric incidence, not counts of wrong reports.
