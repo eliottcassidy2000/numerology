@@ -459,3 +459,10 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - Independent [tournament archive](https://github.com/eliottcassidy2000/math/blob/f6817eaba23e582b3f6a0cbddff0fcfdd8d0973f/04-computation/principal_line_s20cp.py): the five-vertex tournament Hamilton-cycle enumeration divides the rooted traversals by five because each cycle has five starting vertices. Here five is the size of a cyclic marking fiber, not a separation between reports.
 
 <!-- provenance: slack-equation:1797587980.880049#5 -->
+
+### 5 in two-hole completion and in a tournament count
+
+- [Hamming parity completion](https://app.slack.com/archives/C0CR5PHT4LR/p1797591238682809?thread_ts=1797299067.437509&cid=C0CR5PHT4LR): five prescribed marks give `2N−5` centers.
+- Independent [tournament archive](https://github.com/eliottcassidy2000/math/blob/25965fe8d4e374befb84ea01ae69fc9adf5481d1/05-knowledge/results/cuboid_fast.out): the four-vertex tournament packing gives `I(K₂,2)=5=H`; here five is a Hamiltonian-cycle count from the independence polynomial.
+
+<!-- provenance: slack-equation:1797591238.682809#5 -->
