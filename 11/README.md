@@ -179,3 +179,9 @@ The determinant-gap stability project certifies the sharp coefficient at vertex 
 - [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797577140721389): 11 is the first entry in (11,13,17,19) and the carry prime in 11 | 33.
 - [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/6fd269e259f20017664a092cf4c3f2fe98bc3201/05-knowledge/results/collatz_lucas_monotile_discrepancy_20260930.md): the sporadic negative Collatz cycle's ratio has numerator 11, written (3+8)/(2+5)=11/7=L₅/L₄ in the Lucas comparison.
 - Shared numeral only.
+
+<!-- provenance: slack-equation:1797595017.512909#11 -->
+### Denominator of a three-tone clock horizon
+
+- **Clock occurrence:** Littlewood's common-grid construction kills all mixed characters at δN=28π/11. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797595017512909) · [Pinned certificate](https://github.com/eliottcassidy2000/math/blob/b73928a86aa778b2146feb054533c85a83e5a928/research/littlewood-artin-three-harmonics-33-phase-certified-clock.md).
+- **Unrelated archive occurrence:** The binomial-truncation computation indexes a cubic by k=11; its recorded constant term is g₁₁(0)=−1,807,627,677,927,630,720. [Pinned source](https://github.com/eliottcassidy2000/math/blob/c7fbf36ac7bd604997968a2696e60f9e45db4993/04-computation/gk_verify_89c.py)
