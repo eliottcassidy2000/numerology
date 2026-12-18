@@ -66,3 +66,10 @@ The arithmetic order-21 board supports the full two-bit isogeny square, unlike t
 - **Unrelated archive occurrence:** two small Fano carriers have the same 21 primitive banks. [Pinned source](https://github.com/eliottcassidy2000/math/blob/9ac58912691830c0bbe02581568ad4046664f915/research/septenary350-two-carriers-exact-conductor-and-hilbert-basis.md).
 
 Shared numeral only; no theorem connecting the occurrences is claimed.
+
+## Maximal ascent obstruction and tournament order
+<!-- provenance: slack-equation:1797613711.299639#21 -->
+
+- [Seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797613711299639): The maximal number of marks in a minimal ascent obstruction can be 21.
+- [Independent archive](https://github.com/eliottcassidy2000/math/blob/41127e2f7ad39a85c018a5267cc8f0ae619d5c44/04-computation/a000568_n21_verified.txt): 21 is the input order of the A000568 unlabeled tournament enumeration.
+- Shared numeral only; this does not identify either counting mechanism.
