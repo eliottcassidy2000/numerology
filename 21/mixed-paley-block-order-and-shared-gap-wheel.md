@@ -1,0 +1,6 @@
+# 21: a mixed tournament order and a shared-start gap clock
+[Four mixed tournament clocks](https://github.com/eliottcassidy2000/math/blob/0c40a710e2467affc7b2cec094c227e6b497cd7c/research/mixed-paley-two-prime-tournament-clocks-four-types.md) generalizes the construction at order 21=3·7: at that order, two directions are lexicographic block orders and two are mixed minority-matching rules.
+
+In the earlier [shared-start ninth-half-gap sensor](https://github.com/eliottcassidy2000/math/blob/195ca804eb00ef9c769931b6907f80a21ad43132/research/ramanujan-gilbreath-gap-nine-eventual-periods-15-or-21.md), 21 is one of the minimal allowed eventual periods of a binary sensor for a pinned finite-history model. Separate starts do not admit 21: the model then requires a multiple of 15. Period 21 needs separate overrides at 4, 12 and 16. It is not a claim about a periodic bit on the actual primes.
+
+**Transfer:** both settings make the shared chart do real work. As a concrete test of a mixed tournament encoding of the gap sensor, one would need to show that the minority matchings recover the *same residue origin* that the gap model assumes, rather than simply identifying two factors of order 3 and 7. That is not proved by the common number.
