@@ -841,3 +841,10 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 <!-- provenance: slack-equation:1797576803.312719#1 -->
 - Shared numeral only. The inverse trace uses the transformed squared correlation λ/(1−λ); the constant 1 is the resolvent shift. [Pinned inverse](https://github.com/eliottcassidy2000/math/blob/8c91bbc9870e2259108ddeb437811e14ce2ece8f/research/gilbreath-deadline-string-three-trace-inverse.md).
 - Unrelated archive occurrence: The square-sum ternary depth decoder separates the root address (1,3) from its positive-depth quadratic branches. Here 1 is the first coordinate of the fixed seed. [Pinned decoder](https://github.com/eliottcassidy2000/math/blob/a13180d984378ae72c217c09ee4acc53b21e7c79/05-knowledge/results/chanpak_graceful_ternary_20261115/DISCRIMINANT.md).
+
+## Perfect-matching paired verifier / 1
+<!-- provenance: slack-equation:1797580663.465839#1 -->
+
+- [Seminar expressions](https://app.slack.com/archives/C0CR5PHT4LR/p1797580663465839): 1 is the excess in cost 2T+1 and the first exact-level generator's offset from 2T in ⟨2T+1,2T+2⟩.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/4f3ace9cb5c1b7966f355d90c574dab026c17daf/research/erdos_straus_cubic_cutoff_equality_landau_prime_rigidity_20261214.md): 1 is the additive offset in q=t²+1 for the exact equality case of the separate Erdős–Straus Type II cubic cutoff.
+- Shared numeral only.
