@@ -23,3 +23,11 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797465029.996729#48 -->
+
+## 1797610241.945279 / 48
+
+- Current occurrence: 48 forbidden even seam triples at width four. [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797610241945279).
+- Unrelated archive occurrence: The three-cusp parametrization gives the coefficient 48 in (U″V‴−V″U‴)(e)=48 A′(e)^2(2e+a). [Pinned source](https://github.com/eliottcassidy2000/math/blob/e534d3e271e80e9cecd05ce7a20e43933f183e6e/05-knowledge/results/planar_jc48_sep08_three_cusp_family.md).
+- Shared numeral only; no theorem connecting the occurrences is claimed.
+
+<!-- provenance: slack-equation:1797610241.945279#48 -->
