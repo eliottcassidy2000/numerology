@@ -89,3 +89,9 @@
 - Current occurrence: the shift 2^23 (23 is the exponent) realizes exactly that many absolute-difference parity steps via the dyadic Frobenius identity on the rooted prime tape. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/35c55b9abeb172349f3e93684cfe26901af2d2be/research/gilbreath-prime2-deep-dyadic-difference-weight-anchor.md).
 - Unrelated archive occurrence: in the binary Golay centroid split the 2047 nonzero syndromes divide into 23 equal cells, giving 2047/23=89. The 23 is a number of affine centroid labels, not a shift exponent. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/5a592d43818132ba1ba9b0f6470f868dd594ac76/05-knowledge/results/heraclitus_golay23_centroid_89_and_collatz_ghost_primes_20261212.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+### 23: Cyclotomic lift cutoff and an affine Collatz coefficient
+
+<!-- provenance: slack-equation:1797573095.044489#23 -->
+- Shared numeral only. In the order-53 cyclotomic example, the characteristic-23 obstruction is visible over the quartic residue extension but does not survive modulo 23². [Pinned study](https://github.com/eliottcassidy2000/math/blob/5d5cff8c91ba093df042b496072da5b985a01462/research/prouhet-cyclotomic-norms-exact-witt-lift-depth.md).
+- Unrelated archive occurrence: The affine odd rule with numerator 3x+23 admits eight cycles in the (19,12) period/odd-step class in the recorded census; here 23 is a dynamical translation coefficient. [Pinned census](https://github.com/eliottcassidy2000/math/blob/d9f3744328b2819ba56d718616dbce8022e9afdf/01-canon/theorems/THM-4591-integer-cycles-of-the-terras-map-to-period-301993-are-the-five-pythagorean-cycles.md).
