@@ -574,3 +574,9 @@ Shared numeral only.
 - Independent [March dark-tournament archive](https://github.com/eliottcassidy2000/math/blob/78fa76a76850ea11c24ebb2bbd96463a51ae0abf/05-knowledge/results/dark_tournaments_s20ga.out): `P(3)=4` counts four rooted three-vertex isomorphism classes, from the three root positions on the transitive type and one on the directed cycle. Here four counts discrete perspectives, not a report shift.
 
 <!-- provenance: slack-equation:1797591885.815069#4 -->
+
+<!-- provenance: slack-equation:1797605905.166859#4 -->
+- **Pollock interval ladder:** 4 is the cubic scaling coefficient in Oₓ=4Tₓ₋₁+x. [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797605905166859).
+- **Unrelated archive occurrence:** the 64 equivariant nearest-neighbor orientations split into four rotation classes. [Pinned source](https://github.com/eliottcassidy2000/math/blob/7f7ff96be551de558a7f53d910550735aafac252/research/luminet-dodecahedral-tournament-64-orientations-and-sheet-holonomy.md).
+
+Shared numeral only; no theorem connecting the occurrences is claimed.
