@@ -92,3 +92,9 @@ The 24-piece chart also has **24** feasible words for Euler’s five selected co
 - [Seminar occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797535630680449): 24 is the original number of flags in the four-local fixture for which every single deletion has an optimal repair.
 - [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/40b3e212813d0974d1926a563197d4934d07600a/05-knowledge/results/s92_prime_powers_quaternions_bases_20261111/README.md): November's quaternionic count uses 24 as the coefficient of σ₁(n) in the number of Hurwitz-lattice elements of odd norm n (not merely its 24 units at norm 1).
 - Shared numeral only. The archive object does not give the punctured read budget.
+
+<!-- provenance: slack-equation:1797569598.393719#24 -->
+
+- In the [balanced repunit residue law](https://github.com/eliottcassidy2000/math/blob/9b519b4aceea64e9121c759321771777ee4fbfb8/research/hardy-mersenne-sharp-total-variation-constant-and-carry-variance.md), 24 is the coefficient of πL in the square-root denominator of the sharp total-variation asymptotic.
+- In the unrelated [October Fibonacci audit](https://github.com/eliottcassidy2000/math/blob/f38a9fb64a372a0340dfac241c3d1d4b951f5ac7/05-knowledge/results/preprint_connections_checks_20261017.out), 24 is the length of the Fibonacci cycle mod 9, whose second half is the negative of the first.
+- Shared numeral only.
