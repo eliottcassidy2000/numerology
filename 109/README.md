@@ -18,3 +18,11 @@
 - New occurrence: At k=109 the rail wraps and the final lane-five patch becomes unnecessary. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797450179859089) · [Proof](https://github.com/eliottcassidy2000/math/commit/2168ce846960b7c95ac229adfd6e3b04e0aed8cd)
 - Unrelated archive occurrence: 109 is an order in the unlabeled-tournament enumeration a(109), not an orbit length. [Pinned source](https://github.com/eliottcassidy2000/math/blob/db4ac013b36d616446d5b608da89b3969e9d4226/04-computation/a000568_n109_verified.txt)
 - Shared natural number only; no mathematical implication is claimed.
+
+## Skipped-prime aperture and a separate arithmetic occurrence
+
+- The [seminar edge](https://app.slack.com/archives/C0CR5PHT4LR/p1797617481242339) is the late-reflecting skipped-prime move 109→113. The fold hits zero at the second gate and stays there through the plateau. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/f28a4e17a28fbdfa921560d73fae41995a1d8661/research/gilbreath-prime-skip-two-rail-quadratic-aperture.md).
+- [Independent archived occurrence](https://github.com/eliottcassidy2000/math/blob/663eb4b8a3546949272e0067e1dfaaf0aabce2ec/05-knowledge/results/tournament_primes_complete_s155.out): 109 is a prime factor of the reported order-seven OCR denominator, 2,251,942,069,593,500,275,200. It is not a tournament order in this occurrence.
+- Shared numeral only; no proof transfer.
+
+<!-- provenance: slack-equation:1797617481.242339#109 -->
