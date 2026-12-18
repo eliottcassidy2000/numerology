@@ -146,3 +146,10 @@ The unrelated March circulant experiment reports an empirical positive correlati
 - [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797494923416749): 13 is the sharp half-gap width in the pinned four-gram model. The fixed threshold erasure bank has four slots, {5,7,8,9}.
 - [Unrelated October transfer-order archive](https://github.com/eliottcassidy2000/math/blob/f09f8097d1b83b9f354f9a664f9953091c4e2a61/04-computation/quantum_transfer_s44/orders_313_D36.out): 13 is q in Vir_(3,13), whose central charge is −187/13. The output studies the transfer-order filtration of the kernel at N=12.
 - Shared numeral only; minimal-model parameters are not Gilbreath width bounds.
+
+## An all-row scale generator and a clean ruler modulus
+
+<!-- provenance: slack-equation:1797603595.422489#13 -->
+
+- [All-row Fano scale post](https://app.slack.com/archives/C0CR5PHT4LR/p1797603595422489): 13 is one generator in the offset semigroup ⟨4,7,13⟩.
+- [Unrelated July clean-ruler proof](https://github.com/eliottcassidy2000/math/commit/23177eac8aa947d2675f85063961456927e93510): when no speed is divisible by 13, the ruler modulus q=13 is clean. This is a modular condition in the runner argument, not a Fano scale generator.
