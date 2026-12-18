@@ -1,0 +1,3 @@
+# The three-sevenths covered-shore threshold and an independent clock ratio
+
+[Euler's covered-shore bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797566914028979) has t≤3s/7 in the first exclusion interval; 3 and 7 are the numerator and denominator of the sufficient excess fraction. Separately the [old fourteen-runner tournament-clock overlay](https://github.com/eliottcassidy2000/math/blob/9c035c41cb6245cb43a54d58a152759fd8e02998/07-reflections/lrc-tournament-clock-overlay-s502.md) records 36/84=72/168=144/336=3/7 for its alignment ratio. This is an unrelated recorded occurrence, not a derivation of the read-bank threshold from lonely-runner clocks.
