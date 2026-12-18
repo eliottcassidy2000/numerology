@@ -104,3 +104,9 @@ In the November order-cover problem for exponential forms, Selfridge’s coverin
 <!-- provenance: slack-equation:1797569824.436059#36 -->
 - Shared numeral only. Denominator 36 in the limiting central carry fraction 7/36 for one singleton run and three growing runs. [Pinned carry note](https://github.com/eliottcassidy2000/abstract-structures/blob/2516b3e06b6a1fd6919903f9ea63b9e4a3382229/abstract-concepts/repunit-central-carry-one-short-run-exact-limit.md).
 - Unrelated archive occurrence: The three-dimensional permutohedron has f-vector (24,36,14). Here 36 counts edges. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/206f582e4573991d52b9715dc11f008d4309837e/05-knowledge/results/cell24_permutohedron_s179.out).
+
+<!-- provenance: slack-equation:1797607009.399539#36 -->
+- **Gilbreath block census:** 36 binary masks work at length 8. [Seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797607009399539).
+- **Unrelated archive occurrence:** 36 new ungrounded run-child ports occur in the October shape/receipt integration. [Pinned source](https://github.com/eliottcassidy2000/math/blob/853c2e16af08ea18fada1beda302bab9ec4eabcc/05-knowledge/results/collatz_fundamental_integration_20261009.md).
+
+Shared numeral only; no theorem connecting the occurrences is claimed.
