@@ -240,3 +240,10 @@ Seven is one of the four arguments in Lagrange's width-eight dyadic tiling log t
 - New occurrence: At Tℓ = 7, Euler computed rank 39,153 for the first e=2 shear specialization; it is not the rank of the full higher-order test. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/b5a9342f9f728d3daa1b4d799fecff23f7f70b6e/research/witt-original-shear-diagonal-contact-and-two-exact-kernels.md).
 - Unrelated archive occurrence: the signed tournament deletion ledger has Pfaffian vector (−7,1,3,−7,−1,−3,1) in its first named example; 7 is the magnitude of two Pfaffian coordinates. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/ecbc1e1bf0b1a9a0e7f5d4c46f9289951ade671d/05-knowledge/results/matching_cycle_duality.out).
 - Shared numeral only; neither statement implies the other.
+
+<!-- provenance: slack-equation:1797562534.204609#7 -->
+### Periodic quadratic prime-gap plateaus / 7
+
+- New occurrence: For p ≥ 7 two translates of the squares cannot cover the prime wheel. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/fdc9b36522b6d3db89ae0eeeb5b3d0522673b248/abstract-concepts/gilbreath-quadratic-binary-site-infinite-admissible-plateaus.md).
+- Unrelated archive occurrence: the stationary vector of the corrected unit-13 Lonely Runner parity-alias system is (1/7, 1/7, 5/7). [Pinned exact audit](https://github.com/eliottcassidy2000/math/blob/960711975cfb2938e7ab5da7d452978467b4f1a5/05-knowledge/results/lrc14_depth_three_parity_alias_correction_thm2254.out).
+- Shared numeral only; neither statement implies the other.
