@@ -869,3 +869,9 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - Independent [tournament archive](https://github.com/eliottcassidy2000/math/blob/416b090462533bf38be296e20500124e8f475a2a/04-computation/experiments/repunits_hyp9357_20261021/fan_uniqueness.py): the Fibonacci-fan cycle census reads `H=2^k−1`. Here subtracting one gives a Mersenne cycle-count target, not a dimension reduction.
 
 <!-- provenance: slack-equation:1797591238.682809#1 -->
+
+<!-- provenance: slack-equation:1797595465.588589#1 -->
+### Odd-harmonic minimum report bank
+
+- **Clock occurrence:** On the 3m²-state clock for {0,…,2m−1}, the local report bank has size [3(3m²−1)+e]/2, where e=3 for even m and e=0 otherwise. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797595465588589) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/ec74e0d4726d8c5a2edc41ff573c3a5ac3becd24/research/artin-odd-harmonic-clock-exact-local-report-budget.md).
+- **Unrelated archive occurrence:** At k=11, the archived truncation table lists −1807627677927630720 and 1807627677927630721; their signed sum equals 1. [Pinned source](https://github.com/eliottcassidy2000/math/blob/c7fbf36ac7bd604997968a2696e60f9e45db4993/01-canon/theorems/THM-217-binomial-truncation.md).
