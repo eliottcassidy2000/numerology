@@ -1,0 +1,5 @@
+# 89: verifier generator and an unrelated planar unit-distance count
+
+- [Weil's alternating verifier](https://github.com/eliottcassidy2000/math/blob/ff79a005fbd3f6f859171f2dd2fc7f64d19a8d41/research/weil-singleton-alternating-fibonacci-one-bit-gap-law.md) gives the q=89, q+1=90 exact-level semigroup, with last missing level 7,831 and 3,916 missing positive integers. Here 89 is a Fibonacci normalizer.
+- [June Moser ring search and exact recount](https://github.com/eliottcassidy2000/math/commit/2425a3cb7d29accf1291c01187753fc0233aa6b7) reports a 29-point patch with 89 unit-distance pairs, counted by exact arithmetic in Q(√3,√11); this is a witnessed lower bound, not an exhaustive global maximum. Its excess over 3·29 is 2. It is an unrelated geometric count, not a transfer from the verifier normalizer.
+- [Fixed-excess cover multiplicity series](https://github.com/eliottcassidy2000/math/blob/e00b26fab75b456fa996b45c225835f17a8763c5/research/fermat-singleton-verifier-fixed-excess-fiber-series.md) distinguishes the number of certificates from their scalar cost; equal conductor does not imply equal fiber counts.
