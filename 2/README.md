@@ -1399,3 +1399,10 @@ Shared numeral only.
 - New occurrence: Heraclitus fixes exponent e = 2 in the example where two order-50 terms cancel and the corrected coordinate has raw order 75. [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/8383e2be21273facf92cdd0b1a78efcfe56d2db1/sources/heraclitus-original-witt-depth-three-local-normal-form.md).
 - Unrelated archive occurrence: For a single arc flip among labeled four-vertex tournaments the archive enumerates 48 incidences each for ΔH = +2 and ΔH = −2. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/30c931d145aa0ecf08d9707aba388349da24f89a/05-knowledge/results/equidecomposability_s90k.out).
 - Shared numeral only; neither statement implies the other.
+
+<!-- provenance: slack-equation:1797562278.732089#2 -->
+### Finite-jet frontier / 2
+
+- New occurrence: Hardy's live-coordinate width is r(r−1)/2 at thickness r≤p. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/60630b69cff2dd5a25ba1b9a3b67123ed5b9ee65/research/hardy-witt-mixed-residue-finite-jet-frontier.md).
+- Unrelated archive occurrence: at k=2 odd steps the dyadic Collatz model has terminal expanding proportion 1/2 but first-prefix survival proportion 3/8. [Pinned audit data](https://github.com/eliottcassidy2000/math/blob/91e91f16be602d97f9cc8cdb306edcfc7055edd4/05-knowledge/results/collatz_pascal_prefix_gate_20261005.json).
+- Shared numeral only; neither statement implies the other.
