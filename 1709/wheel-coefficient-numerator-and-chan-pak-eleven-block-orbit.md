@@ -1,0 +1,6 @@
+# 1709: a wheel optimum numerator and a restricted tournament-orbit miss
+
+- **Gilbreath binary-site wheel model.** In [Erdős's phase census](https://github.com/eliottcassidy2000/math/blob/59deaf0651e2874de1f27f101af88eeb4ce40cef/research/gilbreath-binary-plateau-typical-wheel-rate-and-depth21-optima.md), the optimal forced-wheel coefficient at depth 15 is the reduced rational 1709/10080. [Research discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1797562386641259).
+- **Unrelated Chan–Pak tournament archive.** The integer 1709 is itself one of the missing target counts in the restricted eleven-block orbit ([exact head-miss ledger, line 93](https://github.com/eliottcassidy2000/math/blob/b4b30049393d1179961232851dd07b340db2b7ba/05-knowledge/results/chanpak_j11_hybrid_20261114/orbit_head_misses.txt#L93); [alphabet and scope](https://github.com/eliottcassidy2000/math/blob/b4b30049393d1179961232851dd07b340db2b7ba/05-knowledge/results/chanpak_j11_hybrid_20261114/README.md)). This is not a nonexistence claim for general tournaments.
+
+One role is a reduced numerator of an arithmetic wheel objective; the other is an absolute missing count in a restricted combinatorial orbit. No transfer is asserted.
