@@ -1419,3 +1419,9 @@ Shared numeral only.
 - In the [even pair-XOR omission theorem](https://github.com/eliottcassidy2000/math/blob/102cce1ca23517c739cfdec789a22d90f6f123ae/research/gilbreath-pair-xor-even-high-noise-sharp-omission-interval.md), 2 is the outer multiplier in the required mixed-cut distance 2(N−2)−t.
 - In the unrelated [November aliquot–Mahler conjecture notebook](https://github.com/eliottcassidy2000/math/blob/52e108f2aff6e97eb3e2ee158f2fb4073dc1ad8f/05-knowledge/results/aliquot_mahler_exponent_sieve_20261130/README.md), 2 is the exponential base in the exact source family n_e=2^(e−1)(2^e−3).
 - Shared numeral only.
+
+### 2: Extreme-run dyadic bound and a negative tournament evaluation
+
+<!-- provenance: slack-equation:1797573719.314639#2 -->
+- Shared numeral only. The nonzero dying-mask weight bound on dyadic lengths is L/2^floor(log₂ D). [Pinned proof](https://github.com/eliottcassidy2000/math/blob/4fe69430fc5aee8bdca41ed50821451c19f2feb2/research/hardy-gilbreath-cap-two-extreme-run-minimum-weight.md).
+- Unrelated archive occurrence: At the signed evaluation point x=−2, the odd-cycle incompatibility polynomial of a tournament equals a reciprocal determinant quotient in the nilpotent vertex algebra. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/d6d9df2f24ad66bc5274157714802923bda12c18/01-canon/theorems/THM-467-negative-ocf-evaluation.md).
