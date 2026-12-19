@@ -11,3 +11,9 @@
 - Shared numeral only, not a transfer of evidence.
 
 <!-- slack-equation:1797502901.622579#240 -->
+
+## slack-1797715214.843459 / 240
+
+- 240 is the first root of Nemenyi's displayed Pell branch for seven distinct positive octahedral summands with target 5·240³. The three reserved indices are 239,240,241. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797715214843459) · [Exact Pell proof](https://github.com/eliottcassidy2000/math/blob/d311dc041e27bc05f63276c9fa127399558a13f4/research/nemenyi-pollock-octahedral-nonpaired-five-cube-pell.md).
+- In an unrelated prime-wheel problem, 240 is one of the three removable offsets from a 76-site parent through prime 31, reducing it to a 75-site cap-ten admissible template at prime 37. [Pinned exact wheel proof and replay](https://github.com/eliottcassidy2000/math/commit/8af715fc84b770d9d6c381744ec6458fc7ee5b87).
+- Shared number only; the wheel does not certify simultaneous primality.
