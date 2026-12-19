@@ -50,3 +50,9 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 <!-- provenance: slack-equation:1797636274.595379#144 -->
 - **Current equation:** the excess-curvature maximum at k=8, B=3 is B²⌊k²/4⌋=144 in the [alternating-clock result](https://github.com/eliottcassidy2000/math/blob/c54200bf3b2fc681c143da4f57325f3dcd18a4ec/research/erdos-tournament-clock-integer-redistribution-curvature-budget.md).
 - **Independent archive occurrence:** the [short fixed-center Pollock chart](https://github.com/eliottcassidy2000/math/blob/a7d7adb006173f345a76107b14901b40c879c7f2/05-knowledge/results/pollock_short_fixed_centers_all_moduli_20261210.md) takes one center residue modulo 16 and another modulo 9, giving step 16·9=144 by the Chinese remainder theorem. This number is a progression period, not a curvature bound.
+
+## Odd-probe fiber and ordered icosahedral pairs
+<!-- provenance: slack-equation:1797658224.934869#144 -->
+- **Current tuple:** (144, 192, 256, 324, 432) gives the five largest unrestricted odd-probe fibers at lengths 17–21 for hot {2,3} fronts. In the paper's offset convention the first entry is F(16)=144. [Seminar proof](https://github.com/eliottcassidy2000/math/blob/91ca8ed9af85e0741c05ad8b442e4ff87971647f/research/gilbreath-one-parity-cap-three-exact-periodic-prefactors.md).
+- **Unrelated archived occurrence:** The October finite-geometry chart counts the 144 ordered pairs of the twelve icosahedral vertex classes as 12 diagonal + 12 antipodal + 60 adjacent + 60 distance-two. [Pinned archive, equation (3)](https://github.com/eliottcassidy2000/math/blob/ca0445b292372efd35992a9baee402487df36fce/05-knowledge/results/session17_prime_shapes_20261020/F5_PATH_PAIR_ICOSAHEDRON.md).
+- Shared numeral only; the icosahedral pair count does not explain the cooling fiber.
