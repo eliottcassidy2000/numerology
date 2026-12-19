@@ -60,3 +60,9 @@ The unrelated October Kepler-polygon calculation lists 17 among the observed rec
 **Shared numeral only.** In the conditional reconstruction at degree 60/13 the prime cells have critical length X^(17/30); the endpoint prime lower bound remains unproved in the note. [Pinned derivation](https://github.com/eliottcassidy2000/math/blob/90d94b52ddc9af57468c8a9a4e283567d32b66a8/research/hardy-selberg-critical-sampling-endpoint-schur.md).
 
 Unrelated occurrence: The archived n=7 exact coefficient computation uses the constant term −17/4 in its formula for w₀, verified by the script on the checked tournament family. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/5c9acb587273c8e5bf62c2620b713070094ee1a8/04-computation/w0_n7_exact_v2.py).
+
+## slack-1797715307.069039 / 17
+
+- 17 is a blocking prime for the pinned octahedral ratio 1/6: exactly 1/9 of the scale parameters have odd valuation of 120K²−19 at 17. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797715307069039) · [Pinned sieve proof](https://github.com/eliottcassidy2000/math/blob/77be5c79f220c637fa2f306492197f2c3707a36c/research/nemenyi-pollock-octahedral-fixed-ratio-sieve-and-dyadic-freeze.md).
+- In a separate candidate for the degree-57 Moore quotient, 17 is the internal weight of each coarse Petersen packet: 2 on the diagonal plus 5 on each of its three Petersen edges. [Pinned quotient proof](https://github.com/eliottcassidy2000/math/commit/3c963603ea88d55fe1d050d4d6d9bf2b37430b5d).
+- Shared number only. No transfer between binary quadratic valuations and Moore graph existence is claimed.
