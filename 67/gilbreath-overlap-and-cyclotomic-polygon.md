@@ -1,0 +1,4 @@
+# 67: two distinct occurrences
+
+- Gilbreath: Hardy's [2339 cooling alias](https://github.com/eliottcassidy2000/math/blob/d532a3906adbe6b6664485d30ebca8f353c6f126/research/hardy-gilbreath-one-site-mod4-cooling-alias.md) extends the earlier overlapping-omission witness at 67. The [all-append replay](https://github.com/eliottcassidy2000/math/blob/a4395a2627ff18978338adbbcee60df5fee28958/research/fermat-gilbreath-first-cooling-right-endpoint-inverse.md) is an extension of the cooling comparison, not a second occurrence of 67.
+- Cyclotomy and Paley orientation: an [older archive construction](https://github.com/eliottcassidy2000/math/commit/4fd2334d2a5b113cda078a544b34b1f5decb3f5f) retracts its cyclotomic unit graph onto a 67-gon and completes chord rings via Paley orientation. This is a separate geometric occurrence, not an explanation of the prime-tape witness.
