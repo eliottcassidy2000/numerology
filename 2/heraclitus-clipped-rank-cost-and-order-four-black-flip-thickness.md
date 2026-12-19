@@ -1,0 +1,6 @@
+# 2: clipped-rank cost and order-four black flip thickness
+
+- **Local algebra.** In [Weil's pinned prime-by-depth flag analysis](https://github.com/eliottcassidy2000/absolute-shtuka/blob/ab3ab371bec9625af705d0ba76ba9adf936d1266/research/weil-pullback-prime-depth-audit-minimum-realization-rank.md), the least common rank is `2 max_p Σ_h b_(p,h)`. The coefficient 2 is the central coefficient of the negative second difference that recovers a Smith depth's multiplicity from a clipped defect curve. A unit increase confined to one depth consumes two baseline pivots there.
+- **Independent occurrence in math.** The archived [order-four tournament edge-thickness table](https://github.com/eliottcassidy2000/math/blob/c2ed46e1165710625b9c1c8caf9954b5fc5eb7b2/05-knowledge/results/edge_thickness_s206.out) has one merged edge of thickness 2. Its two unmerged flips are both black; they run between the classes whose Hamilton-path labels are 5 and 3. The other edge has thickness 1 and is blue, and one self-flip accounts for the last prequotient pair. Thus 2 counts a genuine fiber of the merging map, not the number of merged edges or a graph degree.
+
+These are two different multiplicities. The tournament fiber does not prove the Smith rank cost, and the latter does not count tournament flips.
