@@ -1,0 +1,3 @@
+# 3: a prime price and the hexagonal norm residue
+
+In [the common-layer board](https://github.com/eliottcassidy2000/math/blob/f78bf21a161df5abc31c507f1a3ac1640d27f851/research/absolute-shtuka-source-fractional-height-common-layer-test.md), the log 3 price comes from the second matching and is the best common total. Independently, [the Farey square-sum hexagon](https://github.com/eliottcassidy2000/math/blob/c3aa913602eaad5e8ec657eb0b94049e8d54a087/research/hexagonal-farey-square-sum-hexagon-cycle-law.md) uses Q(x,y)≡(x−y)² mod 3 to distinguish one projective direction. Numerical echo only: a norm residue is not a logarithmic layer cost.
