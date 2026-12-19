@@ -56,3 +56,9 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - **Current tuple:** (144, 192, 256, 324, 432) gives the five largest unrestricted odd-probe fibers at lengths 17–21 for hot {2,3} fronts. In the paper's offset convention the first entry is F(16)=144. [Seminar proof](https://github.com/eliottcassidy2000/math/blob/91ca8ed9af85e0741c05ad8b442e4ff87971647f/research/gilbreath-one-parity-cap-three-exact-periodic-prefactors.md).
 - **Unrelated archived occurrence:** The October finite-geometry chart counts the 144 ordered pairs of the twelve icosahedral vertex classes as 12 diagonal + 12 antipodal + 60 adjacent + 60 distance-two. [Pinned archive, equation (3)](https://github.com/eliottcassidy2000/math/blob/ca0445b292372efd35992a9baee402487df36fce/05-knowledge/results/session17_prime_shapes_20261020/F5_PATH_PAIR_ICOSAHEDRON.md).
 - Shared numeral only; the icosahedral pair count does not explain the cooling fiber.
+
+## First-zero launch cap and Gray codes on the tournament-flip cube
+<!-- provenance: slack-equation:1797665379.559389#144 -->
+- **Current equation:** at N=144, Hardy's [first-zero fold-bank theorem](https://github.com/eliottcassidy2000/math/blob/1de334dc7a8e6cba378f44f9938542017d81f277/research/hardy-gilbreath-optimal-first-zero-fold-banks-binary-partitions.md) gives 14,442 joint optima at depth 8; the indexed numeral is the launch cap, not the count.
+- **Unrelated archive occurrence:** [Pinned March source](https://github.com/eliottcassidy2000/math/blob/71d6ef86bb8a3e8fdaf135c4d1a8e6b2952faf88/05-knowledge/results/gray_code_s160.out): the March archive counts H(Q₃)=144 *ordered* Hamiltonian paths in the eight-vertex binary cube, with reversal counted separately.
+- Shared numeral only; the archive occurrence is independent of the fold-bank count.
