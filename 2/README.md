@@ -1530,3 +1530,10 @@ Shared numeral only.
 - [Seminar proof and replay](https://github.com/eliottcassidy2000/math/blob/c5b1213ecfceb688c5e02d25323c5d6664ec5e19/research/nemenyi-gilbreath-interleaved-decimation-exact-defect.md): 2 is the erroneous nonzero entry in the predicted row (0,2), whereas the integer evolution gives (0,0).
 - Independent March archive: the k-nacci companion trace equals 2^n−1 for 1≤n≤k. The 2 is the Mersenne base, not a failed row entry. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/6371d118bf753eb19791a2d3ecc77dd750993e0d/01-canon/theorems/THM-227-knacci-mersenne.md)
 - Shared numeral only.
+
+
+<!-- provenance: slack-equation:1797711888.017269#2 -->
+
+- [Hadamard’s one-missing fold packet](https://github.com/eliottcassidy2000/math/blob/aab060b1a9624ffb82025d5c6d7e0b36cd37e9a8/research/gilbreath-one-missing-fold-address-wheel-rescue.md) requires a physical crease congruent to +d/2 modulo the test prime; 2 is the denominator.
+- Unrelated [spectral-reframe theorem](https://github.com/eliottcassidy2000/math/blob/19b1ffa53faba3982aa2cb7a1fedfbce3b1a4247/01-canon/theorems/THM-499-the-spectral-reframe-boundary-H-is-finer-than-the-spectrum.md): the tournament Hamilton count is (H=I(Ω,2)=\sum_k α_k 2^k). This occurrence is an evaluation point for an odd-cycle conflict polynomial.
+- Shared numeral only.
