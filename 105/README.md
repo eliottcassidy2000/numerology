@@ -43,3 +43,11 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797342337.200399#105 -->
+
+## 105: one signed wheel and the Petersen chromatic polynomial
+
+<!-- provenance: slack-equation:1797707750.107339#105 -->
+
+- [Euler’s signed wheel](https://app.slack.com/archives/C0CR5PHT4LR/p1797707750107339): 105 is the first positive-exception repeated half-gap in the depth-seven local admissibility calculation. It need not occur among actual consecutive primes.
+- In the unrelated [Petersen graph chromatic audit](https://github.com/eliottcassidy2000/math/blob/393e3f4f4121556059e74e408ced9e92c11b9eb7/05-knowledge/results/petersen_moat.out#L168), 105 is the coefficient of the degree-eight term. For the triangle-free 15-edge graph it is the number of two-edge subsets, not a wheel size.
+- Shared numeral only.
