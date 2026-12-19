@@ -7,3 +7,9 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797471842.017989#86 -->
+
+<!-- provenance: slack-equation:1797719606.529529#86 -->
+
+- [Gauss’s exact eighth-register packet](https://github.com/eliottcassidy2000/math/commit/cc13712c20cbf94337dfd416f7a00851be5f0df7): the pure eighth-register toggle space has dimension `175−89=86`.
+- [Unrelated tournament archive](https://github.com/eliottcassidy2000/math/blob/9ddc17122e072151a2fbef45c556f7ea06118116/05-knowledge/results/new_sequences.out): the order-six multilinear cycle census has `24+62=86` valid cycles (lengths 3 and 5).
+- Shared numeral only.
