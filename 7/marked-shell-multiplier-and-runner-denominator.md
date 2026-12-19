@@ -1,0 +1,5 @@
+# 7: a marked shell multiplier and a Lonely Runner denominator factor
+
+- **Erdős's exact count:** a marked seven-vertex shell with a transitive triple substituted at the mark has 791 directed Hamiltonian paths, and 791 = 7·113. Here 7 is the numerical scaling factor. [Shell and weights](https://github.com/eliottcassidy2000/math/blob/a5d5298d5d4ccd07fc1e666fa8da272eb73ada9b/research/erdos-chan-pak-circulant-shell-prime-observers.md#all-marked-seven-vertex-shells) · [Exact board and replay](https://github.com/eliottcassidy2000/math/blob/97512804f1e1de4c0c2bcaf09cf0469eb2ea76ba/research/erdos-chan-pak-113-and-193-sevenfold-witnesses-sparse-count.md).
+- **Independent archive occurrence:** the exact-period totient-copy profile for a Lonely Runner grid uses the raw denominator 1260 = 2²·3²·5·7. Here 7 is a squarefree prime factor of the denominator, alongside two genuinely higher prime-power layers. [Exact-period analysis](https://github.com/eliottcassidy2000/math/blob/879d3cbb4d733e4fe82f626c982142d240d11a31/07-reflections/lrc14-totient-copy-divisor-profile-codex-s21.md).
+- **Shared numeral only:** no implication in either direction.
