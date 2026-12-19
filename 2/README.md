@@ -1537,3 +1537,9 @@ Shared numeral only.
 - [Hadamard’s one-missing fold packet](https://github.com/eliottcassidy2000/math/blob/aab060b1a9624ffb82025d5c6d7e0b36cd37e9a8/research/gilbreath-one-missing-fold-address-wheel-rescue.md) requires a physical crease congruent to +d/2 modulo the test prime; 2 is the denominator.
 - Unrelated [spectral-reframe theorem](https://github.com/eliottcassidy2000/math/blob/19b1ffa53faba3982aa2cb7a1fedfbce3b1a4247/01-canon/theorems/THM-499-the-spectral-reframe-boundary-H-is-finer-than-the-spectrum.md): the tournament Hamilton count is (H=I(Ω,2)=\sum_k α_k 2^k). This occurrence is an evaluation point for an odd-cycle conflict polynomial.
 - Shared numeral only.
+
+<!-- provenance: slack-equation:1797719482.859039#2 -->
+
+- [Euler’s wheel pair comparison](https://github.com/eliottcassidy2000/math/blob/3b0cb05e5f2b2a7bd725345dc4d99744a495d34c/research/euler-wheel-first-order-tie-248.md) retains 2 in both hole sets {2,4} and {2,8}.
+- [Unrelated archived calculation](https://github.com/eliottcassidy2000/math/blob/b5dd1469f3db5144db3bf7aa4ac22636a4ad6f8e/05-knowledge/results/staircase_power_ladder_elliptic_quartic_families.md): The staircase coordinate transform obeys `v²+d²=2(i²+j²)`; the 2 is a norm-scaling coefficient.
+- Shared numeral only.
