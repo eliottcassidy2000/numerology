@@ -1,0 +1,6 @@
+# 22: adjacent hot cone width and Hankel recurrence order
+
+- [Hardy's December 19 record](https://github.com/eliottcassidy2000/math/blob/8284034f5f3f8833419f14b37cb589c9c11bb3b1/research/hardy-gilbreath-deepest-admissible-adjacent-hot-windows.md): at ordinary cap10 with at most two gaps >8, the maximal wheel-admissible adjacent hot width is 22. This is not an actual prime realization. [Actual billion census](https://github.com/eliottcassidy2000/math/blob/6b3990bbbd7eaa268f47111192b43901e2465fec/research/fermat-gilbreath-billion-bounded-cone-and-translated-first-hit-census.md) gives width12.
+- Independent October 20 source [Observable Hankel clocks](https://github.com/eliottcassidy2000/math/commit/951dfeafe94865ebd360e40e97136a863d07bc86): the normalized determinant sequence has minimal characteristic polynomial over Q (x-1)^8(x^2+x+1)^7, of degree 22. Its mod-2 minimal order is 6; 64 observable states, distinct from a single six-cycle. The exact 22x22 Hankel Smith calculation retains integral precision.
+
+The two occurrences of 22 are numerological echoes, not an established equality of a recurrence and a prime-gap cone. Shift-stable observable kernels offer a concrete structural prompt for a cooling register.
