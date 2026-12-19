@@ -1,0 +1,3 @@
+# 2: a marked prime price and Gaussian signs
+
+In [the common-layer board](https://github.com/eliottcassidy2000/math/blob/f78bf21a161df5abc31c507f1a3ac1640d27f851/research/absolute-shtuka-source-fractional-height-common-layer-test.md), log 2 is the separate valuation price selected by the first matching. Independently, [the Pythagorean orientation envelope](https://github.com/eliottcassidy2000/math/blob/c3aa913602eaad5e8ec657eb0b94049e8d54a087/05-knowledge/results/fermat_65_petersen_sign_envelope_ferrers_20261209.md) has two square roots of −1 on each allowed odd prime-power block, encoding a local choice of sign. Numerical echo only; the square roots do not encode the height price.
