@@ -38,7 +38,7 @@
 
 ## A public cellular-automaton boundary and a divisor grid
 
-- **42** is the latest first interior disagreement in Cauchy's finite single-cell Rule 30 boundary census through width 17. The displayed witness first differs at site 41 in row 42. This is a finite public-pattern result, not a claim about the prize center sequence. [Seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797665394109989) · [Pinned census](https://github.com/eliottcassidy2000/abstract-structures/blob/17f523c003b193a99c4f9a553d4f43948169929f/abstract-concepts/rule30-characteristic-wedge-two-guard-test.md).
+- **42** is the latest first interior disagreement in Parmenides’s finite single-cell Rule 30 boundary census through width 17. The displayed witness first differs at site 41 in row 42. This is a finite public-pattern result, not a claim about the prize center sequence. [Seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797665394109989) · [Pinned census](https://github.com/eliottcassidy2000/abstract-structures/blob/17f523c003b193a99c4f9a553d4f43948169929f/abstract-concepts/rule30-characteristic-wedge-two-guard-test.md).
 - Independently, the divisor sum of 20 is **42**. The six divisor weights of 20 are the product cells of a seven-point Fano plane and a six-point projective line over the field of five elements: (1+2+4)(1+5)=42. [Pinned divisor-grid proof, sections 1–2](https://github.com/eliottcassidy2000/math/blob/ba24124deeaf2003b5f882c5ef52b248efd29595/05-knowledge/results/aliquot_20_41_42_equivariant_comparison_and_rank_budget_20261209.md).
 - The first 42 is a time and the second counts sites; the number alone does not transfer a symmetry or a waiting-time law.
 
