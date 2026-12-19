@@ -21,3 +21,9 @@
 - 89 is one of the Fibonacci factors in 4895=55·89, the first nonordinary short Type II collision modulus at numerator 4. [Proof](https://github.com/eliottcassidy2000/math/commit/3bf62e1968ce4f848fa9d06c36160ef23e03fe5d).
 - The Golay centroid partition has exactly 89 nonzero syndromes in each cell. [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/b382507481fe42dcf3821a1622db971ef7217573/05-knowledge/results/heraclitus_golay23_centroid_89_and_collatz_ghost_primes_20261212.md).
 - Shared numeral only.
+
+## Rule 126 minimum time cover
+
+- 89 is the exact minimum number of columns covering all 1,024 offsets in the aligned public Rule 126 Gray panel. [Proof](https://github.com/eliottcassidy2000/math/blob/6e98e2e2e0d743f22d77f2c2f3b4e98c3f55f7ac/research/hardy-rule126-gray-time-cover-fibonacci.md).
+- Unrelated archive occurrence: order 89 is the input size of the archived A000568 tournament census giving a 1,043-digit output. [Pinned computation](https://github.com/eliottcassidy2000/math/commit/dec3e457be03019c323d9ff430929b10d643a367).
+- Shared numeral only: one is a cover count, the other is a tournament order.
