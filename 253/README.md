@@ -7,3 +7,10 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797464671.767979#253 -->
+
+## Guard exchange / Paley symmetry
+
+- An [actual cold prime-gap append](https://github.com/eliottcassidy2000/math/blob/79f64ef737ceb511639063fb9c2ed02f2e2801ee/research/gilbreath-anchored-guard-exchange-components-and-lock-penalty.md) gives an exact lock-in penalty of **253**: keeping the old minimum guard set instead of reoptimizing forces both departing primes, 11 and 23, to remain. Its first-hit depth stays at 1.
+- In the [archived Paley tournament census](https://github.com/eliottcassidy2000/math/blob/6516c21b32b66258f4aa154f3b236b5f97c0f5aa/05-knowledge/results/paley_H_aut_factorization.md), **253** is the automorphism-group order at 23 vertices. The 23 translations and 11 nonzero square multipliers of the Paley tournament account for the product. The numerical mechanism matches the two factors, but one is a guard-cover cost and the other a symmetry count.
+
+<!-- provenance: slack-equation:1797643915.781939#253 -->
