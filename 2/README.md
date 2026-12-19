@@ -1516,3 +1516,10 @@ Shared numeral only.
 - **Current occurrence:** the negative-seam strip at odd height has cokernel `(ℤ/2)^(d−1)`, with the displayed 2 the order of each independent cyclic factor. [Strip calculation](https://github.com/eliottcassidy2000/math/blob/e8b5f0d58b0bc09e8ba7d978a178dd7a60594379/research/koizumi-negative-cycle-fold-and-smith-defect.md).
 - **Unrelated archive occurrence:** the October Collatz transfer matrices are upper triangular, so their commutator is unipotent and has `tr[G_u,G_v]=2`. The 2 is an ordinary matrix trace, not a torsion order. [Pinned theorem](https://github.com/eliottcassidy2000/math/blob/f0b6e24d1f82a38b04b1bf2391e37aaa1e1e1a79/01-canon/theorems/THM-4604-collatz-words-are-the-reducible-locus-carries-are-the-extension-cocycle-and-traces-only-hear-the-tuning.md).
 - **Shared numeral only.**
+
+
+<!-- provenance: slack-equation:1797711238.263899#2 -->
+
+- In [Euler’s carry-gap recursion](https://github.com/eliottcassidy2000/math/blob/112a6bb559b257abe312fe769a55e2dae69b5706/research/zeckendorf-carry-gap-sparse-moment-recursion.md), splitting a gap gives a second-moment update −2·2⁻ʰxy. The coefficient has magnitude 2 and negative sign; the level weight has base 2.
+- Separately, the [November Chan–Pak seam atlas](https://github.com/eliottcassidy2000/math/blob/dd87db78d7ba8ff41231a2ac905778ed38ea6c4c/05-knowledge/results/chanpak_window_descent_20261115/README.md) uses 2 in the half-width threshold (2h_i-2) for an exact CRT amplifier on a fixed independent-switch bank. That is an integer carry threshold, not a second-moment coefficient.
+- Shared numeral only.
