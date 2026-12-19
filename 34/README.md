@@ -48,3 +48,9 @@ The July Lonely Runner controlled sweep found no 3/38 realizer with largest spee
 - Shared numeral only; no mathematical relationship is claimed.
 
 <!-- provenance: slack-equation:1797469056.122239#34 -->
+
+## slack-1797715995.975379 / 34
+
+- 34 is the spatial cutoff of Paley's overlap census that handles every temporal period for the unchanged public Rule 30 seam. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797715995975379) · [Pinned overlap census](https://github.com/eliottcassidy2000/abstract-structures/blob/eaa8d7a8293a02095756b522c56ee98afca4b2ff/abstract-concepts/rule30-unchanged-seams-through-34-all-clocks.md).
+- Unrelated archive: 34 is the denominator of the maximizing point 13/34 in the named finite AP13 weighted Lonely Runner deformation calculation at θ=1. [Pinned record](https://github.com/eliottcassidy2000/math/commit/87706e843081a0c924398e7f65a86f9cf5e53d0e). This is a calculation on the named family, not the unrestricted conjecture.
+- Shared numeral only.
