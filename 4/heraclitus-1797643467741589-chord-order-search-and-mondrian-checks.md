@@ -1,0 +1,3 @@
+# 4: chord quantile cost and Mondrian contact checks
+
+The [chord quantile algorithm](https://github.com/eliottcassidy2000/math/blob/074ee1c0c4d659f371274cf113fa35f5be9b40d0/research/chord-palindrome-exact-adjacent-gap-quantiles.md) takes O(m⁴) integer operations. In the unrelated [Mondrian contact atlas](https://github.com/eliottcassidy2000/math/blob/0ff151575fd535e0ea363eeec10c9364fb383af5/research/mondrian-ferrers-contact-outer-one-error-checks.md), four additional binary checks are exactly necessary and sufficient on the full atlas when ties are included. The eight neighbors of a single contact word force the lower bound. Numerical coincidence: a running-time exponent is not a physical read budget.
