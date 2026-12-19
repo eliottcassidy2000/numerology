@@ -1,0 +1,5 @@
+# 14,400
+
+- **Current occurrence:** the constant difference of the two minimum-span monic products in the [sixth-order Erdős stencil](https://github.com/eliottcassidy2000/math/blob/960b14ce36fb9523e55868e0d8b9f8957afd7380/research/hardy-erdos-sixth-order-stencil-eisenstein-span-sixteen.md) is (3·5·8)² = 14,400, in absolute value. The cancellation order is six and the radical bound still assumes abc.
+- **Independent tournament occurrence:** the [five-vertex path overlap census](https://github.com/eliottcassidy2000/math/blob/2f27e7b3d7625b7aac0c138e13fe7e08013107ba/05-knowledge/results/pi_deep_89c.out) counts 14,400 ordered pairs of permutations, the denominator of the shared-arc distribution. Both formulas happen to square 120, but one 120 is a product of three half-lengths and the other is 5!.
+- **Independent reflection-group occurrence:** the [H₄ root-action replay](https://github.com/eliottcassidy2000/math/blob/2f27e7b3d7625b7aac0c138e13fe7e08013107ba/05-knowledge/results/planar_jc48_sep08_h4_involution.md) counts a root-action image of order 14,400, while the line image has half that order. The archived count does not imply a group action on the stencil.
