@@ -1,0 +1,5 @@
+# 210: a prime-ray scale and a runner speed
+
+- **Public prime-row occurrence.** The width-ten third-moment alias starts an admissible ray by adding (210t(510,566,1272,4040,4040)) to the marked tails. The factor (210=2\cdot3\cdot5\cdot7) keeps the four small-prime residues fixed. Dickson would give infinitely many prime realizations; the rows still skip primes. [Pinned construction](https://github.com/eliottcassidy2000/math/blob/449ca768006a91632eecf640adbf0271c10faa56/research/gilbreath-third-gap-moment-sharp-width-ten-all-prime-alias.md).
+- **Unrelated archived occurrence.** 210 is the smallest **speed**, not the ruler modulus, in the archived 13-runner family that refutes the proposed cutoff of 27 for a strictly-live ruler. The concrete family has no strictly-live ruler through 27 and a witness at 28. [Pinned formal instance](https://github.com/eliottcassidy2000/math/blob/cfe4de2d2a9da500c8372179c62a62e3e9da233b/04-computation/lean/TournamentH7/TournamentH7/LRCSmallRuler.lean).
+- **Scope.** Shared numeral only. The runner example is not a resolution of Lonely Runner, and the ray is not a resolution of Gilbreath.
