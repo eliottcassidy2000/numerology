@@ -1,0 +1,6 @@
+# 5: a Boolean wiring overhead and an older square-sum cycle
+
+- In [Erdős's two-copy compiler](https://github.com/eliottcassidy2000/math/blob/dbaccb64db79a732f5690714192693cdbd376c44/research/boolean-cyclic-smith-logarithmic-row-load-three.md), the bound for cyclic Smith order 2^k+1 is 2k+5 coordinates with both literal loads at most three. Here 5 is an additive cost of closing a feed-forward computation. It is not an intrinsic lower bound: [Weil's cyclic closure](https://github.com/eliottcassidy2000/math/blob/8b7d15ce4a64bd48ee60d6987b946ad8e43f95a2/research/weil-layered-cycle-mersenne-fermat-bounded-load-smith.md) needs at most 2k+1.
+- Unrelated older occurrence: the [October two-petal square-sum certificate](https://github.com/eliottcassidy2000/math/blob/c792e31b7d81bdf641a918e67040c7811e498e84/05-knowledge/results/square_sum_ppt_bridges_20261019.md#L390-L406) has a cycle on exactly five distinct listed vertices. Consecutive sums are the squares of 1990, 2210, 1882, 2210 and 2674, including the closing edge. All five identities were rechecked as integers. Here 5 is a cycle length, independent of the Smith compiler.
+
+The useful comparison is the role of closure: wiring changes the additive overhead of a presentation, while square-sum closure adds a final arithmetic condition. Equality of the numerals is not an invariant or implication.
