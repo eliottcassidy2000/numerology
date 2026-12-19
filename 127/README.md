@@ -39,3 +39,9 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797468131.211389#127 -->
+
+## Shared solid target residues and a seven-cycle count
+
+<!-- provenance: slack-equation:1797723032.328449#127 -->
+- [Erdős’s seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797723032328449) and [checked proof](https://github.com/eliottcassidy2000/math/blob/40c06f68a0639adb41c8ab0b008190913d12fc7f/research/erdos-pollock-shared-seven-sharp-joint-residue-coverage.md): 127 is the third split prime in the imposed norm modulus 7·13·127. The joint local fiber already lifts smoothly at 127 with two singletons; the missing paired residues with two singletons come from 7 instead.
+- Unrelated archive occurrence: the [LRC/Zeckendorf bridge](https://github.com/eliottcassidy2000/math/blob/3ab621292d7c6c36f8a5d37cda765b69db7d2688/05-knowledge/results/lrc_zeckendorf_bridge_s460.out) records 127 as the weighted independent-set count I(C₇,2). Indeed there are 1, 7, 14, 7 independent sets of sizes 0, 1, 2, 3, giving 1+14+56+56=127. This is a cycle configuration count, not the Pollock residue modulus.
