@@ -1,0 +1,5 @@
+# 421
+
+- [Hadamard's prime-prefix alias](https://app.slack.com/archives/C0CR5PHT4LR/p1797711153200479): append 11 or 431 to (2,3,5,7). The apices are 1 and 421, and the full arrays match comparison signs and residues mod 105. Only the former append is consecutive. The [proof](https://github.com/eliottcassidy2000/math/blob/fa75350978688db9f9d18f8745daee131a12b806/research/hadamard-zeckendorf-gap-law-two-atoms-and-prime-adjacency.md) gives the exact terminal law x−10 in this strict branch.
+- Unrelated occurrence: [archived A052283 digraph census](https://github.com/eliottcassidy2000/math/blob/dd87db78d7ba8ff41231a2ac905778ed38ea6c4c/05-knowledge/results/a052283_n35.out#L23) has 421 coefficients at n=21, one per arc count 0 through 21·20=420 (opposite arcs are allowed). This is the number of grading levels, not the number of graphs.
+- Numerical echo, not a proof of prime behavior: 421=4·105+1, so this independent 421-place arc grading, reduced mod 105, has five representatives over grade 0 and four over each other residue. It's a finite example of exactly what a grading residue can forget before imposing a neighbor condition.
