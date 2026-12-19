@@ -1,0 +1,6 @@
+# 4: a quantile cost exponent and four physical book centers
+
+- In [the exact adjacent-gap oracle](https://github.com/eliottcassidy2000/math/blob/074ee1c0c4d659f371274cf113fa35f5be9b40d0/research/chord-palindrome-exact-adjacent-gap-quantiles.md), the exponent 4 in O(m⁴) comes from O(m²) pivot types, one O(m) fixed-weight rank calculation per type, then O(m) bisection decisions. This is an operation-count bound.
+- In [the earlier Erdős #600 calculation](https://github.com/eliottcassidy2000/math/blob/d8ef1df7e7685d5cba4974add8013f3f994bd963/research/erdos600_catalan_four_center_cap_two_physical_loss_entries.md), four instead counts the physical centers of the book construction, with page cap two. The necessary integer signature uses a subdivided K₄: its pair labels are edges and a size-three spoke type is named by its missing center. In the central even-shore chamber the physical loss is exactly 8/5 and 12/5 in residues 1 and 4 respectively, not just the rounded LP loss.
+
+**Numerical echo, not a reduction.** The pivot census partitions a linearly ordered list; the book calculation keeps named overlap types and has a graph-realizability constraint. A fourth power in the running time says nothing about the number of centers.
