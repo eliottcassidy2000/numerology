@@ -1,0 +1,7 @@
+# 46: packet bits, common marks, and the 23-gon
+
+- [Unrestricted Rule 30 rim packet](https://github.com/eliottcassidy2000/math/blob/2421a9ed977e99c9ca593b3efde05bc1f1b4510e/research/rule30-rim-packet-permutation-group-five-six-seven-bits.md): to distinguish the whole even-block action on six incoming difference bits requires 46 bits. The action group has order 2^46; [an independent replay](https://github.com/eliottcassidy2000/math/blob/e4217942bd42d615e04cc68c7e9aefbc2266c7f2/research/shannon-rule30-rim-stabilizer-chain-replay.js) verifies this unrestricted count. This is not a lower bound on summaries of actual singleton-rim rows.
+- [Switch-blind prime tape](https://github.com/eliottcassidy2000/math/blob/fc47b20aa6781ad9299ccbd9c5df1dc04642db00/research/littlewood-gilbreath-frontier-common-46-mark-exclusion-through-10e24.md): the two width-46 span-292 tapes have 46 common marked offsets after removing the alternative 78 or 82 location. The common marks cannot all be prime through the stated finite start bound.
+- [Earlier dihedral wall model](https://github.com/eliottcassidy2000/math/blob/b5dd1469f3db5144db3bf7aa4ac22636a4ad6f8e/07-reflections/14-is-the-heptagon-dihedral-group-borsuk-ulam-not-brouwer-kps.md): the archive's n=2p dihedral construction at p=23 has order 46, with 23 rotations and 23 reflections.
+
+These are numerical echoes, not a transfer of an action certificate. In particular the dihedral group has size 46, not 2^46.
