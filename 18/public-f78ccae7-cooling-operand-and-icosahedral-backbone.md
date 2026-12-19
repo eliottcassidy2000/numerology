@@ -1,0 +1,5 @@
+# 18: a prime-window fold operand and an icosahedral backbone size
+
+- **Prime-window fold.** Erdős's [public consecutive-prime certificate](https://github.com/eliottcassidy2000/math/blob/f78ccae7a76cdbfff740093c90cd97fefff1e69b/research/erdos-gilbreath-untouched-prime-cooling-alias-and-overlap-rank.md) compares `|2−2|` with `|2−18|` at old depth 1. The number 18 is a height in the second four-cell front, not a prime or a gap length. The folds give 0 and 16, and only the first cools that site.
+- **Independent archive occurrence.** In [the icosahedral cut-code backbone](https://github.com/eliottcassidy2000/math/blob/ca0445b292372efd35992a9baee402487df36fce/research/heraclitus_icosahedral_two_lie_full_cut_syndrome_backbones.md), 18 is the number of edges of a spanning cubic subgraph on the 12 icosahedral vertices, by degree-sum. Its connected cycle rank is therefore seven.
+- **Scope:** integer coincidence only. A local absolute-difference operand does not encode a graph's size or imply a cut-code bound.
