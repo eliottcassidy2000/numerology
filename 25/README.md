@@ -72,3 +72,9 @@ Shared numeral only.
 - In the [width-six Gilbreath moment collision](https://github.com/eliottcassidy2000/math/blob/e1956704f637a89c930e83fc6eb512dca7461033/research/heraclitus-gilbreath-moment-hierarchy-width-five-six.md), 25 is a free cumulative offset in one of the two triples. This is an integer template, not a claim about actual primes.
 - In the unrelated [pinned archive](https://github.com/eliottcassidy2000/math/blob/3255fd1cf88b391761a00d0e1f522f119d57fef9/05-knowledge/results/lrc_gauntlet_k1wall_kps_S42.out), the twelve-speed family (1,…,11,24) attains the exact Lonely Runner margin 2/25.
 - Shared numeral only.
+
+## slack-1797715397.043299 / 25
+
+- Euler's exact rotation from (3,4) to (4,3) has primitive denominator 25, although the triangle hypotenuse is 5. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797715397043299) · [Gaussian denominator proof](https://github.com/eliottcassidy2000/math/blob/987102274790b245606ffe32fa4eae4e84ea0cdb/research/euler-pollock-pythagorean-turn-denominator-primitive-pairs.md).
+- In the conditional degree-57 Moore construction, 25 is the exact internal site coverage in the Petersen half-packet, for both adjacent and nonadjacent address pairs, with separate contact computations. [Pinned quotient proof](https://github.com/eliottcassidy2000/math/commit/3c963603ea88d55fe1d050d4d6d9bf2b37430b5d).
+- Shared numeral only; the arithmetic denominator does not establish a lift of the Moore quotient.
