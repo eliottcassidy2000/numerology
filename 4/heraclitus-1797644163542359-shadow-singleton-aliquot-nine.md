@@ -1,0 +1,3 @@
+# 4: ordered chord shadow and an independent arithmetic return
+
+The correction has a term in powers of 4. [Exact chord calculation](https://github.com/eliottcassidy2000/math/blob/c9b4a6339dd73970c8f0710726977e7f18324130/research/chord-palindrome-carry-shadow-exact-finite-deficit.md). Independently: The inverse aliquot fiber over 4 consists of the single source 9, whose proper divisors are 1 and 3. [Pinned archive evidence](https://github.com/eliottcassidy2000/math/blob/4825073a76aec376cf1a064e630205b004c2db7a/05-knowledge/results/session82_decimal_aliquot_square_sum_20261028/README.md). Numerical coincidence, not a mathematical implication.
