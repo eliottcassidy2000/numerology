@@ -49,3 +49,9 @@ Shared numeral only.
 - [Euler’s census](https://app.slack.com/archives/C0CR5PHT4LR/p1797478418702009): 19 is the residue characteristic in 304=19·16.
 - [Separate math occurrence](https://github.com/eliottcassidy2000/math/commit/b75f4939293794c04521a88a0dd4b620621f034a): 19 is the long side of the integer (5,16,19) triangle with a 120° angle.
 - Shared numeral only.
+
+## A wall-height endpoint and a planar drawing count
+<!-- provenance: slack-equation:1797711673.822539#19 -->
+- [Weil's controlled-wall synchronization](https://app.slack.com/archives/C0CR5PHT4LR/p1797711673822539): four active inputs with cap 3 can send every odd initial wall through 19 to 1 using a single schedule, but cannot include 21. This is a free-control upper endpoint, not a prime-supplied input guarantee. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/220a955c5b2442c91459b08809f8e77caa472fca/research/weil-gilbreath-wall-synchronization-with-bulk-height-caps.md).
+- [Unrelated Petersen archive](https://github.com/eliottcassidy2000/math/blob/19b1ffa53faba3982aa2cb7a1fedfbce3b1a4247/research/cauchy-petersen-nineteen-frames-all-minimal-planar-repairs.md): 19 common straight integral frames are necessary and sufficient to serve its 65 minimal planar repairs, 16 for pairs and three for genuine triples. No frame serves both categories in that model.
+- The comparison is between an integer interval handled by one schedule and a finite family needing a covering portfolio. No arithmetic transfer is claimed.
