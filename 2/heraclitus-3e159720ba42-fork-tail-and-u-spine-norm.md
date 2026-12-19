@@ -1,0 +1,5 @@
+# 2: binary fork tails and the U-spine norm
+
+[Adaptive broadcast](https://github.com/eliottcassidy2000/math/blob/eb85751885a03421429206a14fccd1ae0214c77d/research/hadamard-broadcast-favorable-fork-probability.md): the probability bound for an atypical fixed fork uses a two-sided tail and a squared per-read attenuation, rho^(2h).
+
+[Independent archive occurrence](https://github.com/eliottcassidy2000/math/blob/ff54d54d100f9a088e0429467e58ba7de1197c5c/01-canon/theorems/THM-3347-u-spine-signed-prime-clock-gram-and-projective-fold-boundary.md): in the U-spine, the two consecutive spinor coordinates t and t+1 give the norm C_t=2t²+2t+1 and the primitive triple leg 2t(t+1). These coefficients arise by expanding two explicit quadratic terms, not by bounding a sampling likelihood. Numerical echo only.
