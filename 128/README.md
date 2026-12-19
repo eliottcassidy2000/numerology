@@ -36,3 +36,9 @@ Shared numeral only.
 
 <!-- provenance: slack-equation:1797558249.699449#128 -->
 - **Shared numeral only.** The [Witt colored-shell example](https://github.com/eliottcassidy2000/absolute-shtuka/blob/e956addfaa93cd225ec1121858b39fc180a698c3/sources/fermat-witt-axis-optimal-linear-sections-higher-carry-direct-sum-law.md) uses degree m=128 across 65 positive factors. The [March tournament counting session](https://github.com/eliottcassidy2000/math/commit/281fc0d684462d950fae9d73f3f85307e0a029cc) independently records E[t₇]=binom(n,7)·720/128: each of the 720 oriented cyclic orders on seven specified vertices requires seven prescribed independent arc orientations. This denominator is a probability normalization, not coefficient precision.
+
+## 128 splits versus 128 tournament marks
+<!-- provenance: slack-equation:1797711238.263899#128 -->
+- [Kaczynski’s sparse gap recursion](https://app.slack.com/archives/C0CR5PHT4LR/p1797711238263899): 128 dependent split updates bracket the collision moment near 0.6460058611853336. This is a truncation depth, not the number of gap types or a prime statistic. [Exact certificate](https://github.com/eliottcassidy2000/math/blob/112a6bb559b257abe312fe769a55e2dae69b5706/research/zeckendorf-carry-gap-sparse-moment-recursion.md).
+- [Unrelated quartic tournament fiber](https://github.com/eliottcassidy2000/math/blob/dd87db78d7ba8ff41231a2ac905778ed38ea6c4c/research/tournament_quartic_transitive_fiber_sharp_path_read_budget_20261214.md): the 14-vertex transitive reference has exactly 128 marked switches in its modulo-four contrast fiber and 115 different induced Hamilton-path reports. The exact worst-case binary read budget is seven.
+- Compare what gets compressed: a sequential moment computation replaces expanding leaf enumeration, whereas reducing the 128 tournament states to 115 reports does not save a worst-case read. The shared numeral does not transfer the conclusions.
