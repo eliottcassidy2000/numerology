@@ -1,0 +1,5 @@
+# 127: a Smith-coordinate budget and a tournament replay count
+
+- Seminar: for cyclic order (s=3^{20}), the Horner construction uses at most 127 Boolean coordinates, since (4\lfloor\log_2(s)\rfloor+3=4\cdot31+3=127). This is a bound for that construction, not a minimum. A subsequent construction already lowers it. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797674006839529?thread_ts=1797299067.437509&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/8326dd397561810f5ae487a6c7045be592e75950/research/euler-logarithmic-boolean-cube-cyclic-smith-construction.md).
+- Independent archive: an October audit of regular tournaments under native moves archived and replayed 127 geodesic words as part of its transitive-slab certificate. [Pinned THM-4819](https://github.com/eliottcassidy2000/math/blob/933acccbf6d585d1077526f6eebe72df2109dc18/01-canon/theorems/THM-4819-regular-tournaments-under-native-moves-the-transitive-slab-exact-distance-and-the-prescribed-black-core.md).
+- A presentation dimension and a count of replayed graph paths are different quantities. The shared numeral does not assert an equivalence.
