@@ -1,0 +1,3 @@
+# 1: radial log cost and demand-one covering
+
+In the [half-disk determinant coefficient](https://github.com/eliottcassidy2000/math/blob/fe2bbe5b57ce86bcb23b9251b133987e14af3806/research/absolute-shtuka-projective-primitive-disk-second-order-upper.md), the pair's two mean log-radii together contribute −1. Independently, in the [tetrahedral multicover obstruction](https://github.com/eliottcassidy2000/math/blob/8f392f3b22e756f442051c0363629cf4609deb34/research/heraclitus-five-read-multicover-obstruction-classification.md), the demand-one optimum is the unique pair {c,x}; its obstruction is precisely that this pair does not sit inside the demand-two optimum. A numerical echo only: a radial integral is not a cover multiplicity.
