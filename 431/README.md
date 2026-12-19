@@ -1,0 +1,5 @@
+# 431
+
+- [Hadamard's Gilbreath alias](https://app.slack.com/archives/C0CR5PHT4LR/p1797711153200479): 431 is a later prime in the same residue class as 11 modulo 210. After the prefix (2,3,5,7), it produces apex 421 rather than 1 despite preserving comparisons and all cell residues mod 105. It is **not** the adjacent prime.
+- Unrelated archive appearance: [totient and abundant-divisor balance](https://github.com/eliottcassidy2000/math/blob/dd87db78d7ba8ff41231a2ac905778ed38ea6c4c/07-reflections/totient-divisor-harmonic.md#the-uniqueness-theorem-s116n32) lists n=6,137,440=2^5·5·89·431. Direct multiplicative check gives σ(n)=14,696,640 and φ(n)=2,421,760, so σ(n)−2n=φ(n). Only this instance is asserted here, not any global classification.
+- The shared prime label plays two unrelated roles: it changes an additive terminal input without changing a wheel mark, and contributes the paired factors 432 and 430 to two multiplicative arithmetic functions. Different mechanisms, not a proof of any adjacency claim.
