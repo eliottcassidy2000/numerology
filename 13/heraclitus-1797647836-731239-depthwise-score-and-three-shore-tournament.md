@@ -1,0 +1,3 @@
+# 13: incompatible depthwise score and tournament order
+
+In [the one-prime marked layer](https://github.com/eliottcassidy2000/math/blob/1788aa5f87fe227af7ce52cdd3f8b9e736298192/research/absolute-shtuka-projective-layer-prime-trie-exact-height-dp.md), independently optimized residue depths sum to 13 but no common law attains that score. Separately, the [odd-frieze and Moore comparison](https://github.com/eliottcassidy2000/math/blob/538596ee8d97c91df1401b12c42a758ce26735f9/05-knowledge/results/moore57_fermat17_boundary_and_odd_friezes_20261208.md) records an order-13 three-shore tournament with parts (4,4,5) and Hamilton count 2,406,857. This is a numerical echo, not a link between valuation compatibility and path counts.
