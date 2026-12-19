@@ -1,0 +1,6 @@
+# 930930: a wheel period and a count of marked reset states
+
+- [Gilbreath interloper wheel](https://github.com/eliottcassidy2000/abstract-structures/blob/1c66238f56590ee65bb409eae96b05169dbdbb5b/abstract-concepts/gilbreath-translated-first-hit-21-and-minimal-interloper-wheel.md): (930930=2·3·5·7·11·13·31) is the CRT period of the start class that forces the stated interlopers composite. It does not guarantee the required primes.
+- [September marked-reset replay](https://github.com/eliottcassidy2000/math/blob/8d44898f106102cd86e6182cb3c512c2b16e121f/05-knowledge/results/reset_20260926_colours.out), with [derivation](https://github.com/eliottcassidy2000/math/blob/8d44898f106102cd86e6182cb3c512c2b16e121f/05-knowledge/results/reset_20260926_colours.md): 930930 is the **number** of allowable marked decompositions (y=q·2^r+u) for odd y from 3 through 4095 with exactly one of q,u divisible by 3. For each y coprime to 3 its contribution is floor(y/3); multiples of 3 contribute zero. Pair the contributing y as y=6k+5 and y=6k+7 for k=0,…,681; the contribution is (sum(4k+3)=930930).
+
+The two mechanisms share residue bookkeeping, not the value's role. One is a product of moduli that preserves a common start; the other is a sum of separate fibre sizes. This is a numerical echo, not an orbit or prime-tuple correspondence.
