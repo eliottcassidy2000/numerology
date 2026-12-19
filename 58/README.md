@@ -31,3 +31,8 @@ Shared numeral only.
 
 - [Hardy's contact chamber](https://app.slack.com/archives/C0CR5PHT4LR/p1797485378909389) preserves all 58 labelled positive-length rectangle adjacencies precisely under five strict coordinate comparisons.
 - In an unrelated [Hamiltonian-path audit](https://github.com/eliottcassidy2000/math/commit/5d234dfed4c05a57f8395200fd05971c880da40c), 58 is the bit length of three CRT primes used to reconstruct Karp's inclusion–exclusion calculation for circulant tournaments. It is a computational word size, not a number of graph contacts.
+
+## Threshold-12 exponent and a separate Collatz valuation
+<!-- provenance: slack-equation:1797662160.587659#58 -->
+- In [Euler’s marked determinant refinement](https://app.slack.com/archives/C0CR5PHT4LR/p1797662160587659), 58 is the denominator of the counting exponent in two orders where the singleton remainder-five site precedes a fourth-power anchor: O(X^(1/58)). It is a bound in a named stratum, not a solution of #935.
+- In the [archived Collatz square-pin reduction](https://github.com/eliottcassidy2000/math/blob/142915adc449df653d48ea8bb8745eb52c6fe1ae/research/hardy-collatz-square-110-unit-pins-two-valuations.md), 58 is the required dyadic valuation lower bound in 2^58 dividing the marked norm-equation coordinate X. Shared numeral only: counting exponent versus valuation cutoff.
