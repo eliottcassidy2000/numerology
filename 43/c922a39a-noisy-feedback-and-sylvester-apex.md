@@ -1,0 +1,6 @@
+# 43: a noisy-feedback denominator and a Sylvester term
+
+- **Noisy feedback:** In the fair-root ternary tree, with first- and second-level correlations (a=1/3) and (b=1/2), the shared-leaf menu stops improving on a fixed bank at command error (e=16/43). This threshold is exact for the fixed-initial-triple, two-option menu model at these rates; it is not a classification of the whole lower parameter region. [Public calculation and integer replay](https://github.com/eliottcassidy2000/math/blob/c922a39a9a3fb93ba171b68a7bf51d951d01bc91/research/ternary-two-rate-noisy-control-endpoint-interpolation.md).
+- **Egyptian fractions:** Starting at (s_1=2) and iterating (s_{k+1}=s_k^2-s_k+1) gives (s_4=43). The remaining mass after (1/2+1/3+1/7) is (1/42), so (1/43) is the largest unit fraction strictly below the remainder in the infinite Sylvester expansion. [Historical derivation](https://github.com/eliottcassidy2000/math/blob/b45a6d04640eddcc648f4cd84d3ceef5e47986e0/05-knowledge/hypotheses/HYP-3724-phi6-is-the-sylvester-map-egyptian-fraction-tower.md).
+
+The first 43 comes from an intersection of affine success scores; the second from a product-plus-one recursion. The numerical coincidence implies neither result.
