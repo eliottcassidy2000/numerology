@@ -1,0 +1,7 @@
+# 136: a mixed Gilbreath read budget and a square-sum stitch census
+
+[The corrected mixed-source budget](https://github.com/eliottcassidy2000/abstract-structures/blob/03b7ebea979e94c553a5fd0a78682ff09bbc3fca/abstract-concepts/gilbreath-mixed-prime-anchor-gap-read-exact-dynamic-program.md) is exactly 136 reads on the measured 8,192-gap panel, for the one-level directed mod-8 observer with cap 36. One optimum uses 41 additional prime anchors and 95 exact gap reads. This number does not use the subsequently withdrawn two-row shortcut.
+
+[The earlier square-sum stitch audit](https://github.com/eliottcassidy2000/math/blob/c2ce0d59e63dbc1f5dc16960154522464d8b441f/research/heraclitus-square-sum-1440-nearest-third-label-four-switch.md) counts 136 nearest third-label repairs from one specified seed at k=1440 (palette 1089,3969, free endpoint 1). Four stitch edges are changed; all four new labels are 3249. The total across the stated seed neighborhoods is 261, not 136.
+
+**Structural echo:** the prime-anchor budget fixes a sum of gaps on a named block and uses individual reads for what that sum leaves ambiguous. The stitch swap fixes the labeled port set, hence the sum of incident endpoint values, even as the matching changes. Both proofs separate the aggregate conservation equation from the named configurations that realize it. The resulting 136 is an optimum in the former and a count in the latter; the conservation argument does not identify them.
