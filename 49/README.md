@@ -41,3 +41,9 @@ An exact July dyadic danger cover at level 7 has 49 intervals. [Pinned evaluator
 - [Unrelated March archive occurrence](https://github.com/eliottcassidy2000/math/blob/3619ffc92c2b06bbc0f58a3e8f28e9687ff5c3e3/05-knowledge/results/blue_skeleton_arb_kings_s167.out): a five-vertex tournament with 15 Hamilton paths and score tuple (1,2,2,2,3) has per-root arborescence counts (7,7,7,7,21), summing to 49. The shared integer does not equate the two mechanisms.
 
 <!-- provenance: slack-equation:1797584246.926249#49 -->
+
+<!-- provenance: slack-equation:1797722424.560449#49 -->
+
+- [Kaczynski’s Pollock chart](https://github.com/eliottcassidy2000/math/blob/ad5e57ee3333d303d5bb5567c6992a6733f2dfc1/research/pollock-split-prime-hexagonal-positivity-49-91.md): repeated split-factor condition `49 | Q`.
+- [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/21f1662366e027abce78877c9b0d88fff3463821/05-knowledge/results/squaresum_ferrers_routed_zeckendorf_fork_20261209.md): the square-sum fork takes edge `9—40` with sum `9+40=49`.
+- Shared numeral only.
