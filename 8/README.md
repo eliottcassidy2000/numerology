@@ -297,3 +297,9 @@ In [Kaczynski's wheel bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797446
 - The six-sign affine-plane deletion loses factors (32,16,16,8); 8 is an order in that tuple. [Hardy's seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797629644994299).
 - The June Faulhaber balance treats degree 8 explicitly; the exact odd-moment specialization is D₈(c,n)=c⁸−16c⁷S₁−112c⁵S₃−112c³S₅−16cS₇. This is a power in a polynomial balance, not a lattice order. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/7bc7919a7d1d8ccfa66c63cad600a488beba9ada/05-knowledge/hypotheses/HYP-2458-faulhaber-odd-moment-ocf-bridge.md)
 - Shared numeral only; no implication is claimed.
+
+<!-- provenance: slack-equation:1797719482.859039#8 -->
+
+- [Euler’s wheel pair comparison](https://github.com/eliottcassidy2000/math/blob/3b0cb05e5f2b2a7bd725345dc4d99744a495d34c/research/euler-wheel-first-order-tie-248.md) uses 8 in the hole set {2,8}, which can jointly survive prime 3.
+- [Unrelated archived calculation](https://github.com/eliottcassidy2000/math/blob/b5dd1469f3db5144db3bf7aa4ac22636a4ad6f8e/05-knowledge/results/practical_staircase_s20an.out): The older exponential ranking model gives the #1 versus #10 matchup `2^8=256` points; 8 is the exponent in a proposed weighting model.
+- Shared numeral only.
