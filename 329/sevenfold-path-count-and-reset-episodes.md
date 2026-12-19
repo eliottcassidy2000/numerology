@@ -1,0 +1,5 @@
+# 329: exact sevenfold path count and a signed-reset echo
+
+[Noether's cyclic three-shore construction](https://github.com/eliottcassidy2000/abstract-structures/blob/a9c047385e111cae68c8bb03add38cee2e0fef19/abstract-concepts/chan-pak-cyclic-three-shore-exact-sevenfold-pair-test.md) and [the one-tail word construction](https://github.com/eliottcassidy2000/math/blob/7b8b4242e10c0c7260598b19b9c5229177e3d181/research/weil-chan-pak-one-tail-exact-sevenfold-partners.md) both realize 47 and 329=7·47. In the latter the words are 110000 and 1000110110. An [older response bank](https://github.com/eliottcassidy2000/math/blob/13e7c819cbbae4cfce5ab1195125de79c885e67d/05-knowledge/results/ordered_response_ten_20261103/BANK.md) realizes 329 as the sum of two path-count contributions, 25+304.
+
+An unrelated repository occurrence is the 329 growing episodes in the [September reset experiment](https://github.com/eliottcassidy2000/math/blob/13e7c819cbbae4cfce5ab1195125de79c885e67d/05-knowledge/results/reset_20260926_inequality.out) (field `growing_episode_count`, alongside 2,047 finite episodes). The equality is an index entry, not a dynamical or combinatorial correspondence.
