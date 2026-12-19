@@ -25,3 +25,10 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797474459.840899#44 -->
+
+
+<!-- provenance: slack-equation:1797711361.126289#44 -->
+
+- The [odd midpoint packet](https://github.com/eliottcassidy2000/math/blob/3b855a1b87c57e6bca714a99466ece81e16a471d/research/erdos-gilbreath-odd-midpoint-packets-logarithmic-palette.md) has 44 as a residue in {1,2,3,44} modulo 59; each triple has a witness, but the whole packet does not.
+- Independently, the [November radix-14 Kaprekar–Chan–Pak replay](https://github.com/eliottcassidy2000/math/blob/19b1ffa53faba3982aa2cb7a1fedfbce3b1a4247/05-knowledge/results/chanpak_kaprekar_decimal_20261123/BASE14-CYCLES.md) counted 44 distinct peaks among 20,790 first pairs in its order-eleven search. This is a count of reachable peaks, not a residue.
+- Shared numeral only.
