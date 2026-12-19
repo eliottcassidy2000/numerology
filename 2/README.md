@@ -1508,3 +1508,11 @@ Shared numeral only.
 
 - **Clock occurrence:** The local report bank has size [3(3m²−1)+e]/2. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797595465588589) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/ec74e0d4726d8c5a2edc41ff573c3a5ac3becd24/research/artin-odd-harmonic-clock-exact-local-report-budget.md).
 - **Unrelated archive occurrence:** In the exact near-transitive tournament characteristic polynomial λ^n+λ^(n−2)−(1+λ)^(n−2), 2 is the degree shift of the first lower term. [Pinned source](https://github.com/eliottcassidy2000/math/commit/dc318274e8a5c263daf5a09b47364407144b79fa).
+
+## Order-two strip defects and the trace of a Collatz commutator
+
+<!-- provenance: slack-equation:1797654315.526199#2 -->
+
+- **Current occurrence:** the negative-seam strip at odd height has cokernel `(ℤ/2)^(d−1)`, with the displayed 2 the order of each independent cyclic factor. [Strip calculation](https://github.com/eliottcassidy2000/math/blob/e8b5f0d58b0bc09e8ba7d978a178dd7a60594379/research/koizumi-negative-cycle-fold-and-smith-defect.md).
+- **Unrelated archive occurrence:** the October Collatz transfer matrices are upper triangular, so their commutator is unipotent and has `tr[G_u,G_v]=2`. The 2 is an ordinary matrix trace, not a torsion order. [Pinned theorem](https://github.com/eliottcassidy2000/math/blob/f0b6e24d1f82a38b04b1bf2391e37aaa1e1e1a79/01-canon/theorems/THM-4604-collatz-words-are-the-reducible-locus-carries-are-the-extension-cocycle-and-traces-only-hear-the-tuning.md).
+- **Shared numeral only.**
