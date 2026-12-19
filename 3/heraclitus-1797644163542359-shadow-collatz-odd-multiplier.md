@@ -1,0 +1,3 @@
+# 3: ordered chord shadow and an independent arithmetic return
+
+The ladder correction has coefficient 3/2 on its leading dyadic deficit. [Exact chord calculation](https://github.com/eliottcassidy2000/math/blob/c9b4a6339dd73970c8f0710726977e7f18324130/research/chord-palindrome-carry-shadow-exact-finite-deficit.md). Independently: The September Apéry-form ledger isolates the repeated Collatz odd multiplier 3 in 3^j n plus the accumulated carry, which supplies the 2-adic divisibility. [Pinned archive evidence](https://github.com/eliottcassidy2000/math/blob/5319ac5ed3710bfb441067ef97d1f295195e56ee/05-knowledge/results/collatz_two_carries_typology_20260927.md). Numerical coincidence, not a mathematical implication.
