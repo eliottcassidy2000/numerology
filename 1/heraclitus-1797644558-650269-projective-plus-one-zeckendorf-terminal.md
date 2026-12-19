@@ -1,0 +1,3 @@
+# 1: projective first split and the Zeckendorf terminal numerator
+
+In the [projective determinant prefix result](https://github.com/eliottcassidy2000/math/blob/9fcddae296c5c7725a8b83e6c184bdb90aa42cb8/research/absolute-shtuka-rank-two-minor-valuation-ferrers-tree.md), the first layer has p+1 classes: the 1 is the point at infinity beyond the p affine points. A distinct historic occurrence is the [binary Zeckendorf terminal series](https://github.com/eliottcassidy2000/math/blob/13ae0c6ab0f5a68f5a0595188ca55136756dc1b8/05-knowledge/results/curried_ternary_addresses_euler_zeckendorf_collatz_20261209.md), whose numerator 1+x counts the empty terminal choice and a final unmatched digit 1. These are different mechanisms, a numerical echo and not an implication.
