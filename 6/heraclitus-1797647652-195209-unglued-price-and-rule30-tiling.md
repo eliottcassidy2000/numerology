@@ -1,0 +1,3 @@
+# 6: the unglued price and a six-bit tournament address
+
+In [the common-layer board](https://github.com/eliottcassidy2000/math/blob/f78bf21a161df5abc31c507f1a3ac1640d27f851/research/absolute-shtuka-source-fractional-height-common-layer-test.md), adding the two independently chosen prices gives log 6, which is unattainable by one shared law. In [the prior Rule 30/order-five tiling dictionary](https://github.com/eliottcassidy2000/math/blob/c3aa913602eaad5e8ec657eb0b94049e8d54a087/05-knowledge/results/rule30_metagraph_six_cycle_probe_chamber_20261209.md), deleting a marked Hamilton path from the list of free arcs leaves six independent bits. Numerical echo only: the address count is not a primewise height.
