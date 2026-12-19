@@ -1,0 +1,5 @@
+# 3: an ambient field size and an unrelated exact squared radius
+
+The [marked branching-charge computation](https://github.com/eliottcassidy2000/math/blob/2e3e4dac039baf8de55d74295edb772d27479345/research/graphic-charge-double-star-corridor-exact-budget.md) uses a prime field; in the team's ternary examples 3 is the field characteristic. In the [ternary clone extension](https://github.com/eliottcassidy2000/math/blob/cc563cec6153aa371bb5e2215cdd0ad6bb2da940/research/heraclitus-graphic-charge-ternary-clone-stabilization.md), it is precisely why nonzero scalars are ±1 and a dependence forces a subset-sum line.
+
+In the unrelated [older elliptic-contact geometry](https://github.com/eliottcassidy2000/math/blob/2e3e4dac039baf8de55d74295edb772d27479345/05-knowledge/results/elliptic_crossedges_20261016c.md), the spine point a=(1+√−11)/2 lies at squared radius 3 and supplies the unit-distance contacts used in G2. That 3 is a Euclidean norm, not the arithmetic characteristic of a charge. Numerical coincidence only.
