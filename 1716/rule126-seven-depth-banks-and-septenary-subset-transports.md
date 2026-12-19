@@ -1,0 +1,7 @@
+# 1716: seven-depth banks and anchored septenary transports
+
+[Rule 126 one-outlier replay](https://github.com/eliottcassidy2000/math/blob/0052779495926d4187111a6085adab1ff63dc456/research/hardy-rule126-two-spare-read-plateau.md): through offset 13 there are C(13,6)=1716 seven-depth banks containing offset 0; 33 optimize the local weighted error envelope. The six minimal cores share five offsets {0,1,2,3,8}. The remaining two offsets must include at least one from {5,6,7,9,10,11}, so the 33 split as C(6,2)+6·3.
+
+[Earlier septenary rainbow-matching replay](https://github.com/eliottcassidy2000/math/blob/45006b6184a5f6354feadb98c27a573563b65b0c/research/septenary-anchored-rainbow-45-permutation-cover.md): the certificate checks 1716 normalized ordered subset transports (U,V) across two seven-point shores A,B, with |U|=|V|≤3. Here the count is Σ_{k=0}^3 C(7,k)^2=1716.
+
+**Exact dictionary of the indexing sets.** Identify offset 0 with the anchor in A. Complement a seven-offset bank to get a seven-point subset S avoiding that anchor. Put U=A∖S and V=B∩S, so |U|=|V|. If their size exceeds three, complement both U and V within their own shores. Conversely, a normalized pair determines two complementary choices for S; choose the unique one avoiding the anchor, then complement S to recover the bank. This identifies the complete test spaces, not the success predicates: weighted interpolation and coverage by a matching still ask different questions.
