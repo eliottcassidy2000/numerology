@@ -1,0 +1,6 @@
+# 214: fold span and Petersen bond degree
+
+- [Joint 3–5 wheel](https://github.com/eliottcassidy2000/math/blob/8993141b520d40837acdf7c1539652af85da5b1c/research/nemenyi-gilbreath-saturated-fold-wheel-compression.md): at separation 3, the exact span for five saturated folds is 214 after imposing both wheels, compared with 140 for the 3-wheel alone.
+- [Independent Petersen specialization](https://github.com/eliottcassidy2000/math/blob/9938f963b222481534304f89161d3b24b3eb30a2/research/erdos-petersen-fixed-algebraic-unit-specialization.md): the 65 distinct monic polynomials obtained from 191 unoriented bonds of the rooted Petersen graph have degrees summing to 214. Multiplying their product by the parameter and subtracting one gives the degree-215 specialization polynomial.
+
+**Numerical echo, not a common invariant.** The first is a diameter of possible integer labels under residue avoidance. The second sums degrees after identifying duplicate bond labels. The useful comparison is the order of aggregation: merging identical residue positions is legal in the full wheel test; merging identical polynomial factors is legal for the unit condition, but neither numerical cost transfers to the other problem.
