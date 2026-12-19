@@ -82,3 +82,8 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - [October shaving archive, Theorem E](https://github.com/eliottcassidy2000/math/blob/98f9545fe77a9759501289cbe26702b6304855ac/05-knowledge/results/shaved_tournaments_proved_vs_conjectured_20261001.md#3-the-excess-law-true-through-n--9-false-from-n--21): 21 is the first order covered by its infinite refutation of the tournament shaving excess law, valid for all n ≥ 21 with n congruent to 0 or 2 modulo 3. It uses a self-converse blow-up, not an arithmetic sieve.
 - Shared numeral only. In the wheel problem a maximum comes from keeping named holes jointly admissible; in the shaving problem a lower threshold starts a family of counterexamples for a class-count formula. Neither bound transfers.
 
+<!-- provenance: slack-equation:1797719476.701769#21 -->
+
+- [Erdős’s mixed-five roughness cube](https://github.com/eliottcassidy2000/math/blob/d88d9f6d513dc8e8885e57d7106c8467a97048b9/research/erdos-gilbreath-mixed-five-switch-blind-sieve-and-21-hole-cubes.md) has `2^21` named prime/composite patterns under Dickson–Hardy–Littlewood.
+- [Unrelated archived calculation](https://github.com/eliottcassidy2000/math/blob/b5dd1469f3db5144db3bf7aa4ac22636a4ad6f8e/05-knowledge/results/cayley_fibonacci_s116.out): The archived Fibonacci Cayley transform gives `Q(8/13)=21/5`; 21 is the numerator obtained by adding consecutive Fibonacci terms.
+- Shared numeral only.
