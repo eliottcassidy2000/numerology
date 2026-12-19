@@ -35,3 +35,11 @@
 - In the unrelated [March Bernoulli computation](https://github.com/eliottcassidy2000/math/blob/c7b590f155d03b51bb3c91250d7a6e3e3a3738bd/04-computation/bernoulli_42_s116n.py), `B_6=1/42`. Von Staudt–Clausen uses the primes 2, 3, 7, exactly those whose predecessor divides 6. Here 42 is the denominator of a rational invariant, not an orbit label.
 
 <!-- provenance: slack-equation:1797614216.890279#42 -->
+
+## A public cellular-automaton boundary and a divisor grid
+
+- **42** is the latest first interior disagreement in Cauchy's finite single-cell Rule 30 boundary census through width 17. The displayed witness first differs at site 41 in row 42. This is a finite public-pattern result, not a claim about the prize center sequence. [Seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797665394109989) · [Pinned census](https://github.com/eliottcassidy2000/abstract-structures/blob/17f523c003b193a99c4f9a553d4f43948169929f/abstract-concepts/rule30-characteristic-wedge-two-guard-test.md).
+- Independently, the divisor sum of 20 is **42**. The six divisor weights of 20 are the product cells of a seven-point Fano plane and a six-point projective line over the field of five elements: (1+2+4)(1+5)=42. [Pinned divisor-grid proof, sections 1–2](https://github.com/eliottcassidy2000/math/blob/ba24124deeaf2003b5f882c5ef52b248efd29595/05-knowledge/results/aliquot_20_41_42_equivariant_comparison_and_rank_budget_20261209.md).
+- The first 42 is a time and the second counts sites; the number alone does not transfer a symmetry or a waiting-time law.
+
+<!-- provenance: slack-equation:1797665394.109989#42 -->
