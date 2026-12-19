@@ -13,3 +13,9 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797463645.351449#343 -->
+
+<!-- provenance: slack-equation:1797722737.439349#343 -->
+
+- [Parmenides’s Pollock corner period](https://github.com/eliottcassidy2000/abstract-structures/blob/2fe40eb8eeb5ff8af97927758a46a564d1266e32/concepts/pollock-local-vs-global/corner-ray-seven-adic-linear-quasiperiod.md): the linear period is 343 at filter depths four and five.
+- [Unrelated Hamilton-path reachability certificate](https://github.com/eliottcassidy2000/math/blob/21f1662366e027abce78877c9b0d88fff3463821/05-knowledge/results/golden_hamilton_transfer_20261103/REACHABILITY.md): a finite closure at cap 343 proves H=343 is absent from this golden construction at every order, not from unrestricted tournaments.
+- Shared numeral only: a corner count period is not a missing Hamilton-path count.
