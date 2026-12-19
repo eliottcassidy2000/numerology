@@ -1,0 +1,3 @@
+# 6: the primitive half-disk constant and the compulsory mask core
+
+The denominator 6 in the [normalized half-disk coefficient log(π/6)−1](https://github.com/eliottcassidy2000/math/blob/fe2bbe5b57ce86bcb23b9251b133987e14af3806/research/absolute-shtuka-projective-primitive-disk-second-order-upper.md) comes from planar primitive lattice density via ζ(2)=π²/6. Independently, there are exactly six compulsory masks in the [five-read nesting obstruction](https://github.com/eliottcassidy2000/math/blob/8f392f3b22e756f442051c0363629cf4609deb34/research/heraclitus-five-read-multicover-obstruction-classification.md), one for each pair of four core reads. A numerical echo only: primitive-point density and Boolean multicover rigidity are different mechanisms.
