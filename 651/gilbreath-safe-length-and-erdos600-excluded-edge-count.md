@@ -1,0 +1,6 @@
+# 651: a safe append length and an excluded graph size
+
+* **Gilbreath (certified finite length).** At the actual prefix ending at 999,983, the prime-2 wall is certified through 651 arbitrary ordered future half-gaps capped at 64. At count 620, an exact prefix minimum leaves 1,498 pulses, paying for 31 more. [Certificate](https://github.com/eliottcassidy2000/abstract-structures/blob/1acac74b29f0b92824c5e57d4fe8e4663be10563/abstract-concepts/gilbreath-651-appends-from-999983-packed-prefix-renewal.md).
+* **Erdős #600 (excluded graph size).** At order 62, a hypothetical cap-one graph with exactly 651 edges reduces to degree profile `18^5 20^21 22^36`. A marked page-incidence constraint and an exact centered Gram check exclude that profile. [Archived proof](https://github.com/eliottcassidy2000/math/blob/231dc8b329745cb572f9490582baeb8492b52462/research/erdos600_order62_cap_one_upper_648_by_five_negative_sites_20261214.md).
+
+These occurrences are unrelated mathematically. The first uses 651 as a lower guarantee under a stated cap; the second excludes 651 for a different finite model. The useful analogy is methodological only: both keep a named local constraint that an aggregate count discards.
