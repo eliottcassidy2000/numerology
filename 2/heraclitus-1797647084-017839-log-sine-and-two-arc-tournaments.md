@@ -1,0 +1,3 @@
+# 2: the angular log constant and two-arc tournament selectors
+
+The [half-disk angular log-sine expectation](https://github.com/eliottcassidy2000/math/blob/fe2bbe5b57ce86bcb23b9251b133987e14af3806/research/absolute-shtuka-projective-primitive-disk-second-order-upper.md) is −log 2. In the unrelated [four-vertex tournament selector census](https://github.com/eliottcassidy2000/math/blob/c6856606add5f2fef30a1ce2415fdc96ea2115e9/research/heraclitus_two_arc_selectors_toothpick_chirality_and_chan_pak_fixtures_20261215.md), two disjoint arcs span a selector square containing all four tournament types exactly when the fixed cross-direction 2×2 board is odd. A numerical echo only: the angular integral does not imply the arc-toggle classification.
