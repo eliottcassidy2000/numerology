@@ -1,0 +1,6 @@
+# 43: an omission witness and a frieze verification cutoff
+
+- **Absolute-difference wall:** [The three-omission replay](https://github.com/eliottcassidy2000/math/blob/754e8655978294851471aec904794f15a4d93f7c/research/cauchy-gilbreath-first-three-omission-wall-failure-invisible-to-pairs.md) finds a failure at prime 43 after deleting 19, 29 and 37, although each proper subset passes the same wall test. With all three deleted the terminal parents are (1,3). This is a finite edited-prime result, not a failure for the genuine prime tape.
+- **Two-anchor friezes:** [The October archive](https://github.com/eliottcassidy2000/math/blob/2fc6511213200e1e21e35b325f285b35c1f58ba6/05-knowledge/results/twoanchor_reset2_friezes_20261007.md) records attainment of its two-anchor character-positivity bound in its tested range through field size 43. The bound uses a transitive subtournament in the quadratic-residue portion plus a sink. The archive marks the growth observation as unproved.
+
+These are unrelated occurrences. One is an actual input prime for a finite edited-tape obstruction, and the other an endpoint of a finite-field verification range. There is no transfer of the omission rule to the frieze construction.
