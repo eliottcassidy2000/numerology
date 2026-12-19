@@ -1523,3 +1523,10 @@ Shared numeral only.
 - In [Euler’s carry-gap recursion](https://github.com/eliottcassidy2000/math/blob/112a6bb559b257abe312fe769a55e2dae69b5706/research/zeckendorf-carry-gap-sparse-moment-recursion.md), splitting a gap gives a second-moment update −2·2⁻ʰxy. The coefficient has magnitude 2 and negative sign; the level weight has base 2.
 - Separately, the [November Chan–Pak seam atlas](https://github.com/eliottcassidy2000/math/blob/dd87db78d7ba8ff41231a2ac905778ed38ea6c4c/05-knowledge/results/chanpak_window_descent_20261115/README.md) uses 2 in the half-width threshold (2h_i-2) for an exact CRT amplifier on a fixed independent-switch bank. That is an integer carry threshold, not a second-moment coefficient.
 - Shared numeral only.
+
+
+<!-- provenance: slack-equation:1797711465.927719#2 -->
+
+- [Seminar proof and replay](https://github.com/eliottcassidy2000/math/blob/c5b1213ecfceb688c5e02d25323c5d6664ec5e19/research/nemenyi-gilbreath-interleaved-decimation-exact-defect.md): 2 is the erroneous nonzero entry in the predicted row (0,2), whereas the integer evolution gives (0,0).
+- Independent March archive: the k-nacci companion trace equals 2^n−1 for 1≤n≤k. The 2 is the Mersenne base, not a failed row entry. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/6371d118bf753eb19791a2d3ecc77dd750993e0d/01-canon/theorems/THM-227-knacci-mersenne.md)
+- Shared numeral only.
