@@ -1,0 +1,3 @@
+# 1: rank shortfall and a unique chord seam
+
+The [named lift example](https://github.com/eliottcassidy2000/math/blob/fdc636d3da3650e1732117071fcadc0f9a65aeeb/research/absolute-shtuka-partial-lifts-without-borrowing-membership-rank.md) compares loose rank n−1 with zero label-preserving lifts. Independently, a [chord-palindrome rank-gap calculation](https://github.com/eliottcassidy2000/math/blob/ec424e71f6ec57aef2ee9d86d54ef677788e1456/research/heraclitus-chord-rank-distance-quantiles-budgeted-pruning.md) gives multiplicity 1 at the minimum two-rank gap 322 for m=6. The first 1 is a codimension offset; the other counts a unique seam in a Hamilton-path code. Numerical coincidence, not an implication.
