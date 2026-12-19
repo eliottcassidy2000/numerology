@@ -1,0 +1,7 @@
+# 449: a transport-of-budget threshold and a tournament spectrum hole
+
+[Rule 126 local envelope](https://github.com/eliottcassidy2000/math/blob/534432248460bc854d66f434b56af94cc9df68ea/research/rule126-finite-envelope-uniform-growing-outlier-budget.md): 449 is a certified sufficient buffer for N+b−2e (at shifted-depth floor 8). Above that buffer, the six optimal depth-bank templates persist uniformly even when the admissible outlier budget grows. It is not asserted to be the smallest possible buffer.
+
+[Earlier tournament inverse](https://github.com/eliottcassidy2000/math/blob/51756038056b69ff9fe603df4976a88d392824a8/session198/c1-monotone/PROOF.md): 449 is one of the exact holes through 50,001 in the scalar image of strong tournaments with exactly one Hamilton cycle (the C1 class). The hole is filled once the explicit C2/C3 repair inventory is allowed. This does not exclude 449 in the unrestricted tournament spectrum.
+
+**Structural comparison, not a shared bound.** In the tournament inverse a scalar sublevel has a finite exhaustive certificate because every physical source move increases its scalar. In the depth problem the residual coordinate after removing the outlier budget makes all optimal-template comparisons finite, and positive coefficient signs cover the rest of the depth range. Both certify a thin model by a monotone coordinate, but neither explains why the other calculation produces 449.
