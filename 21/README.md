@@ -73,3 +73,12 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - [Seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797613711299639): The maximal number of marks in a minimal ascent obstruction can be 21.
 - [Independent archive](https://github.com/eliottcassidy2000/math/blob/41127e2f7ad39a85c018a5267cc8f0ae619d5c44/04-computation/a000568_n21_verified.txt): 21 is the input order of the A000568 unlabeled tournament enumeration.
 - Shared numeral only; this does not identify either counting mechanism.
+
+## Twenty-one rough holes and the shaving excess threshold
+
+<!-- provenance: slack-equation:1797719475.333369#21 -->
+
+- [Lagrange’s census](https://app.slack.com/archives/C0CR5PHT4LR/p1797719475333369) · [replay on math](https://github.com/eliottcassidy2000/math/blob/5b545d156b90929ec3eb9ab381cdf29ca9ce899e/research/gilbreath-five-fence-roughness-dimension-census.md): 21 is the maximum number of holes that can be kept jointly free of small prime divisors at every fixed cutoff among the 82 named five-block placements. Exactly four attain 21, each with one largest named set. Realizing all prime/composite assignments is conditional on Dickson–Hardy–Littlewood; the residue statement is exact.
+- [October shaving archive, Theorem E](https://github.com/eliottcassidy2000/math/blob/98f9545fe77a9759501289cbe26702b6304855ac/05-knowledge/results/shaved_tournaments_proved_vs_conjectured_20261001.md#3-the-excess-law-true-through-n--9-false-from-n--21): 21 is the first order covered by its infinite refutation of the tournament shaving excess law, valid for all n ≥ 21 with n congruent to 0 or 2 modulo 3. It uses a self-converse blow-up, not an arithmetic sieve.
+- Shared numeral only. In the wheel problem a maximum comes from keeping named holes jointly admissible; in the shaving problem a lower threshold starts a family of counterexamples for a class-count formula. Neither bound transfers.
+
