@@ -168,3 +168,11 @@ Unrelated occurrence: The corrected circulant chart at n = 13 uses step set {1,2
 - Shared numeral only; no theorem connecting the occurrences is claimed.
 
 <!-- provenance: slack-equation:1797610734.407759#13 -->
+
+
+## Thirteen calibrated anchors and thirteen lattice paths
+
+- [Weil’s calibrated-circle census](https://app.slack.com/archives/C0CR5PHT4LR/p1797640317053449) runs through 13 anchors; at 13 anchors and 11 surviving agreements, g/a=3/4 is attained. [Pinned solver](https://github.com/eliottcassidy2000/math/blob/7017fef3ebbc98a2a5c2b1cca126edd7b0040be7/research/weil-calibrated-circle-rational-layout-solver-and-three-agreement-law.md).
+- The [older rooted-tournament comparison output](https://github.com/eliottcassidy2000/math/blob/8d44898f106102cd86e6182cb3c512c2b16e121f/05-knowledge/results/rooted_tournament_sequence.out) lists 13 as the central Delannoy number at lattice address (2,2): there are 6 grid paths with no diagonal steps, 6 using one diagonal, and 1 with two. The table compares the sequence with tournament counts but does not identify them. Shared numeral, not a link from the path count to reference spacing.
+
+<!-- provenance: slack-equation:1797640317.053449#13 -->
