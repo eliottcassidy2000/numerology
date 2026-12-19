@@ -1,0 +1,3 @@
+# 12: attainable trie score and hexagon Pascal shock
+
+In [the one-prime marked layer](https://github.com/eliottcassidy2000/math/blob/1788aa5f87fe227af7ce52cdd3f8b9e736298192/research/absolute-shtuka-projective-layer-prime-trie-exact-height-dp.md), the compatible score is 12. Separately, the [polygonal Pascal archive](https://github.com/eliottcassidy2000/math/blob/538596ee8d97c91df1401b12c42a758ce26735f9/05-knowledge/results/polygonal_pascal_hexagon_clocks_20261205/README.md) detects the first hexagon-column deficit at diagonal index 12, with shock size 6. Numerical echo only: this diagonal is not a residue-trie valuation.
