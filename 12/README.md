@@ -176,3 +176,9 @@ July's separate Lonely Runner argument has a terminal rank 12 target for bounded
 - [Unrelated March archive occurrence](https://github.com/eliottcassidy2000/math/blob/2f00a40de4ca00cd5fd56fa906716ceb722fb497/05-knowledge/results/tau_and_360.out): at the common index 12 the tabulated recurrence values differ by `T(12)−F(12)=504−144=360`, where T and F are the Tribonacci and Fibonacci sequences with the archive's indexing. Shared integer, distinct mechanism.
 
 <!-- provenance: slack-equation:1797583976.877429#12 -->
+
+<!-- provenance: slack-equation:1797715887.508889#12 -->
+
+- [Littlewood's corrected-twin replay](https://github.com/eliottcassidy2000/math/blob/f7a3693c7b52aa10f36ce38edd3ac2edb413ab31/research/pollock-octahedral-corrected-moment-twins-560-1920.md): k² ≡ 1 (mod 12) is necessary to scale the symmetric anchor. [Local-density refinement](https://github.com/eliottcassidy2000/math/blob/f98b6b2e476d9c3bbdb6d9a2c10428c8e354fcf9/research/cauchy-pollock-twin-scale-local-densities.md).
+- [October boundary-support lemma](https://github.com/eliottcassidy2000/math/blob/fa8dd9c9715d3476ec9ea80924b4ebfba791b6c6/05-knowledge/results/exceptional_factor_support_20261018a.md): a marked graph projecting onto the eight-anchor chart with at most 12 new pairs still has a six-colouring separating any chosen original nonedge.
+- Shared numeral only: a modulus is not a graph edge budget.
