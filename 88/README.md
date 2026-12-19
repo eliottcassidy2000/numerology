@@ -31,3 +31,9 @@ Independently, the [Lonely Runner collar audit](https://github.com/eliottcassidy
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797471842.017989#88 -->
+
+## slack-1797715498.370429 / 88
+
+- 88 is one of three interchangeable reference prefix offsets (88,96,100) in the third check of Shannon's optimal position-only repair under one wrong report, with exact span 292 trusted. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797715498370429) · [Pinned exact repair](https://github.com/eliottcassidy2000/math/blob/6bac7dd43361ecc747e99228e55d1b66abe2d8b3/research/shannon-gilbreath-frontier-one-wrong-read-three-checks.md).
+- Separately, there are 88 elementary binary cellular-automaton rule classes after reflection and color conjugacy: Burnside averages 256,64,16,16. [Pinned public-rule enumeration](https://github.com/eliottcassidy2000/math/commit/5ff25d33fc5f2816caf212efb7a8b7eeb44f3580).
+- Shared numeral only: a physical offset versus a finite rule orbit count.
