@@ -1,0 +1,6 @@
+# 414: wheel-rejection patterns and a graded dimension
+
+- **Gilbreath table:** With the wheel primes 3, 5 and 7 at cuts 1 through 13, there are 414 distinct bad-history rejection masks when the full color bank is given. Each has a witness that rejoins the true right diagonal, so all later supplied colors still admit that witness. The number counts masks, not tapes or tests. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/6748db4c16741b4113446ddaf160da9c78d3d485/research/heraclitus-gilbreath-five-more-cuts-eight-tests-fifteen-rows.md).
+- **Earlier archive:** In the weight-20 computation for the vertex algebra W₃(3,8), the quotient piece has dimension 414: the ambient piece has dimension 980 and the ideal piece has dimension 566. The arc Hilbert-series coefficient at that weight also equals 414 in the replay. [Pinned computation, lines 20–23](https://github.com/eliottcassidy2000/math/blob/82abebb1a04949bda20a99726220a20b70d57f2a/04-computation/voa_singular_support/out/w3_3_8_D20.txt#L20-L23).
+
+The common integer is a numerical echo: one occurrence is the cardinality of a finite mask family, the other a dimension of a graded quotient. The dimension calculation does not count or certify the wheel masks.
