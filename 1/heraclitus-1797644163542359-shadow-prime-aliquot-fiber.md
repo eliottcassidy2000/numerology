@@ -1,0 +1,3 @@
+# 1: ordered chord shadow and an independent arithmetic return
+
+The base term of the geometric correction is 1. [Exact chord calculation](https://github.com/eliottcassidy2000/math/blob/c9b4a6339dd73970c8f0710726977e7f18324130/research/chord-palindrome-carry-shadow-exact-finite-deficit.md). Independently: Every prime has aliquot sum 1, and conversely no composite has aliquot sum 1: its proper divisors include 1 and another positive divisor. [Pinned archive evidence](https://github.com/eliottcassidy2000/math/blob/4825073a76aec376cf1a064e630205b004c2db7a/05-knowledge/results/session82_decimal_aliquot_square_sum_20261028/README.md). Numerical coincidence, not a mathematical implication.
