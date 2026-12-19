@@ -1,0 +1,6 @@
+# 2: fixed Smith exponent and factorial simplex reduction
+
+- [Fixed residue frames, pinned example](https://github.com/eliottcassidy2000/absolute-shtuka/blob/4680fd7ec6f09098325f59d2d4266d5d71f83bb3/research/heraclitus-shared-source-smith-fixed-residue-frames.md#fixed-frames-sharp-test): two ordinary DVR lattice inputs have Smith type `(0,2)` and target type `(0,0)`. Here 2 is the valuation exponent of the second elementary divisor, not a dimension. With both frames the identity the first residue columns coincide; swapping one frame makes them span.
+- [Factorial conjecture simplex reduction, pinned archive](https://github.com/eliottcassidy2000/math/blob/e7a2870f972bbb640126de79a3c3eff5e1375a2a/01-canon/theorems/THM-3018-factorial-conjecture-as-a-simplex-moment-problem.md#3-fc2-is-the-polynomial-moment-problem): in FC(2), 2 is the number of polynomial variables before radial reduction. For a homogeneous form of degree d, its mth factorial moment is `(dm+1)!` times the ordinary mth moment of its restriction to the one-dimensional simplex. Only the exact change of variables is used here, not any conclusion of the later maximum-modulus argument.
+
+These are separate occurrences of the same integer, not an implication.
