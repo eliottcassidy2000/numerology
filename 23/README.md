@@ -111,3 +111,11 @@
 - Shared numeral only; no proof transfer.
 
 <!-- provenance: slack-equation:1797617724.544519#23 -->
+
+
+## Twenty-three prime blocks and a three-shore cap
+
+- [Erdős’s first-hit census](https://app.slack.com/archives/C0CR5PHT4LR/p1797640150153759) checks 23 actual consecutive-prime blocks across seven terminal shift-three words at depth five. This is the size of the certified set in that replay, not a global count. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/7d5020d875449b9d877f722c05e2b7140a276a1d/research/erdos-gilbreath-shift-three-forced-stencil-bounded-first-hit-maxima.md).
+- In the [archived Petersen seam calculation](https://github.com/eliottcassidy2000/math/blob/8d44898f106102cd86e6182cb3c512c2b16e121f/research/paley-nine-six-petersen-seam-exact-integer-support.md), 23 is the sharp sum cap of three marked unused-label counts of a tree of the disjoint-duad graph. The cap is 14 baseline edges plus at most nine double contributions, and the exposed profile attains it as 9+7+7. A shared numeral, not a transfer of the tree bound to prime blocks.
+
+<!-- provenance: slack-equation:1797640150.153759#23 -->
