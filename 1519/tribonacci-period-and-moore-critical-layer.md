@@ -1,0 +1,5 @@
+# 1519: a clock period and a critical-group multiplicity
+
+* [Heraclitus's tribonacci replay](https://github.com/eliottcassidy2000/math/blob/76d557990b16dd3902e06293ac7c5b7795b558d0/research/heraclitus-chan-pak-tribonacci-irreducible-cubic-period-loss.md) records the actual period (67²+67+1)/3 = 1519 at 67, with 21 zeros in each marked read and just one pairwise common phase, 1240 for II and PP. [Discussion reference](https://app.slack.com/archives/C0CR5PHT4LR/p1797698907009559).
+* In the unrelated [degree-57 Moore graph critical-group calculation](https://github.com/eliottcassidy2000/math/blob/ce9f3e57d35173a55f0ee63af0ce41806d579db5/05-knowledge/results/moore57_signed_critical_group_layers_20261210.md), **conditional on the graph existing**, the order-13 layer has rank 1519. The matrix-tree expression has 13-valuation 1520−1 because the nonzero Laplacian eigenvalue 65 occurs 1520 times and the vertex count 3250 has 13-valuation one; the source also bounds the exponents at 13 by one.
+* This is a numerical echo: the order of a clock is not the rank of an elementary-divisor layer.
