@@ -1,0 +1,5 @@
+# 19: a repeated-gap wheel and the joint divisor-record ordinal
+
+- In the [third-depth repeated-gap wheel calculation](https://github.com/eliottcassidy2000/math/blob/8d0ef6f11bd1dbf3d637e8fdd3c9a3d87020edf9/research/gilbreath-repeated-block-third-depth-wheel-sign-table.md), setting L=16 gives p=L+3=19. The legal coarse tape (8,11,4,34) has integer third difference 19, while its second differences 4 and 23 are both nonzero mod 19. This is a finite residue witness, not an actual prime-gap block.
+- In the independent [divisor-record archive](https://github.com/eliottcassidy2000/math/blob/bdd391321eb87245eb197f6ee14d683a40cdedb1/05-knowledge/results/ramanujan_pell_divisor_frontier_20261207/CM19.md#three-uses-of-5040-do-not-collapse), 5040 is the 19th integer which is both highly composite and superabundant. The count can be replayed by testing strict records for tau(n) and sigma(n)/n up to 5040, comparing the latter by integer cross products. Here 19 is a rank among simultaneous record holders, not a modulus.
+- Shared numeral only; neither occurrence implies the other.
