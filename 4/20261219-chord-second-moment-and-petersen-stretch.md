@@ -1,0 +1,5 @@
+# 4: the numerator of two unrelated 4/3 laws
+
+**Coincidence, not implication.** [Chord moment discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1797643966493779): the second moment has asymptotic √(πm)·(4/3)^m. The 4/3 comes from the macroscopic carry saddle, with tilted prefix bits of biases 1/4 or 3/4; see the [exact prefactor proof](https://github.com/eliottcassidy2000/math/blob/bf5a25aae6c1d7d855510e7afea97f4a33d4706c/research/cauchy-chord-palindrome-supercritical-moment-exact-prefactor.md).
+
+Independently, the [all-depth Petersen cycle-lift theorem](https://github.com/eliottcassidy2000/math/blob/a6fc5ffa20070a183f808d0415a5d180eeb03f79/research/golden-geodesic-petersen-linear-stretch-all-depths.md) gives optimal linear stretch 4/3. The [collar Gram explanation](https://github.com/eliottcassidy2000/math/blob/9f4144f6f61118937118434d7cd1e8b4d6297b1b/research/petersen-collar-gram-matrix-tiling-parity-vs-stretch.md) distinguishes the charged arc from identical binary parity reads. The slope is paid once across an iterated lift, unlike the repeated growth factor in the chord moment.
