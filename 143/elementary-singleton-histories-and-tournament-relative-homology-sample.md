@@ -1,0 +1,4 @@
+# 143: public cellular automaton histories and an archived tournament sample
+
+- The number of oriented singleton diagrams for the 256 elementary rules is 143. Four ticks suffice to separate them; exact ordered adaptive read caps are counted in the [pinned public census](https://github.com/eliottcassidy2000/math/blob/833792fa1be6eb3fae67c2f12644eea3dda83028/research/fermat-elementary-singleton-raster-optimal-cell-and-tick-capacities.md).
+- In an unrelated order-seven tournament relative-homology experiment, the designated deletion cases in the 200-tournament phase-two sample give 143 records in its b₄=0 bin. This is a sample count, not an invariant of all tournaments. [Archived output](https://github.com/eliottcassidy2000/math/blob/ef97edb36fe4fdcfe857256dae322f7df02e5dd5/05-knowledge/results/h4_relative.out).
