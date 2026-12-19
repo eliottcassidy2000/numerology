@@ -881,3 +881,11 @@ The audited finite Syracuse transfer has eigenvalue spectral gap exactly 1 in ev
 - **Unrelated archive occurrence:** d=1 is the first infeasible scale in the Singer-normalizer symmetric permutation problem. [Pinned source](https://github.com/eliottcassidy2000/math/blob/5a24d6c29418f50290fbbcd25c100048c235313e/research/septenary39-singer-normalizer-all-scales-from-three.md).
 
 Shared numeral only; no theorem connecting the occurrences is claimed.
+
+## One removed strip phase and coprime Legendre carry polynomials
+
+<!-- provenance: slack-equation:1797654315.526199#1 -->
+
+- **Current occurrence:** the displayed exponent in the negative-seam group's \((ℤ/2)^{d−1}\) removes one direction from the gcd-sized register. [Pinned strip proof](https://github.com/eliottcassidy2000/math/blob/e8b5f0d58b0bc09e8ba7d978a178dd7a60594379/research/koizumi-negative-cycle-fold-and-smith-defect.md).
+- **Unrelated archive occurrence:** the October Lucas-carry calculation proves \(\gcd(F_{2,p},V_{2,p})=1\) in the polynomial ring over the finite field for primes p≥7. Here 1 is the monic constant gcd expressing coprimality, not a removed cycle coordinate. [Pinned archive theorem](https://github.com/eliottcassidy2000/math/blob/cea096cffb996cc8277011da0daea5bbb14f6755/01-canon/theorems/THM-4711-legendre-wronskian-and-binomial-cube-lucas-carry-divisibility.md).
+- **Shared numeral only.**
