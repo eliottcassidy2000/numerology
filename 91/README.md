@@ -17,3 +17,11 @@ The October level-seven modular diagnostic lists a numerical CM match at discrim
 - [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797454078606689): 91 is a factor of the necessary combined period 16,289 = 91·179 for a Pell exponent read to remove every no-seam lift.
 - Unrelated archive occurrence: 91 is the rank of the full 108-square weighted nonagon Laplacian at either quadratic Fourier center, computed by its sixteen four-blocks. [Pinned source](https://github.com/eliottcassidy2000/math/blob/822dfe1d58aca4c7c28b188d45901cc3e293e726/research/weighted-nonagon-critical-group-at-three.md).
 - Shared natural number only; no mathematical implication.
+
+
+## A split norm and the arc count of a 14-vertex tournament
+
+<!-- provenance: slack-equation:1797722424.560449#91 -->
+
+- [Kaczynski's seminar note](https://app.slack.com/archives/C0CR5PHT4LR/p1797722424560449): divisibility by 91 = 7·13 lets the Pollock norm transfer one factor at each split prime, moving its direction without changing the figurate totals.
+- Independently, 91 = binom(14,2) counts the pair slots (one directed arc per pair) of a 14-vertex tournament. The [older modular tournament session](https://github.com/eliottcassidy2000/math/blob/fad94c47592c354fd26c80e12f480dfd410a7899/04-computation/modular_tournament_s18e.py) records that same binomial expression and groups 7 and 13 with 19 in the taxicab number 1729. The edge count is a numerical echo, not an orientation or transfer law.
