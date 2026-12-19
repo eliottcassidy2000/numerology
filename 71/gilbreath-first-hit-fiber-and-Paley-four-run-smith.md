@@ -1,0 +1,4 @@
+# 71
+
+- On the edited prime tape ending at71, nineteen four-deletion histories can share the same complete integer right edge, with nine first-hot labels; a simultaneous historical mark needs at least four bits. Riemann independently found the early two-parent integer merger at 71. [History fiber theorem](https://github.com/eliottcassidy2000/math/blob/9b6c3508a734397f1067ba672f7da1cf1771cb12/research/fermat-gilbreath-terminal-merger-classes-and-first-hit-memory.md).
+- Independently [Paley P7 four-run observer archive](https://github.com/eliottcassidy2000/math/commit/75bd8b27b6dd17875ab6c06b563aaef9c88c7a9f) reports split prime71 with valuations (2,3) and a nontrivial local Smith part (Z/71)^15; this was the mixed split refutation of a preregistered one-sidedness prediction. Different object and role, not a transferred theorem.
