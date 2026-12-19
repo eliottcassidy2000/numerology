@@ -48,3 +48,9 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797461056.198769#40 -->
+
+## Cap-eight gap horizon and icosahedral tournament face labels
+<!-- provenance: slack-equation:1797712031.876279#40 -->
+- [Weil’s complete cap-eight wheel](https://app.slack.com/archives/C0CR5PHT4LR/p1797712031876279): 40 is the largest admissible number of gaps with cap eight after the small-prime exceptions. At length 40 the hot-cell ceiling is 21. Wheel attainment is not a consecutive-prime witness. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/a431ef364ddc529dc55487c1fee90422316a7493/research/weil-gilbreath-cap-eight-complete-wheel-hot-budget.md).
+- [Unrelated older tournament Gram factorization](https://github.com/eliottcassidy2000/math/blob/9938f963b222481534304f89161d3b24b3eb30a2/05-knowledge/results/regular_return_gram_icosahedra_20261020/gram_return_addendum.md): of 280 named intermediate tournaments, 40 meet three regular sources each. They split into two 20-face incidence blocks, each giving an icosahedron.
+- A path-length ceiling and a column multiplicity have different mechanisms; the numeral alone does not identify them.
