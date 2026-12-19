@@ -1,0 +1,3 @@
+# 2: chord pivot types and a Golay side-trit slope
+
+The [chord-palindrome count](https://github.com/eliottcassidy2000/math/blob/074ee1c0c4d659f371274cf113fa35f5be9b40d0/research/chord-palindrome-exact-adjacent-gap-quantiles.md) has O(m²) carry types. Independently the [paired Golay-sheet quotient](https://github.com/eliottcassidy2000/math/blob/aa92c419c156422d869d48756ddb21155ceee328/05-knowledge/results/hadamard_golay_both_sheets_optimal_error_readings_20261211.md) needs exactly 2s−1 side trits, witnessed by its pure-port fiber. One is a quadratic pivot count, the other an exact arithmetic exponent forced by a two-port register. Numerical coincidence, not a transfer.
