@@ -1,0 +1,3 @@
+# 2: ordered chord shadow and an independent arithmetic return
+
+The coefficient 3/2 and base 2 occur in the finite ladder correction. [Exact chord calculation](https://github.com/eliottcassidy2000/math/blob/c9b4a6339dd73970c8f0710726977e7f18324130/research/chord-palindrome-carry-shadow-exact-finite-deficit.md). Independently: Among integers with exactly five proper divisors, 20 is the sole one whose proper-divisor sum exceeds the integer by 2. [Pinned archive evidence](https://github.com/eliottcassidy2000/math/blob/4825073a76aec376cf1a064e630205b004c2db7a/05-knowledge/results/grid_aliquot_overlap_20261028/PROOFS.md). Numerical coincidence, not a mathematical implication.
