@@ -1,0 +1,6 @@
+# 127: a Boolean Smith coordinate budget and a heptagon count
+
+* Smith budget: the [Boolean Horner construction](https://github.com/eliottcassidy2000/math/blob/8326dd397561810f5ae487a6c7045be592e75950/research/euler-logarithmic-boolean-cube-cyclic-smith-construction.md) has at most (4\lfloor\log_2 s\rfloor+3) coordinates. For (s=3^{20}=3486784401), which lies between (2^{31}) and (2^{32}), this gives (4\cdot31+3=127). This is a construction budget, **not** a lower bound; a [signed Fibonacci construction](https://github.com/eliottcassidy2000/math/blob/546b8e5017b375b9b2e0bfb43aee4cedd0553250/research/boolean-cube-prescribed-smith-groups-logarithmic-fibonacci-construction.md) gives 49 for the same cyclic order.
+* Independent occurrence: the older [Zeckendorf conflict-graph discussion](https://github.com/eliottcassidy2000/math/blob/500c4f925238898b0aac95089ace4997aa59358a/07-reflections/zeckendorf-non-consecutivity-pairing.md) uses (I(C_7;2)=127). Give each selected vertex of an independent set two colors. The occupancy transfer matrix has eigenvalues 2 and −1, so the cycle count is (2^7+(-1)^7). Equivalently the independent set numbers by size are (1,7,14,7), and (1+2\cdot7+4\cdot14+8\cdot7=127).
+
+The shared number is a numerical coincidence, not a relation between the two constructions.
