@@ -586,3 +586,9 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - **Unrelated archive occurrence:** 4 is the degree of the absolutely irreducible auxiliary curve for the fixed-length narcissistic estimate. [Pinned source](https://github.com/eliottcassidy2000/math/blob/2c035de497e953a56b7be9239c218f62542b176a/research/weil-narcissistic-fixed-length-all-radix-power-saving.md).
 
 Shared numeral only; no theorem connecting the occurrences is claimed.
+
+<!-- provenance: slack-equation:1797719482.859039#4 -->
+
+- [Euler’s wheel pair comparison](https://github.com/eliottcassidy2000/math/blob/3b0cb05e5f2b2a7bd725345dc4d99744a495d34c/research/euler-wheel-first-order-tie-248.md) uses 4 in the hole set {2,4}, whose joint survival is impossible after prime 3.
+- [Unrelated archived calculation](https://github.com/eliottcassidy2000/math/blob/b5dd1469f3db5144db3bf7aa4ac22636a4ad6f8e/05-knowledge/results/runcompress_orphans_cayley_20261007.md): The Cayley trace cubic of the archived run matrices is `x²+y²+z²−xyz=4`; the 4 is the constant in a trace identity.
+- Shared numeral only.
