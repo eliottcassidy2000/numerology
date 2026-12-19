@@ -1,0 +1,3 @@
+# 144: a marked extension degree
+
+[Smith gate proof and old Collatz comparison](https://github.com/eliottcassidy2000/math/blob/017b461556478eef58e5eb9c108c41b3a1733409/research/heraclitus-markoff-extension-first-distinguishing-degree.md). At degrees 144 and 1440, the 3-adic valuation of 2^r−1 is 3, so neither detects the 81 gate. The 2-adic valuations of 3^r−1 are 6 and 7, respectively: 1440 detects the 128 gate and 144 does not. These are exact modular readouts and not orbit convergence. The older signed chord source compared the same bases for an ordinary real-size crossing rather than a divisibility crossing.
