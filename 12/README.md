@@ -189,3 +189,9 @@ July's separate Lonely Runner argument has a terminal rank 12 target for bounded
 - **Unrelated occurrence:** The named K₄ closure of a seven-port graph has exactly 12 Tait colorings in the archived exact support replay, whereas the named Petersen closure has zero. [Pinned replay](https://github.com/eliottcassidy2000/math/blob/e34beea229c45dcbdbb549cefda8e460b3b09c12/05-knowledge/results/defect_transitions_20261020/petersen_check.out). Shared numeral only.
 
 <!-- provenance: slack-equation:1797766768.206539#12 -->
+
+## Gilbreath bounded-gap census / 12
+<!-- provenance: slack-equation:1797774155.632049#12 -->
+- **Current:** 12 is exponent in the finite cap-six height 10¹². [Pinned certificate](https://github.com/eliottcassidy2000/math/blob/087df022d5c6a67d379e9527f73b91d9a0b009e0/research/shannon-gilbreath-cap-six-sharp-seven-trillion.md).
+- **Unrelated archive:** 12 is a named Cayley-framework numeral with its own address, rapidity, pair and character. [Pinned checkpoint](https://github.com/eliottcassidy2000/math/commit/015a11d7243863eb482628c21c15136a00dc56c6).
+- Shared numeral only.
