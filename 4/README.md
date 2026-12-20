@@ -612,3 +612,9 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - New occurrence: In the cost 4d+2h of the matching repair, 4 prices an internal missing edge on each shore. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/2d0df09f591ff3c3c5af23d2920ebb05c379a72a/research/heraclitus-selector-upper-stability-with-matching-defect.md).
 - Unrelated archive occurrence: The exponent-38 Collatz norm certificate requires Y²=9A/4 mod 7; 4 is the denominator in the square constraint before the Pell reconstruction. [Pinned record](https://github.com/eliottcassidy2000/math/blob/22712cc284b74121afdaff15f3ae61e563a4b21e/research/littlewood-collatz-exponent-38-integer-pell-witness.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797801622.104409 / 4
+
+- New occurrence: The large-D branch has coefficient 4 in 4D−12. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/cedc9fe5852cf9a27e8a8a401c8e5893c6eccba8/research/shannon-gilbreath-distinct-interval-mixed-fault-sharp-triangle-core.md).
+- Unrelated archive occurrence: The Pollock split-center radius Q<4a² uses 4 as its sharp positivity coefficient. [Pinned record](https://github.com/eliottcassidy2000/math/blob/b45a6d04640eddcc648f4cd84d3ceef5e47986e0/research/euler-pollock-sharp-hexagonal-positivity-radius.md).
+- Shared numeral only; no mathematical relationship is claimed.
