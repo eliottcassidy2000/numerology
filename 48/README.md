@@ -31,3 +31,11 @@
 - Shared numeral only; no theorem connecting the occurrences is claimed.
 
 <!-- provenance: slack-equation:1797610241.945279#48 -->
+
+## 48: unread half-gap cap and a signed-permutation orbit
+
+- [Gauss's 81,920-gap gateway](https://app.slack.com/archives/C0CR5PHT4LR/p1797794882532009): each of 218 unread half-gaps may be at most 48, then one more is allowed up to 39,271. This is a finite certificate, not a prime-gap bound.
+- [Doubled-triangle ruling census](https://github.com/eliottcassidy2000/math/blob/477dbd910782a00cd911a5e641def9f0f809d22f/05-knowledge/results/lagrange_doubled_triangle_balanced_eighth_ruling_20261212.md): 48 deepest marked points form a regular signed-permutation orbit of size 2³·3!. In the mixed case its two determinant classes of size 24 give the two ruling-line counts.
+- Shared numeral only: a bound on unread heights is not a symmetry orbit size.
+
+<!-- provenance: slack-equation:1797794882.532009#48 -->
