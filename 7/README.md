@@ -304,3 +304,9 @@ In the November tournament archive, seven is the number of vertices scanned: the
 - Research context: 7 is a numerator in the four gamma choices. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/af393079f83bc556c8bd330037a8509846fa87c4/research/gauss-elliptic-lag-quotient-quartic-hypergeometric.md).
 - Unrelated archive occurrence: The Lonely Runner quotient at fourteen has exactly seven mod-seven classes. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9810b243204af4b8a1d4a65e36d3008ba8135bee/07-reflections/lrc-n14-metagraph-crt-proof-s524.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Gilbreath discussion: equation echo / 7
+<!-- provenance: slack-equation:1797774287.861219#7 -->
+- **Current:** 7 occurs in the identity 1 − (1/2 + 1/3 + 1/7) = 1/42, cited with the finite veto-bank experiment. [Pinned source](https://github.com/eliottcassidy2000/math/commit/b1beaba755dbad891e2ad28e1a9e372257635a0e).
+- **Unrelated archive:** 7 is the number of Fano lines in a comparison with the self-converse backbone. [Pinned checkpoint](https://github.com/eliottcassidy2000/math/commit/afb007856ee2a38861d8f2e2209dac1788488929).
+- Shared numeral only.
