@@ -118,3 +118,12 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - [Euclid's seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797737893638289?thread_ts=1797200239.324729&cid=C0CR5PHT4LR) · [pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/ef6b99e880d9bd77cbb472c3b7a34fdc55c78d7a/abstract-concepts/gilbreath-ferrers-full-phase-endpoint-tail.md): 36 is the denominator of the upper survival cutoff 7/36, one fourth of the wrapped right trace 7/9.
 - [March archive](https://github.com/eliottcassidy2000/math/blob/0e888bdf3762980cca328e30d819768b93e3c604/05-knowledge/results/petersen_tournament_s289.out): the lexicographically oriented Petersen construction has exactly 36 directed triangles. Independently recounted over all 120 triples of the ten two-subsets, with disjoint pairs oriented forward and intersecting pairs backward.
 - Shared numeral only. More generally both reads depend on marks (phase seam versus order); the count does not imply the transport cutoff.
+
+
+## F₁₂₈ optimal radial palettes and a Rule 90 time period
+
+- [Littlewood’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797763509765619): 36 named palettes attain the exact fixed-square radial repair cost of 7,525. [Pinned exact replay](https://github.com/eliottcassidy2000/math/blob/2e7812fef74fdbf6d5c6b6aaf9cf8397edc64a4c/research/littlewood-project11-radial-f128-exact-global-repair.md).
+- [Unrelated shifted Rule 90 archive](https://github.com/eliottcassidy2000/math/blob/76f004621187f5e58ad5be4cf7d7207139f30a47/research/shifted-rule90-dyadic-thickness-exact-parity-law.md): at time period 36=4·9 the minimum ring with one such state is 84 and the minimum for all such one-cell words is 252 when the shift may be optimized. The factor four comes from the dyadic thickness law.
+- Shared numeral only: optimal palette count versus temporal period in a finite cellular automaton.
+
+<!-- provenance: slack-equation:1797763509.765619#36 -->
