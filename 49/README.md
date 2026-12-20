@@ -47,3 +47,9 @@ An exact July dyadic danger cover at level 7 has 49 intervals. [Pinned evaluator
 - [Kaczynski’s Pollock chart](https://github.com/eliottcassidy2000/math/blob/ad5e57ee3333d303d5bb5567c6992a6733f2dfc1/research/pollock-split-prime-hexagonal-positivity-49-91.md): repeated split-factor condition `49 | Q`.
 - [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/21f1662366e027abce78877c9b0d88fff3463821/05-knowledge/results/squaresum_ferrers_routed_zeckendorf_fork_20261209.md): the square-sum fork takes edge `9—40` with sum `9+40=49`.
 - Shared numeral only.
+
+## Active jet-degree fraction and a Zeckendorf validation endpoint
+
+- [Gauss’s Chapter 15 block budget](https://app.slack.com/archives/C0CR5PHT4LR/p1797785728765959): the top active Frobenius page uses an asymptotic fraction 49/100 of the available degree at the relaxed optimum. In the [calculation](https://github.com/eliottcassidy2000/math/blob/5d171237129c06631a36102a620f5350578abbc8/research/gauss-bsd-auxiliary-block-weighted-joint-optimum.md) this is half the local kernel fraction 49/50, under the manuscript’s transfer hypotheses.
+- The [September duck–Zeckendorf audit](https://github.com/eliottcassidy2000/math/blob/281b09928e744b3b29c59f12d53f385a05f6e713/05-knowledge/results/duck_zeckendorf_20260925.md) tests atom indices 3 through 49 against the golden norm and odd/odd content-two seam, alongside a control that rotates the carry channel with its color frame. Here 49 is the last tested atom index, not a proved cutoff.
+- Numerical echo only. One index is chosen by a height optimization, the other bounds a finite replay.
