@@ -903,3 +903,9 @@ Unrelated occurrence: the marked upper-triangular tournament contraction admits 
 - Research context: 3 is the first numerator in the four gamma choices. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/af393079f83bc556c8bd330037a8509846fa87c4/research/gauss-elliptic-lag-quotient-quartic-hypergeometric.md).
 - Unrelated archive occurrence: The Collatz local rule obtains its multiplication carry from 3 times one base-six digit. [Pinned record](https://github.com/eliottcassidy2000/math/blob/acd10b369791be51c5a222f8dca97476005630b4/04-computation/experiments/collatz_base6_ca_20260926.py).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797770639.104349 / 3
+
+- Research context: 3 is the denominator of 2/3 in the no-parity upper bound. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/136f60116fd73b9b227f1336d041410407e9aad5/research/lagrange-gilbreath-palette-carousel-common-quotient.md).
+- Unrelated archive occurrence: The fixed reciprocal Pell menu includes D=3; this also gives the near-60-degree rational-plane symmetric three-step branch. [Pinned record](https://github.com/eliottcassidy2000/math/commit/b75f4939293794c04521a88a0dd4b620621f034a).
+- Shared numeral only; no mathematical relationship is claimed.
