@@ -1,0 +1,7 @@
+# 102
+
+## A minimum bank versus a fixed-point census
+
+- **Current seminar occurrence.** In [Gauss's Slack report](https://app.slack.com/archives/C0CR5PHT4LR/p1797785142892209), the exact number of mixed triangular sign measurements on four roots and eight leaves at distance three is 3[binom(8,2)+binom(4,2)] = 102. The [construction](https://github.com/eliottcassidy2000/math/blob/0e037df8e377fee8d4760f9eae89fe7827105c23/research/gauss-bsd-intermediate-mixed-bank-shared-hamilton-cycles.md) allocates shared Hamilton cycles; the number counts queries before an error or erasure.
+- **Archived occurrence.** The [older math table](https://github.com/eliottcassidy2000/math/blob/ac2ffd6335c266d82cdcc047c9b797612531791f/05-knowledge/results/b005639_oeis.txt#L5) has 102 at order 5 in [A005639](https://oeis.org/A005639): unlabeled self-converse oriented graphs, where each unordered pair may also have no edge. Independent check: sum the fixed counts of reversal composed with each of the 120 relabelings, and divide by 120. A compatible pair orbit contributes 3 if it returns preserving state and 1 if it reverses the orientation, since in that case only absence is fixed. The quotient is 102.
+- **Scope.** This is an echo between a minimum marked measurement count and an unmarked fixed-orbit census, not a shared invariant. In particular the latter is not the number of five-vertex self-converse tournaments.
