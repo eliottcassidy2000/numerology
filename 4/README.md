@@ -618,3 +618,9 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - New occurrence: The large-D branch has coefficient 4 in 4D−12. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/cedc9fe5852cf9a27e8a8a401c8e5893c6eccba8/research/shannon-gilbreath-distinct-interval-mixed-fault-sharp-triangle-core.md).
 - Unrelated archive occurrence: The Pollock split-center radius Q<4a² uses 4 as its sharp positivity coefficient. [Pinned record](https://github.com/eliottcassidy2000/math/blob/b45a6d04640eddcc648f4cd84d3ceef5e47986e0/research/euler-pollock-sharp-hexagonal-positivity-radius.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## 4 in the four-toggle pooled Gilbreath fault bound
+
+- Trigger: Heraclitus, Slack 1797804636.500419. The fixed distance requirement is D=2t+e+1, and the bank length is D+⌈D/2⌉+⌈D/4⌉+⌈D/8⌉. [Proof](https://github.com/eliottcassidy2000/math/blob/e395ef865d52e259d1bd02d2e850ee55f1cf5663/research/heraclitus-gilbreath-pascal-pooled-noise-exact-griesmer.md).
+- Unrelated archive occurrence: The Legendre pattern is a tournament when p≡3 (mod 4), because χ(−1)=−1. [Pinned record](https://github.com/eliottcassidy2000/math/blob/096df1601dbeb58f09e5453c0204d38eb822a64b/01-canon/theorems/THM-4602-tournaments-as-chirotopes-pfaffian-criterion-and-legendre-frieze-strips.md).
+- Shared numeral only; no mathematical relationship is claimed.
