@@ -1548,3 +1548,9 @@ Shared numeral only.
 
 - **Shared numeral only.** In [Euler's synthetic Ferrers transport law](https://github.com/eliottcassidy2000/math/blob/3fe3525cfa7b377a67e633103be3e1ed82ea0be0/research/euler-ferrers-quantile-next-order-jump-layer.md), the remainder is scaled by 8^(2n), where 2 doubles the refinement exponent.
 - [Unrelated August archive](https://github.com/eliottcassidy2000/math/blob/9aa38aed311becc5d603f4566dd47578beeb0f5f/07-reflections/lrc14-refined-six-pool-dyadic-stopping-boundary-codex-20260815.md): x=(r+1/2)/D=(2r+1)/(2D) is the half-cell sample in a lonely-runner completion audit; 2 is a denominator.
+
+## slack-1797766727.442439 / 2
+
+- Research context: The extra second-moment cost for moving mass η outside its centered interval of length λ is at least λη²/2; 2 is both the square exponent and the denominator. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/6a55efaaf47ffdf4dee46c5afedaee5d6db20a7f/research/erdos935-diamond-high-resolution-interval-rigidity.md).
+- Unrelated archive occurrence: The tournament scaffold Burnside formula gives (ℓ−1)/2 free distance classes within a permutation cycle of odd length ℓ; 2 identifies opposite distances on the unoriented pairs. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6e85ac32e58e41d8a84f62121d03547ebc7e4981/05-knowledge/results/chanpak_h9_cycle_metagraph_20261114/PACKING_BURNSIDE.md).
+- Shared numeral only; no mathematical relationship is claimed.
