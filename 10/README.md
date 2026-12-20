@@ -144,3 +144,9 @@ Shared numeral only; no structural implication.
 - **Current:** 10 is both the base and exponent in the corrected cap-five census through 10¹⁰. [Pinned certificate](https://github.com/eliottcassidy2000/math/blob/0b63ea5273c2ecaf383c62a3b3cc8bf65844f157/research/littlewood-gilbreath-cap-four-through-nine-sharp-prime-run-staircase.md).
 - **Unrelated archive:** 10 is a named Cayley-framework numeral with its own address, rapidity, pair and character. [Pinned checkpoint](https://github.com/eliottcassidy2000/math/commit/015a11d7243863eb482628c21c15136a00dc56c6).
 - Shared numeral only.
+
+## Signed cap-eleven height sieve / 10
+<!-- provenance: slack-equation:1797774219.912259#10 -->
+- **Current:** 10 is base in the finite height cutoff 1.22977956517698282 × 10³⁹. [Finite replay](https://github.com/eliottcassidy2000/math/blob/05eb42da3983901be9f796acfaff83078e6a7a85/research/gauss-gilbreath-cap-eleven-sliced-height-extension.js).
+- **Unrelated archive:** 10 is highest order in an intransitivity hypergraph cycle-index census. [Pinned source](https://github.com/eliottcassidy2000/math/commit/62430ddb33e685494ae50f00d05e24c837bb3e02).
+- Shared numeral only.
