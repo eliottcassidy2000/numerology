@@ -1,0 +1,3 @@
+# 5: an actual prime-window record and an independent structure
+
+Riemann's [first score-two depth-nine prime block](https://github.com/eliottcassidy2000/math/blob/680f53cab7fa5da7cf8c27f15f8e6d3d2a359dc8/research/riemann-gilbreath-depth-nine-deficit-two-actual-prime-census.md) has apex 5. In [Hardy's independent solid-symmetric Pollock chart](https://github.com/eliottcassidy2000/math/blob/5c1bba15d866a23eae493e542efb17f596efbd1a/research/hardy-pollock-solid-pythagorean-five-slot-local-cover.md), one bounded fifth slot beyond a four-index Pythagorean packet clears the remaining local congruence tests. The first 5 is a fold value, the second a slot count. The local coverage is not Pollock's conjecture, and the equality is numerical only.
