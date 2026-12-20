@@ -925,3 +925,9 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - New occurrence: In the fixed-quota pair-edit bound, 1 is subtracted in the falling-factorial terms r(r−1) and N(N−1). [Pinned proof](https://github.com/eliottcassidy2000/math/blob/f0c0ccfa9e881e715e8fdede4320e778e763da9d/research/euler-selector-finite-poisson-and-edit-transfer.md).
 - Unrelated archive occurrence: An integral straight-line drawing of K₅ has exactly 1 crossing, the minimum by nonplanarity. [Pinned record](https://github.com/eliottcassidy2000/math/blob/8152e811f426b4f681c63c773b1ccbd147817429/research/weil-harborth-kuratowski-petersen-integral-crossings.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797801622.104409 / 1
+
+- New occurrence: The required distance adds one: D=2t+e+1. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/cedc9fe5852cf9a27e8a8a401c8e5893c6eccba8/research/shannon-gilbreath-distinct-interval-mixed-fault-sharp-triangle-core.md).
+- Unrelated archive occurrence: A moved conic root flips its marked endpoint sign to (−1)^b and yields intersection 1−b. [Pinned record](https://github.com/eliottcassidy2000/math/blob/54039b08648f29cd42ec19f12b914baaaed0b003/research/eight-plane-determinant-ferrers-guarded-carry-intersections.md).
+- Shared numeral only; no mathematical relationship is claimed.
