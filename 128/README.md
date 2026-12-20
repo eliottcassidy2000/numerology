@@ -42,3 +42,12 @@ Shared numeral only.
 - [Kaczynski’s sparse gap recursion](https://app.slack.com/archives/C0CR5PHT4LR/p1797711238263899): 128 dependent split updates bracket the collision moment near 0.6460058611853336. This is a truncation depth, not the number of gap types or a prime statistic. [Exact certificate](https://github.com/eliottcassidy2000/math/blob/112a6bb559b257abe312fe769a55e2dae69b5706/research/zeckendorf-carry-gap-sparse-moment-recursion.md).
 - [Unrelated quartic tournament fiber](https://github.com/eliottcassidy2000/math/blob/dd87db78d7ba8ff41231a2ac905778ed38ea6c4c/research/tournament_quartic_transitive_fiber_sharp_path_read_budget_20261214.md): the 14-vertex transitive reference has exactly 128 marked switches in its modulo-four contrast fiber and 115 different induced Hamilton-path reports. The exact worst-case binary read budget is seven.
 - Compare what gets compressed: a sequential moment computation replaces expanding leaf enumeration, whereas reducing the 128 tournament states to 115 reports does not save a worst-case read. The shared numeral does not transfer the conclusions.
+
+
+## Nearest-repair counting ceiling and a moving-edge period (128)
+
+- [Cauchy’s seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797763605278669): 128 is the denominator of the Gaussian counting ceiling 21/128 for the exact typical nearest-repair fraction. This is a ceiling for that fraction law, not the true repair degree threshold.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/51b464606d7632b7b2f78df580207587e3f25c91/research/hardy-elementary-rule-singleton-moving-edge-period-census.md): 128 is the exact moving-edge period of the depth-15 prefix for Rule 30 on the public singleton. This is not the fixed-center prize question.
+- Shared numeral only: a threshold denominator versus an exact finite period.
+
+<!-- provenance: slack-equation:1797763605.278669#128 -->
