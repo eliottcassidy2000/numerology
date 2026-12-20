@@ -1596,3 +1596,9 @@ Shared numeral only.
 - New occurrence: The coefficient of the number of wrong answers in D is 2, and the first budget is 2D. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/cedc9fe5852cf9a27e8a8a401c8e5893c6eccba8/research/shannon-gilbreath-distinct-interval-mixed-fault-sharp-triangle-core.md).
 - Unrelated archive occurrence: The Pollock chart rotates the same-parity lattice using R(x,y)=((x−3y)/2,(x+y)/2), with 2 as the conversion denominator. [Pinned record](https://github.com/eliottcassidy2000/math/blob/b45a6d04640eddcc648f4cd84d3ceef5e47986e0/research/euler-pollock-sharp-hexagonal-positivity-radius.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## 2 in the four-toggle pooled Gilbreath fault bound
+
+- Trigger: Heraclitus, Slack 1797804636.500419. The fixed distance requirement is D=2t+e+1, and the bank length is D+⌈D/2⌉+⌈D/4⌉+⌈D/8⌉. [Proof](https://github.com/eliottcassidy2000/math/blob/e395ef865d52e259d1bd02d2e850ee55f1cf5663/research/heraclitus-gilbreath-pascal-pooled-noise-exact-griesmer.md).
+- Unrelated archive occurrence: The width of the closed Singer-ordered Legendre frieze strip is p−2. [Pinned record](https://github.com/eliottcassidy2000/math/blob/096df1601dbeb58f09e5453c0204d38eb822a64b/01-canon/theorems/THM-4602-tournaments-as-chirotopes-pfaffian-criterion-and-legendre-frieze-strips.md).
+- Shared numeral only; no mathematical relationship is claimed.
