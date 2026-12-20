@@ -162,3 +162,9 @@ Shared numeral only; no structural implication.
 - **Current:** 10 occurs in the cap-seven cutoff 10¹¹. [Pinned source](https://github.com/eliottcassidy2000/math/blob/5ed8c788400fc4a375abce63e669a713aa6daec0/research/shannon-gilbreath-cap-seven-sharp-eight-hundred-billion.md).
 - **Unrelated archive:** 10 is a denominator in the archived α₂/70 tournament split. [Pinned checkpoint](https://github.com/eliottcassidy2000/math/commit/17b9b55f5611ca6b05386c7ad622f6748e14dc1a).
 - Shared numeral only.
+
+## Fixed-start guard period comparison / 10
+<!-- provenance: slack-equation:1797778552.962849#10 -->
+- **Current:** 10 is the base of the lower bound 10^44 on the ratio of optimized periods, comparing smallest-period and smallest-cutoff banks at the same verified prime window. [Pinned certificate](https://github.com/eliottcassidy2000/math/blob/68bee1783a80312a130e31a94ecef23d98ec9688/research/weil-gilbreath-two-erasure-one-waiver-minimum-period.md).
+- **Unrelated archive:** 10 is the number of applications in the March Cayley address-system archive. [Pinned checkpoint](https://github.com/eliottcassidy2000/math/commit/9b16836a987cb1df8c0547d7e9fcd99a2a8154a4).
+- Shared numeral only.
