@@ -214,3 +214,9 @@ The determinant-gap stability project certifies the sharp coefficient at vertex 
 - [Projective Paley fiber comparison](https://app.slack.com/archives/C0CR5PHT4LR/p1797774648612479): over the field with 11 elements the same marked branch set and anchors 2 and 5 give traces −4 and +4.
 - [Unrelated Petersen cut certificate](https://github.com/eliottcassidy2000/math/blob/05eb42da3983901be9f796acfaff83078e6a7a85/research/petersen-mobius-ladder-mixed-cut-budgets.md): 11 is the number of reads needed on the all-zero decision path in the specified noisy Petersen patch; the general patch cost is at most 12, not always 11.
 - Shared numeral only. A field size and a read count are different parameters.
+
+
+## Eleven observed names and a modular-curve genus threshold
+<!-- provenance: slack-equation:1797778907.855849#11 -->
+- [Hadamard's eleven-name panel audit](https://app.slack.com/archives/C0CR5PHT4LR/p1797778907855849) gives the exact bridge penalty max(0,−6+10p−p²). Here 11 is the vertex count in a synthetic measurement graph.
+- [Older modular-curve and tiling audit](https://github.com/eliottcassidy2000/math/blob/3d36f65ec217fba685fdc91bfb717624e9d1c306/05-knowledge/results/platonic_tilings_curvature_genus_klein.out): p=11 is the first listed odd prime for which X₀(2p) has genus 2, at level 22, after levels 6,10,14 of genera 0,0,1. This is a genus transition, not a proof of an equivalence with tilings or panel shape transitions.
