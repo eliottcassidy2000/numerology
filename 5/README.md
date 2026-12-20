@@ -489,3 +489,9 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - **Current:** 5 is the residue in p ≡ 5 mod 13. The identification uses an infinite stream of exact traces. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/32fa4574c38febaab5a0fae81b5ba691abcc0455/research/riemann-elliptic-sparse-trace-banks-quadratic-quotient.md).
 - **Unrelated archive:** 5 is the evaluation at 2 of the order-three tournament metagraph independence polynomial. [Pinned census](https://github.com/eliottcassidy2000/math/commit/78069e5df131424dc67258885ced4192647b27cb).
 - Shared numeral only.
+
+## slack-1797801622.104409 / 5
+
+- New occurrence: Five is the last D for which the triangle-and-spares construction needs no added anchors in the first proof. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/cedc9fe5852cf9a27e8a8a401c8e5893c6eccba8/research/shannon-gilbreath-distinct-interval-mixed-fault-sharp-triangle-core.md).
+- Unrelated archive occurrence: Five dyadic bits per actual Fibonacci width are necessary and sufficient on the 12-site legal Zeckendorf chart. [Pinned record](https://github.com/eliottcassidy2000/math/blob/291e8ab4b5aefe516f586cdb951eac918d841245/research/zeckendorf-ferrers-dyadic-width-precision-carry-aliases.md).
+- Shared numeral only; no mathematical relationship is claimed.
