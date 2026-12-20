@@ -63,3 +63,10 @@
 - Shared numeral only: forbidden second-stage Hamming cost versus exact count of rule tables.
 
 <!-- provenance: slack-equation:1797763745.247839#40 -->
+
+## Late Fano point and a square-sum cycle (40)
+
+<!-- provenance: slack-equation:1797805070.713689#40 -->
+- [Weil’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797805070713689): 40 unordered marked-bank/terminal-point choices survive the necessary terminal-point gate for the two-lie nine-pool problem.
+- [October square-sum replay](https://github.com/eliottcassidy2000/math/blob/e395ef865d52e259d1bd02d2e850ee55f1cf5663/05-knowledge/results/square_sum_paths_20261014.out): 40 is the vertex count in one of the square-sum graphs with a Hamiltonian cycle. It is the end of the reported finite search, not a largest size with a cycle.
+- Shared numeral only. A surviving Fano bank is not a square-sum cycle.
