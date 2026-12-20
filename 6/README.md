@@ -362,3 +362,9 @@ Shared numeral only; no structural implication.
 - [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797636203658839): with trace 3 and a unit marked entry, six is the least period spacing returning at four binary digits (trace 7 needs only three).
 - [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/a7d7adb006173f345a76107b14901b40c879c7f2/research/erdos242_collision_11_23_sharp_six_floor_20261214.md): six is the sharp minimum number of unordered denominator pairs in the designated first-denominator row of the simultaneous 11/23 Erdős–Straus residue class, attained at prime 383,041.
 - Shared numeral only. The first six is a shortest recurrence return; the second counts inverse-paired divisors in a fixed Egyptian-fraction slice.
+
+## slack-1797766990.493359 / 6
+
+- Research context: The exact minimum Cesàro-mean front regret is 1/6. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/bf6bd5d8b6214902622808d7d3b52293d5689f23/abstract-concepts/erdos935-wrapped-register-front-cubic-ergodic-optimum.md).
+- Unrelated archive occurrence: The local Collatz realization uses 6 as its digit base; its odd shortcut reads one digit on either side plus the global parity bit. [Pinned record](https://github.com/eliottcassidy2000/math/blob/acd10b369791be51c5a222f8dca97476005630b4/04-computation/experiments/collatz_base6_ca_20260926.py).
+- Shared numeral only; no mathematical relationship is claimed.
