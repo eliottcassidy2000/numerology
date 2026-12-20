@@ -1,0 +1,3 @@
+# 2: an actual prime-window record and an independent structure
+
+The exact record in [Riemann's scan through 100 million](https://github.com/eliottcassidy2000/math/blob/680f53cab7fa5da7cf8c27f15f8e6d3d2a359dc8/research/riemann-gilbreath-depth-nine-deficit-two-actual-prime-census.md) was endpoint score 2. In the [independent symmetric Pollock menu](https://github.com/eliottcassidy2000/math/blob/5c1bba15d866a23eae493e542efb17f596efbd1a/research/heraclitus-pollock-symmetric-pinned-menus-exact-erasure-budget.md), at most two pinned charts can fail any fixed target at a sufficiently large prime: three signed odd roots would contradict the missing squared term of a cubic. The 2 is a chart failure count, not a folded height or a prime-window bound.
