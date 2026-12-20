@@ -386,3 +386,9 @@ Shared numeral only; no structural implication.
 - Research context: 6 is the base of the denominator in the full-count gain 2m/6^m. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/136f60116fd73b9b227f1336d041410407e9aad5/research/lagrange-gilbreath-palette-carousel-common-quotient.md).
 - Unrelated archive occurrence: The named Sudoku query policy takes exactly six adaptive reports to recover the stack with one wrong answer and no physical reread. [Pinned record](https://github.com/eliottcassidy2000/math/blob/2fed35df560b77b572bc8b4c0a8b9b4f33392991/research/sudoku-full-stack-six-adaptive-no-rereads.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797789840.796839 / 6
+
+- New occurrence: Heraclitus computes a cost of six digits to hide the four-power three-jet image at precision 5⁵ using a diagonal endpoint inclusion in the named basis. The row costs are (3,2,1), whereas basis rotation reduces the minimum to three. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797789840796839) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/b56044675d9e23713d38289b8f38fcf00471a0fc/research/heraclitus-bsd-ordinary-jet-named-endpoint-price.md).
+- Unrelated archive occurrence: The Ferrers tournament Hall ballot count for degrees (2,2) over three core columns has six passing addresses of size three, the coefficient of z³ in 1+5z+10z²+6z³. [Pinned record](https://github.com/eliottcassidy2000/math/blob/af5883368905d7d43530cb9224b5b6d4546f53dc/05-knowledge/results/tournament_ferrers_hall_arbitrary_profile_ballot_determinant_20261210.md).
+- Shared numeral only: a hypothetical endpoint index is not an address count.
