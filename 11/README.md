@@ -197,3 +197,9 @@ The determinant-gap stability project certifies the sharp coefficient at vertex 
 - Research context: 11 is the base of the best fixed one-bit sample scale 11^F. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/28c555e80cb085b81ac533243ad7e377c9ee05b6/research/erdos-gilbreath-a4-euler-characteristic-sample-rate.md).
 - Unrelated archive occurrence: The prime-square-scaled marked square-sum repair singles out dilation by the square of 11; its first improved bridge is 2311. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6b580f18651e6fcdfd6ad606796a294b2e331282/research/square-sum-345-prime-square-scaled-bridge-2311.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797771181.974169 / 11
+
+- Research context: 11 is the field characteristic of the worked quintic generator minimum. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/9b46569a9c536c39ffdc0032663791ec98ba3305/research/nemenyi-quintic-palette-discounted-partition-closed-form.md).
+- Unrelated archive occurrence: The Paley P23 automorphism-order decomposition has an 11A term weighted by 230 in the Golay bridge. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/1ff126f6ed0a21cebb3efaec0ffe1f13325b8907).
+- Shared numeral only; no mathematical relationship is claimed.
