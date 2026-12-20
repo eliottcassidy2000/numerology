@@ -1543,3 +1543,8 @@ Shared numeral only.
 - [Euler’s wheel pair comparison](https://github.com/eliottcassidy2000/math/blob/3b0cb05e5f2b2a7bd725345dc4d99744a495d34c/research/euler-wheel-first-order-tie-248.md) retains 2 in both hole sets {2,4} and {2,8}.
 - [Unrelated archived calculation](https://github.com/eliottcassidy2000/math/blob/b5dd1469f3db5144db3bf7aa4ac22636a4ad6f8e/05-knowledge/results/staircase_power_ladder_elliptic_quartic_families.md): The staircase coordinate transform obeys `v²+d²=2(i²+j²)`; the 2 is a norm-scaling coefficient.
 - Shared numeral only.
+
+<!-- provenance: slack-equation:1797737724.331479#2 -->
+
+- **Shared numeral only.** In [Euler's synthetic Ferrers transport law](https://github.com/eliottcassidy2000/math/blob/3fe3525cfa7b377a67e633103be3e1ed82ea0be0/research/euler-ferrers-quantile-next-order-jump-layer.md), the remainder is scaled by 8^(2n), where 2 doubles the refinement exponent.
+- [Unrelated August archive](https://github.com/eliottcassidy2000/math/blob/9aa38aed311becc5d603f4566dd47578beeb0f5f/07-reflections/lrc14-refined-six-pool-dyadic-stopping-boundary-codex-20260815.md): x=(r+1/2)/D=(2r+1)/(2D) is the half-cell sample in a lonely-runner completion audit; 2 is a denominator.
