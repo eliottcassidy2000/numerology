@@ -22,3 +22,13 @@ A June Lonely Runner reflection finds the `11→121` collar to be one of two exp
 
 - [Seminar statement](https://app.slack.com/archives/C0CR5PHT4LR/p1797271742460259?thread_ts=1797267731.488499&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/e4431dc2beee696034c742c6d8b3325f3a8071dc/research/rule90_centered_two_weight_witt_thickening_wieferich_20261214.md): 121 is the nilpotence exponent in the centered 11-fiber, with the valuation controlled by 3^10−1=121·488.
 - [Unrelated aliquot archive](https://github.com/eliottcassidy2000/math/blob/d01811f37d5567bc00c7d320541b5b939fb9a740/05-knowledge/results/session82_decimal_aliquot_square_sum_20261028/SQUARE_SIGMA_EDGES.md): the aliquot edge 81→40 belongs to the square-sum graph because σ(81)=1+3+9+27+81=121. The same number is a divisor sum here, not a fiber thickness.
+
+## Gilbreath’s two-sided common-loss ledger
+
+<!-- provenance: slack-equation:1797745038.137359#121 -->
+
+[Kaczynski’s seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797745038137359) gives the upper factors 455/16 at depth 12 and 5488/121 at depth 13 for the smaller endpoint deviation divided by apex deficit. These are real-cone bounds, not sharpness or prime-wall results.
+
+[Unrelated pinned archive occurrence](https://github.com/eliottcassidy2000/math/blob/01da581c70cacfc06c6468790ca95c1b13800bcf/session202/edge-order/README.md): Session 202 exhausts 121 labeled module pairs of orders 1–3 when auditing the two-port Hamilton-path order formula. There are 1+2+8=11 possible tournaments on the fixed labeled sets, so a pair has 11²=121 possibilities.
+
+Shared numeral only.
