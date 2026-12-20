@@ -592,3 +592,9 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - [Euler’s wheel pair comparison](https://github.com/eliottcassidy2000/math/blob/3b0cb05e5f2b2a7bd725345dc4d99744a495d34c/research/euler-wheel-first-order-tie-248.md) uses 4 in the hole set {2,4}, whose joint survival is impossible after prime 3.
 - [Unrelated archived calculation](https://github.com/eliottcassidy2000/math/blob/b5dd1469f3db5144db3bf7aa4ac22636a4ad6f8e/05-knowledge/results/runcompress_orphans_cayley_20261007.md): The Cayley trace cubic of the archived run matrices is `x²+y²+z²−xyz=4`; the 4 is the constant in a trace identity.
 - Shared numeral only.
+
+## Four-erasure QR overlap inequality / 4
+<!-- provenance: slack-equation:1797777642.076229#4 -->
+- **Current:** 4 is the lower bound for double-intersection degree at m=9 in the intermediate 23-lane obstruction. [Pinned certificate](https://github.com/eliottcassidy2000/math/blob/78a451c9a999edb31951dbb46ea0527582838760/research/elliptic-four-erasure-23-qr-zero-port-joint-cap.md).
+- **Unrelated archive:** 4 is the number of sites read by an affine-plane edge-mask probe. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/89db6df1b6c161b841c6693e473ea7188581ffb8).
+- Shared numeral only.
