@@ -218,3 +218,11 @@ The March five-vertex tournament path formula has constant summand 120/16 before
 - [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797636499151109): 16 is the universal fixed pair-read minimum for nine labeled marks on the weighted circle.
 - [Archived occurrence](https://github.com/eliottcassidy2000/math/blob/a7d7adb006173f345a76107b14901b40c879c7f2/research/square-sum-cycle-deletion-joint-fault-size-34-anchor-threshold.md): the 33-label square-sum graph has 16 off-cycle anchors for the named Hamiltonian deletion model. That is enough for one wrong answer alone, but one wrong answer plus one erasure requires 17 anchors and excludes this board.
 - Shared numeral only. A pair-read count and a stock of available physical anchors are different resources.
+
+## Gilbreath’s two-sided loss ledger and a tournament polynomial
+
+<!-- provenance: slack-equation:1797745038.137359#16 -->
+
+- [Kaczynski’s real-cone bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797745038137359) has factor 455/16 at depth 12; 16 is the denominator of the upper bound for smaller endpoint deviation divided by apex deficit.
+- [Unrelated pinned output](https://github.com/eliottcassidy2000/math/blob/01da581c70cacfc06c6468790ca95c1b13800bcf/05-knowledge/results/ip_3cycle_k14.out#L5) records the three-cycle independence-polynomial vector I_3=[1,12,16] at k=4. Here 16 is a coefficient, not a stability denominator.
+- Shared numeral only.
