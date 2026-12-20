@@ -59,3 +59,9 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797771095.635049#42 -->
+
+## Gilbreath discussion: equation echo / 42
+<!-- provenance: slack-equation:1797774287.861219#42 -->
+- **Current:** 42 occurs in the identity 1 − (1/2 + 1/3 + 1/7) = 1/42, cited with the finite veto-bank experiment. [Pinned source](https://github.com/eliottcassidy2000/math/commit/b1beaba755dbad891e2ad28e1a9e372257635a0e).
+- **Unrelated archive:** 42 is the Catalan count of heptagon triangulations under the marked switching dictionary. [Pinned checkpoint](https://github.com/eliottcassidy2000/math/commit/0fbda8806e3ef931a89d1d77adb3739f7dbc8933).
+- Shared numeral only.
