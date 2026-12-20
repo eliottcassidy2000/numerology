@@ -65,3 +65,10 @@
 - **Current:** 42 occurs in the identity 1 − (1/2 + 1/3 + 1/7) = 1/42, cited with the finite veto-bank experiment. [Pinned source](https://github.com/eliottcassidy2000/math/commit/b1beaba755dbad891e2ad28e1a9e372257635a0e).
 - **Unrelated archive:** 42 is the Catalan count of heptagon triangulations under the marked switching dictionary. [Pinned checkpoint](https://github.com/eliottcassidy2000/math/commit/0fbda8806e3ef931a89d1d77adb3739f7dbc8933).
 - Shared numeral only.
+
+## Mondrian torus, Paley tower, and toothpick enumeration (42)
+
+<!-- provenance: slack-equation:1797807004.901859#42 -->
+- [Mondrian torus and Paley tower result](https://github.com/eliottcassidy2000/math/blob/31716f21c34cec6ef8462266261c9ee6f7f1221d/research/hardy-mondrian-torus-petersen-riesel-marked-covers.md): the four-way square has 42 rectangles, and 42 is independently the first automorphism-tower order above the Paley tournament's order-21 symmetry group.
+- [Archived toothpick closure](https://github.com/eliottcassidy2000/math/blob/f7447326a67d06acf4055a5c7da67e25c3dfaa47/01-canon/theorems/THM-2913-one-h3-row-pair-hunter-toothpick-closure.md): 42 is the number of ordered children left open by the earlier top-four census and closed by the subsequent finite proof.
+- Shared numeral only: tile count, group order and child count are different invariants.
