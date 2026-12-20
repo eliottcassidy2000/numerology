@@ -23,3 +23,11 @@ In a July dyadic interval-coverage replay for a Lonely Runner census reduction, 
 - [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797245449237579): The third coefficient is (224/179)².
 - [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/9f951a2319de7f8c174213b89e6eb139de4a4f7a/research/additive-seam-64-exact-224-direction-pair-quotient.md): The unrestricted 64-row seam has exactly 224 errors at its optimum.
 - Shared numeral only.
+
+## Noisy parity reads and a Construction-A root count
+
+- [Euler's fixed physical bank](https://app.slack.com/archives/C0CR5PHT4LR/p1797798062474109): 224 reads are necessary and sufficient to tolerate one wrong parity answer when the seed parity is already supplied.
+- [Archived Fano/Construction-A derivation](https://github.com/eliottcassidy2000/math/blob/4ad7205be80c6593c46c07c908d21bbc3c91971a/05-knowledge/results/arithmetic_braids2_20260917_fano_code.md): the fourteen weight-four code supports carry 16 sign choices apiece, contributing 224 of the 240 minimal E₈ vectors in those coordinates.
+- Shared numeral only: measurement cost differs from a count of signed supports.
+
+<!-- provenance: slack-equation:1797798062.474109#224 -->
