@@ -63,3 +63,10 @@ Shared numeral only.
 - [Weil’s scalar fence decoder](https://app.slack.com/archives/C0CR5PHT4LR/p1797749158046619): 19 is the first modulus of the pooled 61–71 count difference at which the unequal-prior optimal decision changes. Lower moduli can still detect a statistical difference.
 - [Earlier tournament replay](https://github.com/eliottcassidy2000/math/blob/416869617818103c1e5f8ae07dd185bd78020250/research/tournament-four-class-toggle-cubes-and-hidden-pair-clock_20261215.md): a marked six-vertex toggle square with extra mask 89 has Hamilton-path counts 19, 17, 29, and 27. The 19 in that chart counts paths, not a modulus.
 - Shared numeral only.
+
+
+## Residual code length and operation-graph quadrants
+<!-- provenance: slack-equation:1797778669.487079#19 -->
+- [Gauss's six-erasure exclusion](https://app.slack.com/archives/C0CR5PHT4LR/p1797778669487079): pinning a ten-row in a hypothetical 29-lane design leaves the unique binary [19,8,7] residual. Here 19 is an outside-support length.
+- [November five-stress audit](https://github.com/eliottcassidy2000/math/blob/25ebad19999da9598c0922c60ce606f1f60abc32/05-knowledge/results/five_stress_connection_atlas_20261112/AUDIT.md): the older 79-ray/19-quadrant operation graph has exact vertex, edge and two-child-state series. Its all-order confluence extension is conditional on pairwise stability.
+- A shared count of retained pieces after decomposition, not an equivalence between code coordinates and operation-graph quadrants.
