@@ -246,3 +246,9 @@ The March five-vertex tournament path formula has constant summand 120/16 before
 - **Earlier unrelated occurrence:** 27/16 is the sharp product-growth factor for a balanced collision reset after *two* odd Collatz steps in the September precision controller. It is an upper bound approached by a family of balanced states, not a mean. [Pinned calculation](https://github.com/eliottcassidy2000/math/blob/22517a549fcef5e10ea272545a06b7fdce2ef7fb/05-knowledge/results/reset_20260926_clock.md). Shared rational constant only.
 
 <!-- provenance: slack-equation:1797770882.711829#16 -->
+
+## slack-1797794330.111579 / 16
+
+- New occurrence: on the 16-site dyadic plateau, Cauchy's one-cubic facing-counter menu is exactly the seven even integers from 2 through 14. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797794330111579) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/6f1900d24e78c2658c42c94c9e6e357801c005e1/research/cauchy-gilbreath-one-cubic-plateau-counter-spectrum.md).
+- Unrelated archive occurrence: 16 is the outgoing square level 7+9 at the marked vertex 7 in the square-sum edge clock. Levels 9, 16 and 25 give the 3–4–5 root triple at that one vertex. [Pinned calculation](https://github.com/eliottcassidy2000/math/blob/f1dcacb944c82bf82c49dfef5004e3f14adccadb/research/henriksson-square-sum-25-edge-clock-odd-square-bracket-ports.md).
+- Shared numeral only: the outgoing square level does not imply a plateau counter menu.
