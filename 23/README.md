@@ -119,3 +119,8 @@
 - In the [archived Petersen seam calculation](https://github.com/eliottcassidy2000/math/blob/8d44898f106102cd86e6182cb3c512c2b16e121f/research/paley-nine-six-petersen-seam-exact-integer-support.md), 23 is the sharp sum cap of three marked unused-label counts of a tree of the disjoint-duad graph. The cap is 14 baseline edges plus at most nine double contributions, and the exposed profile attains it as 9+7+7. A shared numeral, not a transfer of the tree bound to prime blocks.
 
 <!-- provenance: slack-equation:1797640150.153759#23 -->
+
+<!-- provenance: slack-equation:1797777642.076229#23 -->
+- [QR port census](https://app.slack.com/archives/C0CR5PHT4LR/p1797777642076229): 23 is the putative bank size for which the combined zero-/one-port constraints were derived. This local census does not exclude the bank.
+- [Unrelated Mondrian aspect audit](https://github.com/eliottcassidy2000/math/blob/152dd9e5fb1c749118dceed7b84d8c26d76a0766/research/mondrian-24-aspect-exclusions-and-24-unit-seam.md): the older archive cites a computer-assisted exclusion through 23 equal-area pieces; the displayed 24-piece rectangle is a construction, not a Lean minimality proof.
+- Shared numeral only: both 23s are finite size rungs, but the underlying constraints differ.
