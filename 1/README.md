@@ -889,3 +889,9 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - **Current occurrence:** the displayed exponent in the negative-seam group's \((ℤ/2)^{d−1}\) removes one direction from the gcd-sized register. [Pinned strip proof](https://github.com/eliottcassidy2000/math/blob/e8b5f0d58b0bc09e8ba7d978a178dd7a60594379/research/koizumi-negative-cycle-fold-and-smith-defect.md).
 - **Unrelated archive occurrence:** the October Lucas-carry calculation proves \(\gcd(F_{2,p},V_{2,p})=1\) in the polynomial ring over the finite field for primes p≥7. Here 1 is the monic constant gcd expressing coprimality, not a removed cycle coordinate. [Pinned archive theorem](https://github.com/eliottcassidy2000/math/blob/cea096cffb996cc8277011da0daea5bbb14f6755/01-canon/theorems/THM-4711-legendre-wronskian-and-binomial-cube-lucas-carry-divisibility.md).
 - **Shared numeral only.**
+
+## slack-1797767104.857249 / 1
+
+- Research context: 1 is the numerator of the certified isolation decrement 1/1000. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/f13c6b8a5a8b14b4e34acfd10334fc2546bda857/research/euler-erdos935-diamond-third-persistent-isolation.md).
+- Unrelated archive occurrence: The archived endpoint-retaining response gives a one-dimensional relative H1 before restoring the endpoint line. [Pinned record](https://github.com/eliottcassidy2000/math/blob/047aa3575c2f9574fb41ecb5ec5965579e1ca7b6/01-canon/theorems/THM-3534-r5-middle-response-relative-cospan-and-twisted-h1-collapse.md).
+- Shared numeral only; no mathematical relationship is claimed.
