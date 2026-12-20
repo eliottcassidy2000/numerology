@@ -1,0 +1,5 @@
+# 5: a free placement dimension and a pinned Pollock sum
+
+- In [Kaczynski's two-moving-mark guard](https://github.com/eliottcassidy2000/math/blob/0f734a50b0fb2c37015cca78e20ec330360f65bd/research/gilbreath-two-moving-mark-eight-site-guard-8-over-5-span.md), the denominator of the sharp 8/5 logarithmic exponent counts five free variables: a translation and four gap parameters.
+- In [Weil's December 11 Pollock archive](https://github.com/eliottcassidy2000/math/blob/d77f05e377c458ac542d877966fe4af81e29cfaa/05-knowledge/results/weil_pollock_fixed_sum_physical_divisor_list_20261211.md) five is a slot budget, not a dimension. The arguments are `b±x,b±y,b+u`; the sum `z=5b+u` restricts the center to divisors of `z³−z−6N`. In the specified sub-square-root radius box there is at most one eligible z, hence at most one integer to factor before checking witnesses.
+- This is a useful contrast: the guard sieve benefits from free variables, whereas the Pollock search benefits from aggregating five slots into one almost-fixed variable. There is no equality of the parameter spaces or solution sets.
