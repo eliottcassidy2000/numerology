@@ -45,3 +45,11 @@
 - [Unrelated archived square bounds](https://github.com/eliottcassidy2000/math/blob/c340f2488799b2f56aac0487b8b303584591a4f4/session208/square-bounds/README.md): 66 is the denominator of the second recorded optimal expected stretch value, 211/66. This is a numerical cross-index, not a correspondence between the two models.
 
 <!-- provenance: slack-equation:1797483104.250399#66 -->
+
+## Strict prime chambers and the twelve-vertex tournament board
+
+- The two actual consecutive-prime windows starting at 168457 and 198833 have the same span **66**, and exactly three strict comparison reversals make their full response vectors agree mod 4 but differ mod 8. [Prime lists and proof](https://github.com/eliottcassidy2000/abstract-structures/blob/fd27e692789a96ec7c73e32929a978cbeddeab02/abstract-concepts/gilbreath-actual-prime-three-gate-syndrome-collision.md).
+- The archived tournament deduplication routine uses a twelve-vertex board, where **66** is the number of unordered vertex pairs and hence the number of labelled orientation bits. [Pinned routine](https://github.com/eliottcassidy2000/math/blob/aeabc636cd9af73d87d264987a916a1ace4477ec/04-computation/tournament_dedup.py).
+- Shared numeral only: a prime span and a board width in bits are different quantities.
+
+<!-- provenance: slack-equation:1797753007.561349#66 -->
