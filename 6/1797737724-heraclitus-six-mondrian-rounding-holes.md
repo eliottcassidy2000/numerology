@@ -1,0 +1,3 @@
+# 6: independent occurrences
+
+In [Euler's quantile jump calculation](https://github.com/eliottcassidy2000/math/blob/3fe3525cfa7b377a67e633103be3e1ed82ea0be0/research/euler-ferrers-quantile-next-order-jump-layer.md), six divides the integrated-quantile term J(s)/6. Independently, in [this archived construction](https://github.com/eliottcassidy2000/math/blob/8c8db701b30a80e1ab4e5d2a477e1ca6734ebe36/research/mondrian-exact-rounding-six-and-eight-consecutive-deletions.md), A three-prime construction attains six consecutive rounding deletions in the normalized Mondrian chart. The shared integer is a coincidence, not an implication.
