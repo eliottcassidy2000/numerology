@@ -1,0 +1,3 @@
+# 5: an elliptic variance denominator and a fixed-order matching count
+
+[Euler's corrected elliptic distance calculation](https://github.com/eliottcassidy2000/math/blob/899ab7860d2dba7d3dc15e07c58811e5ac8f587e/research/euler-elliptic-optimal-distance-exact-moments.md) has reduced denominator five at 1474/5. Independently the [fixed-order Petersen determinant-cut board](https://github.com/eliottcassidy2000/math/blob/76932bd576a969ee59b3ff6cbe0b033d451d86a1/research/heraclitus-cao-contour-and-petersen-determinant-cut-dictionary.md) has five surviving noncrossing matchings on a six-point boundary, forming a five-edge path in its Petersen register. The denominator and the path length are a coincidence; neither proves the other.
