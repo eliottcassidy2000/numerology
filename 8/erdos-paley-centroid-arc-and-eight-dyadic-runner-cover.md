@@ -1,0 +1,3 @@
+# 8: a named endpoint and eight dyadic covers
+
+In [Erdős's local elliptic trace example](https://github.com/eliottcassidy2000/math/blob/b41c124da6f3f551b8b360fa83329e51855328bc/research/erdos-paley-mixed-cubic-subset-twist-and-trace-menu.md), the trace-zero twist has centroid arc 8→0. The [independent dyadic Lonely Runner screen](https://github.com/eliottcassidy2000/math/blob/47e46a9837ed52d6d01879ce0db9bd03b39a9097/research/heraclitus-lonely-runner-no-mixed-eight-mover-covers-dyadic-theorem.md) shows eight movers covering odd grid numerators at threshold 1/16 cannot mix valuations once the effective denominator is at least 512. The 8 is a cover cardinality, not an affine label. This is a numerical echo, with no implication either way.
