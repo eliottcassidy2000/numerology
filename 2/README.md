@@ -1584,3 +1584,9 @@ Shared numeral only.
 - New occurrence: In the fixed-quota coupling error, 2 is the exponent of the sampling fractions and sizes. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/f0c0ccfa9e881e715e8fdede4320e778e763da9d/research/euler-selector-finite-poisson-and-edit-transfer.md).
 - Unrelated archive occurrence: The exponent-38 integer norm certificate uses t=2Y/3 to translate its first square mark; 2 is the numerator factor. [Pinned record](https://github.com/eliottcassidy2000/math/blob/22712cc284b74121afdaff15f3ae61e563a4b21e/research/littlewood-collatz-exponent-38-integer-pell-witness.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797801026.145419 / 2
+
+- New occurrence: In the cost 4d+2h of the matching repair, 2 prices one unit of matching deficiency. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/2d0df09f591ff3c3c5af23d2920ebb05c379a72a/research/heraclitus-selector-upper-stability-with-matching-defect.md).
+- Unrelated archive occurrence: The signed rational-unit-circle construction uses |w²−z²|=2|Im(w conj(z))| to turn rational direction data into lengths. [Pinned record](https://github.com/eliottcassidy2000/math/blob/8152e811f426b4f681c63c773b1ccbd147817429/research/weil-harborth-kuratowski-petersen-integral-crossings.md).
+- Shared numeral only; no mathematical relationship is claimed.
