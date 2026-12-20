@@ -1,0 +1,3 @@
+# 7: an actual prime-window record and an independent structure
+
+Riemann's [first observed maximum in the original depth-nine scan](https://github.com/eliottcassidy2000/math/blob/680f53cab7fa5da7cf8c27f15f8e6d3d2a359dc8/research/riemann-gilbreath-depth-nine-deficit-two-actual-prime-census.md) has normalized cap 7. In the [independent square-sum ladder](https://github.com/eliottcassidy2000/math/blob/5c1bba15d866a23eae493e542efb17f596efbd1a/research/square-sum-seven-clock-ternary-pell-bridge.md), the seed 7 sets Hₖ=7·3ᵏ. Mirrored three-edge routes certify precisely the even rungs after the initial small cases, through the identity 2·2²−1²=7. The cap is a window height, whereas the clock's 7 seeds a quadratic norm. Neither implies the other.
