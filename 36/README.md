@@ -127,3 +127,9 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - Shared numeral only: optimal palette count versus temporal period in a finite cellular automaton.
 
 <!-- provenance: slack-equation:1797763509.765619#36 -->
+
+## slack-1797790402.774519 / 36
+
+- New occurrence: Parmenides's three singleton intervals have outer mixed edge cost log(36/35), from the named equal-slack shifts. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797790402774519) · [Proof](https://github.com/eliottcassidy2000/abstract-structures/blob/ee128a898fadaa0f80711d7a0f7bcf8d6fd66942/abstract-concepts/bsd-packed-anchor-cut-interactions-and-tail-certificate.md).
+- Unrelated archived occurrence: The proper-divisor sum of 36 is 55, because σ(36)=(1+2+4)(1+3+9)=91. [Pinned calculation](https://github.com/eliottcassidy2000/math/blob/a3efd343ff4a1896c246fb8ed1be62a57249fd83/research/beal-joint-reading-prime-power-node-count-and-aliquot-36.md).
+- Shared numeral only: an interaction numerator is not a divisor sum or subgroup count.
