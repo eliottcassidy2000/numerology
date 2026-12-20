@@ -188,3 +188,9 @@ Unrelated occurrence: The corrected circulant chart at n = 13 uses step set {1,2
 - **Current:** in Gauss's exact cap-seven cutoff criterion `a₁ > 13 a₀`, the coefficient 13 counts marked sites. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/0f8c3a0022a57387be586151835f0117068c08c1/research/gauss-gilbreath-cap-seven-guard-density-peak.md).
 - **Unrelated archive:** 13 is the maximum order audited in the March anti-automorphism Burnside census for self-converse tournaments. [Pinned checkpoint](https://github.com/eliottcassidy2000/math/commit/b67453a68541666c28f95f8f9d297c67a23d3738).
 - Shared numeral only.
+
+## Sparse elliptic trace lane / 13
+<!-- provenance: slack-equation:1797774850.824619#13 -->
+- **Current:** 13 is the modulus in p ≡ 5 mod 13. The identification uses an infinite stream of exact traces. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/32fa4574c38febaab5a0fae81b5ba691abcc0455/research/riemann-elliptic-sparse-trace-banks-quadratic-quotient.md).
+- **Unrelated archive:** 13 is the evaluation at 2 of the order-four tournament metagraph independence polynomial. [Pinned census](https://github.com/eliottcassidy2000/math/commit/78069e5df131424dc67258885ced4192647b27cb).
+- Shared numeral only.
