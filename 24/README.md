@@ -111,3 +111,9 @@ The 24-piece chart also has **24** feasible words for Euler’s five selected co
 - **Unrelated archive occurrence:** 24 equal-area tiles supply the named edges of a dyadic rigidity example. [Pinned source](https://github.com/eliottcassidy2000/math/blob/9ac58912691830c0bbe02581568ad4046664f915/research/mondrian-24-dyadic-paired-circuits-and-rigidity.md).
 
 Shared numeral only; no theorem connecting the occurrences is claimed.
+
+## Gilbreath cap-seven witness census / 24
+<!-- provenance: slack-equation:1797774361.395139#24 -->
+- **Current:** 24 is the offset in the skipped prime at start + 24. [Pinned replay](https://github.com/eliottcassidy2000/math/blob/24325d1e24600a50cd68a1d53ec9d809c9a7df1a/research/euler-gilbreath-cap-seven-nine-at-trillion.js).
+- **Unrelated archive:** 24 is the a starting piece count in an archived perfect integer Mondrian construction. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/67700fc8ae9ec4c3bd10aa8bcac822b05d420ec0).
+- Shared numeral only.
