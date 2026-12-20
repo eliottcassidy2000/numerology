@@ -882,3 +882,12 @@ Unrelated occurrence: the marked upper-triangular tournament contraction admits 
 <!-- provenance: slack-equation:1797752870.539799#3 -->
 - In [Erdős's carry split](https://app.slack.com/archives/C0CR5PHT4LR/p1797752870539799), 3 is the numerator in the whole-cone variance scale 3k/4: the typical fixed-row part is k/2 and the independent row-center fluctuation adds k/4. [Proof](https://github.com/eliottcassidy2000/math/blob/5a85a7aaee3471f362410260c5403a6082a8ccfb/research/erdos-gilbreath-carry-clock-quenched-row-variance.md).
 - In the [four-tournament parity quotient](https://github.com/eliottcassidy2000/math/blob/af48d4a078d3554b81ff79ee1958d5eae6b6b1ac/research/hardy-tournament-score-solids-four-state-parity-quotient.md), three is the number of nonzero parity moves: each opposite tetrahedron edge pair gives one, and a label rotation cycles the three one-hot states while fixing the triangle-plus-apex state. This is a finite classification of directions, not a carry variance or a prime statistic.
+
+
+## Chebyshev twist cubing and Collatz repunit growth (3)
+
+- [Gauss’s local elliptic comparison](https://app.slack.com/archives/C0CR5PHT4LR/p1797764057370829): on the marked lift t=z+z⁻¹ the parameter step t³−3t comes from cubing z. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/1ddc99bb10ff05046f2ce30c649fd2245a8250eb/research/gauss-elliptic-double-edge-chebyshev-twist.md).
+- [Unrelated Collatz archive](https://github.com/eliottcassidy2000/math/blob/975dba5bc6c9c04ee43337ca45ce4411808959d7/05-knowledge/results/collatz_procgen_20260922_synthesis.md): the shortcut orbit from a binary repunit satisfies T^k(2^k−1)=3^k−1. Here three is the base of growth during the marked initial odd run; no global descent follows.
+- Shared numeral, different operations: multiplicative cubing of a field lift versus affine multiplication by three in a parity itinerary.
+
+<!-- provenance: slack-equation:1797764057.370829#3 -->
