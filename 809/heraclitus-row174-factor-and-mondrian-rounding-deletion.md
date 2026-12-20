@@ -1,0 +1,5 @@
+# 809: a row-174 sieve factor and a Mondrian rounding deletion
+
+**Coincidence, not an implication.** In the eight-million-gap Gilbreath fixture, a spurious cumulative position is 122,164,663 = 809 × 151,007. Adding either factor as a prime test removes that candidate; the named interval bit removes it as well. [Pinned row-174 certificate](https://github.com/eliottcassidy2000/math/blob/1f3ef71e153647e20ebe9a01cb79a8b83ffb5f88/research/euler-eight-million-two-interval-bits-sharp-row174.md).
+
+In the unrelated gap-one frontier of the 24-tile Mondrian frame, an exact one-axis six-rounding deletion uses the palindrome 809, 97, 37, 37, 97, 809, starting at parameter 399,230,983. [Pinned enumeration and replay](https://github.com/eliottcassidy2000/math/blob/e25fba64dd02e97da4469fab63aff2dd1d16d8c8/research/mondrian-single-axis-prime-mark-deletion-matching.md#L12-L17). The first 809 rejects a coarse candidate in a prime-gap graph; the second labels two symmetric forbidden roundings in a rectangle scale search.
