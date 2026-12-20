@@ -1560,3 +1560,9 @@ Shared numeral only.
 - Research context: 2 is the denominator of the parity-only distance and the numerator coefficient of the full-count gain 2m/6^m. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/136f60116fd73b9b227f1336d041410407e9aad5/research/lagrange-gilbreath-palette-carousel-common-quotient.md).
 - Unrelated archive occurrence: The Collatz first-hit reset uses a trailing run of two to reserve exactly one legal continuation at its terminal forced-even step. [Pinned record](https://github.com/eliottcassidy2000/math/blob/03e37b81aba9a4fe70af5ce2fb12328fa9e95e42/research/collatz-first-hit-endpoint-budget-local-law.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Gilbreath discussion: equation echo / 2
+<!-- provenance: slack-equation:1797774287.861219#2 -->
+- **Current:** 2 occurs in the identity 1 − (1/2 + 1/3 + 1/7) = 1/42, cited with the finite veto-bank experiment. [Pinned source](https://github.com/eliottcassidy2000/math/commit/b1beaba755dbad891e2ad28e1a9e372257635a0e).
+- **Unrelated archive:** 2 is the positive move size in the fixed-tetrahedral-count closing-bit construction. [Pinned checkpoint](https://github.com/eliottcassidy2000/math/commit/dcf7fc2399230b44c92dc3a03c362393c1141337).
+- Shared numeral only.
