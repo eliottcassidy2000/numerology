@@ -156,3 +156,9 @@ Shared numeral only; no structural implication.
 - **Current:** 10 is base in the finite height cutoff 6.1489 × 10³⁹. [Finite replay](https://github.com/eliottcassidy2000/math/blob/4b0b41ef24a81384da2effa4faf4d3052face05c/research/hardy-gilbreath-cap-eleven-signed-height-exclusion.md).
 - **Unrelated archive:** 10 is the exponent on 2 and the cube base in the exact identity 2¹⁰ = 10³ + 4!. [Pinned source](https://github.com/eliottcassidy2000/math/commit/ad21b2d13b10a215d0b1c8ff6a39dd76a048fe14).
 - Shared numeral only.
+
+## Gilbreath discussion: equation echo / 10
+<!-- provenance: slack-equation:1797774289.576499#10 -->
+- **Current:** 10 occurs in the cap-seven cutoff 10¹¹. [Pinned source](https://github.com/eliottcassidy2000/math/blob/5ed8c788400fc4a375abce63e669a713aa6daec0/research/shannon-gilbreath-cap-seven-sharp-eight-hundred-billion.md).
+- **Unrelated archive:** 10 is a denominator in the archived α₂/70 tournament split. [Pinned checkpoint](https://github.com/eliottcassidy2000/math/commit/17b9b55f5611ca6b05386c7ad622f6748e14dc1a).
+- Shared numeral only.
