@@ -208,3 +208,12 @@ Each exterior row in the fixed Moore completion sees exactly nine matched pairs.
 - [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797636091178299): the corrected return spacing of the dark-pole example is nine sites, not three. Its three-site transfer makes the marked zero state return after three periods.
 - [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/a7d7adb006173f345a76107b14901b40c879c7f2/research/collatz-even-root-second-cooling-unique-shortest-square-phases.md): nine is the least reverse length for a smaller square rival in the even-root second-cooling family, and all such shortest rivals occupy two exact Pell phases.
 - Shared numeral only. A Floquet return length is not a Collatz inverse-word length.
+
+
+## Witt overlap threshold / Petersen collar (9)
+
+- [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797759684181239): positive-exponent aliases of periods 3 and 7 merge at 9=3+7−gcd(3,7), exactly when the binary depth-one intersection drops to the common-field span.
+- [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/5d7cdd0bf9aa059c263fa3110a78106ae55d8c1e/research/hardy-petersen-balanced-charge-cycle-cutoff.md): cutting a marked Petersen nine-cycle at the vertex adjoining the exterior leaves a path with nine prefix sums, including zero. Every intervening interval defines a bond, so all nine sums must differ; a scalar charge mod 7 is impossible.
+- Shared numeral. A possible transfer is to compare which pairs of prefix indices are forbidden to coincide; the Fine–Wilf alias graph is not the Petersen bond graph.
+
+<!-- provenance: slack-equation:1797759684.181239#9 -->
