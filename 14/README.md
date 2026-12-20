@@ -58,3 +58,9 @@ The marked QR_127 example has 14 vertices and every arc lies on an odd number of
 <!-- provenance: slack-equation:1797573887.384009#14 -->
 - Shared numeral only. The six-slot universal extremal-tail shield census at M=14 has least wall period eight. [Pinned census](https://github.com/eliottcassidy2000/abstract-structures/blob/2b5991fc2c039604f2f1c4d75b5fe080b6b61bab/abstract-concepts/gilbreath-nondyadic-shield-wall-period-and-width.md).
 - Unrelated archive occurrence: In the square-sum graph, admitting vertex 14 creates edges to 2 and 11 by 14+2=16 and 14+11=25. Here 14 is a vertex label. [Pinned computation](https://github.com/eliottcassidy2000/math/blob/211ab1a1c1d1cbc2ab1515142c6c22de5836fdeb/04-computation/experiments/supersingular_fus_qseries_20261022/square_sum_structure.out).
+
+## Six-name Ehrhart law and a public Rule 30 tournament score
+
+<!-- provenance: slack-equation:1797749528.363319#14 -->
+- Kaczynski's [six-name degree comparison](https://app.slack.com/archives/C0CR5PHT4LR/p1797749528363319) compares the normalized Ehrhart numerator with one plus the number of descents of a permutation of 14 names, at TV distance 0.003808639…. [Exact signed expansion](https://github.com/eliottcassidy2000/math/blob/3d796f6ae0245ceaa5cbf2684b810538a7a1ede4/research/gilbreath-swap-ledger-ehrhart-eulerian-total-variation.md).
+- In the [public Rule 30 two-chain encoding](https://github.com/eliottcassidy2000/math/blob/1e985a80bc144fab0babaa912de816cd0342fd6e/research/hardy-rule30-two-chain-public-board-triangle-deletion-alias.md), the two A-chain vertices that participate in the time-10 checkerboard switch both have outdegree 14. Their equal score, rather than the value 14, ensures that swapping them as outgoing neighbors does not change the marked cyclic-triangle incidences. This is an unrelated finite observer, not a descent law or a result about Rule 30's fixed center.
