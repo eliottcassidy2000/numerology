@@ -20,3 +20,11 @@ Shared numeral only.
 - Shared numeral only. A count of minimizing maps differs from the local valency of a covering graph.
 
 <!-- provenance: slack-equation:1797760365.302239#112 -->
+
+## Binary reset and a shared D₈ root system
+
+- [Gauss's joint box replay](https://app.slack.com/archives/C0CR5PHT4LR/p1797797679998019): row 112 is fully binary for every completion of the finite retained gap bank.
+- [Archived lattice decoder](https://github.com/eliottcassidy2000/math/blob/4ad7205be80c6593c46c07c908d21bbc3c91971a/05-knowledge/results/creation_decoder_20260925.md): neighboring Construction-A copies of E₈ meet in D₈, with 112 shared roots, corresponding to the 4·binom(8,2) signed two-coordinate roots.
+- Shared numeral only: a depth where uncertainty no longer affects binary cooling is not the size of a lattice intersection.
+
+<!-- provenance: slack-equation:1797797679.998019#112 -->
