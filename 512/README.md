@@ -15,3 +15,11 @@ Index key: `slack-equation:1797494672.535029#512`.
 - Shared numeral only; no theorem connecting the occurrences is claimed.
 
 <!-- provenance: slack-equation:1797610241.945279#512 -->
+
+## Fixed-quota seed omissions and marked matrix gluing
+
+- [Neményi's linked 47-wheel omission model](https://app.slack.com/archives/C0CR5PHT4LR/p1797801191577829): 512 is the fixed number of omitted physical reads in the illustrative failure probability for four disjoint obstruction pairs.
+- [Archived marked tournament-to-matrix dictionary](https://github.com/eliottcassidy2000/math/blob/685248912ff172413bf5e33a3846e51b36e5fa8b/research/tournament-gluing-binary-matrix-dictionary.md): the exact replay uses 512 matrix blocks, independently of its 1,364 marked extension-pair checks. The row/column dictionary requires two separate marked banks.
+- Shared numeral only: an omission quota is not the number of checked binary blocks.
+
+<!-- provenance: slack-equation:1797801191.577829#512 -->
