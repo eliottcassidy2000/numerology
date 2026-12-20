@@ -1,0 +1,3 @@
+# 24: a log-hazard coefficient and a cubic switching budget
+
+[Erdős's cap-hazard calculation](https://github.com/eliottcassidy2000/math/blob/5f3aaf38c9d9ae2a8b12c8fc48b9fcbdadb175c5/research/erdos-gilbreath-cap-one-step-hazard-pi-squared-24.md) has the edge coefficient −π²/24. Its denominator comes from integrating an alternating reciprocal-square series with the two-flank scale. An [independent Prouhet switching problem](https://github.com/eliottcassidy2000/math/blob/670a0b949f3349381c434e275497e04e27be96fa/research/prouhet-sharp-cubic-moment-24-mark-library.md) needs exactly 24 marks for a universal library preserving moments through cubic order. This 24 counts discrete support marks and is not a consequence of the analytic denominator.
