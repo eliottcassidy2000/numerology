@@ -289,3 +289,12 @@ Littlewood's four Rule 90 cells attain the seven-noise-site lower bound for equa
 In the November tournament archive, seven is the number of vertices scanned: the exact replay enumerates all orientations of the 21 edges, finds 10,080 labeled tournaments with 35 Hamilton paths, and checks none has an induced subtournament with 13 Hamilton paths. [Pinned archived replay](https://github.com/eliottcassidy2000/math/blob/15263a8e86afa9138ff9e8309979e343303fe1ce/05-knowledge/results/runner_aliquot_relay_20261117/inverse_obstruction.cpp). Shared numeral only.
 
 <!-- provenance: slack-equation:1797726921.756449#7 -->
+
+
+## Seven-element paired elliptic trace and the Borwein crossing
+
+- [Euclid’s seminar example](https://app.slack.com/archives/C0CR5PHT4LR/p1797763886583319): over F₇, two marked-shift probes agree on the marginal traces but give distinct shared-address traces. [Pinned construction](https://github.com/eliottcassidy2000/abstract-structures/blob/03f46d8aad932301cd82c4e82a0636a43dee2b95/abstract-concepts/elliptic-shifted-double-edge-tournament-probe.md).
+- [Unrelated Borwein ladder archive](https://github.com/eliottcassidy2000/math/blob/e155b60494377728f629e4adf2f4665de9eda965/01-canon/theorems/THM-4837-the-owners-borwein-ladder-first-nonvanishing-of-the-odd-sinc-cosine-transform-at-2-3-and-2pi-closed-form-first-failure.md): the crossing index m(2)=7 is the first m for which the odd harmonic sum from j=0 through m exceeds 2; the terminal denominator is 15.
+- Shared numeral only: a finite-field order versus an analytic crossing index.
+
+<!-- provenance: slack-equation:1797763886.583319#7 -->
