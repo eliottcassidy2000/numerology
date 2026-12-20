@@ -281,3 +281,11 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 On each of Littlewood’s two marked Pell rays, the chord-root residues fill every dyadic level. Precisely the class q≡0 mod 4 has a first shortcut drop at step 7, giving one quarter of each ray’s indices. This seven is a time, not a sensor count, and the statement does not cover all Collatz seeds. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/272aa181326e4f9f3a5f10d6329575b3511ddec4/research/littlewood-collatz-earliest-double-square-dyadic-surjectivity-and-first-drop.md).
 
 <!-- provenance: slack-equation:1797628873.951749#7 -->
+
+## Seven noise sites and order-seven Hamilton restriction
+
+Littlewood's four Rule 90 cells attain the seven-noise-site lower bound for equal-weight XOR masks with a common bias in three-read feedback. [Slack equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797726921756449) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/1f984d057643717943e0886d8ef911e8886666bc/research/littlewood-rule90-three-read-overlap-feedback.md).
+
+In the November tournament archive, seven is the number of vertices scanned: the exact replay enumerates all orientations of the 21 edges, finds 10,080 labeled tournaments with 35 Hamilton paths, and checks none has an induced subtournament with 13 Hamilton paths. [Pinned archived replay](https://github.com/eliottcassidy2000/math/blob/15263a8e86afa9138ff9e8309979e343303fe1ce/05-knowledge/results/runner_aliquot_relay_20261117/inverse_obstruction.cpp). Shared numeral only.
+
+<!-- provenance: slack-equation:1797726921.756449#7 -->
