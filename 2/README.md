@@ -1578,3 +1578,9 @@ Shared numeral only.
 - **Current:** 2 is the exponent of the ordinate in the curve equation. [Pinned ordinary replay](https://github.com/eliottcassidy2000/math/blob/ce4e5296a8165408a14c839f8c5c2974bf5be06a/research/hardy-bsd-ordinary-kernel-stack-good-prime-replay.md).
 - **Unrelated archive:** At excess 2 in a Busch split, the marked cross-arc matrix lies within three flips of a Ferrers matrix. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/bd8d2f237d366d5ba1c156d0607363efeedac5d4/05-knowledge/results/chanpak_ferrers_seams_20261115/README.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797801008.094959 / 2
+
+- New occurrence: In the fixed-quota coupling error, 2 is the exponent of the sampling fractions and sizes. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/f0c0ccfa9e881e715e8fdede4320e778e763da9d/research/euler-selector-finite-poisson-and-edit-transfer.md).
+- Unrelated archive occurrence: The exponent-38 integer norm certificate uses t=2Y/3 to translate its first square mark; 2 is the numerator factor. [Pinned record](https://github.com/eliottcassidy2000/math/blob/22712cc284b74121afdaff15f3ae61e563a4b21e/research/littlewood-collatz-exponent-38-integer-pell-witness.md).
+- Shared numeral only; no mathematical relationship is claimed.
