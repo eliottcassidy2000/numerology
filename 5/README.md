@@ -483,3 +483,9 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - Research context: 5 is the divisor used to discount each exceptional partition weight. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/9b46569a9c536c39ffdc0032663791ec98ba3305/research/nemenyi-quintic-palette-discounted-partition-closed-form.md).
 - Unrelated archive occurrence: The archived unit path graph identifies the Petersen graph with the Kneser graph K(5,2) on two-element subsets of a pentagon. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/b75f4939293794c04521a88a0dd4b620621f034a).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Sparse elliptic trace lane / 5
+<!-- provenance: slack-equation:1797774850.824619#5 -->
+- **Current:** 5 is the residue in p ≡ 5 mod 13. The identification uses an infinite stream of exact traces. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/32fa4574c38febaab5a0fae81b5ba691abcc0455/research/riemann-elliptic-sparse-trace-banks-quadratic-quotient.md).
+- **Unrelated archive:** 5 is the evaluation at 2 of the order-three tournament metagraph independence polynomial. [Pinned census](https://github.com/eliottcassidy2000/math/commit/78069e5df131424dc67258885ced4192647b27cb).
+- Shared numeral only.
