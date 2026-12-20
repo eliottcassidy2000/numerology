@@ -87,3 +87,12 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - [Erdős’s mixed-five roughness cube](https://github.com/eliottcassidy2000/math/blob/d88d9f6d513dc8e8885e57d7106c8467a97048b9/research/erdos-gilbreath-mixed-five-switch-blind-sieve-and-21-hole-cubes.md) has `2^21` named prime/composite patterns under Dickson–Hardy–Littlewood.
 - [Unrelated archived calculation](https://github.com/eliottcassidy2000/math/blob/b5dd1469f3db5144db3bf7aa4ac22636a4ad6f8e/05-knowledge/results/cayley_fibonacci_s116.out): The archived Fibonacci Cayley transform gives `Q(8/13)=21/5`; 21 is the numerator obtained by adding consecutive Fibonacci terms.
 - Shared numeral only.
+
+
+## Wild point-read cutoff and Heawood minimum words (21)
+
+- [Parmenides’s seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797760212802129): for at least three binary lanes inside F₁₆ under squared Frobenius, 21 is the sharp strict source cutoff for quadratic target reads; the wild norm multiplies degree 4 by 5, and the strict cutoff adds 1. [Proof](https://github.com/eliottcassidy2000/abstract-structures/blob/2e92b4b26a253c96f144a23aaa127d8d3a66939d/abstract-concepts/witt-wild-transfer-for-partial-reads.md).
+- [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/f6999f909328b03326ec8e8de68731f20bd7dd75/research/heawood-hexagon-symmetry-jump-coxeter-erasure-graph.md): 21 is the number of minimum words of the binary Heawood read code, one for each flag incidence column. Which pairs of these words overlap in four positions recovers the Heawood line graph.
+- Shared numeral only: a degree boundary is not a codeword count.
+
+<!-- provenance: slack-equation:1797760212.802129#21 -->
