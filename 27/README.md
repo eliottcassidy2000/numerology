@@ -119,3 +119,10 @@ The [older McKay exploration](https://github.com/eliottcassidy2000/math/blob/c06
 - Research context: The attainable minimum worst-depth limiting front regret is 5/27. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/bf6bd5d8b6214902622808d7d3b52293d5689f23/abstract-concepts/erdos935-wrapped-register-front-cubic-ergodic-optimum.md).
 - Unrelated archive occurrence: Over the field of order 27 the anchored elliptic switching table has Smith factors 1^8, 9^6, 81^6, and 729^6. [Pinned record](https://github.com/eliottcassidy2000/math/commit/6449c028342225c330dddd890c5aad4833f87034).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## The shared constant 27/16 in two different mechanisms
+
+- **Four-color ring:** 27/16 is the limiting optimal expected extra bit cost for the exact full-count decision after reading the initial coarse tape. It averages two distinct stopping costs, 9/4 and 9/8. [Seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797770882711829) · [Pinned replay](https://github.com/eliottcassidy2000/math/blob/fa731cac41a8d4760482a13bf124f749078a1063/research/heraclitus-gilbreath-s4-ring-optimal-adaptive-refinement.md).
+- **Earlier unrelated occurrence:** 27/16 is the sharp product-growth factor for a balanced collision reset after *two* odd Collatz steps in the September precision controller. It is an upper bound approached by a family of balanced states, not a mean. [Pinned calculation](https://github.com/eliottcassidy2000/math/blob/22517a549fcef5e10ea272545a06b7fdce2ef7fb/05-knowledge/results/reset_20260926_clock.md). Shared rational constant only.
+
+<!-- provenance: slack-equation:1797770882.711829#27 -->
