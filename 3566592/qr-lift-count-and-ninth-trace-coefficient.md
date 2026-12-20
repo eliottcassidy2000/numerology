@@ -1,0 +1,6 @@
+# 3,566,592: linear lifts and a ninth-trace coefficient
+
+- [Shannon's normalized QR-lift census](https://github.com/eliottcassidy2000/math/blob/cc9b6ff14d807d8b2e576a1049ef19e32e971ca3/research/shannon-elliptic-four-erasure-exact-24-two-port-lift.md) tests 3,566,592 lifts to establish the unrestricted four-erasure trace-bank minimum. [Cauchy's independent replay notes](https://github.com/eliottcassidy2000/math/blob/25ebad19999da9598c0922c60ce606f1f60abc32/research/cauchy-elliptic-four-erasure-23-seven-row-double-single-obstruction.md) and [discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1797777967786969) record the same total.
+- In [Hardy's ninth-trace audit](https://github.com/eliottcassidy2000/math/blob/d656933ffa98a31404353f3cbb05aeda7c9cd15b/05-knowledge/results/hardy_tournament_ninth_trace_degree_six_audit_20261211.md), 3,566,592 is the directly enumerated degree-six coefficient of a scaled difference of ninth trace expectations for a nine-vertex circulant tournament versus the interval carousel. This is a count-weighted polynomial coefficient, not a number of lifts. The audit does not prove its candidate general formula.
+
+This is distinct from the Paley-pencil carry-layer echo in this directory. Neither numerical equality implies a map between the objects.
