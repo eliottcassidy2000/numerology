@@ -150,3 +150,9 @@ Shared numeral only; no structural implication.
 - **Current:** 10 is base in the finite height cutoff 1.22977956517698282 × 10³⁹. [Finite replay](https://github.com/eliottcassidy2000/math/blob/05eb42da3983901be9f796acfaff83078e6a7a85/research/gauss-gilbreath-cap-eleven-sliced-height-extension.js).
 - **Unrelated archive:** 10 is highest order in an intransitivity hypergraph cycle-index census. [Pinned source](https://github.com/eliottcassidy2000/math/commit/62430ddb33e685494ae50f00d05e24c837bb3e02).
 - Shared numeral only.
+
+## Signed cap-eleven height sieve / 10
+<!-- provenance: slack-equation:1797774256.282059#10 -->
+- **Current:** 10 is base in the finite height cutoff 6.1489 × 10³⁹. [Finite replay](https://github.com/eliottcassidy2000/math/blob/4b0b41ef24a81384da2effa4faf4d3052face05c/research/hardy-gilbreath-cap-eleven-signed-height-exclusion.md).
+- **Unrelated archive:** 10 is the exponent on 2 and the cube base in the exact identity 2¹⁰ = 10³ + 4!. [Pinned source](https://github.com/eliottcassidy2000/math/commit/ad21b2d13b10a215d0b1c8ff6a39dd76a048fe14).
+- Shared numeral only.
