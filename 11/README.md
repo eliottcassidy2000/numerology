@@ -209,3 +209,8 @@ The determinant-gap stability project certifies the sharp coefficient at vertex 
 - **Current:** 11 occurs in the cap-seven cutoff 10¹¹. [Pinned source](https://github.com/eliottcassidy2000/math/blob/5ed8c788400fc4a375abce63e669a713aa6daec0/research/shannon-gilbreath-cap-seven-sharp-eight-hundred-billion.md).
 - **Unrelated archive:** 11 is a test prime in the archived comparison of splitting across three imaginary quadratic rings. [Pinned checkpoint](https://github.com/eliottcassidy2000/math/commit/8660471c8b0dad9c9d253c8b64f2eaf289560827).
 - Shared numeral only.
+
+<!-- provenance: slack-equation:1797774648.612479#11 -->
+- [Projective Paley fiber comparison](https://app.slack.com/archives/C0CR5PHT4LR/p1797774648612479): over the field with 11 elements the same marked branch set and anchors 2 and 5 give traces −4 and +4.
+- [Unrelated Petersen cut certificate](https://github.com/eliottcassidy2000/math/blob/05eb42da3983901be9f796acfaff83078e6a7a85/research/petersen-mobius-ladder-mixed-cut-budgets.md): 11 is the number of reads needed on the all-zero decision path in the specified noisy Petersen patch; the general patch cost is at most 12, not always 11.
+- Shared numeral only. A field size and a read count are different parameters.
