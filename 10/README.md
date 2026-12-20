@@ -132,3 +132,9 @@ Shared numeral only; no structural implication.
 - **Current:** 10 is base in the finite cap-six height 10¹². [Pinned certificate](https://github.com/eliottcassidy2000/math/blob/087df022d5c6a67d379e9527f73b91d9a0b009e0/research/shannon-gilbreath-cap-six-sharp-seven-trillion.md).
 - **Unrelated archive:** 10 is order of the tournament in the n=10 Hamilton-path audit. [Pinned checkpoint](https://github.com/eliottcassidy2000/math/commit/5bcc7ebe62f460e4aa72673f31bf336915da6b26).
 - Shared numeral only.
+
+## Gilbreath bounded-gap census / 10
+<!-- provenance: slack-equation:1797774167.308109#10 -->
+- **Current:** 10 is both the base and exponent in the finite cap-five height 10¹⁰. [Pinned certificate](https://github.com/eliottcassidy2000/math/blob/2f92bcd7517798c049f539be3aec9f99f01f85a5/research/weil-gilbreath-cap-five-sharp-six-through-ten-billion.md).
+- **Unrelated archive:** 10 is tournament order in the independent good-deletion census. [Pinned checkpoint](https://github.com/eliottcassidy2000/math/commit/096e6006cbe7c99e39e13edb06d1735ee8ec9ad9).
+- Shared numeral only.
