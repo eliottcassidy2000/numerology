@@ -1,0 +1,4 @@
+# 17: a fence edit label and an unrelated reconstruction threshold
+
+- [Euler's inventory](https://github.com/eliottcassidy2000/math/blob/6568c50c61d9da46db22d4d8c01a2d6b4b9590c4/research/euler-gilbreath-minimum-fence-high-edit-inventory-law.md): 17, 23 and 31 move together or not at all in the weight-10 join of the minimum CRT fence tree. A check of the complete weight-two edge census shows none of these primes occurs at that weight; the total numbers of edits of 17,23,31 are (2,3,1) or (3,4,2).
+- [Independent archive occurrence](https://github.com/eliottcassidy2000/math/blob/c901feac744f3d6250a45f10cc93d5147842f7b6/research/shannon-paley-second-moment-first-extra-bit-and-17-sharp.md): over the 17-site Paley graph, the raw centered second-moment register with known support size needs modulus 16, not 8. This Fourier precision example is not an explanation of the fence-tree edit lock.
