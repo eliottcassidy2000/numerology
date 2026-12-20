@@ -1,0 +1,5 @@
+# 7: a guard-size exponent and an aliquot obstruction
+
+- In [Euler's marked two-fold guard](https://github.com/eliottcassidy2000/math/blob/20c41a05fc32333286b11610316118262fe0725a/research/euler-gilbreath-two-shape-seven-guard-sharp-span.md), seven distinct sites contribute the numerator of the sharp (7/3) log exponent for that guard family, with three shift/scale/shape parameters.
+- In a [separate shifted-square chord study](https://github.com/eliottcassidy2000/math/blob/71b472ca3d63e98498c01d2157f4e38d9f6c0e08/research/collatz-shifted-square-chord-aliquot-eight-prime-barrier.md), seven is the last excluded number of distinct odd primes in a solution of `sigma(9n²)=25n²`. An abundancy upper bound leaves 91 seven-prime supports; multiplicative orders give finite candidate exponents on each support, and none supplies all seven required factors.
+- Both proofs first isolate support and then constrain choices within it. The seven sites in one proof are integer shifts, not seven prime divisors; neither result implies the other.
