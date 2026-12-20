@@ -39,3 +39,10 @@
 - Shared numeral only: a bound on unread heights is not a symmetry orbit size.
 
 <!-- provenance: slack-equation:1797794882.532009#48 -->
+
+## Exceptional Brier repairs and Platonic flags (48)
+
+<!-- provenance: slack-equation:1797808356.693699#48 -->
+- [Brier template classification](https://github.com/eliottcassidy2000/math/blob/8018e21f75f64d6b1412782afdf527f60e364d9c/research/hardy-brier240-six-guard-repairs-and-redundancy.md): 48 full assignments need all six new guards and retain prime 61681.
+- [Archived regular-map flag calculation](https://github.com/eliottcassidy2000/math/blob/a247d733e2234239736417d98291c21e91e49b09/05-knowledge/results/prime_hexagon_petersen_flag_atlas_20261209/README.md): the square Platonic type (cube and its octahedral dual) has 48 vertex–edge–face flags, from the positive-curvature Euler calculation.
+- Shared numeral only. The exceptional count comes from choices 2×2×2×3×2, not from a proved cube action.
