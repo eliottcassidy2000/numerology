@@ -15,3 +15,9 @@
 - Coincidence, not implication.
 
 <!-- provenance: slack-equation:1797749005.199089#96 -->
+
+## Prime window span and elementary-rule frontier count
+
+<!-- provenance: slack-equation:1797752797.202589#96 -->
+- The [second-carry witness](https://app.slack.com/archives/C0CR5PHT4LR/p1797752797202589) has two length-nine consecutive-prime windows both spanning 96, yet their depth-seven half-gap apices are 0 and 8. [Exact proof and replay](https://github.com/eliottcassidy2000/math/blob/484bd3a93cf8a0a6d88a2eb9fbe3fdcda7747e0d/research/nemenyi-gilbreath-second-carry-prime-witness-mod-sixteen.md).
+- In the separate [elementary cellular-automata truth-table census](https://github.com/eliottcassidy2000/math/blob/2156807b1e5c9bd1d558fd582d11b1ea9c46253c/research/hardy-all-elementary-rules-singleton-frontier-eligibility.md), exactly 96 of the 256 rules keep the right front of a public singleton at full speed relative to the evolving uniform background. This is a count of rules for one direction, not the 40 that keep both edges, nor a bound on prime gaps. Shared numeral only.
