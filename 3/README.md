@@ -915,3 +915,9 @@ Unrelated occurrence: the marked upper-triangular tournament contraction admits 
 - **Current:** 3 occurs in the identity 1 − (1/2 + 1/3 + 1/7) = 1/42, cited with the finite veto-bank experiment. [Pinned source](https://github.com/eliottcassidy2000/math/commit/b1beaba755dbad891e2ad28e1a9e372257635a0e).
 - **Unrelated archive:** 3 is the length of a directed cycle transferred to the cubic covariant in the binary-form dictionary. [Pinned checkpoint](https://github.com/eliottcassidy2000/math/commit/155aa2c595da4792e73d62ba75d22de7156b178d).
 - Shared numeral only.
+
+## Four-erasure QR overlap inequality / 3
+<!-- provenance: slack-equation:1797777642.076229#3 -->
+- **Current:** 3 is the lower bound for double-intersection degree at m=8 in the intermediate 23-lane obstruction. [Pinned certificate](https://github.com/eliottcassidy2000/math/blob/78a451c9a999edb31951dbb46ea0527582838760/research/elliptic-four-erasure-23-qr-zero-port-joint-cap.md).
+- **Unrelated archive:** 3 is the directed-cycle size in the March six-vertex skip-triple census. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/849cff3df53ee1ebdc1bb61dfbe145323a0836a4).
+- Shared numeral only.
