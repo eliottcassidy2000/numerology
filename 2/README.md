@@ -1572,3 +1572,9 @@ Shared numeral only.
 - **Current:** 2 is the lower bound for double-intersection degree at m=7 in the intermediate 23-lane obstruction. [Pinned certificate](https://github.com/eliottcassidy2000/math/blob/78a451c9a999edb31951dbb46ea0527582838760/research/elliptic-four-erasure-23-qr-zero-port-joint-cap.md).
 - **Unrelated archive:** 2 is the prefactor in the March spectator-coordinate normalized arc count. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/feed451d9d5f93c6f6ea6fb291ed3af025296211).
 - Shared numeral only.
+
+## Ordinary elliptic jet replay / 2
+<!-- provenance: slack-equation:1797789687.527839#2 -->
+- **Current:** 2 is the exponent of the ordinate in the curve equation. [Pinned ordinary replay](https://github.com/eliottcassidy2000/math/blob/ce4e5296a8165408a14c839f8c5c2974bf5be06a/research/hardy-bsd-ordinary-kernel-stack-good-prime-replay.md).
+- **Unrelated archive:** At excess 2 in a Busch split, the marked cross-arc matrix lies within three flips of a Ferrers matrix. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/bd8d2f237d366d5ba1c156d0607363efeedac5d4/05-knowledge/results/chanpak_ferrers_seams_20261115/README.md).
+- Shared numeral only; no mathematical relationship is claimed.
