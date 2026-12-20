@@ -1,0 +1,5 @@
+# 8: a quartic probe block and a dyadic obstruction
+
+[Hadamard’s one-query partition budget](https://github.com/eliottcassidy2000/math/blob/3da68c946c780444eea802e5558aca83d0069abf/research/hadamard-palette-quartic-one-probe-partition-budget.md) charges eight named generators for each unit of quartic half-rank drop, and companion blocks attain the cost. Eight is the generator-count multiplier in its exact budget formula.
+
+In [Shannon’s independent Pollock archive](https://github.com/eliottcassidy2000/math/blob/acebd4caffe025fb01cdb603c4970c8b9c9843fc/research/shannon-pollock-dyadic-octahedral-obstruction-all-ratios-three-mod-eight.md), eight is the modulus in the ratio condition k≡3 mod 8. It forces the linear coefficient (1+k)/2 to have precisely one factor of two, and that obstructs same-ratio repair of the particular positive octahedral quartet from a sufficiently large dyadic center. It is not a bound for unrestricted Pollock representations and does not follow from the quartic rank cost.
