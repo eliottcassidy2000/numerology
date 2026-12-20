@@ -126,3 +126,9 @@ Shared numeral only; no structural implication.
 - **Current:** 10 is the base in the scientific-notation height bound `6.1488978258849141 × 10^38` for the surviving cap-eleven equality shape, not a transition count. [Exact finite replay](https://github.com/eliottcassidy2000/math/blob/daaae541b6e831d9aa3c6590c923216e16749159/research/euler-gilbreath-cap-eleven-height-times-ten.js).
 - **Unrelated archive:** The archived order-10 oriented-cycle-formula verification extends a tournament arc-flip computation, not a prime-wheel search. [Pinned checkpoint](https://github.com/eliottcassidy2000/math/commit/674ab803748d54ad060351f4a0337637fbf27a12).
 - Shared numeral only.
+
+## Gilbreath bounded-gap census / 10
+<!-- provenance: slack-equation:1797774155.632049#10 -->
+- **Current:** 10 is base in the finite cap-six height 10¹². [Pinned certificate](https://github.com/eliottcassidy2000/math/blob/087df022d5c6a67d379e9527f73b91d9a0b009e0/research/shannon-gilbreath-cap-six-sharp-seven-trillion.md).
+- **Unrelated archive:** 10 is order of the tournament in the n=10 Hamilton-path audit. [Pinned checkpoint](https://github.com/eliottcassidy2000/math/commit/5bcc7ebe62f460e4aa72673f31bf336915da6b26).
+- Shared numeral only.
