@@ -1,0 +1,3 @@
+# 3: independent occurrences
+
+In [Euler's quantile jump calculation](https://github.com/eliottcassidy2000/math/blob/3fe3525cfa7b377a67e633103be3e1ed82ea0be0/research/euler-ferrers-quantile-next-order-jump-layer.md), three is the logarithmic scaling base in s=3^(−n)v. Independently, in [this archived construction](https://github.com/eliottcassidy2000/math/blob/8c8db701b30a80e1ab4e5d2a477e1ca6734ebe36/research/frieze-mc3-tournament-simplex-prime-digit-gluing.md), Three signed terms appear in a four-vertex frieze Pfaffian. Their agreement gives the obstruction to cancellation under positive magnitudes. The shared integer is a coincidence, not an implication.
