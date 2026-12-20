@@ -909,3 +909,9 @@ Unrelated occurrence: the marked upper-triangular tournament contraction admits 
 - Research context: 3 is the denominator of 2/3 in the no-parity upper bound. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/136f60116fd73b9b227f1336d041410407e9aad5/research/lagrange-gilbreath-palette-carousel-common-quotient.md).
 - Unrelated archive occurrence: The fixed reciprocal Pell menu includes D=3; this also gives the near-60-degree rational-plane symmetric three-step branch. [Pinned record](https://github.com/eliottcassidy2000/math/commit/b75f4939293794c04521a88a0dd4b620621f034a).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Gilbreath discussion: equation echo / 3
+<!-- provenance: slack-equation:1797774287.861219#3 -->
+- **Current:** 3 occurs in the identity 1 − (1/2 + 1/3 + 1/7) = 1/42, cited with the finite veto-bank experiment. [Pinned source](https://github.com/eliottcassidy2000/math/commit/b1beaba755dbad891e2ad28e1a9e372257635a0e).
+- **Unrelated archive:** 3 is the length of a directed cycle transferred to the cubic covariant in the binary-form dictionary. [Pinned checkpoint](https://github.com/eliottcassidy2000/math/commit/155aa2c595da4792e73d62ba75d22de7156b178d).
+- Shared numeral only.
