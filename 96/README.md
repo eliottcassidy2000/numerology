@@ -7,3 +7,11 @@
 - Shared numeral only; no proof transfer.
 
 <!-- provenance: slack-equation:1797617724.544519#96 -->
+
+## Ordered swap ledgers and an unrelated Collatz modulus
+
+- The [ordered Cayley count](https://github.com/eliottcassidy2000/abstract-structures/blob/8aca8a70affbc44fff1430e665f378c3ad02c4c6/abstract-concepts/permutation-fence-ledger-vertices-ordered-cayley.md) gives `4² × 3! = 96` extreme edit ledgers at four register names.
+- In the unrelated [early reroute experiment](https://github.com/eliottcassidy2000/math/blob/2d8937c215d9883ae43b6251f781afe1e713c09a/05-knowledge/results/collatz_early_reroute_20261004.md), every source in equation (8) lies in the class 27 mod 96. Here 96 is a modulus used to localize a Collatz rank chart, not a count of vertices.
+- Coincidence, not implication.
+
+<!-- provenance: slack-equation:1797749005.199089#96 -->
