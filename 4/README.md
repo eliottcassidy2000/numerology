@@ -598,3 +598,11 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - **Current:** 4 is the lower bound for double-intersection degree at m=9 in the intermediate 23-lane obstruction. [Pinned certificate](https://github.com/eliottcassidy2000/math/blob/78a451c9a999edb31951dbb46ea0527582838760/research/elliptic-four-erasure-23-qr-zero-port-joint-cap.md).
 - **Unrelated archive:** 4 is the number of sites read by an affine-plane edge-mask probe. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/89db6df1b6c161b841c6693e473ea7188581ffb8).
 - Shared numeral only.
+
+## Four-step cooling and five-vertex flip-rank
+
+- In a period-four absolute-difference core of integer range M, `4⌈log₂(M+1)⌉` cyclic updates suffice for extinction. The coefficient 4 comes from the four-step doubling of the divisibility. [Proof and prime-window application](https://github.com/eliottcassidy2000/math/blob/f1aefb17d5c273ec9960bcd1c2b35014482ddc54/research/euler-gilbreath-period-four-dyadic-receipts.md).
+- Unrelated archive occurrence: `rho(5)=4`; four freely oriented edges are necessary and sufficient to cover all isomorphism classes of five-vertex tournaments within one orientation subcube. [Pinned census and construction](https://github.com/eliottcassidy2000/math/blob/dfd46d3b51b7af70d5847ddbff7ed47b6af7aec0/05-knowledge/hypotheses/HYP-3803-flip-rank-balanced-cut-shape-n6-transition.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797797380.783489#4 -->
