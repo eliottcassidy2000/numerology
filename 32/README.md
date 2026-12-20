@@ -150,3 +150,10 @@ Under u=q², the polynomial 3u²+2u+3 has discriminant −32; this is a signed q
 - Shared numeral only; no mathematical relationship is claimed.
 
 <!-- provenance: slack-equation:1797763153.231859#32 -->
+
+
+## Cap-nine cooling and a tight triangular representation
+<!-- provenance: slack-equation:1797782462.378339#32 -->
+- [Gauss's ternary cone report](https://app.slack.com/archives/C0CR5PHT4LR/p1797782462378339) starts its exact high-bit observer at difference depth 32 for the cap-nine odd-gap alphabet, after the value 12 is ruled out.
+- [Older additive-basis audit](https://github.com/eliottcassidy2000/math/blob/c816d3b8851de02c49981e61d3c602486d6939c7/05-knowledge/results/additive_basis_goldbach_zeckendorf_s501.out): the target 32 needs three triangular summands. It equals 21+10+1, and subtracting each triangular number at most 32 leaves no triangular complement.
+- Shared numeral only. A depth that removes one allowed height is not a minimum additive representation length.
