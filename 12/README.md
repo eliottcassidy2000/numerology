@@ -201,3 +201,9 @@ July's separate Lonely Runner argument has a terminal rank 12 target for bounded
 - **Current:** 12 is the exponent of the scan height 10¹². [Pinned replay](https://github.com/eliottcassidy2000/math/blob/24325d1e24600a50cd68a1d53ec9d809c9a7df1a/research/euler-gilbreath-cap-seven-nine-at-trillion.js).
 - **Unrelated archive:** 12 is the coefficient of the number of cyclic triangles in the n=5 tournament trace formula. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/f50dc6faba34a457b678e4b4d428c2a3805e1ec7).
 - Shared numeral only.
+
+## Sparse elliptic trace lane / 12
+<!-- provenance: slack-equation:1797774850.824619#12 -->
+- **Current:** 12 is the denominator of the natural density 1/12. The identification uses an infinite stream of exact traces. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/32fa4574c38febaab5a0fae81b5ba691abcc0455/research/riemann-elliptic-sparse-trace-banks-quadratic-quotient.md).
+- **Unrelated archive:** 12 is the number of rooted tournament classes at order four in the March Burnside census. [Pinned census](https://github.com/eliottcassidy2000/math/commit/a1e827f618dd6850052af16d097fe3044eed9bb3).
+- Shared numeral only.
