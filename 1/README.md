@@ -913,3 +913,9 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - **Current:** 1 occurs in the identity 1 − (1/2 + 1/3 + 1/7) = 1/42, cited with the finite veto-bank experiment. [Pinned source](https://github.com/eliottcassidy2000/math/commit/b1beaba755dbad891e2ad28e1a9e372257635a0e).
 - **Unrelated archive:** 1 is the numerator in the phase meridian 1/3 of the three-distance sector argument. [Pinned checkpoint](https://github.com/eliottcassidy2000/math/commit/c32e6a7377a8b55aad5cd7c1928cc2f56e024b25).
 - Shared numeral only.
+
+## Ordinary elliptic jet replay / 1
+<!-- provenance: slack-equation:1797789687.527839#1 -->
+- **Current:** 1 is the ordinate of the marked lift's residue point (2,1). [Pinned ordinary replay](https://github.com/eliottcassidy2000/math/blob/ce4e5296a8165408a14c839f8c5c2974bf5be06a/research/hardy-bsd-ordinary-kernel-stack-good-prime-replay.md).
+- **Unrelated archive:** 1 counts the initial central axis toothpick in the A139250 construction. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e4a5f86d363681e49bbc0bcec921c9142142003b/07-reflections/chirality-toothpicks-and-why-tournament-counts-are-even-one-lefschetz-parity-boxeph-S213.md).
+- Shared numeral only; no mathematical relationship is claimed.
