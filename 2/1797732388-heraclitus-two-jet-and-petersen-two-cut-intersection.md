@@ -1,0 +1,3 @@
+# 2: ray-jet length and cut overlap
+
+[Kaczynski's ordinary Laurent example](https://github.com/eliottcassidy2000/math/blob/4babc32cf552610205d79b619c67315f322c941e/research/project11-scalar-unit-profiles-miss-jet-order.md) has first visible jet of order 2 for the skip z when the adjacent links are z³. Independently, [the six-label determinant-cut board](https://github.com/eliottcassidy2000/math/blob/76932bd576a969ee59b3ff6cbe0b033d451d86a1/research/heraclitus-cao-contour-and-petersen-determinant-cut-dictionary.md) has exactly two shared matchings for every pair of different 3+3 cuts. One counts jet order and the other counts perfect matchings, so this is a numerical coincidence, not a transfer.
