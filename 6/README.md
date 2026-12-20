@@ -374,3 +374,9 @@ Shared numeral only; no structural implication.
 - Research context: 6 is the numerator of the third persistent disagreement, 6/17. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/f13c6b8a5a8b14b4e34acfd10334fc2546bda857/research/euler-erdos935-diamond-third-persistent-isolation.md).
 - Unrelated archive occurrence: The archived Jacobsthal recurrence modulo 3 has exact period 6. [Pinned record](https://github.com/eliottcassidy2000/math/commit/8023541e1e7f2cff3df24827e9ec0e25fa8316cc).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797767338.773639 / 6
+
+- Research context: 6 is the smaller guard gap. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/26ed2f76c29620560efe009c5aac4ddb03b5b608/abstract-concepts/gilbreath-two-fold-mixed-guard-wheel-exponent.md).
+- Unrelated archive occurrence: The early Lonely Runner quotient at 14 has six pairs of speeds modulo 7 and one singleton. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9810b243204af4b8a1d4a65e36d3008ba8135bee/07-reflections/lrc-n14-metagraph-crt-proof-s524.md).
+- Shared numeral only; no mathematical relationship is claimed.
