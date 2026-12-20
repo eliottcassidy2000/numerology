@@ -6,3 +6,12 @@
 Shared numeral only.
 
 <!-- provenance: slack-equation:1797185722.398719#511 -->
+
+## Selector premium denominator and a Hamilton-path target
+
+- [Hadamard's sharp binary bundle calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797756677180379): when all ten consecutive binary levels are charged, the optimum common-to-separate cost ratio is 640/511. The certificate compresses the marked-depth states into 32 affine lines.
+- [Unrelated Session 195 tournament construction](https://github.com/eliottcassidy2000/math/blob/64058dc9f1cb0b559dc8b27b6e99235bbea8e8b9/session195/rooted-interfaces/FIVE_GADGET_EXTENSION.md): 511 was one of seven Hamilton-path count targets missed by the bounded moving-root bank. An explicit six-vertex piece closes that target, checked by literal enumeration and subset DP. Here 511 is a number of paths, not a precision cost.
+
+Shared numeral only; neither result implies the other.
+
+<!-- provenance: slack-equation:1797756677.180379#511 -->
