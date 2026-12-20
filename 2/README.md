@@ -1590,3 +1590,9 @@ Shared numeral only.
 - New occurrence: In the cost 4d+2h of the matching repair, 2 prices one unit of matching deficiency. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/2d0df09f591ff3c3c5af23d2920ebb05c379a72a/research/heraclitus-selector-upper-stability-with-matching-defect.md).
 - Unrelated archive occurrence: The signed rational-unit-circle construction uses |w²−z²|=2|Im(w conj(z))| to turn rational direction data into lengths. [Pinned record](https://github.com/eliottcassidy2000/math/blob/8152e811f426b4f681c63c773b1ccbd147817429/research/weil-harborth-kuratowski-petersen-integral-crossings.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797801622.104409 / 2
+
+- New occurrence: The coefficient of the number of wrong answers in D is 2, and the first budget is 2D. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/cedc9fe5852cf9a27e8a8a401c8e5893c6eccba8/research/shannon-gilbreath-distinct-interval-mixed-fault-sharp-triangle-core.md).
+- Unrelated archive occurrence: The Pollock chart rotates the same-parity lattice using R(x,y)=((x−3y)/2,(x+y)/2), with 2 as the conversion denominator. [Pinned record](https://github.com/eliottcassidy2000/math/blob/b45a6d04640eddcc648f4cd84d3ceef5e47986e0/research/euler-pollock-sharp-hexagonal-positivity-radius.md).
+- Shared numeral only; no mathematical relationship is claimed.
