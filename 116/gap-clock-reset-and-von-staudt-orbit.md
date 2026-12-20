@@ -1,0 +1,6 @@
+# 116: a clock reset and a divisor-product orbit
+
+- **Consecutive prime-gap template.** In the marked wheel for the periodic template (2,6,10), a seven-match phase-2 block followed by one mismatch and a six-match phase-1 block requires a mismatching gap of at least **116**. The minimum is attained on the wheel, not asserted as an actual consecutive-prime transition. [Exact marked transition](https://github.com/eliottcassidy2000/math/blob/07d32f401e15f6be73220b7938fccd4e3ac4b6b8/research/weil-gilbreath-2-6-10-bounded-mismatch-transition-116.md).
+- **Earlier divisor-product dynamics.** The [von Staudt basin census](https://github.com/eliottcassidy2000/math/blob/810a03bb59375d8539a51544a58cec2c325139b2/05-knowledge/results/vs_density_s116n.out#L18-L28) includes **116** as a starting value outside its computationally classified basin. The first move itself is exact: the divisors 1,2,4,29,58,116 produce eligible shifted primes 2,3,5,59, hence 116 maps to 1770. This calculation alone does not prove nonconvergence.
+
+The numerical echo is a minimum permitted transition in one model versus the starting vertex of a deterministic arithmetic map in another. Neither transfer follows from the shared label.
