@@ -1,0 +1,3 @@
+# 2: independent occurrences
+
+In [Euler's quantile jump calculation](https://github.com/eliottcassidy2000/math/blob/3fe3525cfa7b377a67e633103be3e1ed82ea0be0/research/euler-ferrers-quantile-next-order-jump-layer.md), two is the exponent in the rescaling 8^(2n). Independently, in [this archived construction](https://github.com/eliottcassidy2000/math/blob/8c8db701b30a80e1ab4e5d2a477e1ca6734ebe36/05-knowledge/results/carry_prime_axes_simplex_polygonal_local_global_pollock_20261208.md), Two tetrahedral slots represent every residue modulo every modulus, although the nonnegative integer sumset has density zero. The shared integer is a coincidence, not an implication.
