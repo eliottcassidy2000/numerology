@@ -1,0 +1,5 @@
+# 7178: elliptic probe fixtures and an aliquot predecessor
+
+- Current: [Hardy's Slack report](https://app.slack.com/archives/C0CR5PHT4LR/p1797764008971809) and [public replay](https://github.com/eliottcassidy2000/math/blob/58b2332fa80bab0d1fe86888c6f694862ff68350/research/hardy-elliptic-tournament-split-and-nonsplit-anchor-traces.md). 7178 counts the smooth parameter fixtures used to check the split and nonsplit probes in odd prime fields through 43.
+- Independent archive: the [retained aliquot sequence table](https://github.com/eliottcassidy2000/math/blob/1345db0bd1ecbd63463dfeaf537cf47a4050a04d/05-knowledge/results/infinite_birth_families_20261111/b135244.txt) records 7178 as the largest proper-divisor-sum predecessor of 3994 ([OEIS A135244](https://oeis.org/A135244)). The forward check is exact: 7178=2·37·97 and (1+2)(1+37)(1+97)−7178=3994.
+- A finite-family check count and an extremal predecessor happen to agree numerically. The factorization is not evidence for the geometric trace identity.
