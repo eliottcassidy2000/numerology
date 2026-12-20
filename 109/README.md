@@ -26,3 +26,9 @@
 - Shared numeral only; no proof transfer.
 
 <!-- provenance: slack-equation:1797617481.242339#109 -->
+
+## slack-1797790532.461229 / 109
+
+- New occurrence: The largest prime used in Gauss's explicit 26-prime composite guard for the extremal q=13 template is 109. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797790532461229) · [Pinned certificate](https://github.com/eliottcassidy2000/math/blob/b40bbbf8858225a7424115f208a8987edcb61d7e/research/gauss-gilbreath-q13-small-explicit-consecutive-template-guard.md).
+- Unrelated archive occurrence: 109 is the fourth vertex label of the additive rectangle (101,103,107,109), with short increments 2 and 6. Its normalized projective cross-ratio is 9/8; at noncollision Paley primes the two complementary quadratic signs are opposite. [Pinned source](https://github.com/eliottcassidy2000/math/blob/a3efd343ff4a1896c246fb8ed1be62a57249fd83/05-knowledge/results/kaczynski_golay23_projective_four_set_split_prime_quartet_20261212.md).
+- Shared numeral only: a CRT guard prime is not a projective vertex label.
