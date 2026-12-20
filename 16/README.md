@@ -226,3 +226,10 @@ The March five-vertex tournament path formula has constant summand 120/16 before
 - [Kaczynski’s real-cone bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797745038137359) has factor 455/16 at depth 12; 16 is the denominator of the upper bound for smaller endpoint deviation divided by apex deficit.
 - [Unrelated pinned output](https://github.com/eliottcassidy2000/math/blob/01da581c70cacfc06c6468790ca95c1b13800bcf/05-knowledge/results/ip_3cycle_k14.out#L5) records the three-cycle independence-polynomial vector I_3=[1,12,16] at k=4. Here 16 is a coefficient, not a stability denominator.
 - Shared numeral only.
+
+## Tournament lag congruence and adaptive Mondrian reads
+
+- **Current:** 16 is the modulus that distinguishes the two point-count classes of the lag curves in the [seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797767020267279); [pinned derivation](https://github.com/eliottcassidy2000/math/blob/fc63c9d26b381dc45e9252de7a2f707b6c1e7ed2/research/erdos-elliptic-tournament-lag-mod-sixteen-trace-census.md). The residue is a local count, not a rank test.
+- **Unrelated occurrence:** 16 is the exact adaptive reading budget to identify the high-residue 24-tile Mondrian layout with one wrong tile report. Fixed reads need all 24. [Pinned cut proof](https://github.com/eliottcassidy2000/math/blob/1807955e1e1600a726b97c5e8f381e1d58445d18/research/ramanujan-mondrian-24-high-residue-fixed-versus-adaptive.md). Shared numeral only.
+
+<!-- provenance: slack-equation:1797767020.267279#16 -->
