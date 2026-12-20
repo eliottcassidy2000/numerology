@@ -927,3 +927,9 @@ Unrelated occurrence: the marked upper-triangular tournament contraction admits 
 - **Current:** 3 is the exponent of the abscissa in the curve equation. [Pinned ordinary replay](https://github.com/eliottcassidy2000/math/blob/ce4e5296a8165408a14c839f8c5c2974bf5be06a/research/hardy-bsd-ordinary-kernel-stack-good-prime-replay.md).
 - **Unrelated archive:** 3 is the order of the quotient cycling the marked branch sites of the tetrahedral Berggren cover. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/5f95a1ce88fc1bad2e25780ca81dc319d0d8544e/research/berggren-tetrahedral-five-explicit-kummer-closure.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797801622.104409 / 3
+
+- New occurrence: The fixed interval budget begins its 3D−3 regime at D=3. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/cedc9fe5852cf9a27e8a8a401c8e5893c6eccba8/research/shannon-gilbreath-distinct-interval-mixed-fault-sharp-triangle-core.md).
+- Unrelated archive occurrence: The marked Zeckendorf support assigns types by j mod 3, using 3 for the allocation classes. [Pinned record](https://github.com/eliottcassidy2000/math/blob/291e8ab4b5aefe516f586cdb951eac918d841245/research/zeckendorf-ferrers-dyadic-width-precision-carry-aliases.md).
+- Shared numeral only; no mathematical relationship is claimed.
