@@ -64,3 +64,11 @@ The marked QR_127 example has 14 vertices and every arc lies on an odd number of
 <!-- provenance: slack-equation:1797749528.363319#14 -->
 - Kaczynski's [six-name degree comparison](https://app.slack.com/archives/C0CR5PHT4LR/p1797749528363319) compares the normalized Ehrhart numerator with one plus the number of descents of a permutation of 14 names, at TV distance 0.003808639…. [Exact signed expansion](https://github.com/eliottcassidy2000/math/blob/3d796f6ae0245ceaa5cbf2684b810538a7a1ede4/research/gilbreath-swap-ledger-ehrhart-eulerian-total-variation.md).
 - In the [public Rule 30 two-chain encoding](https://github.com/eliottcassidy2000/math/blob/1e985a80bc144fab0babaa912de816cd0342fd6e/research/hardy-rule30-two-chain-public-board-triangle-deletion-alias.md), the two A-chain vertices that participate in the time-10 checkerboard switch both have outdegree 14. Their equal score, rather than the value 14, ensures that swapping them as outgoing neighbors does not change the marked cyclic-triangle incidences. This is an unrelated finite observer, not a descent law or a result about Rule 30's fixed center.
+
+## Uniform arithmetic probe pairs and hexagon triangulations
+
+<!-- provenance: slack-equation:1797808762.378519#14 -->
+
+- In [Gauss’s exponent audit](https://app.slack.com/archives/C0CR5PHT4LR/p1797808762378519), fourteen is the number of fixed final modulus pairs that reject every one of the 1,856 surviving additive hypotheses in the specified 19-guard family. [Pinned census](https://github.com/eliottcassidy2000/math/blob/2630f9f8b858caa52b95581bca7c86031b3bfa4f/research/gauss-brier19-additive-uniform-probe-pair-census.md).
+- Independently, [Cauchy’s hexagon audit](https://github.com/eliottcassidy2000/math/blob/38fa2ed7d7ba18f46363f742c69eea85ea4b6b20/05-knowledge/results/cauchy_clebsch_six_slot_one_lie_outerplanar_20261211.md) enumerates all fourteen triangulations, each of which permits identifying one of six boundary labels in six nonrepeating adaptive pair queries against one lie. Fourteen counts outerplanar routing menus, not reads.
+- Shared numeral, different uniformity: the arithmetic needs one pair that works across every surviving case; the hexagon may use a different decision tree for each routing menu. Neither claim implies the other.
