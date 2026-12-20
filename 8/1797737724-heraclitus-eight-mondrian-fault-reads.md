@@ -1,0 +1,3 @@
+# 8: independent occurrences
+
+In [Euler's quantile jump calculation](https://github.com/eliottcassidy2000/math/blob/3fe3525cfa7b377a67e633103be3e1ed82ea0be0/research/euler-ferrers-quantile-next-order-jump-layer.md), eight is the exponential scale in 8^(2n) and in the jump-layer ratio 3/8. Independently, in [this archived construction](https://github.com/eliottcassidy2000/math/blob/8c8db701b30a80e1ab4e5d2a477e1ca6734ebe36/research/mondrian-24-mod4-parity-certification-and-eight-digit-lift.md), Eight named whole-tile reports are necessary and sufficient against one wrong report in the mod-4 Mondrian parity certification model. The shared integer is a coincidence, not an implication.
