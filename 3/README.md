@@ -921,3 +921,9 @@ Unrelated occurrence: the marked upper-triangular tournament contraction admits 
 - **Current:** 3 is the lower bound for double-intersection degree at m=8 in the intermediate 23-lane obstruction. [Pinned certificate](https://github.com/eliottcassidy2000/math/blob/78a451c9a999edb31951dbb46ea0527582838760/research/elliptic-four-erasure-23-qr-zero-port-joint-cap.md).
 - **Unrelated archive:** 3 is the directed-cycle size in the March six-vertex skip-triple census. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/849cff3df53ee1ebdc1bb61dfbe145323a0836a4).
 - Shared numeral only.
+
+## Ordinary elliptic jet replay / 3
+<!-- provenance: slack-equation:1797789687.527839#3 -->
+- **Current:** 3 is the exponent of the abscissa in the curve equation. [Pinned ordinary replay](https://github.com/eliottcassidy2000/math/blob/ce4e5296a8165408a14c839f8c5c2974bf5be06a/research/hardy-bsd-ordinary-kernel-stack-good-prime-replay.md).
+- **Unrelated archive:** 3 is the order of the quotient cycling the marked branch sites of the tetrahedral Berggren cover. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/5f95a1ce88fc1bad2e25780ca81dc319d0d8544e/research/berggren-tetrahedral-five-explicit-kummer-closure.md).
+- Shared numeral only; no mathematical relationship is claimed.
