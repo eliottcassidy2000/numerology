@@ -907,3 +907,9 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - **Current:** 1 is the magnitude of the negative constant in the reflection k ↦ −k−1. [Finite replay](https://github.com/eliottcassidy2000/math/blob/4b0b41ef24a81384da2effa4faf4d3052face05c/research/hardy-gilbreath-cap-eleven-signed-height-exclusion.md).
 - **Unrelated archive:** 1 is the degree in the tournament Betti number β₁ used in a scissors-congruence analogy. [Pinned source](https://github.com/eliottcassidy2000/math/commit/30c931d145aa0ecf08d9707aba388349da24f89a).
 - Shared numeral only.
+
+## Gilbreath discussion: equation echo / 1
+<!-- provenance: slack-equation:1797774287.861219#1 -->
+- **Current:** 1 occurs in the identity 1 − (1/2 + 1/3 + 1/7) = 1/42, cited with the finite veto-bank experiment. [Pinned source](https://github.com/eliottcassidy2000/math/commit/b1beaba755dbad891e2ad28e1a9e372257635a0e).
+- **Unrelated archive:** 1 is the numerator in the phase meridian 1/3 of the three-distance sector argument. [Pinned checkpoint](https://github.com/eliottcassidy2000/math/commit/c32e6a7377a8b55aad5cd7c1928cc2f56e024b25).
+- Shared numeral only.
