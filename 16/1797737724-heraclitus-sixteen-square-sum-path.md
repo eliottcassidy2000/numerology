@@ -1,0 +1,3 @@
+# 16: independent occurrences
+
+In [Euler's quantile jump calculation](https://github.com/eliottcassidy2000/math/blob/3fe3525cfa7b377a67e633103be3e1ed82ea0be0/research/euler-ferrers-quantile-next-order-jump-layer.md), sixteen divides the fixed-phase limit Q(v+)²/16. Independently, in [this archived construction](https://github.com/eliottcassidy2000/math/blob/8c8db701b30a80e1ab4e5d2a477e1ca6734ebe36/research/gauss-cubic-parity-voronoi-petersen-square-sum.md), The square-sum graph at n=16 has one Hamilton path up to reversal in the archived exact search. The shared integer is a coincidence, not an implication.
