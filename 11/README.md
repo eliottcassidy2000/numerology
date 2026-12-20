@@ -191,3 +191,9 @@ The determinant-gap stability project certifies the sharp coefficient at vertex 
 - Research context: 11 is one of the swappable interior gaps. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/26ed2f76c29620560efe009c5aac4ddb03b5b608/abstract-concepts/gilbreath-two-fold-mixed-guard-wheel-exponent.md).
 - Unrelated archive occurrence: The unit-path reciprocal note includes D=11 in the discriminant menu for its two-step Pell model. [Pinned record](https://github.com/eliottcassidy2000/math/commit/b75f4939293794c04521a88a0dd4b620621f034a).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797770836.669359 / 11
+
+- Research context: 11 is the base of the best fixed one-bit sample scale 11^F. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/28c555e80cb085b81ac533243ad7e377c9ee05b6/research/erdos-gilbreath-a4-euler-characteristic-sample-rate.md).
+- Unrelated archive occurrence: The prime-square-scaled marked square-sum repair singles out dilation by the square of 11; its first improved bridge is 2311. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6b580f18651e6fcdfd6ad606796a294b2e331282/research/square-sum-345-prime-square-scaled-bridge-2311.md).
+- Shared numeral only; no mathematical relationship is claimed.
