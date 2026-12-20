@@ -120,3 +120,9 @@ A physical tournament carry bank has consecutive normalized gains 11 and 10. [Un
 - [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/34e5d28116bb305ad2caf92e23914f22d8d0e342/05-knowledge/results/tournament_fingerprint.out): Tournament order ten is a named input size in an archived fingerprint benchmark. The reported timing is historical, not a guarantee.
 
 Shared numeral only; no structural implication.
+
+## Gilbreath height exclusion / 10
+<!-- provenance: slack-equation:1797774038.811609#10 -->
+- **Current:** 10 is the base in the scientific-notation height bound `6.1488978258849141 × 10^38` for the surviving cap-eleven equality shape, not a transition count. [Exact finite replay](https://github.com/eliottcassidy2000/math/blob/daaae541b6e831d9aa3c6590c923216e16749159/research/euler-gilbreath-cap-eleven-height-times-ten.js).
+- **Unrelated archive:** The archived order-10 oriented-cycle-formula verification extends a tournament arc-flip computation, not a prime-wheel search. [Pinned checkpoint](https://github.com/eliottcassidy2000/math/commit/674ab803748d54ad060351f4a0337637fbf27a12).
+- Shared numeral only.
