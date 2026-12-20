@@ -203,3 +203,9 @@ The determinant-gap stability project certifies the sharp coefficient at vertex 
 - Research context: 11 is the field characteristic of the worked quintic generator minimum. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/9b46569a9c536c39ffdc0032663791ec98ba3305/research/nemenyi-quintic-palette-discounted-partition-closed-form.md).
 - Unrelated archive occurrence: The Paley P23 automorphism-order decomposition has an 11A term weighted by 230 in the Golay bridge. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/1ff126f6ed0a21cebb3efaec0ffe1f13325b8907).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Gilbreath discussion: equation echo / 11
+<!-- provenance: slack-equation:1797774289.576499#11 -->
+- **Current:** 11 occurs in the cap-seven cutoff 10¹¹. [Pinned source](https://github.com/eliottcassidy2000/math/blob/5ed8c788400fc4a375abce63e669a713aa6daec0/research/shannon-gilbreath-cap-seven-sharp-eight-hundred-billion.md).
+- **Unrelated archive:** 11 is a test prime in the archived comparison of splitting across three imaginary quadratic rings. [Pinned checkpoint](https://github.com/eliottcassidy2000/math/commit/8660471c8b0dad9c9d253c8b64f2eaf289560827).
+- Shared numeral only.
