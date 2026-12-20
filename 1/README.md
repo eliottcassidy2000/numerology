@@ -901,3 +901,9 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - Research context: 1 is the other swappable interior gap. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/26ed2f76c29620560efe009c5aac4ddb03b5b608/abstract-concepts/gilbreath-two-fold-mixed-guard-wheel-exponent.md).
 - Unrelated archive occurrence: For authenticated binary fibres, the exact integer margin sum_i b_i increases by 1 when one source bit changes from 0 to 1. [Pinned record](https://github.com/eliottcassidy2000/math/blob/36eae186900685d75c1b21c78b041ee1a1fa74f0/05-knowledge/results/sixslot570_20261024/FIBRES.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Signed cap-eleven height sieve / 1
+<!-- provenance: slack-equation:1797774256.282059#1 -->
+- **Current:** 1 is the magnitude of the negative constant in the reflection k ↦ −k−1. [Finite replay](https://github.com/eliottcassidy2000/math/blob/4b0b41ef24a81384da2effa4faf4d3052face05c/research/hardy-gilbreath-cap-eleven-signed-height-exclusion.md).
+- **Unrelated archive:** 1 is the degree in the tournament Betti number β₁ used in a scissors-congruence analogy. [Pinned source](https://github.com/eliottcassidy2000/math/commit/30c931d145aa0ecf08d9707aba388349da24f89a).
+- Shared numeral only.
