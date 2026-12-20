@@ -182,3 +182,9 @@ Unrelated occurrence: The corrected circulant chart at n = 13 uses step set {1,2
 - [Hadamard’s actual-prime witness](https://app.slack.com/archives/C0CR5PHT4LR/p1797711695433899): a string of primes from 241603 through 241771 is all 3 mod 4, before the exit 241781. Its 12 zero half-gap bits and then one give a 13×13 Hankel certificate of rank 13. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/34b88939e9b12e4014481f7cb695b228b2df0951/research/hadamard-gilbreath-prime-wall-unbounded-hankel-rank.md).
 - [Unrelated old tournament construction](https://github.com/eliottcassidy2000/math/blob/af48d4a078d3554b81ff79ee1958d5eae6b6b1ac/research/hardy-tournament-score-solids-four-state-parity-quotient.md): the centered cube of 27 offsets contains exactly 13 offsets of even coordinate sum, namely the center and the 12 marked arc-reversal directions in its FCC stencil.
 - Rank certificate versus geometric neighborhood size. The exact matching numeral does not identify the two observers.
+
+## Full-wheel density cutoff / 13
+<!-- provenance: slack-equation:1797774756.183879#13 -->
+- **Current:** in Gauss's exact cap-seven cutoff criterion `a₁ > 13 a₀`, the coefficient 13 counts marked sites. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/0f8c3a0022a57387be586151835f0117068c08c1/research/gauss-gilbreath-cap-seven-guard-density-peak.md).
+- **Unrelated archive:** 13 is the maximum order audited in the March anti-automorphism Burnside census for self-converse tournaments. [Pinned checkpoint](https://github.com/eliottcassidy2000/math/commit/b67453a68541666c28f95f8f9d297c67a23d3738).
+- Shared numeral only.
