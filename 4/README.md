@@ -606,3 +606,9 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797797380.783489#4 -->
+
+## slack-1797801026.145419 / 4
+
+- New occurrence: In the cost 4d+2h of the matching repair, 4 prices an internal missing edge on each shore. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/2d0df09f591ff3c3c5af23d2920ebb05c379a72a/research/heraclitus-selector-upper-stability-with-matching-defect.md).
+- Unrelated archive occurrence: The exponent-38 Collatz norm certificate requires Y²=9A/4 mod 7; 4 is the denominator in the square constraint before the Pell reconstruction. [Pinned record](https://github.com/eliottcassidy2000/math/blob/22712cc284b74121afdaff15f3ae61e563a4b21e/research/littlewood-collatz-exponent-38-integer-pell-witness.md).
+- Shared numeral only; no mathematical relationship is claimed.
