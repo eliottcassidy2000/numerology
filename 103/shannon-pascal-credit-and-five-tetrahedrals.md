@@ -1,0 +1,6 @@
+# 103: Pascal credit and tetrahedral arity
+
+- In [Shannon's rooted Gilbreath replay](https://github.com/eliottcassidy2000/math/blob/d75dec5e35de0a5e8d39d27cd0dba52ac7d8757a/research/shannon-gilbreath-dual-pascal-syndrome-and-unread-bursts-81920.md) the shared Pascal syndrome gives 5894 guaranteed live cells where independent residue flips give 5791. The difference is **103**, after 159 unread appends in the specified finite model. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797794807569879).
+- In the independent [Pollock additive-basis census](https://github.com/eliottcassidy2000/math/blob/5db47ac04e3f40b427d3629f8c74073552e7f87e/05-knowledge/results/pollock_via_additive_basis_dp_kps3.out), **103** is one of the first positive integers whose minimum tetrahedral summand count is five. For example 103 = 84 + 10 + 4 + 4 + 1; checking four summands only needs the tetrahedral values 1,4,10,20,35,56,84 and zero padding.
+
+The shared integer is a cross-reference, not a proof link. One measures a joint-versus-independent loss in a binary register; the other is an additive arity obstruction.
