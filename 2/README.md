@@ -1566,3 +1566,9 @@ Shared numeral only.
 - **Current:** 2 occurs in the identity 1 − (1/2 + 1/3 + 1/7) = 1/42, cited with the finite veto-bank experiment. [Pinned source](https://github.com/eliottcassidy2000/math/commit/b1beaba755dbad891e2ad28e1a9e372257635a0e).
 - **Unrelated archive:** 2 is the positive move size in the fixed-tetrahedral-count closing-bit construction. [Pinned checkpoint](https://github.com/eliottcassidy2000/math/commit/dcf7fc2399230b44c92dc3a03c362393c1141337).
 - Shared numeral only.
+
+## Four-erasure QR overlap inequality / 2
+<!-- provenance: slack-equation:1797777642.076229#2 -->
+- **Current:** 2 is the lower bound for double-intersection degree at m=7 in the intermediate 23-lane obstruction. [Pinned certificate](https://github.com/eliottcassidy2000/math/blob/78a451c9a999edb31951dbb46ea0527582838760/research/elliptic-four-erasure-23-qr-zero-port-joint-cap.md).
+- **Unrelated archive:** 2 is the prefactor in the March spectator-coordinate normalized arc count. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/feed451d9d5f93c6f6ea6fb291ed3af025296211).
+- Shared numeral only.
