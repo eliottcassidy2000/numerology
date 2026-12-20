@@ -1,0 +1,6 @@
+# 44: a sharp feedback denominator and an erasure-bank size
+
+- [Uniform sign-board feedback](https://github.com/eliottcassidy2000/math/blob/9a31027ac3f8dc6ac586e5ec04e8b073d0b7d9c7/research/erdos-broadcast-three-read-sharp-nontree-gap.md): with iid fair observations, equal root correlations and nonnegative root-labeled triple moments, the sharp gain from three adaptive reads is 1/44. The witness has adaptive success 29/44 versus fixed success 7/11.
+- [First-42 square-sum signless budgets](https://github.com/eliottcassidy2000/math/blob/43212612bb7b39431c5472dee463ad171f11815a/research/square-sum-first-42-signless-edge-fault-budgets.md): a common fixed bank that survives one missing edge in the unmarked rational and one-marked dyadic modes needs 44 edges. A 42-edge Hamilton rim plus chords 1–15 and 1–24 attains it; at least one of the two odd-cycle chords survives a single erasure.
+
+Numerical echo, not a reduction. The first number prices choosing a named report after seeing a pair; the second prices restoring rank after a named report vanishes. It suggests testing whether choosing the final square-sum chord after a reported erasure matches a fixed two-chord bank under a restricted read model.
