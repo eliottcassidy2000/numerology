@@ -69,3 +69,11 @@ Shared numeral only.
 <!-- provenance: slack-equation:1797616879.430759#47 -->
 - [Prime-skip rail](https://github.com/eliottcassidy2000/math/blob/9343736012b5a414ca7e3fa1fe4a72d3610ccedc/research/gilbreath-prime-skip-two-rail-quadratic-aperture.md): 47 is a terminal label reachable with amplitude 5 or 2, distinguished by the append 59 (apex 1 vs 3).
 - Independently [July THM-1750](https://github.com/eliottcassidy2000/math/commit/812e8f12bc7c3f31013798c8d67d33093373a81e) has a pair of cospectral order-seven tournaments sharing Hamiltonian count 47 and arborescence sum 1680. The named arborescence vectors differ, (48,72,120,240,240,240,720) versus (60,96,100,144,200,480,600). Same numeral, different carriers; both examples show how a scalar observer loses a marked vector coordinate.
+
+## Endpoint wheel and an Ogg genus-zero prime
+
+- [Parmenides's four-edit endpoint certificate](https://app.slack.com/archives/C0CR5PHT4LR/p1797798124308999): 47 is the cutoff of the starting sieve; four additional named prime tests distinguish the remaining obstructions in the bounded Hamming ball.
+- [Archived Ogg–Petersen construction](https://github.com/eliottcassidy2000/math/blob/299a42e43e8d26c8a44054b39a757224ea62b0fe/05-knowledge/results/nim39_fraction_dynamics_20261210/OGG-PETERSEN-TORSION.md): 47 is an Ogg prime, for which the Fricke quotient has genus zero. It is not one of the two primes reported to realize the specified 15-cycle Frobenius in that marked construction.
+- Shared numeral only: an arithmetic filter cutoff is not a genus condition.
+
+<!-- provenance: slack-equation:1797798124.308999#47 -->
