@@ -1,0 +1,3 @@
+# 1: independent occurrences
+
+In [Euler's schedule equation](https://github.com/eliottcassidy2000/math/blob/d4c1dec7f4103ae015b81bff0b8d0a92791e8b1e/research/euler-gilbreath-batch-reorder-ferrers-loss.md), j−1 and i−1 count preceding batches, and the two batch sizes differ by one. Independently the [signed Zeckendorf reverse-history law](https://github.com/eliottcassidy2000/math/blob/039776b3d0978e87f9008bdc1073d01039e89ab4/research/zeckendorf-carry-history-one-exceptional-reverse-context.md) has exactly one future chamber with three possible predecessors instead of two. This is a numerical coincidence between a zero-index offset and an exceptional-memory count.
