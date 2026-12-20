@@ -138,3 +138,9 @@ Shared numeral only; no structural implication.
 - **Current:** 10 is both the base and exponent in the finite cap-five height 10¹⁰. [Pinned certificate](https://github.com/eliottcassidy2000/math/blob/2f92bcd7517798c049f539be3aec9f99f01f85a5/research/weil-gilbreath-cap-five-sharp-six-through-ten-billion.md).
 - **Unrelated archive:** 10 is tournament order in the independent good-deletion census. [Pinned checkpoint](https://github.com/eliottcassidy2000/math/commit/096e6006cbe7c99e39e13edb06d1735ee8ec9ad9).
 - Shared numeral only.
+
+## Gilbreath bounded-gap census / 10
+<!-- provenance: slack-equation:1797774202.127499#10 -->
+- **Current:** 10 is both the base and exponent in the corrected cap-five census through 10¹⁰. [Pinned certificate](https://github.com/eliottcassidy2000/math/blob/0b63ea5273c2ecaf383c62a3b3cc8bf65844f157/research/littlewood-gilbreath-cap-four-through-nine-sharp-prime-run-staircase.md).
+- **Unrelated archive:** 10 is a named Cayley-framework numeral with its own address, rapidity, pair and character. [Pinned checkpoint](https://github.com/eliottcassidy2000/math/commit/015a11d7243863eb482628c21c15136a00dc56c6).
+- Shared numeral only.
