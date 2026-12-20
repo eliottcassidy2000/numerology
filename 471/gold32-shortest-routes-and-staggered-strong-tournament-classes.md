@@ -1,0 +1,6 @@
+# 471: marked shortest routes and unmarked strong classes
+
+- [Gold32 convex interval](https://github.com/eliottcassidy2000/abstract-structures/blob/69b68a471cd70e188fe76bcd05445ca270ffc2ab/abstract-concepts/gold32-permutation-hull-geodesic-multiplicity.md): the two named optimal orders give 471 minimum-length adjacent-swap sequences in the ambient interval, versus 140 in the small bridge register. It counts paths, with named comparisons retained.
+- [Staggered width-eight archive](https://github.com/eliottcassidy2000/math/blob/ae78e8ccefe907d44ce77f3beb993e4cdb2589a8/session203/sharp-width-eight/PROOF.md): 471 is the number of isomorphism classes of strong eight-vertex tournaments with at most 153 Hamilton paths. The [enumeration log](https://github.com/eliottcassidy2000/math/blob/ae78e8ccefe907d44ce77f3beb993e4cdb2589a8/session203/sharp-width-eight/run153/PROGRESS.txt) records 2,558 accepted order-eight extensions before deduplication.
+
+**Numerical echo, not an identity.** One count fixes both named endpoints and counts routes. The other deliberately removes names and counts graphs after a Hamilton-path cutoff. A comparison trace produces transitive vertices along the first routes; none of those vertices is itself a nontrivial strong tournament of the second census.
