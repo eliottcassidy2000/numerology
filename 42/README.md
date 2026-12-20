@@ -43,3 +43,11 @@
 - The first 42 is a time and the second counts sites; the number alone does not transfer a symmetry or a waiting-time law.
 
 <!-- provenance: slack-equation:1797665394.109989#42 -->
+
+## Equal prime spans and an orientation search
+
+- Two six-prime blocks starting at 121139 and 146347 have span **42**, the same mod-4 residue pattern and the same half-gap comparison signs, but their final half-gap differences are 1 and 3. [Proof and data](https://github.com/eliottcassidy2000/abstract-structures/blob/e8da5b549451f592b4efa90da128f27dfca8f415/abstract-concepts/gilbreath-four-fixed-staircase-reads-and-equal-span-primes.md).
+- Independently the archive reports **42 iterations** of one finite SAT orientation run for the surrounding Petersen/polytope study, on its icosahedron × K2 test. This is the recorded algorithmic run length, not an invariant of the complex. [Pinned output](https://github.com/eliottcassidy2000/math/blob/21521436ac2fb4a0a925a1dcba837f4674ab1a6f/04-computation/experiments/petersen_product_4polytope_20261001.out).
+- Shared number only, with no implied relation between the span and the search length.
+
+<!-- provenance: slack-equation:1797752384.236939#42 -->
