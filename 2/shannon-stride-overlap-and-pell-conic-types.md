@@ -1,0 +1,5 @@
+# 2: stride overlap and Pell conics
+
+- [Shannon’s stride threshold](https://app.slack.com/archives/C0CR5PHT4LR/p1797730727160979): the coefficient 2 in k≤2m turns the visible potential width k−m into a disjoint-window bound at stride m. The [pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/114342f2d1cb2f79ca8365424427b6a441f3f1b5/abstract-concepts/shannon-gilbreath-stride-weighted-sharpness.md) proves attainment on arbitrary tapes, not actual primes.
+- [Earlier Pell merger archive](https://github.com/eliottcassidy2000/math/blob/fcbf14e837b2e9c3244f4c852000d85b66a8a936/05-knowledge/results/pollock_5988_rotating_centers_20261203/UNIT.md): two different rational conic types pass through the tetrahedral merger (6,8,9). Each supplies infinitely many positive integer descendants in the prescribed residue class; alternating types yields density on the stated cubic surface.
+- Shared numeral only; a window separation threshold does not transfer the Pell orbit argument.
