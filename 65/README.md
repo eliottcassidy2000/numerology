@@ -35,3 +35,11 @@ Same number, different roles: a forced vertex count versus a Gaussian norm. No t
 - [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797472792240879): 65 is the corrected physical palette period at which four simultaneous requests are needed for universality in the stated quartic wheel.
 - [Unrelated March archive](https://github.com/eliottcassidy2000/math/blob/d85db0822d144cbff3ad51eb4d206a399b36945d/05-knowledge/results/crosshair_codec_s315.out#L16-L23): At width 16 the archived crosshair image codec budgets 65 bits for the row-score stream (also 65 for columns). This is an overhead, not a wheel period.
 - Shared numeral only.
+
+## Unequal Gilbreath blocks and tournament reentry
+
+- In the row-110 parity model, the 128-periodic flip of `[0,65)` and `[97,128)` hides a block of width 65 alongside one of width 31. This establishes a parity collision, not an alternative consecutive-prime tape. [Proof and census](https://github.com/eliottcassidy2000/math/blob/9187f6d4c46e1d40bb47d1d879abf515f08a8074/research/erdos-gilbreath-row110-unequal-block-endpoint-kernel.md).
+- Unrelated archive occurrence: tournament source label 65 has the verified induced obstruction on `(0,1,2,3,6)` to its birth-only ready repair. [Pinned audit and scope](https://github.com/eliottcassidy2000/math/blob/dc6206d9fe16857b808a0cbcb14a2b5701f57ee7/05-knowledge/results/triple_reentry_interfaces_20261103/README.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797798084.445929#65 -->
