@@ -233,3 +233,9 @@ The March five-vertex tournament path formula has constant summand 120/16 before
 - **Unrelated occurrence:** 16 is the exact adaptive reading budget to identify the high-residue 24-tile Mondrian layout with one wrong tile report. Fixed reads need all 24. [Pinned cut proof](https://github.com/eliottcassidy2000/math/blob/1807955e1e1600a726b97c5e8f381e1d58445d18/research/ramanujan-mondrian-24-high-residue-fixed-versus-adaptive.md). Shared numeral only.
 
 <!-- provenance: slack-equation:1797767020.267279#16 -->
+
+## slack-1797767338.773639 / 16
+
+- Research context: 16 is the common interior flank in both alternating blocks. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/26ed2f76c29620560efe009c5aac4ddb03b5b608/abstract-concepts/gilbreath-two-fold-mixed-guard-wheel-exponent.md).
+- Unrelated archive occurrence: The simultaneous Pell calculation identifies the square zigzag triple (9,16,25). [Pinned record](https://github.com/eliottcassidy2000/math/commit/d47b8053622cb3ef5610630178ea09ebf49c8b07).
+- Shared numeral only; no mathematical relationship is claimed.
