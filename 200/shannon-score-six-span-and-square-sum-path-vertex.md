@@ -1,0 +1,3 @@
+# 200: an exact span and a square-sum path vertex
+
+In [Shannon's shortest score-six Gilbreath tape](https://github.com/eliottcassidy2000/math/blob/7fa172d8327c9bf0a810c100544b773333ba45a5/research/shannon-gilbreath-score-six-shortest-tapes-and-prime-adjacency.md), the terminal offset is 200. In an [independent square-sum path study](https://github.com/eliottcassidy2000/math/blob/caeec81b03fe5eae27fd1fb43f1e2a06c49c20e6/research/collatz-7-21-63-square-sum-and-hamiltonian-ladders.md), the route 31→480→200→45→60→32 uses 200 as a named internal vertex, where 480²+200²=520². The vertex belongs to a shortest five-edge route between 31 and 32 in that graph. These are independently recorded occurrences, not an implication.
