@@ -871,3 +871,8 @@ Shared numeral only.
 **Shared numeral only.** A 3×3 permutation board gives a balanced six-slot trade with no four-slot trade in a full CRT unit-core construction. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/05c65f5f9195d87ddabaecfa9f8f32e881bfc5df/research/littlewood-pollock-ferrers-threshold-and-six-slot-permutation-trade.md).
 
 Unrelated occurrence: the marked upper-triangular tournament contraction admits a witness on three slices of 3×3 matrices. There the commutator is an integral unit, certifying rank and geometric border rank four, independently of CRT trades. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/4ccf6bedd07d8657238a94e1825db3be44105cca/05-knowledge/results/cauchy_tournament_tiling_triangular_tensor_integral_border_rank_20261212.md).
+
+<!-- provenance: slack-equation:1797737724.331479#3 -->
+
+- **Shared numeral only.** In [Euler's synthetic Ferrers transport law](https://github.com/eliottcassidy2000/math/blob/3fe3525cfa7b377a67e633103be3e1ed82ea0be0/research/euler-ferrers-quantile-next-order-jump-layer.md), the ternary phase is s=3^(−n)v, where 3 sets the horizontal digit scale.
+- [Unrelated August archive](https://github.com/eliottcassidy2000/math/blob/9aa38aed311becc5d603f4566dd47578beeb0f5f/07-reflections/lrc14-refined-six-pool-dyadic-stopping-boundary-codex-20260815.md): (r+3/4)/D=(4r+3)/(4D) is a quarter-cell sample in a lonely-runner completion audit; 3 is the numerator in that phase.
