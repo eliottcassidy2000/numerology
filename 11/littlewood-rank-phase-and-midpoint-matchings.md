@@ -1,0 +1,5 @@
+# 11: stride phases and midpoint matching rows
+
+- [Littlewood’s Slack report](https://app.slack.com/archives/C0CR5PHT4LR/p1797730953897889) and [pinned proof](https://github.com/eliottcassidy2000/math/blob/b0f6c45055d58752ea15cfd72e375704aeb82027/research/littlewood-gilbreath-dyadic-scale-rank-odd-strides.md): 11 is a stride where the primitive-root condition gives full phase-mask rank for dyadic parity reads.
+- [Pinned earlier archive](https://github.com/eliottcassidy2000/math/blob/c3268b0749d13a98b85f2f48b91e3d2ab09957a1/05-knowledge/results/eleven_squares_integer_zeckendorf_atlas_20261201/README.md): paired midpoint matchings on eleven residues, each completed by infinity, make one alternating Hamilton cycle for every two different row labels. Here 11 is the underlying residue count, and the proof uses translations by twice a row-label difference rather than repeatedly doubling a fixed phase.
+- Both use cyclic labels, but the operations are distinct; neither theorem implies the other.
