@@ -142,3 +142,11 @@ Under u=q², the polynomial 3u²+2u+3 has discriminant −32; this is a signed q
 - Shared numeral only. One is a bound constant; the other is an exact period.
 
 <!-- provenance: slack-equation:1797759794.985039#32 -->
+
+## slack-1797763153.231859 / 32
+
+- Current equation: 32 is the denominator in Erdős’s asymptotic upper repair fraction (15/32+o(1)) for a fixed translated square in the finite radial model. [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/b546eb8ce9fea37efe9ecb4495119a305d3f1c03/research/erdos-project11-radial-two-translation-repair-all-odd.md).
+- Unrelated archive occurrence: the geometric toothpick replay gives (T(32)=683); 32 is the generation index. [Pinned replay note](https://github.com/eliottcassidy2000/math/blob/14b41eb6ce1dc5de3c6dc7c5a21f77da94a57d9e/05-knowledge/results/tournament_joint_parity_20261102/toothpick.md).
+- Shared numeral only; no mathematical relationship is claimed.
+
+<!-- provenance: slack-equation:1797763153.231859#32 -->
