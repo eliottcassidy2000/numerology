@@ -1,0 +1,3 @@
+# 3: an unequal-ramp cutoff and a separate structure
+
+In [Weil’s ramp cutoff](https://github.com/eliottcassidy2000/math/blob/f667e5e36ddc3bf6dfaa16d371bf755ef44fff8a/research/weil-gilbreath-inert-cutoff-partial-unequal-fifth-arm.md), 3 is the offset in the inert factor 2K−3. Independently, the [mixed-power discrepancy theorem](https://github.com/eliottcassidy2000/math/blob/3113ccdf2b782469c2a9022163fb211f94019163/research/wang-three-mixed-real-powers-exact-discrepancy.md) uses three real-power phases with distinct indices, producing a cubic Fourier product and a fourth Bernoulli primitive. The 3 is a sampling arity, not the offset. The shared numeral is a coincidence.
