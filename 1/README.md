@@ -895,3 +895,9 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - Research context: 1 is the numerator of the certified isolation decrement 1/1000. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/f13c6b8a5a8b14b4e34acfd10334fc2546bda857/research/euler-erdos935-diamond-third-persistent-isolation.md).
 - Unrelated archive occurrence: The archived endpoint-retaining response gives a one-dimensional relative H1 before restoring the endpoint line. [Pinned record](https://github.com/eliottcassidy2000/math/blob/047aa3575c2f9574fb41ecb5ec5965579e1ca7b6/01-canon/theorems/THM-3534-r5-middle-response-relative-cospan-and-twisted-h1-collapse.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797767338.773639 / 1
+
+- Research context: 1 is the other swappable interior gap. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/26ed2f76c29620560efe009c5aac4ddb03b5b608/abstract-concepts/gilbreath-two-fold-mixed-guard-wheel-exponent.md).
+- Unrelated archive occurrence: For authenticated binary fibres, the exact integer margin sum_i b_i increases by 1 when one source bit changes from 0 to 1. [Pinned record](https://github.com/eliottcassidy2000/math/blob/36eae186900685d75c1b21c78b041ee1a1fa74f0/05-knowledge/results/sixslot570_20261024/FIBRES.md).
+- Shared numeral only; no mathematical relationship is claimed.
