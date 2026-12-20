@@ -466,3 +466,8 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - Independent [tournament archive](https://github.com/eliottcassidy2000/math/blob/25965fe8d4e374befb84ea01ae69fc9adf5481d1/05-knowledge/results/cuboid_fast.out): the four-vertex tournament packing gives `I(K₂,2)=5=H`; here five is a Hamiltonian-cycle count from the independence polynomial.
 
 <!-- provenance: slack-equation:1797591238.682809#5 -->
+
+<!-- provenance: slack-equation:1797737968.466889#5 -->
+
+- **Shared numeral only.** [Gauss's synthetic Ferrers profile](https://github.com/eliottcassidy2000/math/blob/c040c36ab78548fa112f3a3403504b1ad08f28f0/research/gauss-ferrers-log-phase-no-missing-harmonics.md) has seam jump weight 5/9. The 5 is the numerator of the dominant Fourier atom.
+- [Unrelated March computation](https://github.com/eliottcassidy2000/math/blob/d2fba33c3b0bb18a4f7da31061067a494676da60/05-knowledge/results/wiggly_metagraph_full_s276.out): the archived five-vertex wiggly metagraph quotient has self-loop-node fraction 5/10. Here the 5 counts classes admitting a neutral move in the finite computation.
