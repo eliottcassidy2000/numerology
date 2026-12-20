@@ -11,3 +11,9 @@
 - [Gauss’s one-affine-axis Pollock repair](https://github.com/eliottcassidy2000/math/commit/de978b7a70b3d70dd563f03ce2fedeecb70ac1f8) has conic `(8m−21)²−120D²=505`.
 - [October Collatz/Fourier guard census](https://github.com/eliottcassidy2000/math/blob/618eaf657161e80f3b4eeec4f7993257aeffa228/05-knowledge/results/collatz_fourier_guards_20261003.md): the number of compressed heads of lengths 1–4 over the three indices 0–2 is `3+9+27+81=120`.
 - Shared numeral only: a conic coefficient is not a finite word count.
+
+## slack-1797767338.773639 / 120
+
+- Research context: 120 is the modulus of the alternating guard period. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/26ed2f76c29620560efe009c5aac4ddb03b5b608/abstract-concepts/gilbreath-two-fold-mixed-guard-wheel-exponent.md).
+- Unrelated archive occurrence: There are 120 labeled transitive tournaments on five vertices, the five-factorial nullcone census. [Pinned record](https://github.com/eliottcassidy2000/math/commit/339deb1feb14018d9eba1d1b61c9612bdae257a1).
+- Shared numeral only; no mathematical relationship is claimed.
