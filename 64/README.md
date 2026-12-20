@@ -68,3 +68,10 @@ The Hamming tensor replay has 8×8=64 cell addresses. The local-versus-joint era
 - In the unrelated conductor-225 Fourier read, exactly 64 erasures are necessary and sufficient to blind a fixed primitive character from rational pure-grid tests. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/4bacf72fcea81f61618aef6a932b6d43222d6a5b/research/hardy-dirichlet-squarefull-conductor-marked-erasure.md). This number is a tensor dimension, not a count of mask choices.
 
 <!-- provenance: slack-equation:1797539322.550019#64 -->
+
+## Self-dual Fermat cover and a marked tournament register
+
+<!-- provenance: slack-equation:1797806150.980519#64 -->
+- [Self-dual obstinate–Riesel cover](https://github.com/eliottcassidy2000/math/blob/645e9310bf41a94995f04952908ad7dec3df69fa/research/hardy-self-dual-obstinate-riesel-fermat-tower.md): 64 is the exponent period of the exact divisibility partition.
+- [Five-vertex tiling archive](https://github.com/eliottcassidy2000/math/blob/9fa4e53a97c2ba71090e1215384f19adb7c8396b/05-knowledge/results/radix9_64_two_twenty_reports_aliquot_metagraph_20261209.md): 64 counts free settings of six named chords after fixing a Hamilton spine.
+- Exact only after marking and ordering all six bits: the first set bit gives the covering prime, with the all-zero state assigned the positive-sign prime. This does not descend through the unmarked converse quotient or preserve the cube walk.
