@@ -223,3 +223,9 @@ Each exterior row in the fixed Moore completion sees exactly nine matched pairs.
 - Research context: 9 is the base of the full-count sample scale 9^F. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/28c555e80cb085b81ac533243ad7e377c9ee05b6/research/erdos-gilbreath-a4-euler-characteristic-sample-rate.md).
 - Unrelated archive occurrence: The square-sum chain on 15 vertices built from the (3,4,5) triple has 9 as one of its two endpoints. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e34a31e05585719a17565c1ab8acc35c44db7054/01-canon/theorems/THM-4510-sum-graphs-as-reflection-orbits-pythagorean-zigzags.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797801622.104409 / 9
+
+- New occurrence: The middle formula holds up to D=9, giving 9 distinct checks in the one-wrong-plus-one-erased example. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/cedc9fe5852cf9a27e8a8a401c8e5893c6eccba8/research/shannon-gilbreath-distinct-interval-mixed-fault-sharp-triangle-core.md).
+- Unrelated archive occurrence: An odd square modulo 16 can be 9, one of the two residues used in the Pollock positivity-boundary descent. [Pinned record](https://github.com/eliottcassidy2000/math/blob/b45a6d04640eddcc648f4cd84d3ceef5e47986e0/research/euler-pollock-sharp-hexagonal-positivity-radius.md).
+- Shared numeral only; no mathematical relationship is claimed.
