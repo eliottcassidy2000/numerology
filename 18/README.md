@@ -98,3 +98,8 @@
 - In the [width-six Gilbreath moment collision](https://github.com/eliottcassidy2000/math/blob/e1956704f637a89c930e83fc6eb512dca7461033/research/heraclitus-gilbreath-moment-hierarchy-width-five-six.md), 18 is the middle free offset in the triple (7,18,27).
 - In the unrelated [July Lonely Runner computation](https://github.com/eliottcassidy2000/math/blob/28355265f5a27ebe62ecd9a21fc901e08665e560/04-computation/lrc14_bunch_max_formula_klein_S256.py), 18 is the numerator in the exact rational calculation 2·5/57 + 4·2/57 = 18/57 = 6/19.
 - Shared numeral only.
+
+<!-- provenance: slack-equation:1797775141.769459#18 -->
+- [Riemann’s three-erasure obstruction](https://app.slack.com/archives/C0CR5PHT4LR/p1797775141769459): 18 lanes cannot keep all nine named split-side distances at least four.
+- [Unrelated square-sum Ferrers fork](https://github.com/eliottcassidy2000/math/blob/a323700fb05db26e88bf147c7419e6d99b396bb9/05-knowledge/results/squaresum_ferrers_routed_zeckendorf_fork_20261209.md): in the fresh-site induced graph through 40, vertex 18 is in the component of port 9, not that of ports 8 and 13. Adding 41 is the first cutoff that routes a branch from 9 to either of those ports.
+- Shared numeral only: 18 is a budget in one proof and a vertex label in the other.
