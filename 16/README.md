@@ -239,3 +239,10 @@ The March five-vertex tournament path formula has constant summand 120/16 before
 - Research context: 16 is the common interior flank in both alternating blocks. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/26ed2f76c29620560efe009c5aac4ddb03b5b608/abstract-concepts/gilbreath-two-fold-mixed-guard-wheel-exponent.md).
 - Unrelated archive occurrence: The simultaneous Pell calculation identifies the square zigzag triple (9,16,25). [Pinned record](https://github.com/eliottcassidy2000/math/commit/d47b8053622cb3ef5610630178ea09ebf49c8b07).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## The shared constant 27/16 in two different mechanisms
+
+- **Four-color ring:** 27/16 is the limiting optimal expected extra bit cost for the exact full-count decision after reading the initial coarse tape. It averages two distinct stopping costs, 9/4 and 9/8. [Seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797770882711829) · [Pinned replay](https://github.com/eliottcassidy2000/math/blob/fa731cac41a8d4760482a13bf124f749078a1063/research/heraclitus-gilbreath-s4-ring-optimal-adaptive-refinement.md).
+- **Earlier unrelated occurrence:** 27/16 is the sharp product-growth factor for a balanced collision reset after *two* odd Collatz steps in the September precision controller. It is an upper bound approached by a family of balanced states, not a mean. [Pinned calculation](https://github.com/eliottcassidy2000/math/blob/22517a549fcef5e10ea272545a06b7fdce2ef7fb/05-knowledge/results/reset_20260926_clock.md). Shared rational constant only.
+
+<!-- provenance: slack-equation:1797770882.711829#16 -->
