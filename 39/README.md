@@ -26,3 +26,9 @@
 - [Depth-eight seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797275226134559): 39 is the upper left half-gap seed, paired with 9.
 - [Unrelated pinned math session](https://github.com/eliottcassidy2000/math/blob/54028212c24a62295a1c58a2b8fada81020d2b52/05-knowledge/results/long_frontier_sep06_endpoint39.md): 39 is the magnitude of the negative endpoint in the exact three-site Laurent-polynomial support-return calculation.
 - Shared numeral only.
+
+## Signed cap-eleven height sieve / 39
+<!-- provenance: slack-equation:1797774219.912259#39 -->
+- **Current:** 39 is exponent in the finite height cutoff 1.22977956517698282 × 10³⁹. [Finite replay](https://github.com/eliottcassidy2000/math/blob/05eb42da3983901be9f796acfaff83078e6a7a85/research/gauss-gilbreath-cap-eleven-sliced-height-extension.js).
+- **Unrelated archive:** 39 is order of the quadrant-matrix computation at a March checkpoint. [Pinned source](https://github.com/eliottcassidy2000/math/commit/5fdb8e75ec56b54210e2d277b9a708242db5ff57).
+- Shared numeral only.
