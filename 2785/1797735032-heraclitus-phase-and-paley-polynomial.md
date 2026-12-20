@@ -1,0 +1,3 @@
+# 2785: two independent occurrences
+
+[The Rule 30 rim result](https://github.com/eliottcassidy2000/abstract-structures/blob/ed03434675e312f9972902499b24a4b13d237e4d/abstract-concepts/rule30-physical-seven-layer-reset-right-rim.md) finds the first reset at t≡2785 mod 131072. Independently the [seven-vertex Paley tournament census script](https://github.com/eliottcassidy2000/math/blob/c25c1ec738db25554b2d6182246e2257476f1469/04-computation/experiments/pythagorean_hourglass_20261025/tt7/motives/exact_tt7_formula.py#L55-L65) uses +2785 as the quadratic coefficient in the quartic factor of A7. These are a time residue and a fitted-count formula coefficient, not a common invariant.
