@@ -298,3 +298,9 @@ In the November tournament archive, seven is the number of vertices scanned: the
 - Shared numeral only: a finite-field order versus an analytic crossing index.
 
 <!-- provenance: slack-equation:1797763886.583319#7 -->
+
+## slack-1797767571.278919 / 7
+
+- Research context: 7 is a numerator in the four gamma choices. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/af393079f83bc556c8bd330037a8509846fa87c4/research/gauss-elliptic-lag-quotient-quartic-hypergeometric.md).
+- Unrelated archive occurrence: The Lonely Runner quotient at fourteen has exactly seven mod-seven classes. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9810b243204af4b8a1d4a65e36d3008ba8135bee/07-reflections/lrc-n14-metagraph-crt-proof-s524.md).
+- Shared numeral only; no mathematical relationship is claimed.
