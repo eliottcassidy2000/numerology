@@ -876,3 +876,9 @@ Unrelated occurrence: the marked upper-triangular tournament contraction admits 
 
 - **Shared numeral only.** In [Euler's synthetic Ferrers transport law](https://github.com/eliottcassidy2000/math/blob/3fe3525cfa7b377a67e633103be3e1ed82ea0be0/research/euler-ferrers-quantile-next-order-jump-layer.md), the ternary phase is s=3^(−n)v, where 3 sets the horizontal digit scale.
 - [Unrelated August archive](https://github.com/eliottcassidy2000/math/blob/9aa38aed311becc5d603f4566dd47578beeb0f5f/07-reflections/lrc14-refined-six-pool-dyadic-stopping-boundary-codex-20260815.md): (r+3/4)/D=(4r+3)/(4D) is a quarter-cell sample in a lonely-runner completion audit; 3 is the numerator in that phase.
+
+## Carry variance and three tetrahedral flip directions
+
+<!-- provenance: slack-equation:1797752870.539799#3 -->
+- In [Erdős's carry split](https://app.slack.com/archives/C0CR5PHT4LR/p1797752870539799), 3 is the numerator in the whole-cone variance scale 3k/4: the typical fixed-row part is k/2 and the independent row-center fluctuation adds k/4. [Proof](https://github.com/eliottcassidy2000/math/blob/5a85a7aaee3471f362410260c5403a6082a8ccfb/research/erdos-gilbreath-carry-clock-quenched-row-variance.md).
+- In the [four-tournament parity quotient](https://github.com/eliottcassidy2000/math/blob/af48d4a078d3554b81ff79ee1958d5eae6b6b1ac/research/hardy-tournament-score-solids-four-state-parity-quotient.md), three is the number of nonzero parity moves: each opposite tetrahedron edge pair gives one, and a label rotation cycles the three one-hot states while fixing the triangle-plus-apex state. This is a finite classification of directions, not a carry variance or a prime statistic.
