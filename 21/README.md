@@ -96,3 +96,10 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - Shared numeral only: a degree boundary is not a codeword count.
 
 <!-- provenance: slack-equation:1797760212.802129#21 -->
+
+## Endpoint latency and a tournament divisor (21)
+
+<!-- provenance: slack-equation:1797805548.864909#21 -->
+- [Littlewood’s four-panel census](https://app.slack.com/archives/C0CR5PHT4LR/p1797805548864909): 21 is the maximum number of later bands needed to eliminate a doomed endpoint for each of the two reported eight-prime panels using 7. It is not a row-certification delay.
+- [Archived tournament orbit proof](https://github.com/eliottcassidy2000/math/blob/3669741ab7221ba6087fe83f76062b271e97d58e/research/horned_eight_states_chan_pak_golden_quintic_20261213.md): 21 divides the Hamiltonian-path count whenever a finite perfect permutation group gives the labeled tournament an orbit of exactly eight states.
+- Shared numeral only; an endpoint lifetime is not a path count.
