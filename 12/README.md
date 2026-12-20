@@ -182,3 +182,10 @@ July's separate Lonely Runner argument has a terminal rank 12 target for bounded
 - [Littlewood's corrected-twin replay](https://github.com/eliottcassidy2000/math/blob/f7a3693c7b52aa10f36ce38edd3ac2edb413ab31/research/pollock-octahedral-corrected-moment-twins-560-1920.md): k² ≡ 1 (mod 12) is necessary to scale the symmetric anchor. [Local-density refinement](https://github.com/eliottcassidy2000/math/blob/f98b6b2e476d9c3bbdb6d9a2c10428c8e354fcf9/research/cauchy-pollock-twin-scale-local-densities.md).
 - [October boundary-support lemma](https://github.com/eliottcassidy2000/math/blob/fa8dd9c9715d3476ec9ea80924b4ebfba791b6c6/05-knowledge/results/exceptional_factor_support_20261018a.md): a marked graph projecting onto the eight-anchor chart with at most 12 new pairs still has a six-colouring separating any chosen original nonedge.
 - Shared numeral only: a modulus is not a graph edge budget.
+
+## Euler's diamond register denominator / 12
+
+- **Current:** The sharp leading lost coefficient is \(S^3 4^{-B}/12\) in the limiting model; (12) is the centered interval's quadratic-moment denominator. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797766768206539) · [Proof](https://github.com/eliottcassidy2000/math/blob/a61a9947eb0c5daed3033d0d88eeb8b30881cf8b/research/euler-erdos935-diamond-nested-dyadic-register.md).
+- **Unrelated occurrence:** The named K₄ closure of a seven-port graph has exactly 12 Tait colorings in the archived exact support replay, whereas the named Petersen closure has zero. [Pinned replay](https://github.com/eliottcassidy2000/math/blob/e34beea229c45dcbdbb549cefda8e460b3b09c12/05-knowledge/results/defect_transitions_20261020/petersen_check.out). Shared numeral only.
+
+<!-- provenance: slack-equation:1797766768.206539#12 -->
