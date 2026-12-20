@@ -1,0 +1,6 @@
+# 299: Pascal alternatives and a spindle radicand
+
+- **Finite Gilbreath readout.** The twelve-bit Pascal rise-clock diagnostic admits exactly 299 bad alternatives at weights 0 through 3: 1+12+66+220. The [pooled parity theorem](https://github.com/eliottcassidy2000/math/blob/e395ef865d52e259d1bd02d2e850ee55f1cf5663/research/heraclitus-gilbreath-pascal-pooled-noise-exact-griesmer.md) excludes all of them with an exact noisy read budget.
+- **Unit-distance geometry.** In the earlier [diamond-chain spindle construction](https://github.com/eliottcassidy2000/math/blob/5050c7e1623ff71c0b1c5472530832637caaf69b/05-knowledge/results/unit_field_escape_recursion_20261011f.md), the chain of five diamonds gives squared tip length 75 and rotation radicand 4·75−1=299. The [exact census](https://github.com/eliottcassidy2000/math/blob/5050c7e1623ff71c0b1c5472530832637caaf69b/05-knowledge/results/unit_field_escape_recursion_20261011f.out) records 31 vertices, 51 edges and chromatic number four for this member.
+
+**Numerical echo, not a reduction.** The first 299 counts binary alternatives; the second arises from the rotation setting a unit closing edge. Neither is a bound on primes or the plane's chromatic number.
