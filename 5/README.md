@@ -471,3 +471,9 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 
 - **Shared numeral only.** [Gauss's synthetic Ferrers profile](https://github.com/eliottcassidy2000/math/blob/c040c36ab78548fa112f3a3403504b1ad08f28f0/research/gauss-ferrers-log-phase-no-missing-harmonics.md) has seam jump weight 5/9. The 5 is the numerator of the dominant Fourier atom.
 - [Unrelated March computation](https://github.com/eliottcassidy2000/math/blob/d2fba33c3b0bb18a4f7da31061067a494676da60/05-knowledge/results/wiggly_metagraph_full_s276.out): the archived five-vertex wiggly metagraph quotient has self-loop-node fraction 5/10. Here the 5 counts classes admitting a neutral move in the finite computation.
+
+## slack-1797767571.278919 / 5
+
+- Research context: 5 is a numerator in the four gamma choices. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/af393079f83bc556c8bd330037a8509846fa87c4/research/gauss-elliptic-lag-quotient-quartic-hypergeometric.md).
+- Unrelated archive occurrence: The finite tournament nullcone census on five vertices gives 120 labeled transitive tournaments. [Pinned record](https://github.com/eliottcassidy2000/math/blob/339deb1feb14018d9eba1d1b61c9612bdae257a1/01-canon/theorems/THM-1805-transitivity-is-the-git-nullcone-of-the-characteristic-binary-form.md).
+- Shared numeral only; no mathematical relationship is claimed.
