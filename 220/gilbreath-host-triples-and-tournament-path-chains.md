@@ -1,0 +1,5 @@
+# 220: Gilbreath host triples and allowed path chains
+
+- Current: [Littlewood's Slack result](https://app.slack.com/archives/C0CR5PHT4LR/p1797766804416209) and [public replay](https://github.com/eliottcassidy2000/math/blob/6760684ca4881fdfba8596d4f26cd9fb03d645c8/research/littlewood-gilbreath-three-prime-near-linear-sphere-host.md). The finite check tests all 220 triples of a 12-point digit sphere host.
+- Independent archive: [Paley path-chain calculation](https://github.com/eliottcassidy2000/math/blob/e34beea229c45dcbdbb549cefda8e460b3b09c12/04-computation/omega_dim_formula.py). In the regular 11-vertex Paley tournament the allowed degree-two path chain space has dimension 220: there are 11·5² directed two-step paths, and one independent boundary constraint for each of 55 missing ordered arcs. Each such reverse orientation admits a two-step path, because otherwise the start's out-neighbors would be contained in the target's equally large out-neighbor set, which additionally contains the start. The rows have disjoint supports, determined by endpoints.
+- A count of test triples is not the dimension of a path chain space. No implication is asserted.
