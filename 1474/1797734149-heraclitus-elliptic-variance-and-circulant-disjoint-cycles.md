@@ -1,0 +1,3 @@
+# 1474: a variance numerator and a disjoint-cycle count
+
+[Euler's corrected elliptic distance calculation](https://github.com/eliottcassidy2000/math/blob/899ab7860d2dba7d3dc15e07c58811e5ac8f587e/research/euler-elliptic-optimal-distance-exact-moments.md) has normalized sector variance 1474/5. Independently the [historical Z11 circulant odd-cycle ledger](https://github.com/eliottcassidy2000/math/blob/7f0b8626398d4c0764ad7ddfdc3940b1393bca77/01-canon/theorems/THM-132-z11-ocf-alpha1-not-monotone.md) counts exactly 1474 disjoint triples of directed odd cycles for the circulant jumps {1,2,3,4,5}. This is a numerical coincidence between distinct mechanisms, not a variance identity or a transfer.
