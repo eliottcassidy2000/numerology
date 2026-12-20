@@ -1,0 +1,3 @@
+# 2: independent occurrences
+
+In [Euler's schedule equation](https://github.com/eliottcassidy2000/math/blob/d4c1dec7f4103ae015b81bff0b8d0a92791e8b1e/research/euler-gilbreath-batch-reorder-ferrers-loss.md) each Ferrers cell contributes 2·X^(j−1)·Y^(i−1). In the independent [Zeckendorf phase law](https://github.com/eliottcassidy2000/math/blob/039776b3d0978e87f9008bdc1073d01039e89ab4/research/hadamard-zeckendorf-gap-law-two-atoms-and-prime-adjacency.md), one added layer creates two persistent gap types while preserving the old type on a sibling cylinder. One is an exchange coefficient; the other is a count of new atoms. Numerical coincidence only.
