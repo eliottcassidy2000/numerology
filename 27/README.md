@@ -113,3 +113,9 @@ The [older McKay exploration](https://github.com/eliottcassidy2000/math/blob/c06
 - In the [width-six Gilbreath moment collision](https://github.com/eliottcassidy2000/math/blob/e1956704f637a89c930e83fc6eb512dca7461033/research/heraclitus-gilbreath-moment-hierarchy-width-five-six.md), 27 is a free cumulative offset in one of the two triples. This is an integer template, not a claim about actual primes.
 - In the unrelated [pinned archive](https://github.com/eliottcassidy2000/math/blob/73daec099cef3fda09d5f14e4be0aa60c1239c90/01-canon/theorems/THM-658-chi-c-GW-below-14-linearization-fails.md), a verified (27,2)-coloring bounds the circular chromatic number of the Goddyn–Wong graph by 27/2.
 - Shared numeral only.
+
+## slack-1797766990.493359 / 27
+
+- Research context: The attainable minimum worst-depth limiting front regret is 5/27. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/bf6bd5d8b6214902622808d7d3b52293d5689f23/abstract-concepts/erdos935-wrapped-register-front-cubic-ergodic-optimum.md).
+- Unrelated archive occurrence: Over the field of order 27 the anchored elliptic switching table has Smith factors 1^8, 9^6, 81^6, and 729^6. [Pinned record](https://github.com/eliottcassidy2000/math/commit/6449c028342225c330dddd890c5aad4833f87034).
+- Shared numeral only; no mathematical relationship is claimed.
