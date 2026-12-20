@@ -195,3 +195,9 @@ July's separate Lonely Runner argument has a terminal rank 12 target for bounded
 - **Current:** 12 is exponent in the finite cap-six height 10¹². [Pinned certificate](https://github.com/eliottcassidy2000/math/blob/087df022d5c6a67d379e9527f73b91d9a0b009e0/research/shannon-gilbreath-cap-six-sharp-seven-trillion.md).
 - **Unrelated archive:** 12 is a named Cayley-framework numeral with its own address, rapidity, pair and character. [Pinned checkpoint](https://github.com/eliottcassidy2000/math/commit/015a11d7243863eb482628c21c15136a00dc56c6).
 - Shared numeral only.
+
+## Gilbreath cap-seven witness census / 12
+<!-- provenance: slack-equation:1797774361.395139#12 -->
+- **Current:** 12 is the exponent of the scan height 10¹². [Pinned replay](https://github.com/eliottcassidy2000/math/blob/24325d1e24600a50cd68a1d53ec9d809c9a7df1a/research/euler-gilbreath-cap-seven-nine-at-trillion.js).
+- **Unrelated archive:** 12 is the coefficient of the number of cyclic triangles in the n=5 tournament trace formula. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/f50dc6faba34a457b678e4b4d428c2a3805e1ec7).
+- Shared numeral only.
