@@ -54,3 +54,12 @@
 - [Weil’s complete cap-eight wheel](https://app.slack.com/archives/C0CR5PHT4LR/p1797712031876279): 40 is the largest admissible number of gaps with cap eight after the small-prime exceptions. At length 40 the hot-cell ceiling is 21. Wheel attainment is not a consecutive-prime witness. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/a431ef364ddc529dc55487c1fee90422316a7493/research/weil-gilbreath-cap-eight-complete-wheel-hot-budget.md).
 - [Unrelated older tournament Gram factorization](https://github.com/eliottcassidy2000/math/blob/9938f963b222481534304f89161d3b24b3eb30a2/05-knowledge/results/regular_return_gram_icosahedra_20261020/gram_return_addendum.md): of 280 named intermediate tournaments, 40 meet three regular sources each. They split into two 20-face incidence blocks, each giving an icosahedron.
 - A path-length ceiling and a column multiplicity have different mechanisms; the numeral alone does not identify them.
+
+
+## Excluded second-stage repair count and public elementary-rule fronts (40)
+
+- [Cauchy’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797763745247839): 40 was the only remaining possible nonzero second-stage cost for a degree-six middle and degree-five endpoint on a geodesic of length 500 over F₃₂. Exact elimination excludes that case too. [Pinned proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/8b58b06f45798910cdccd4ea2ea7d5fe99d6e632/research/cauchy-project11-staged-repair-second-stage-weight-barrier.md).
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/e155b60494377728f629e4adf2f4665de9eda965/research/cauchy-cellular-automaton-outer-frontier-arbitrary-alphabet.md): precisely 40 elementary binary rules keep both fronts of a public singleton at full propagation speed, allowing the homogeneous background to evolve. This is an edge condition, not a fixed-center Rule 30 claim.
+- Shared numeral only: forbidden second-stage Hamming cost versus exact count of rule tables.
+
+<!-- provenance: slack-equation:1797763745.247839#40 -->
