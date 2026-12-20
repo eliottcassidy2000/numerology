@@ -1554,3 +1554,9 @@ Shared numeral only.
 - Research context: The extra second-moment cost for moving mass η outside its centered interval of length λ is at least λη²/2; 2 is both the square exponent and the denominator. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/6a55efaaf47ffdf4dee46c5afedaee5d6db20a7f/research/erdos935-diamond-high-resolution-interval-rigidity.md).
 - Unrelated archive occurrence: The tournament scaffold Burnside formula gives (ℓ−1)/2 free distance classes within a permutation cycle of odd length ℓ; 2 identifies opposite distances on the unoriented pairs. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/6e85ac32e58e41d8a84f62121d03547ebc7e4981/05-knowledge/results/chanpak_h9_cycle_metagraph_20261114/PACKING_BURNSIDE.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797770639.104349 / 2
+
+- Research context: 2 is the denominator of the parity-only distance and the numerator coefficient of the full-count gain 2m/6^m. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/136f60116fd73b9b227f1336d041410407e9aad5/research/lagrange-gilbreath-palette-carousel-common-quotient.md).
+- Unrelated archive occurrence: The Collatz first-hit reset uses a trailing run of two to reserve exactly one legal continuation at its terminal forced-even step. [Pinned record](https://github.com/eliottcassidy2000/math/blob/03e37b81aba9a4fe70af5ce2fb12328fa9e95e42/research/collatz-first-hit-endpoint-budget-local-law.md).
+- Shared numeral only; no mathematical relationship is claimed.
