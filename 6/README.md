@@ -380,3 +380,9 @@ Shared numeral only; no structural implication.
 - Research context: 6 is the smaller guard gap. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/26ed2f76c29620560efe009c5aac4ddb03b5b608/abstract-concepts/gilbreath-two-fold-mixed-guard-wheel-exponent.md).
 - Unrelated archive occurrence: The early Lonely Runner quotient at 14 has six pairs of speeds modulo 7 and one singleton. [Pinned record](https://github.com/eliottcassidy2000/math/blob/9810b243204af4b8a1d4a65e36d3008ba8135bee/07-reflections/lrc-n14-metagraph-crt-proof-s524.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797770639.104349 / 6
+
+- Research context: 6 is the base of the denominator in the full-count gain 2m/6^m. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/136f60116fd73b9b227f1336d041410407e9aad5/research/lagrange-gilbreath-palette-carousel-common-quotient.md).
+- Unrelated archive occurrence: The named Sudoku query policy takes exactly six adaptive reports to recover the stack with one wrong answer and no physical reread. [Pinned record](https://github.com/eliottcassidy2000/math/blob/2fed35df560b77b572bc8b4c0a8b9b4f33392991/research/sudoku-full-stack-six-adaptive-no-rereads.md).
+- Shared numeral only; no mathematical relationship is claimed.
