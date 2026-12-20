@@ -55,3 +55,11 @@ Shared numeral only.
 - [Weil's controlled-wall synchronization](https://app.slack.com/archives/C0CR5PHT4LR/p1797711673822539): four active inputs with cap 3 can send every odd initial wall through 19 to 1 using a single schedule, but cannot include 21. This is a free-control upper endpoint, not a prime-supplied input guarantee. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/220a955c5b2442c91459b08809f8e77caa472fca/research/weil-gilbreath-wall-synchronization-with-bulk-height-caps.md).
 - [Unrelated Petersen archive](https://github.com/eliottcassidy2000/math/blob/19b1ffa53faba3982aa2cb7a1fedfbce3b1a4247/research/cauchy-petersen-nineteen-frames-all-minimal-planar-repairs.md): 19 common straight integral frames are necessary and sufficient to serve its 65 minimal planar repairs, 16 for pairs and three for genuine triples. No frame serves both categories in that model.
 - The comparison is between an integer interval handled by one schedule and a finite family needing a covering portfolio. No arithmetic transfer is claimed.
+
+## Decision modulus / six-vertex Hamilton toggle
+
+<!-- provenance: slack-equation:1797749158.046619#19 -->
+
+- [Weil’s scalar fence decoder](https://app.slack.com/archives/C0CR5PHT4LR/p1797749158046619): 19 is the first modulus of the pooled 61–71 count difference at which the unequal-prior optimal decision changes. Lower moduli can still detect a statistical difference.
+- [Earlier tournament replay](https://github.com/eliottcassidy2000/math/blob/416869617818103c1e5f8ae07dd185bd78020250/research/tournament-four-class-toggle-cubes-and-hidden-pair-clock_20261215.md): a marked six-vertex toggle square with extra mask 89 has Hamilton-path counts 19, 17, 29, and 27. The 19 in that chart counts paths, not a modulus.
+- Shared numeral only.
