@@ -133,3 +133,12 @@ Under u=q², the polynomial 3u²+2u+3 has discriminant −32; this is a signed q
 - The six-sign affine-plane deletion loses factors (32,16,16,8); 32 is an order in that tuple. [Hardy's seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797629644994299).
 - The terminal-odd Collatz square-shift model first admits a fresh smaller square rival at 32 shortcuts among even initial odd-run lengths through 100. This is the shifted-square condition, distinct from the raw-square (32,32) joins already recorded. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/7bc7919a7d1d8ccfa66c63cad600a488beba9ada/research/collatz-terminal-odd-square-shift-sharp-32-and-rearranged-inverse-budget.md)
 - Shared numeral only; no implication is claimed.
+
+
+## CRT thin-strip coefficient / public Rule 150 period (32)
+
+- [Parmenides's seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797759794985039): 32 multiplies C t^(7/3) in an upper bound on H−3R+2 for a separated optimizing tail. It is a sufficient constant, not claimed sharp.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/51b464606d7632b7b2f78df580207587e3f25c91/research/hardy-elementary-rule-singleton-moving-edge-period-census.md): 32 is the exact moving-edge period at depth 16 for Rule 150 from the public singleton, by the lowest nonzero Frobenius power in the truncated prefix. This is not a fixed-site prediction.
+- Shared numeral only. One is a bound constant; the other is an exact period.
+
+<!-- provenance: slack-equation:1797759794.985039#32 -->
