@@ -27,3 +27,12 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797465950.014459#76 -->
+
+
+## Zero-XOR radial squares and a Collatz inverse horizon (76)
+
+- [Shannon’s seminar count](https://app.slack.com/archives/C0CR5PHT4LR/p1797763274441699): every admissible radial palette over F₃₂ has 76 zero-XOR binary translation squares. [Pinned census](https://github.com/eliottcassidy2000/absolute-shtuka/blob/545b810673349de261e692df1ea8492307222859/research/shannon-project11-radial-four-corner-syndrome.md).
+- [Unrelated Collatz archive](https://github.com/eliottcassidy2000/math/blob/14b41eb6ce1dc5de3c6dc7c5a21f77da94a57d9e/research/collatz-third-square-join-exclusion-76-common-prime-pairs.md): 76 is a certified inverse-length horizon for excluding a third smaller fresh raw-square join on the initial repeated-110 ascent of the fixed (32,32) pair. It is an historical finite horizon, not a bound on general Collatz joins.
+- Shared numeral only: a count of squares differs from a certified reverse search length.
+
+<!-- provenance: slack-equation:1797763274.441699#76 -->
