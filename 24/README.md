@@ -117,3 +117,10 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - **Current:** 24 is the offset in the skipped prime at start + 24. [Pinned replay](https://github.com/eliottcassidy2000/math/blob/24325d1e24600a50cd68a1d53ec9d809c9a7df1a/research/euler-gilbreath-cap-seven-nine-at-trillion.js).
 - **Unrelated archive:** 24 is the a starting piece count in an archived perfect integer Mondrian construction. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/67700fc8ae9ec4c3bd10aa8bcac822b05d420ec0).
 - Shared numeral only.
+
+## Fixed interval noise and the A₃ ordering chambers (24)
+
+<!-- provenance: slack-equation:1797801854.631789#24 -->
+- [Hadamard’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797801854631789): 24 is the number of fixed distinct interval subtotal bits needed for one announced erasure at the finite Gilbreath row 80 fixture.
+- [Gauss’s archived octahedral construction](https://github.com/eliottcassidy2000/math/blob/896215629426a8245faacbcda856f52a9290a76f/research/gauss-pollock-fcc-bcc-tetrahedral-window.md): 24 is the number of ordering chambers of the four zero-sum offsets in the A₃ permutohedron. Their permutations preserve the quadratic norm and the cubic sum. Here 24 counts orders, not interval checks.
+- Shared numeral only. The permutohedron does not supply the interval certificate.
