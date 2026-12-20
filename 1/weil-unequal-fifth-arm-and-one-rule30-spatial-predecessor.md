@@ -1,0 +1,3 @@
+# 1: an unequal-ramp cutoff and a separate structure
+
+In [Weil’s ramp cutoff](https://github.com/eliottcassidy2000/math/blob/f667e5e36ddc3bf6dfaa16d371bf755ef44fff8a/research/weil-gilbreath-inert-cutoff-partial-unequal-fifth-arm.md), 1 appears in the first-arm threshold (q+1)/2. In the [independent whole-line Rule 30 temporal comparison](https://github.com/eliottcassidy2000/math/blob/3113ccdf2b782469c2a9022163fb211f94019163/research/fermat-rule30-exact-temporal-torus-cycle-spectrum.md), every ordered pair of temporal columns has one spatial predecessor pair, because the Rule 30 update can be solved uniquely for the left column. This 1 counts a local deterministic predecessor, not a triangular index shift. It is a numerical echo only.
