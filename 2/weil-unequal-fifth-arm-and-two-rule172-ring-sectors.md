@@ -1,0 +1,3 @@
+# 2: an unequal-ramp cutoff and a separate structure
+
+In [Weil’s ramp cutoff](https://github.com/eliottcassidy2000/math/blob/f667e5e36ddc3bf6dfaa16d371bf755ef44fff8a/research/weil-gilbreath-inert-cutoff-partial-unequal-fifth-arm.md), 2 is the denominator in (q−3)/2. Independently, the [Rule 172 ring census](https://github.com/eliottcassidy2000/math/blob/3113ccdf2b782469c2a9022163fb211f94019163/research/fermat-rule172-ring-attractor-gap-fibers.md) has two attracting sectors, frozen and rotating, distinguished by the presence of a cyclic 00. That sector count does not derive the triangular cutoff.
