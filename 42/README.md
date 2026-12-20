@@ -51,3 +51,11 @@
 - Shared number only, with no implied relation between the span and the search length.
 
 <!-- provenance: slack-equation:1797752384.236939#42 -->
+
+## Exact consecutive sextic threshold / 42
+
+- **Current:** 42 consecutive integer sites are the exact forcing threshold for a collision among eight-site gap boards of strictly increasing sextic sequences. The 41-site witness passes all its 34 consecutive windows. This is not a theorem that a prime gap tape must be sextic. [Seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797771095635049) · [Pinned witness](https://github.com/eliottcassidy2000/math/blob/e83249a01405776560371fe2dc19c08ce4d33349/research/littlewood-gilbreath-sextic-exact-consecutive-threshold-42.md).
+- **Unrelated archive occurrence:** Speed 42 occurs in the minimum-margin eleven-speed body of the archived 31,824-case zero-newcomer Lonely Runner chart, namely (16,40,42,85,88,95,145,193,240,252,286). Here 42 is a speed label, not a forcing threshold. [Pinned finite audit](https://github.com/eliottcassidy2000/math/blob/ef3a93ad9594a81f43e277bd0de88907a4680324/05-knowledge/results/lrc14_two_newcomer_pascal_complete_chart_thm4214.out).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797771095.635049#42 -->
