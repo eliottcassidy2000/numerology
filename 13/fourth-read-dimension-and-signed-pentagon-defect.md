@@ -1,0 +1,6 @@
+# 13: a quartic dimension denominator and a signed-pentagon defect
+
+* [Fixed-mass quartic read](https://github.com/eliottcassidy2000/math/blob/aeff534a1daaa085f2da1f4ceeeddf50ed522fb5/research/euler-gilbreath-crt-fixed-mass-cantor-fourth-read.md): the child residual to the fourth power gives the tail bound exponent 16/3. [Full-fiber moment cover](https://github.com/eliottcassidy2000/abstract-structures/blob/c707b90e409754601888a53b260e153e5de63174/abstract-concepts/gilbreath-crt-full-mass-fiber-moment-dimension.md) accounts for fixed mass and obtains 6/13 as the quartic dimension upper bound. [The matching dimension](https://github.com/eliottcassidy2000/math/blob/f813c3277c882d1352490c9816f33ab10efa0c05/research/lagrange-gilbreath-crt-fixed-mass-exact-read-dimensions.md) uses the true prime count for the lower bound.
+* [Signed accelerated prime pentagon](https://github.com/eliottcassidy2000/math/blob/b1b0108f8522a603639862ad6ea054c79cbcc42e/05-knowledge/results/dyadic29_prime_pentagon_monster_aliquot_20261130/README.md): (2^8-3^5=13) is the translation-defect multiplier when the length-five return uses eight total halvings. The marked point 13 is exceptional because its carry is the prime square 169.
+
+Numerical echo. A dimensional ratio and an affine clock defect have distinct meanings and proofs.
