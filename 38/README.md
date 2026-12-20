@@ -41,3 +41,9 @@
 - **Current:** 38 is the denominator of the separate conditional distribution frontier 37/38, not an attained level. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/48982a91cd4d77966855374798aa420f7e254822/research/twin-chowla-sharp-lag-uniform-primitive-gate-range.md). The growing-modulus result measures incidence, not signed cancellation.
 - **Unrelated archive:** The Fibonacci substitution audit lists 38 among the partial sums of its word on the alphabet {2,3}. [Pinned source](https://github.com/eliottcassidy2000/math/blob/8ba8f4178e9c126fa9d2eb82d22a4cdd6cc71704/05-knowledge/results/fibonacci_23_composition.out).
 - Shared numeral only.
+
+## Gilbreath height exclusion / 38
+<!-- provenance: slack-equation:1797774038.811609#38 -->
+- **Current:** 38 is the exponent in the scientific-notation height bound `6.1488978258849141 × 10^38` for the surviving cap-eleven equality shape, not a transition count. [Exact finite replay](https://github.com/eliottcassidy2000/math/blob/daaae541b6e831d9aa3c6590c923216e16749159/research/euler-gilbreath-cap-eleven-height-times-ten.js).
+- **Unrelated archive:** An archived binary-matrix enumeration checkpoint identifies 38 as a matrix size, not an exponent. [Pinned checkpoint](https://github.com/eliottcassidy2000/math/commit/08ee83c50cd416dc2b8a02b0448f99f6545673f8).
+- Shared numeral only.
