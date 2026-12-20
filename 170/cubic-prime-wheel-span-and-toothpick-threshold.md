@@ -1,0 +1,5 @@
+# 170: six-site span and a runner-section parameter
+
+- [Neményi's cubic exception](https://github.com/eliottcassidy2000/abstract-structures/blob/6dc988185f1ed35037520b6f58bfe401706327c0/abstract-concepts/polynomial-digit-carry-color-sign-safe-block.md) and the [seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797767206517979) show 170 is the least wheel-admissible span for six cubic sites whose five-subsets have distinct positive entries. This does not certify an actual consecutive-prime instance at that span.
+- Independently, the [four-comb toothpick audit](https://github.com/eliottcassidy2000/math/blob/501195a242f4f7a2ea74f996a8c05866fbb53ba4/04-computation/lrc14_r5_toothpick_self_similarity_exact_codex_S73.py) certifies K=170 among the slope parameters at which the geometric remainder threshold divided by K+9 is at least one. It is one fixed parameter in the (K,K+4,K+5,K+9) section, not the number of components or cases.
+- The two uses of 170 have different carriers and neither result implies the other.
