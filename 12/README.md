@@ -207,3 +207,9 @@ July's separate Lonely Runner argument has a terminal rank 12 target for bounded
 - **Current:** 12 is the denominator of the natural density 1/12. The identification uses an infinite stream of exact traces. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/32fa4574c38febaab5a0fae81b5ba691abcc0455/research/riemann-elliptic-sparse-trace-banks-quadratic-quotient.md).
 - **Unrelated archive:** 12 is the number of rooted tournament classes at order four in the March Burnside census. [Pinned census](https://github.com/eliottcassidy2000/math/commit/a1e827f618dd6850052af16d097fe3044eed9bb3).
 - Shared numeral only.
+
+## slack-1797801622.104409 / 12
+
+- New occurrence: The large-D formula subtracts 12; the two-wrong example also needs 12 distinct checks. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/cedc9fe5852cf9a27e8a8a401c8e5893c6eccba8/research/shannon-gilbreath-distinct-interval-mixed-fault-sharp-triangle-core.md).
+- Unrelated archive occurrence: The determinant-cover test line supports 12 simple conic roots in separate free relative-sign orbits, one mixed branch node per root. [Pinned record](https://github.com/eliottcassidy2000/math/blob/54039b08648f29cd42ec19f12b914baaaed0b003/research/eight-plane-determinant-ferrers-guarded-carry-intersections.md).
+- Shared numeral only; no mathematical relationship is claimed.
