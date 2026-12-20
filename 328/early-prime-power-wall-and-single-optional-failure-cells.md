@@ -1,0 +1,6 @@
+# 328: early-wall histories and single-failure cells
+
+- [All-prime-powers early-wall replay](https://github.com/eliottcassidy2000/math/blob/a0cac6568caff6ce4fddded924e47c09b08005d1/research/hadamard-gilbreath-row174-one-erasure-zero-lookahead.md): over the first 174 odd-prime half-gap arrivals, 328 path/prefix instances are reachable when powers of different prime bases may coexist. Every checked leading apex stays safe.
+- [Earlier exact Haar-deletion ledger](https://github.com/eliottcassidy2000/math/blob/5050c7e1623ff71c0b1c5472530832637caaf69b/05-knowledge/results/lrc14_multideletion_all_newcomers_exact_thm4174.out), accompanying [THM-4174](https://github.com/eliottcassidy2000/math/blob/5050c7e1623ff71c0b1c5472530832637caaf69b/01-canon/theorems/THM-4174-six-deletion-completion-of-divisor-complete-newcomer-haar-transfer.md): of the finite phase cells after cutting the fixed 30-label pool at its walls, 328 pass the anchors but fail exactly one of the 27 optional labels. The separate 3,177 anchor-failing cells are not included.
+
+**Numerical echo.** The first 328 counts growing histories across time, the second counts disjoint phase intervals at a fixed finite threshold. Both make exception classes auditable, but the equality of the counts does not identify their states or transfer either certificate.
