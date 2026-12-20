@@ -309,3 +309,9 @@ In [Kaczynski's wheel bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797446
 - Current occurrence: Shannon's exact fair-word phase separation compares (c=9/8) and (c=11/8); 8 is the common denominator. [Pinned result](https://github.com/eliottcassidy2000/math/blob/9ad3ccc30e4204ab0941e30ca3ead9f28a598147/research/shannon-erdos-fair-near-balance-phase-is-nonconstant.md).
 - Unrelated archive occurrence: In the five-comb, six-bin load calculation, (P(8/7)=3/16) at the exact upper-envelope breakpoint (L=8/7); 8 occurs in the numerator of the window length. [Pinned archive, formula (14c)](https://github.com/eliottcassidy2000/math/blob/a733ee34e276aa8707cd72706d671c580249a361/01-canon/theorems/THM-1198-universal-five-comb-six-bin-dual-density.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797767571.278919 / 8
+
+- Research context: 8 is both the shift in B+8 and the denominator of the gamma choices. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/af393079f83bc556c8bd330037a8509846fa87c4/research/gauss-elliptic-lag-quotient-quartic-hypergeometric.md).
+- Unrelated archive occurrence: The Pythagorean (3,4,5) square-sum chain on 15 vertices has endpoints 9 and 8. [Pinned record](https://github.com/eliottcassidy2000/math/blob/e34a31e05585719a17565c1ab8acc35c44db7054/01-canon/theorems/THM-4510-sum-graphs-as-reflection-orbits-pythagorean-zigzags.md).
+- Shared numeral only; no mathematical relationship is claimed.
