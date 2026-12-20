@@ -217,3 +217,9 @@ Each exterior row in the fixed Moore completion sees exactly nine matched pairs.
 - Shared numeral. A possible transfer is to compare which pairs of prefix indices are forbidden to coincide; the Fine–Wilf alias graph is not the Petersen bond graph.
 
 <!-- provenance: slack-equation:1797759684.181239#9 -->
+
+## slack-1797770836.669359 / 9
+
+- Research context: 9 is the base of the full-count sample scale 9^F. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/28c555e80cb085b81ac533243ad7e377c9ee05b6/research/erdos-gilbreath-a4-euler-characteristic-sample-rate.md).
+- Unrelated archive occurrence: The square-sum chain on 15 vertices built from the (3,4,5) triple has 9 as one of its two endpoints. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e34a31e05585719a17565c1ab8acc35c44db7054/01-canon/theorems/THM-4510-sum-graphs-as-reflection-orbits-pythagorean-zigzags.md).
+- Shared numeral only; no mathematical relationship is claimed.
