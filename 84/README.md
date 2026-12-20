@@ -18,3 +18,10 @@
 - **Current:** 84 is the offset in the skipped prime at start + 84. [Pinned replay](https://github.com/eliottcassidy2000/math/blob/24325d1e24600a50cd68a1d53ec9d809c9a7df1a/research/euler-gilbreath-cap-seven-nine-at-trillion.js).
 - **Unrelated archive:** 84 is the index in the archived tournament enumeration term a(84). [Pinned archive](https://github.com/eliottcassidy2000/math/commit/bcc7ca7d9bf7565a7a75ad24a20bf5c496bedbba).
 - Shared numeral only.
+
+
+## The bridge register and a Kneser graph
+<!-- provenance: slack-equation:1797781345.635289#84 -->
+- [Kaczynski’s bridge replay](https://app.slack.com/archives/C0CR5PHT4LR/p1797781345635289): the first retained minimal isometric register has 84 orders, namely 42 six-name core orders times the two independent tail orders.
+- [Older Petersen–Kneser audit](https://github.com/eliottcassidy2000/math/blob/ae78e8ccefe907d44ce77f3beb993e4cdb2589a8/05-knowledge/results/petersen_kneser_cayley_s116.out): the Kneser graph K(9,3) has 84 three-element subsets as vertices, with adjacency by disjointness.
+- Shared vertex count only. The register’s marked tail flip and the Kneser graph’s nine ground-set labels encode different symmetries.
