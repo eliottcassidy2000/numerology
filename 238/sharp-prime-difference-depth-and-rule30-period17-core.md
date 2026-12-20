@@ -1,0 +1,6 @@
+# 238: prime-difference depth and a Rule 30 component size
+
+- [Actual sixteen-million-gap Gilbreath replay](https://github.com/eliottcassidy2000/math/blob/a5edeb9ec85fbb94cb7ed8d2145299e7eeaeb477/research/weil-gilbreath-sixteen-million-actual-sharp-row238.md): 238 is the first wholly binary row on the data of 16,777,216 consecutive half-gaps from 3. Row 237 still has a value 2. This is an exact result for the prime tape, not a proof about all coarse completions.
+- [Earlier Pell-clock Rule 30 exploration](https://github.com/eliottcassidy2000/math/blob/83461ba9daea23d5a880bb4429a91e30fe1776b1/05-knowledge/results/riemann_rule30_pell_clock_columns_aperiodic_odd_periods_15_17_20261211.md): at temporal period 17, the two-sided temporal-state graph has a **238-state** branched strongly connected component. Time translation acts freely, so its quotient has 238/17=14 states. This is a finite state-graph count, not the automaton's global time period.
+
+**Numerical echo, not a transfer.** The first 238 is a settling depth and the second is a recurrent component size. A comparison worth testing is whether a boundary read can detect when a transient branch becomes irrelevant, but the equality of the two numbers is not evidence for a bound.
