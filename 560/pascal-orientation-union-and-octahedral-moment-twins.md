@@ -1,0 +1,6 @@
+# 560: orientation-blind alternatives and an octahedral twin root
+
+- [Unmarked Pascal certificate](https://github.com/eliottcassidy2000/math/blob/edee49acf8bf1d75434a3b16753dd8faa67d2fa1/research/hardy-gilbreath-pascal-unmarked-orientation-six-seven.md): the lower-triangular and transposed encodings of the low-toggle set have 560 distinct alternative raw words in union, rather than 598 separate encoding instances.
+- [Earlier corrected octahedral chart](https://github.com/eliottcassidy2000/math/blob/5f7fdb97886ab50db33a02908d6b62933c94916f/research/pollock-octahedral-corrected-moment-twins-560-1920.md): 560 is the smallest root in the specified nonzero-product integer-shift chart with seven distinct summands and moving symmetric anchors that admits the equal-moment twin construction. It uses anchor radius 55 and the two triples `(-7,-51,-95)` and `(-17,-19,-105)`. This is not a minimum across all octahedral representations.
+
+**Numerical echo.** One occurrence is a union cardinality and the other is a representation parameter. The first problem keeps two admissible raw references; the second keeps two genuinely different positive decompositions with the same moments. That is a useful comparison of what a certificate must retain, not a transfer of the number 560.
