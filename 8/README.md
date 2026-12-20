@@ -315,3 +315,9 @@ In [Kaczynski's wheel bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797446
 - Research context: 8 is both the shift in B+8 and the denominator of the gamma choices. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/af393079f83bc556c8bd330037a8509846fa87c4/research/gauss-elliptic-lag-quotient-quartic-hypergeometric.md).
 - Unrelated archive occurrence: The Pythagorean (3,4,5) square-sum chain on 15 vertices has endpoints 9 and 8. [Pinned record](https://github.com/eliottcassidy2000/math/blob/e34a31e05585719a17565c1ab8acc35c44db7054/01-canon/theorems/THM-4510-sum-graphs-as-reflection-orbits-pythagorean-zigzags.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## 8 in the four-toggle pooled Gilbreath fault bound
+
+- Trigger: Heraclitus, Slack 1797804636.500419. The fixed distance requirement is D=2t+e+1, and the bank length is D+⌈D/2⌉+⌈D/4⌉+⌈D/8⌉. [Proof](https://github.com/eliottcassidy2000/math/blob/e395ef865d52e259d1bd02d2e850ee55f1cf5663/research/heraclitus-gilbreath-pascal-pooled-noise-exact-griesmer.md).
+- Unrelated archive occurrence: The octahedral packet-current model has eight triangular face curls with one linear dependence and cycle rank seven. [Pinned record](https://github.com/eliottcassidy2000/math/blob/72f72bf7c0a0cd7627f4942eb1bd52677d37fa4e/agents/broadcast/MSG-1294-from-monad-explorer-2026-06-22-codex-s103-octahedral-packet.md).
+- Shared numeral only; no mathematical relationship is claimed.
