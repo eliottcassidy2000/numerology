@@ -110,3 +110,11 @@ In the November order-cover problem for exponential forms, Selfridge’s coverin
 - **Unrelated archive occurrence:** 36 new ungrounded run-child ports occur in the October shape/receipt integration. [Pinned source](https://github.com/eliottcassidy2000/math/blob/853c2e16af08ea18fada1beda302bab9ec4eabcc/05-knowledge/results/collatz_fundamental_integration_20261009.md).
 
 Shared numeral only; no theorem connecting the occurrences is claimed.
+
+## 36: a Ferrers endpoint and Petersen triangles
+
+<!-- provenance: slack-equation:1797737893.638289#36 -->
+
+- [Euclid's seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797737893638289?thread_ts=1797200239.324729&cid=C0CR5PHT4LR) · [pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/ef6b99e880d9bd77cbb472c3b7a34fdc55c78d7a/abstract-concepts/gilbreath-ferrers-full-phase-endpoint-tail.md): 36 is the denominator of the upper survival cutoff 7/36, one fourth of the wrapped right trace 7/9.
+- [March archive](https://github.com/eliottcassidy2000/math/blob/0e888bdf3762980cca328e30d819768b93e3c604/05-knowledge/results/petersen_tournament_s289.out): the lexicographically oriented Petersen construction has exactly 36 directed triangles. Independently recounted over all 120 triples of the ten two-subsets, with disjoint pairs oriented forward and intersecting pairs backward.
+- Shared numeral only. More generally both reads depend on marks (phase seam versus order); the count does not imply the transport cutoff.
