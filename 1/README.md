@@ -919,3 +919,9 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - **Current:** 1 is the ordinate of the marked lift's residue point (2,1). [Pinned ordinary replay](https://github.com/eliottcassidy2000/math/blob/ce4e5296a8165408a14c839f8c5c2974bf5be06a/research/hardy-bsd-ordinary-kernel-stack-good-prime-replay.md).
 - **Unrelated archive:** 1 counts the initial central axis toothpick in the A139250 construction. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e4a5f86d363681e49bbc0bcec921c9142142003b/07-reflections/chirality-toothpicks-and-why-tournament-counts-are-even-one-lefschetz-parity-boxeph-S213.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797801008.094959 / 1
+
+- New occurrence: In the fixed-quota pair-edit bound, 1 is subtracted in the falling-factorial terms r(r−1) and N(N−1). [Pinned proof](https://github.com/eliottcassidy2000/math/blob/f0c0ccfa9e881e715e8fdede4320e778e763da9d/research/euler-selector-finite-poisson-and-edit-transfer.md).
+- Unrelated archive occurrence: An integral straight-line drawing of K₅ has exactly 1 crossing, the minimum by nonplanarity. [Pinned record](https://github.com/eliottcassidy2000/math/blob/8152e811f426b4f681c63c773b1ccbd147817429/research/weil-harborth-kuratowski-petersen-integral-crossings.md).
+- Shared numeral only; no mathematical relationship is claimed.
