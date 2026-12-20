@@ -15,3 +15,9 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797474165.435339#50 -->
+
+## Sharp second-carry span and a degree-57 tournament host
+
+<!-- provenance: slack-equation:1797752988.736119#50 -->
+- [Lagrange’s two actual consecutive-prime windows](https://app.slack.com/archives/C0CR5PHT4LR/p1797752988736119) realize a sharp span of 50 for changing the middle second-carry slot while preserving each upgraded lower ledger and all mod-16 marks. [Global wheel exclusion and attainment](https://github.com/eliottcassidy2000/math/blob/6be6c621e3cf9727fe4e084edc8151fa90a3480b/research/lagrange-gilbreath-depth-seven-second-carry-global-span-50.md).
+- In the unrelated [tournament-product archive](https://github.com/eliottcassidy2000/math/blob/9df946775c6c2dfe661d35379d9f828beb5b4395/05-knowledge/results/moore_tournament_products_5_10_50_20261130/README.md), 50 is the number of vertices of a marked strong tournament serving as a host for an integer quotient candidate for degree 57. It does not construct a degree-57 Moore graph. This is a finite address count, not a prime span.
