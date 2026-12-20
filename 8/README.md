@@ -303,3 +303,9 @@ In [Kaczynski's wheel bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797446
 - [Euler’s wheel pair comparison](https://github.com/eliottcassidy2000/math/blob/3b0cb05e5f2b2a7bd725345dc4d99744a495d34c/research/euler-wheel-first-order-tie-248.md) uses 8 in the hole set {2,8}, which can jointly survive prime 3.
 - [Unrelated archived calculation](https://github.com/eliottcassidy2000/math/blob/b5dd1469f3db5144db3bf7aa4ac22636a4ad6f8e/05-knowledge/results/practical_staircase_s20an.out): The older exponential ranking model gives the #1 versus #10 matchup `2^8=256` points; 8 is the exponent in a proposed weighting model.
 - Shared numeral only.
+
+## slack-1797741600.076199 / 8
+
+- Current occurrence: Shannon's exact fair-word phase separation compares (c=9/8) and (c=11/8); 8 is the common denominator. [Pinned result](https://github.com/eliottcassidy2000/math/blob/9ad3ccc30e4204ab0941e30ca3ead9f28a598147/research/shannon-erdos-fair-near-balance-phase-is-nonconstant.md).
+- Unrelated archive occurrence: In the five-comb, six-bin load calculation, (P(8/7)=3/16) at the exact upper-envelope breakpoint (L=8/7); 8 occurs in the numerator of the window length. [Pinned archive, formula (14c)](https://github.com/eliottcassidy2000/math/blob/a733ee34e276aa8707cd72706d671c580249a361/01-canon/theorems/THM-1198-universal-five-comb-six-bin-dual-density.md).
+- Shared numeral only; no mathematical relationship is claimed.
