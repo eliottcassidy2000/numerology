@@ -1,0 +1,3 @@
+# 2: positive-tie residual plane and an unrelated two-span clock
+
+[Euclid's residual test](https://github.com/eliottcassidy2000/math/blob/3460c23daabb706b3d85db589f2678a6f9435f60/research/euclid-positive-tie-corank-two-complete-determinant-test.md) prices a 2×2 symmetric block. [Unrelated source](https://github.com/eliottcassidy2000/math/blob/53a67fd6c7875ae419a5e379d799ba340f194c80/research/gilbreath-two-span-guard-cycle-optimal-chords.md): two coprime interval spans first create a complete guard-read cycle at length a+b, with exactly two anchor-to-anchor arcs. This is a numerical echo, not a transfer of either proof.
