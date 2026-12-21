@@ -77,3 +77,10 @@
 - [Neményi’s limit law](https://app.slack.com/archives/C0CR5PHT4LR/p1797812236403049) gives limiting target-width fraction 1/40 above scaled location 10 in the reciprocal Pell menu. This is geometric width, not a frequency of actual Pell hits.
 - [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/cf3b2a02a8c1ebea6b65ef7618807b2ad57a7706/research/fermat-square-sum-odd-shell-primes-degree-25-euler-clock.md): the reflected square-sum bracket is 23/40=(25−2)/(2(9+11)), one side of the 3–4–5 carrier’s rational seam.
 - Shared denominator only: one is Pareto mass evaluated at 10, the other is a normalized boundary mark.
+
+## Uniform fault distance and a pinned tetrahedral index
+
+<!-- provenance: slack-equation:1797845080.064339#40 -->
+
+- [Kaczynski’s row-155 bank](https://app.slack.com/archives/C0CR5PHT4LR/p1797845080064339) realizes uniform pairwise distance 40 with 76 balanced physical XOR reads. [Pinned certificate](https://github.com/eliottcassidy2000/math/blob/093e4a558ae30041fb5c7ab8b9cc1a9090c1ae0b/research/gilbreath-row155-uniform-period-40-exact-76-physical-reads.md).
+- Unrelated archive occurrence: 40 is one of the five shifted tetrahedral indices (40,58,64,72,91) at centered cube target 65³. The indices sum to 5·65 and the pinned index is 64. [Pinned exact census](https://github.com/eliottcassidy2000/math/blob/8d5533c1e766c16aa4c079b907314ca8111f49f9/research/pollock-pinned-cubes-unique-unit-direction-exact-census.md). Shared numeral only; not a global Pollock construction.
