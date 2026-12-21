@@ -1,0 +1,3 @@
+# 9: finite-field tensor equivalence and a separate occurrence
+
+[Hardy's note](https://github.com/eliottcassidy2000/math/blob/fa7b964955b3189b0e1ca9a80beffe655ace4444/research/hardy-elliptic-nine-point-tournament-tensor-field-classification.md) gives identical multiplication tensors for the two point groups exactly at q ≡ ±1 mod 9. [Unrelated source](https://github.com/eliottcassidy2000/math/blob/329b0c1fb0e15599065d8e90e43b14b980f0106f/05-knowledge/results/pollock_octahedral_nine_dyadic_20261201/README.md): an asymmetric-center dyadic construction yields a nine-octahedral-number bound for all nonnegative integers, weaker than the seven-term Pollock target. The numerical echo does not transfer the proof.
