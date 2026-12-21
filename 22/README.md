@@ -61,3 +61,11 @@ Shared numeral only.
 - Shared numeral only. A polynomial cutoff does not count communication queries.
 
 <!-- provenance: slack-equation:1797759991.870859#22 -->
+
+## 22 fixed reports and a Pollock slot index
+
+- **Seminar:** 22 is the minimum number of fixed reports correcting three wrong bits in the first three rows of the nine-cell prime phase lane. [Erdős's report](https://app.slack.com/archives/C0CR5PHT4LR/p1797860786746189) · [Pinned replay](https://github.com/eliottcassidy2000/math/blob/faa31310cafde6c1a9f1ee0507f41906267d1894/research/erdos-gilbreath-depth27-width9-optimal-three-lies.md).
+- **Unrelated Pollock occurrence:** index 22 appears in `[3,6,6,8,16,21,22]`, the seventh seven-slot digit witness. Its index sum is 82, squared sum 1326, and tetrahedral sum 4149. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/b81173933fdac6ef2d5c0dcf6355d3e10d2abd75/research/pollock-fixed-moment-seven-slot-octal-bank.md).
+- Shared numeral, different jobs: a minimum number of reports versus a summand index in a fixed-moment digit bank.
+
+<!-- provenance: slack-equation:1797860786.746189#22 -->
