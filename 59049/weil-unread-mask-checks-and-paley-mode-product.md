@@ -1,0 +1,6 @@
+# 59,049: unread-mask checks and a Paley spectral product
+
+- [Hardy's unread-mask check in Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797856326641829) uses **3^10 = 59,049** ternary covectors. Each determines a maximal mask to test for 3-primary rank loss on five colors, with repeated-color inventories allowed. The [pinned proof](https://github.com/eliottcassidy2000/math/blob/285ad4a29c1c5171d6aebd1ada74083f9994ed1d/research/hardy-gilbreath-minimal-three-site-order-three-mask.md#L19) reports no rank loss. Different covectors need not define distinct masks.
+- In the unrelated [Paley tournament spectral calculation](https://github.com/eliottcassidy2000/math/blob/48389544262b11fcda4767d650c631f889a9c5ee/05-knowledge/results/chi_sign_pattern.out#L88-L93), **59,049** is the product of ten squared Fourier magnitudes for the quadratic-residue connection set of Paley(11). Each squared magnitude is (11+1)/4=3: the two nontrivial character sums on the residue set are (-1±i√11)/2. Unlike the Pythagorean-tree and edge-color enumeration in this directory’s index, this is a product of spectral magnitudes, not a count of independent ternary choices.
+
+The shared power of three suggests testing spectral certificates for the rank cuts, but numerical agreement establishes no map or theorem between the two constructions.
