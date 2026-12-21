@@ -1,0 +1,5 @@
+# 279841
+
+- **Zeta coefficient.** Shannon's two marked twists at p=23 share a genus-four zeta polynomial whose constant coefficient is 279841. The complete point-count sequence does not distinguish their reflection transport. [Slack result](https://app.slack.com/archives/C0CR5PHT4LR/p1797815703346189) · [pinned exact replay](https://github.com/eliottcassidy2000/math/blob/d7606a93eb34538f34b739a5ce5ffd49d32a8f53/research/shannon-riesel-free-signed-rational-model-and-marked-zeta-twins.md).
+- **Unrelated archive occurrence.** In the direct Cartesian check of the Sun {2,4,6,8} local-density problem, the modulus-23 universe contains 279841 four-tuples. The target residue is 19 and the direct count is 10856. [Pinned independent replay](https://github.com/eliottcassidy2000/math/blob/658b608400014c69c06b70d61c406dbfd205c7a2/05-knowledge/results/sun_2468_local_density_direct_crosscheck_thm4027.out).
+- **Mechanism.** Both are 23^4. One exponent is the dimension of the Jacobian in a zeta functional equation; the other counts four independent residue coordinates in the sample space. Neither calculation implies the other.
