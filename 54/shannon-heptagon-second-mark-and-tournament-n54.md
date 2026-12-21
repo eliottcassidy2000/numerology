@@ -1,0 +1,5 @@
+# 54: path completions and tournament enumeration
+
+* Structural occurrence (conditional Moore-57): for a marked same-shore pair x,y and one of its 56 three-edge paths, imposing any of four allowed second repeated-shore pairs leaves exactly 54 heptagon completions. The same number counts length-three paths between nonadjacent distinct-shore leaves. [Proof](https://github.com/eliottcassidy2000/math/blob/a3a848935a4d44d63f6c58b891ac3b477e0da648/research/shannon-moore-seventh-moment-1754-ties.md).
+* Independent archive occurrence: [verified A000568 at n=54](https://github.com/eliottcassidy2000/math/blob/b0ca420ec51a61f5ffc713147efa789876602306/04-computation/a000568_n54_verified.txt). Here 54 is a tournament order, not the path count; no equality of the constructions is claimed.
+* Possible common language: count edge-orbits of permutations by marked cycle-length gcd in the tournament index, and count collisions of shore labels by marked pairs in the Moore index. Both use an identity-orbit contribution plus a correction for repeated comparisons. This is a route for a structural dictionary, not a proof of either conjecture.
