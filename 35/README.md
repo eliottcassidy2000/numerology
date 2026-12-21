@@ -39,3 +39,9 @@ In the October linear-forest cluster audit, 35 is the order of the regular circu
 
 - **Module occurrence:** The size-five entry in the contextual mod-32 difference tuple (1,1,3,5,35,64,128) is 35. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797599771033419) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/b60fb17be9d85b9f4f8e7cd9c56ed1eb9abfa673/research/tournament-module-mod32-single-pair-saturation-all-sizes.md).
 - **Unrelated archive occurrence:** The AP84 computation splits its floor count modulo 35. It is a modulus, not a number of tournaments. [Pinned archive](https://github.com/eliottcassidy2000/math/commit/c2969b5e503af56c360a83167def2eae6448da9d).
+
+## Fresh-rectangle candidates and a digraph-by-arc-count census
+
+<!-- provenance: slack-equation:1797837919.026659#35 -->
+- **Seminar:** 35 distinct maximal candidate rectangles cover the search space for the mixed 14-port seam, where a width-nine replacement needs at least five fresh states. [Slack report](https://app.slack.com/archives/C0CR5PHT4LR/p1797837919026659) · [Pinned search](https://github.com/eliottcassidy2000/math/blob/1f7faf09c5fe825887d3daf3ca505e40e4900d0f/research/shannon-gilbreath-hybrid-cut-five-fresh-states-and-copying.md).
+- **Unrelated archive:** 35 is the final vertex order in the A052283 digraph census, a table indexed jointly by number of vertices and number of arcs. This is not the one-variable tournament order-35 enumeration already indexed here. [Pinned output](https://github.com/eliottcassidy2000/math/blob/a915abe5e83aebbb50c4436a05e11d2369a21efd/05-knowledge/results/a052283_n35.out).
