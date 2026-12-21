@@ -15,3 +15,9 @@ The shared integer is coincidental: it specifies a torsion modulus in one proble
 - Seminar occurrence: 125 of the rank-two marks kill the extra stabilizer. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797216265980549).
 - Unrelated archive occurrence: Modulus 125 detects a local obstruction in a fixed-coefficient Pollock rail. [Pinned source](https://github.com/eliottcassidy2000/math/commit/ca2aeb7dc5c3fa72939e288980b691ac72fcb476).
 - Shared numeral only.
+
+## Deep Moore sum channel and terminal Collatz powers
+
+- Seminar occurrence: the Moore eigenlattice gluing has one order-125 channel; the shell contrast reads it modulo 125. [Seminar post](https://app.slack.com/archives/C0CR5PHT4LR/p1797878351318569) · [Pinned atlas proof](https://github.com/eliottcassidy2000/abstract-structures/blob/c76d965b7a106b3191bcaa7a1a3d9b65d1000511/concepts/marked-path-jet-comparison/moore-radial-five-adic-three-level-gluing.md).
+- Unrelated archived occurrence: in the Collatz terminal family 125^j, the second iterate is (3·125^j+1)/4. The finite parity word is a bijective encoding of j modulo the corresponding power of two. [Pinned exponent compiler](https://github.com/eliottcassidy2000/math/blob/b57f09e2b377c59d160473b20e33d8d4333ab6dc/05-knowledge/results/digit_125_nested_105_20261018q.md#2-every-finite-tail-itinerary-occurs-among-the-terminal-powers).
+- Shared numeral only; a five-adic quotient order is not a radix family base.
