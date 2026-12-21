@@ -1602,3 +1602,9 @@ Shared numeral only.
 - Trigger: Heraclitus, Slack 1797804636.500419. The fixed distance requirement is D=2t+e+1, and the bank length is D+⌈D/2⌉+⌈D/4⌉+⌈D/8⌉. [Proof](https://github.com/eliottcassidy2000/math/blob/e395ef865d52e259d1bd02d2e850ee55f1cf5663/research/heraclitus-gilbreath-pascal-pooled-noise-exact-griesmer.md).
 - Unrelated archive occurrence: The width of the closed Singer-ordered Legendre frieze strip is p−2. [Pinned record](https://github.com/eliottcassidy2000/math/blob/096df1601dbeb58f09e5453c0204d38eb822a64b/01-canon/theorems/THM-4602-tournaments-as-chirotopes-pfaffian-criterion-and-legendre-frieze-strips.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797833880.382689 / 2
+
+- [Seminar result](https://github.com/eliottcassidy2000/math/blob/6c8b82dfb22ece8232a8c462722401af35cd7ee1/research/riemann-gilbreath-dyadic-prime-ending-chord-tensor.md): 2 is the base in the driver-band length L=2^m.
+- [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/592c834232ac576dcfb1844008c7c9c688f62b10/05-knowledge/results/fib_lucas_primes_s90bo.out): 2 is the degree of the terms in the Pell relation x²−5y²=−4 for the Lucas and Fibonacci values at an odd prime index.
+- Shared numeral only.
