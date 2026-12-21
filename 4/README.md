@@ -624,3 +624,9 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - Trigger: Heraclitus, Slack 1797804636.500419. The fixed distance requirement is D=2t+e+1, and the bank length is D+⌈D/2⌉+⌈D/4⌉+⌈D/8⌉. [Proof](https://github.com/eliottcassidy2000/math/blob/e395ef865d52e259d1bd02d2e850ee55f1cf5663/research/heraclitus-gilbreath-pascal-pooled-noise-exact-griesmer.md).
 - Unrelated archive occurrence: The Legendre pattern is a tournament when p≡3 (mod 4), because χ(−1)=−1. [Pinned record](https://github.com/eliottcassidy2000/math/blob/096df1601dbeb58f09e5453c0204d38eb822a64b/01-canon/theorems/THM-4602-tournaments-as-chirotopes-pfaffian-criterion-and-legendre-frieze-strips.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797833985.149729 / 4
+
+- [Seminar result](https://github.com/eliottcassidy2000/math/blob/fd9f76542737f6c0c1a43afef2679891eca8fd82/research/gauss-gilbreath-dyadic-chord-sharp-fault-budgets.md): Gauss's sharp dyadic ending-comparison bounds apply at h≥4.
+- [Unrelated archived calculation](https://github.com/eliottcassidy2000/math/blob/03e5684d45c69867ab28738b3c9d6b5d6ebcbba1/01-canon/theorems/THM-3515-ufull-all-role-endpoint-weighted-tree-spectral-closure-in-b1.md): Four vertices form each of the two K4 blocks in an older weighted spanning-tree factorization.
+- Shared numeral only.
