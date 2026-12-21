@@ -100,3 +100,10 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - Seminar occurrence: 31 is the prime modulus p=31 where binary crown factors survive but no binary opposite shore lifts. [Public proof](https://github.com/eliottcassidy2000/math/blob/aad17c5b5700a53d9a1f6fe9cc28e79124e338da/research/gilbreath-cyclic-exact-two-crown-prime-obstructions-through31.md).
 - Unrelated archive occurrence: The joint conic test excludes common-seed pairs of raw-square Collatz joins with maximum shortcut length 31; length 32 is attained. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2dc1d96702eca8e0ec4f410a42c924de44a90010/research/collatz-shared-square-joins-sharp-31-32-pell-witness.md).
 - Shared numeral only; no mathematical implication is claimed.
+
+## Equal orbit caps and a moving octahedral anchor
+
+<!-- provenance: slack-equation:1797841438.666579#31 -->
+
+- On [Gauss’s 31-clock](https://app.slack.com/archives/C0CR5PHT4LR/p1797841438666579), 15 equal caps have no common split though any 14 do. Thirty-one is the clock size, not the number of caps. [Exact construction](https://github.com/eliottcassidy2000/math/blob/d38f37373133dad10b651065442ae15456969b2a/research/gauss-arithmetic-tensor-orbit-budgets-unbounded-helly.md).
+- Unrelated: At central index 160 a positive seven-octahedra seed has marked offsets (x,y,s)=(31,1,1) and frozen z=10. It anchors an exact quadratic family with moving radius. [Pinned construction](https://github.com/eliottcassidy2000/math/blob/e0eb2c05a8ff39fa87c281afc9828a1666fa9053/research/cauchy-pollock-octahedral-quadratic-parameter-moving-radius.md). Shared numeral only; this is not an arbitrary-target Pollock theorem.
