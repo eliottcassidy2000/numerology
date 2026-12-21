@@ -14,3 +14,10 @@ The cyclotomic seam replay computes ideal Smith exponents in a quotient modulo 2
 - [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797481893316989): 256 is the next forced moving Rule 30 period, and also the number of physical extremal histories per fixed defect phase.
 - [Separate archive](https://github.com/eliottcassidy2000/math/commit/2e1e3c8fe4c225fe6ec0a9f95c52dbbd0f72bfd6): 256 is the sharp minimum modulus for five actual odd-slip moment reads.
 - Shared numeral only.
+
+
+## 256: crown torsion and a tournament tail cap
+<!-- provenance: slack-equation:1797852944.275699#256 -->
+
+- In [Hadamard's eight-crown calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797852944275699?thread_ts=1797817060.463559&cid=C0CR5PHT4LR), 256=2⁸ is both the binary rank of the marked tensor and its largest integral Smith factor; these two invariants separate upon forgetting the sites.
+- In the [earlier tournament graft recovery atlas](https://github.com/eliottcassidy2000/math/blob/5b5af2de68a80dd9ca4dc01191fc000e83f9b6c0/05-knowledge/results/chanpak_five_core_bridges_20261110/history/RECOVERY.md), 256 is the coefficient in the upper bound 256 C⁴ on candidate tails once the neutral initial loop is removed at fixed even C. It bounds a search space, rather than asserting an attained count or an algebraic invariant. Shared numeral only.
