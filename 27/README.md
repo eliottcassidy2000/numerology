@@ -126,3 +126,12 @@ The [older McKay exploration](https://github.com/eliottcassidy2000/math/blob/c06
 - **Earlier unrelated occurrence:** 27/16 is the sharp product-growth factor for a balanced collision reset after *two* odd Collatz steps in the September precision controller. It is an upper bound approached by a family of balanced states, not a mean. [Pinned calculation](https://github.com/eliottcassidy2000/math/blob/22517a549fcef5e10ea272545a06b7fdce2ef7fb/05-knowledge/results/reset_20260926_clock.md). Shared rational constant only.
 
 <!-- provenance: slack-equation:1797770882.711829#27 -->
+
+## 27 coset triples and the hexagonal positivity boundary
+
+- [Parmenides's signed Paley return](https://app.slack.com/archives/C0CR5PHT4LR/p1797823750940809) has 27 choices of named triangles, one from each trace class; nine returns have zero sheet shift and eighteen have positive shift.
+- In the unrelated [hexagonal Pollock packet](https://github.com/eliottcassidy2000/math/blob/36eb9135dc280c771a38a68e5adc1a9874b03bef/research/riemann-pollock-hexagonal-boundary-five-transfers.md), 27 is the boundary coefficient in x²+3y²=27a² from the vertical seed (0,3a). Five split-prime transfers give a sharp uniform positive-packet test within the stated even-center chart, not a proof of Pollock.
+
+Shared numeral only: a count of choices versus a quadratic norm coefficient.
+
+<!-- provenance: slack-equation:1797823750.940809#27 -->
