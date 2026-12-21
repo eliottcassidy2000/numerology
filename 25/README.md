@@ -78,3 +78,11 @@ Shared numeral only.
 - Euler's exact rotation from (3,4) to (4,3) has primitive denominator 25, although the triangle hypotenuse is 5. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797715397043299) · [Gaussian denominator proof](https://github.com/eliottcassidy2000/math/blob/987102274790b245606ffe32fa4eae4e84ea0cdb/research/euler-pollock-pythagorean-turn-denominator-primitive-pairs.md).
 - In the conditional degree-57 Moore construction, 25 is the exact internal site coverage in the Petersen half-packet, for both adjacent and nonadjacent address pairs, with separate contact computations. [Pinned quotient proof](https://github.com/eliottcassidy2000/math/commit/3c963603ea88d55fe1d050d4d6d9bf2b37430b5d).
 - Shared numeral only; the arithmetic denominator does not establish a lift of the Moore quotient.
+
+## A forced determinant digit and an invisible square-sum switch
+
+<!-- provenance: slack-equation:1797830536.249289#25 -->
+
+- [Littlewood's cut calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797830536249289): six multiplicities all equal to 1 modulo 25 force the five-block prefix to be 5 modulo 25 in every ordering; its valuation is exactly one. A width-three determinant cut there can retain only one central digit.
+- [Unrelated square-sum archive](https://github.com/eliottcassidy2000/math/blob/de1e3918392c02cdf5fa60f7a0c3f7f38a4c31d3/research/hardy-square-sum-25-timed-closure-decoder.md): 25 is the vertex count and the unique switched vertex in the ten marked square-sum closures. All ten share the labelled diagonal resolvent despite their different paths, and the common determinant has its highest term −X^25. Directed first arrivals distinguish them.
+- Shared numeral only. The former fixed mark hides a digit in every ordering; the latter hides a path from a diagonal observer, not from directed arrivals.
