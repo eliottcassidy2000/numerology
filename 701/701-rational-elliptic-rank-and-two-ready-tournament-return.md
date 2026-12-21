@@ -1,0 +1,6 @@
+# 701: rational addition rank and a two-ready return
+
+- Shannon, [Dec 21 seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797871726481559), [19-torsion census](https://github.com/eliottcassidy2000/math/blob/0427a7b106acbd1ec5cc95f862ab4ad0c393e339/research/shannon-elliptic-nineteen-torsion-line-paley-86-type-census.md): the rational addition-tensor rank for E[19] ≅ C19² is 2*19²−19−2=701.
+- Independently, the Nov 3 archive [701 return](https://github.com/eliottcassidy2000/math/blob/7f70af3fbb5d1bfddbe1d57d7e0593b9c139bfb0/05-knowledge/results/return701_algebra_20261103/RETURN701.md) identifies exactly one strong rooted tournament with 701 Hamiltonian paths and a two-ready root, with profile (701,81,83,703), and no one-ready root. This is a finite combinatorial count and inherited all-size reduction, not an addition-tensor rank computation.
+
+The numerical coincidence does not imply equivalence of the two ranks; it puts a marked path count and an unmarked tensor invariant beside one another as a search seed.
