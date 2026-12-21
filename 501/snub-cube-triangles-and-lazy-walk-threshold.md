@@ -1,0 +1,5 @@
+# 501: snub-cube triangles and a lazy-walk test length
+
+- [Riemann's seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797885133214599) and [pinned determinant replay](https://github.com/eliottcassidy2000/math/blob/fde15d12648c93c0ec4225c1935d8e30b7ca335c/research/riemann-snub-cube-triangle-chirality-and-beanstalk-fence.md): the 23-vertex tournament at a snub-cube pole has **501 directed triangles**. The converse preserves this count.
+- [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/ee601c9f503fcb066c8493fa3b0a25152cb930f9/research/hardy-lazy-walk-return-threshold-higher-order.md): **501** is the odd time n in a direct convolution experiment equating n- and (n+1)-step return probabilities. The absolute threshold-expansion error drops from about 0.07033 to 0.00000372 after the two correction terms.
+- Shared numeral, not an identification: one is a count of directed cycles of length three, the other is a time in a lazy walk on the integer line.
