@@ -1,0 +1,6 @@
+# 150,994,944: a primitive packing and a Hankel minor
+
+- [The wheel-1155 computation](https://github.com/eliottcassidy2000/abstract-structures/blob/fe5a9ce49bd930b8f429fb1bf6a15c2a7eaf5164/concepts/marked-path-jet-comparison/gilbreath-wheel1155-primitive-span30-jumps.md) gives 150,994,944 as the largest fiber product at primitive cutoffs 21–27 in the fixed span-625 frame. Its maximizers can use sixteen binary, two ternary and four quaternary pieces.
+- The older [two-feedback Hamiltonian-series computation](https://github.com/eliottcassidy2000/math/blob/7801e32aea675a8e2aec1b11bcf4a8a817532ba5/05-knowledge/results/square_sum_spectrum_overnight_20261030/minimal_feedback.out#L1-L3) reports 150,994,944 as the determinant of its chosen Hankel minor, of order 17. The later [integral feedback check](https://github.com/eliottcassidy2000/math/blob/7801e32aea675a8e2aec1b11bcf4a8a817532ba5/05-knowledge/results/square_sum_spectrum_overnight_20261030/integral_feedback.out) records the same integer as the old lattice index; allowing another reachable row halves that index.
+
+**Numerical echo only.** One count multiplies local path multiplicities; the other is an integer determinant and lattice index, with separate linear constraints.
