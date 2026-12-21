@@ -1,0 +1,5 @@
+# 2240: a fault-bank ceiling and one projective return class
+
+- [Weil's row-155 four-pair capacity certificate](https://github.com/eliottcassidy2000/math/blob/785a89b5639578f3c3b94db4f4fc370a5ae8b612/research/weil-gilbreath-row155-distinct-uniform-four-pair-capacity.md) gives 2240 as the largest multiple of 40 below the exact fractional equal-distance ceiling 2260. It is an integer upper bound, not a realized bank.
+- [Earlier degree-57 Moore pentagon-overlap ledger](https://github.com/eliottcassidy2000/math/blob/8d5533c1e766c16aa4c079b907314ca8111f49f9/05-knowledge/results/moore_pentagon_overlap_gewirtz_trace_20261204/README.md) counts 2240 correlations of cycle type one 2-cycle and nine 6-cycles on the hyperoval action in its derangement table. Their trace on the specified quotient is −2. This is a class count for a local palette, not a graph existence result.
+- **Numerical echo only.** Both arguments retain types rather than flattening to totals; the counting spaces and the roles of 2240 are different.
