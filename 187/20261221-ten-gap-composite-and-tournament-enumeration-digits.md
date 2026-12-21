@@ -1,0 +1,3 @@
+# 187: fourth wheel guard and tournament enumeration
+
+The [ten-gap span certificate](https://github.com/eliottcassidy2000/math/blob/f09b6bc6fc4aa30db281cb001ecf146673a3450e/research/shannon-gilbreath-ten-gap-span-sharp-317-fourth-wheel.md) has a pinned bad early tape whose only composite endpoints are 169=13² and 187=11×17. On the multiplicative side either 11 or17 vetoes 187. An unrelated [verified A000568 order40 output](https://github.com/eliottcassidy2000/math/blob/ab631226476ecfc0c64d11d52c063f2abd097745/04-computation/a000568_n40_verified.txt) has exactly 187 decimal digits (unlabelled tournament count). The shared number is a composite value in one report and a decimal size in the other; no structural equivalence asserted.
