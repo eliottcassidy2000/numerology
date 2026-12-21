@@ -333,3 +333,8 @@ In [Kaczynski's wheel bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797446
 - [Seminar result](https://github.com/eliottcassidy2000/math/blob/6c8b82dfb22ece8232a8c462722401af35cd7ee1/research/riemann-gilbreath-dyadic-prime-ending-chord-tensor.md): Riemann's finite comparison checked every binary ending word at L=8.
 - [Unrelated archived calculation](https://github.com/eliottcassidy2000/math/blob/03e5684d45c69867ab28738b3c9d6b5d6ebcbba1/05-knowledge/results/formal_group_s90as.out): For the older rational formal-group example, [8](1/3)=255/257; 8 counts the doubling stages.
 - Shared numeral only.
+
+## MRB affine wrap threshold and the signed Keller renewal norm
+- Seminar occurrence: the finite MRB radical normal closures have a nonsplit affine transport sequence starting at N=8. [Seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797877907309069) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/265b23922a825f531080a9ee16f57058c1a4d483/research/shannon-mrb-full-normal-closure-dyadic-four-phase-wrap.md).
+- Unrelated archive occurrence: the Keller renewal multiplier (5+√57)/2 has signed norm −8, giving the exact norm grading of its Pell packet orbit. [Pinned derivation](https://github.com/eliottcassidy2000/math/blob/5da4cc3a7bd465232cb4996ccaf4b751e2d5767b/07-reflections/keller-renewal-pell57-spinor-pythagorean-plane-codex-20260816.md).
+- Shared numeral magnitude only: a field entrance threshold and a signed quadratic norm are different invariants.
