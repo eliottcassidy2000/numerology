@@ -194,3 +194,9 @@ Unrelated occurrence: The corrected circulant chart at n = 13 uses step set {1,2
 - **Current:** 13 is the modulus in p ≡ 5 mod 13. The identification uses an infinite stream of exact traces. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/32fa4574c38febaab5a0fae81b5ba691abcc0455/research/riemann-elliptic-sparse-trace-banks-quadratic-quotient.md).
 - **Unrelated archive:** 13 is the evaluation at 2 of the order-four tournament metagraph independence polynomial. [Pinned census](https://github.com/eliottcassidy2000/math/commit/78069e5df131424dc67258885ced4192647b27cb).
 - Shared numeral only.
+
+## slack-1797819510.876259 / 13
+
+- **Seminar occurrence:** 13 forced eight-gap blocks enter the pooled quartic/quintic test for the isolated normalized apex at 3,977. At the actual residue labels the sharp synthetic half-gap cap is 3,506; this is not a consecutive-prime construction. [Slack note](https://app.slack.com/archives/C0CR5PHT4LR/p1797819510876259) · [Proof](https://github.com/eliottcassidy2000/abstract-structures/commit/642592b10afb0568f9293dcd9f9f3d4528b7d066).
+- **Unrelated archive:** 13 installed weights is the exact minimum for a single horizontal cyclic Rule 30–Nim bottom-field bank resistant to two fixed row erasures at all dyadic widths. The archived experiment uses independent rows, not a single-seed orbit. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/hardy_rule30_nim_universal_subfield_row_erasure_frontier_20261211.md).
+- Shared numeral, not a transfer of the prime-gap claim to the row bank.
