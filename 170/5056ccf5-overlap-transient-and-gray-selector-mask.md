@@ -1,0 +1,4 @@
+# 170: overlap transient and marked tournament XOR mask
+
+- **Formal Gilbreath parity overlap:** at cap 46, one explicit reverse word produces a 170-step transient to zero in widths 93 and 94. This is a lower-bound witness, not maximality, and uses a formal tape rather than consecutive primes. [Witness and projection replay](https://github.com/eliottcassidy2000/math/blob/5056ccf5787326bee704a44902e09bc070267af9/research/cauchy-gilbreath-width93-and94-170-step-sparse-transient.md).
+- **Gray selector:** in the marked tournament Gray-selector state dictionary, one named arc flip acts as bitwise XOR with 170 (binary 10101010), preserving the three phase bits. This is an eight-bit mask, not a path length or a canonical unmarked relabeling invariant. [Exact selector state dictionary](https://github.com/eliottcassidy2000/math/blob/03e5684d45c69867ab28738b3c9d6b5d6ebcbba1/05-knowledge/results/gray_selector_recursion_20261018e.md).
