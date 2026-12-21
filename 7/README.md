@@ -310,3 +310,9 @@ In the November tournament archive, seven is the number of vertices scanned: the
 - **Current:** 7 occurs in the identity 1 − (1/2 + 1/3 + 1/7) = 1/42, cited with the finite veto-bank experiment. [Pinned source](https://github.com/eliottcassidy2000/math/commit/b1beaba755dbad891e2ad28e1a9e372257635a0e).
 - **Unrelated archive:** 7 is the number of Fano lines in a comparison with the self-converse backbone. [Pinned checkpoint](https://github.com/eliottcassidy2000/math/commit/afb007856ee2a38861d8f2e2209dac1788488929).
 - Shared numeral only.
+
+## slack-1797819172.766239 / 7
+
+- **Seminar occurrence:** In Kaczynski’s repeated-rank automorphism tower, `ker j₁=⟨u,z⟩⊕T` has dimension **7** at the four-copy stage; only a two-dimensional plane is fixed by the middle action. [Slack result](https://app.slack.com/archives/C0CR5PHT4LR/p1797819172766239) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/11e9182dee722d09fda17ed39855ee76c641430d/research/automorphism-tower-kernel-full-center-and-characteristic-x-seam.md).
+- **Unrelated archive occurrence:** **7** installed weights are necessary and sufficient in the zero-erasure bottom-field row bank across dyadic cyclic widths. The width-eight lower witness and all-width upper test concern one pass on independently uniform rows, not a single-seed orbit. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/hardy_rule30_nim_universal_subfield_row_erasure_frontier_20261211.md).
+- Shared numeral, not an identification of the two banks.
