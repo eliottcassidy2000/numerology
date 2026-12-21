@@ -229,3 +229,10 @@ Each exterior row in the fixed Moore completion sees exactly nine matched pairs.
 - New occurrence: The middle formula holds up to D=9, giving 9 distinct checks in the one-wrong-plus-one-erased example. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/cedc9fe5852cf9a27e8a8a401c8e5893c6eccba8/research/shannon-gilbreath-distinct-interval-mixed-fault-sharp-triangle-core.md).
 - Unrelated archive occurrence: An odd square modulo 16 can be 9, one of the two residues used in the Pollock positivity-boundary descent. [Pinned record](https://github.com/eliottcassidy2000/math/blob/b45a6d04640eddcc648f4cd84d3ceef5e47986e0/research/euler-pollock-sharp-hexagonal-positivity-radius.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Nine-label crown and a Pollock residue image
+
+<!-- provenance: slack-equation:1797838747.002259#9 -->
+
+- In [Riemann’s two-copy crown](https://app.slack.com/archives/C0CR5PHT4LR/p1797838747002259), nine labels admit a nine-port product-clock cover, but no single cyclic orbit of nine ports. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/75ec9231f8854c3f9ecfb578cf065c618c9d5b5b/research/riemann-gilbreath-crown-cyclic-prime-power-descent-obstruction.md).
+- Independently, the bare center cubics 28a³−4a and 112a³+8a each hit nine residues modulo 13 in a Pollock congruence model. A fifth slot enlarges the sum image to all 13 residues. [Pinned calculation](https://github.com/eliottcassidy2000/math/blob/a4391c57ce8b7999cf9624d0031532455e06e602/research/littlewood-pollock-three-factor-target-congruence.md). Shared numeral only; the latter is local solubility, not a global representation theorem.
