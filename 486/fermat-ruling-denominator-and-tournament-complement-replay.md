@@ -1,0 +1,7 @@
+# 486: a Fermat ruling denominator and a tournament complement replay
+
+**Integral ruling line.** In [Riemann's Fermat sextic calculation](https://github.com/eliottcassidy2000/math/blob/d50a9b7e5351fab4ab544c8544d64db793aae798/research/riemann-hodge-fermat-ambient-ruling-pair-saturation.md), the marked primitive ruling D has norm 486. The unimodular ambient lattice pairs surjectively with D, so orthogonal projection has image Z·D/486. Restricting to the hyperplane-primitive lattice makes every pairing with D even and retains one of magnitude 2; its denominator is 243. These are distinct from a named plane's denominator 54.
+
+**Independent tournament occurrence.** The [tournament-pencil complement identity replay](https://github.com/eliottcassidy2000/math/blob/d95e5b70416afbeed935ea28ff000d1d6f8f4c82/01-canon/theorems/THM-1760-the-tournament-pencil-three-faces-functional-equation.md#L33-L47) records 486 of 486 exact checks for the general complement functional equation and separately 144 of 144 for its forest-diagonal specialization. The general formula is a rank-one determinant correction involving the all-pairs adjugate sum. The identity is proved independently of the finite replay; 486 is the number of reported checks, not an intrinsic tournament invariant.
+
+Both threads isolate what a reduced view loses, but the identical integer has two different explanations: lattice norm versus replay size.
