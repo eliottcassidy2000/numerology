@@ -1,0 +1,6 @@
+# 13,568: faulty phase transcripts and full-rank six-vertex tournaments
+
+- [Neményi’s exact two-lie decision-tree replay](https://github.com/eliottcassidy2000/math/blob/a4e1a299194c8a8f2c4e3aa3bc5e099b822af74a/research/nemenyi-gilbreath-depth25-two-lie-adaptive-fourteen.md) checks 128·(1+14+91)=13,568 input and fault-placement combinations at capacity 14. The inputs come from actual consecutive-prime phase lanes. The number counts a decoder audit, not distinct prime blocks.
+- In the [September tournament matching-parity census](https://github.com/eliottcassidy2000/math/blob/67eb9dd69d99dae9c446c49ab43b2b822af998fc/05-knowledge/results/duck_decoder_20260925.md), exactly 13,568 of the 32,768 labeled six-vertex tournaments give a full-rank binary matching matrix. The matrix sums over Hamilton paths, pairing successive vertices in each path; the other rank counts are 1,680 at rank two and 17,520 at rank four.
+
+Numerical echo only: a sphere-count replay budget is not a census of full-rank tournament matrices.
