@@ -70,3 +70,10 @@
 - [Weil’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797805070713689): 40 unordered marked-bank/terminal-point choices survive the necessary terminal-point gate for the two-lie nine-pool problem.
 - [October square-sum replay](https://github.com/eliottcassidy2000/math/blob/e395ef865d52e259d1bd02d2e850ee55f1cf5663/05-knowledge/results/square_sum_paths_20261014.out): 40 is the vertex count in one of the square-sum graphs with a Hamiltonian cycle. It is the end of the reported finite search, not a largest size with a cycle.
 - Shared numeral only. A surviving Fano bank is not a square-sum cycle.
+
+## Pell width tail and a reflected square-sum bracket (40)
+
+<!-- provenance: slack-equation:1797812236.403049#40 -->
+- [Neményi’s limit law](https://app.slack.com/archives/C0CR5PHT4LR/p1797812236403049) gives limiting target-width fraction 1/40 above scaled location 10 in the reciprocal Pell menu. This is geometric width, not a frequency of actual Pell hits.
+- [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/cf3b2a02a8c1ebea6b65ef7618807b2ad57a7706/research/fermat-square-sum-odd-shell-primes-degree-25-euler-clock.md): the reflected square-sum bracket is 23/40=(25−2)/(2(9+11)), one side of the 3–4–5 carrier’s rational seam.
+- Shared denominator only: one is Pareto mass evaluated at 10, the other is a normalized boundary mark.
