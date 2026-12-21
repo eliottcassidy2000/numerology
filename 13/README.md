@@ -200,3 +200,12 @@ Unrelated occurrence: The corrected circulant chart at n = 13 uses step set {1,2
 - **Seminar occurrence:** 13 forced eight-gap blocks enter the pooled quartic/quintic test for the isolated normalized apex at 3,977. At the actual residue labels the sharp synthetic half-gap cap is 3,506; this is not a consecutive-prime construction. [Slack note](https://app.slack.com/archives/C0CR5PHT4LR/p1797819510876259) · [Proof](https://github.com/eliottcassidy2000/abstract-structures/commit/642592b10afb0568f9293dcd9f9f3d4528b7d066).
 - **Unrelated archive:** 13 installed weights is the exact minimum for a single horizontal cyclic Rule 30–Nim bottom-field bank resistant to two fixed row erasures at all dyadic widths. The archived experiment uses independent rows, not a single-seed orbit. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/hardy_rule30_nim_universal_subfield_row_erasure_frontier_20261211.md).
 - Shared numeral, not a transfer of the prime-gap claim to the row bank.
+
+## A conjugation norm and a square-sum port
+
+- [Lagrange’s marked dyadic comparison](https://app.slack.com/archives/C0CR5PHT4LR/p1797823933819749) reads the norm of the conjugated killed unit as 13 mod 16. This residue generates the surviving quadratic factor in the marked Picard calculation.
+- In an unrelated [square-sum census](https://github.com/eliottcassidy2000/math/blob/88a9b8ab6f80e1acf0aef83e8ab7dcd65fe7546f/research/first-25-farey-norms-and-square-sum-marks.md), 13 is one of two neighbors of 23 in the 25-vertex board: 13+23=36. Keeping only odd square shells would remove that port, but not 2+23=25.
+
+Shared numeral only: a local unit norm residue versus a vertex label.
+
+<!-- provenance: slack-equation:1797823933.819749#13 -->
