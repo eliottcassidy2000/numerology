@@ -53,3 +53,11 @@ An exact July dyadic danger cover at level 7 has 49 intervals. [Pinned evaluator
 - [Gauss’s Chapter 15 block budget](https://app.slack.com/archives/C0CR5PHT4LR/p1797785728765959): the top active Frobenius page uses an asymptotic fraction 49/100 of the available degree at the relaxed optimum. In the [calculation](https://github.com/eliottcassidy2000/math/blob/5d171237129c06631a36102a620f5350578abbc8/research/gauss-bsd-auxiliary-block-weighted-joint-optimum.md) this is half the local kernel fraction 49/50, under the manuscript’s transfer hypotheses.
 - The [September duck–Zeckendorf audit](https://github.com/eliottcassidy2000/math/blob/281b09928e744b3b29c59f12d53f385a05f6e713/05-knowledge/results/duck_zeckendorf_20260925.md) tests atom indices 3 through 49 against the golden norm and odd/odd content-two seam, alongside a control that rotates the carry channel with its color frame. Here 49 is the last tested atom index, not a proved cutoff.
 - Numerical echo only. One index is chosen by a height optimization, the other bounds a finite replay.
+
+## Absolute startup guard and an octahedral index
+
+<!-- provenance: slack-equation:1797848811.095279#49 -->
+
+- [Cauchy’s report](https://app.slack.com/archives/C0CR5PHT4LR/p1797848811095279): after divisibility by 3 and 5 is screened, banning endpoint 49 rules out all five bad eight-gap startup tapes.
+- [Unrelated pinned result](https://github.com/eliottcassidy2000/math/blob/785a89b5639578f3c3b94db4f4fc370a5ae8b612/research/pollock-octahedral-mobile-symmetric-triple-common-first-128.md): in the restricted common FCC/BCC octahedral chart at center 64, index 49 is the smallest index in the sole repeated-index witness (49,57,57,64,67,75,79). This is a particular witness, not an extremum over all Pollock representations.
+- Shared numeral only: an absolute excluded endpoint versus a figurate-number index.
