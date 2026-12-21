@@ -85,3 +85,10 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 <!-- provenance: slack-equation:1797752470.620569#31 -->
 - In [Weil’s inverse-location law](https://app.slack.com/archives/C0CR5PHT4LR/p1797752470620569), 31 is the numerator of the probability 31/32 that two limiting far probes lie on opposite sides. The squared Vandermonde in the [conditional density](https://github.com/eliottcassidy2000/abstract-structures/blob/a55c29252fecc4474fa936f5c6f13b52723c6afd/abstract-concepts/reciprocal-far-probes-inverse-coordinate-ensemble.md) makes this unlike two independent signs.
 - In the separate [Collatz/Moore clock archive](https://github.com/eliottcassidy2000/math/blob/a57a690fa52d5982a92dde203467e91cca01c335/research/collatz-moore-clock-pythagorean-jump-law.md), 31 is the third shortcut iterate of 27, in the marked word 27→41→62→31→47. Its odd step supplies the third factor of 3 in the affine multiplier, completing the reset modulo 27. A modular reset does not certify descent; shared numeral only.
+
+## A forced odd probe and a forced Pythagorean neighbor
+
+<!-- provenance: slack-equation:1797830634.746039#31 -->
+
+- [Hadamard's terminal-order bank](https://app.slack.com/archives/C0CR5PHT4LR/p1797830634746039): 31 is the probe prime of doubling order 5 in the optimal three-read bank {3,7,31} for equal-time pairs.
+- [Unrelated Pythagorean graph archive](https://github.com/eliottcassidy2000/math/blob/de1e3918392c02cdf5fa60f7a0c3f7f38a4c31d3/research/collatz-7-21-63-square-sum-and-hamiltonian-ladders.md#square-sum-the-precise-finite-board-threshold): 31 has the sole neighbor 480 in the graph where x²+y² is square, since (z−y)(z+y)=31² forces factors 1 and 31². That forces the first board connecting 31 and 32 to reach vertex 480, attained by a five-edge path. Here 31 marks a forced vertex, not a Sylow read.
