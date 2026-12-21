@@ -78,3 +78,11 @@ Unrelated occurrence: The archived n=7 exact coefficient computation uses the co
 - **Seminar occurrence:** Seventeen partial assignments with exact integer weight deficits exclude the rephased row-238 integer fence at cap 607. This is a finite cap exclusion, not a statement about whether the marked sites are prime. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797823180661619) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/1a7310428a4772a5a75c9ba7fe521f8ad562e2d7).
 - **Unrelated archive occurrence:** Seventeen is the temporal column height in the moving-frame trit Rule 30 comparison; the branching component has one orbit of 17 outdegree-two vertices. This concerns a marked trit ring, not the binary single-seed problem. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/hardy_rule30_trit_characteristic_17_twisted_rings_20261211.md).
 - Shared numeral only: count of exclusion branches versus clock height.
+
+## Two-apex continuation rank and a prime-test panel
+
+- **Current:** Lagrange's centered path-count continuation has rational rank 17; its Smith factors are fourteen 1s, two 2s, and one 4. [Seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797859896360169) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/775ecef094b85a61f56f5c3595787f76d474d3af/research/lagrange-chan-pak-two-apex-hankel-and-gilbreath-cut.md).
+- **Unrelated archive occurrence:** A panel of 17 named prime divisibility tests, together with the prescribed bands and parity, certifies the exact row-110 seed for a particular 262,144-half-gap prefix without reading any exact gaps. Seventeen is the size of a successful panel, not a proved minimum. [Pinned replay](https://github.com/eliottcassidy2000/math/blob/67eb9dd69d99dae9c446c49ab43b2b822af998fc/research/hardy-gilbreath-row110-zero-query-17-prime-panel.md).
+- Shared numeral, different budgets: rank is a sharp linear memory lower bound, whereas panel size is a sufficient finite input certificate.
+
+<!-- provenance: slack-equation:1797859896.360169#17 -->
