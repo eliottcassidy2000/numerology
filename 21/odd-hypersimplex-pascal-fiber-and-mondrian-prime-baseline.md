@@ -1,0 +1,6 @@
+# 21: a Boolean gauge fiber and a rectangular rounding baseline
+
+- **Hypersimplex fiber.** [Hardy's Pascal ceiling](https://github.com/eliottcassidy2000/math/blob/b3d11d2e464e0a9b596eacc366f26a9018e15f91/research/hardy-odd-hypersimplex-boolean-gauge-pascal-ceiling.md) counts exactly binom(7,2)=21 five-element subsets of a ten-element set containing a specified triple. A Boolean sign vector in Johnson level 5 would need those 21 signs to sum to zero. Odd cardinality forbids it; this does not exclude level 3.
+- **Unrelated arithmetic occurrence.** The [Mondrian common-baseline rounding audit](https://github.com/eliottcassidy2000/math/blob/12605ae97fc47ff1d7dac4500bb9c981d987e859/research/mondrian-two-prime-rounding-superadditive-merged-gaps.md) gives exactly two prime pairs, (3,7) and (3,13), where merging two valuation exclusions produces a longer gap than the sum of the separate maxima in its model. For the first pair the common baseline divisibility modulus is M=3·7=21. The joint maximum is 10,527,551 normalized units, exceeding the two separate maxima by 1,651,102.
+
+One 21 is a fiber cardinality, and the other is the product of two imposed prime divisors. The common value does not transfer the respective mechanisms.
