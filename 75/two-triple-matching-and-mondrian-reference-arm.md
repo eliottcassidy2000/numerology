@@ -1,0 +1,6 @@
+# 75: a matching denominator and a Mondrian reference arm
+
+- **Balanced slice / random matchings.** For two disjoint marked triples on 28 names, the probability that a uniform perfect matching has an internal pair in both triples is 9/(27·25)=1/75. There are three choices of a pair in each triple, and the two prescribed disjoint pairs appear with probability 1/(27·25). The events for those nine pair choices are mutually exclusive. [Quadratic support equality and gap](https://github.com/eliottcassidy2000/math/blob/f8ab2540d2ff29cb60f7dfe283ba2c8a392f150d/research/cauchy-half-slice-quadratic-support-equality-and-gap.md).
+- **Unrelated archive occurrence / equal-area Mondrian gadget.** The loaded exact-one square construction uses two reference columns of weight 75 with widths 17 and 19; their complementary arms end at a common height in the prescribed layouts. These are geometric balancing weights, not matching counts. [Vertical padding and column bank](https://github.com/eliottcassidy2000/math/blob/cbb7aeee271661a35932712901fb813ac8dbf1a8/research/mondrian-loaded-exact-one-closed-square-by-vertical-padding.md).
+
+The matching count and the area weights are separate constructions; equality of the numeral gives no theorem connecting them.
