@@ -1,0 +1,5 @@
+# 2: two independent roles
+
+- [Slack equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797881598118969?thread_ts=1797873193.922369&cid=C0CR5PHT4LR): Hardy: a relabeled triangle register is correctable whenever 2e+s≤31.
+- [Pinned archive occurrence](https://github.com/eliottcassidy2000/math/blob/12605ae97fc47ff1d7dac4500bb9c981d987e859/01-canon/theorems/THM-3744-pell-prefix-loneliness-constant-carry-exact-formula.md): The Pell prefix recurrence is P_(n+2)=2P_(n+1)+P_n; 2 is its coefficient.
+- Numerical echo only; the two results are not logically identified.
