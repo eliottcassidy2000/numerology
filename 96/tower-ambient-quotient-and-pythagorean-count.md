@@ -1,0 +1,3 @@
+# 96: ambient tower order and primitive triples
+
+[Euler's ambient normalizer calculation](https://github.com/eliottcassidy2000/math/commit/5d41e3969b8cefc6070660e56c26b3bef05ea0ca) has order 96 at bank rank two, from C₂²×S₄. The earlier [Gaussian endpoint census](https://github.com/eliottcassidy2000/math/blob/15e351447d5b1dcdabe48240d43ab7538e19a038/05-knowledge/results/endpoint_pythagorean_fibers_20261019.md) reports exactly 96 primitive triples of hypotenuse at most 100,000 with four split prime supports. The group order and finite arithmetic census are unrelated uses, not shared invariants.
