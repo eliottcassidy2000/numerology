@@ -1,0 +1,6 @@
+# 193: a marked tournament matrix entry and an independent runner-pool speed
+
+- [Shannon's nine-gap Smith block](https://github.com/eliottcassidy2000/math/blob/a80a941f795120f978025ba899ea4d4698ed4aff/research/shannon-chan-pak-anchor-chain-complete-reset-smith-four-phase.md): 193 is its upper-left matrix entry. Its four-phase Smith behavior arises at 3, not from taking 193 as a prime modulus. A [module-valued follow-up](https://github.com/eliottcassidy2000/math/blob/58bd86b6895cb181f7c454ab33dd9a8a63bb2b8f/research/lagrange-chan-pak-module-projectors-primitive-anchor-alphabet.md) uses the unscaled entry in deciding the rank-one projections at other odd primes.
+- [Earlier THM-4190, every-newcomer direct-body completion](https://github.com/eliottcassidy2000/math/blob/2e1d8e7b8146684f8f39be5796f8ce372770dcb6/01-canon/theorems/THM-4190-every-newcomer-exactly-one-original-direct-body-completion.md): 193 is a speed in the fixed pool P of equation (1), available as an unforced body member and excluded from the newcomer parameter q. The theorem bounds Haar measure of the typed safe sets; it does not isolate a special role of 193 in the proof.
+
+Independent numerical echo, not a transfer between the Smith lattice and the runner census.
