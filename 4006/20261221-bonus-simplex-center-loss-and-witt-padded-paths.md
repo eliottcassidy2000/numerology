@@ -1,0 +1,5 @@
+# 4006: parity ladder center loss and adaptive Witt path count
+
+New occurrence: [Euclid's exact center-loss formula](https://github.com/eliottcassidy2000/math/blob/a7467c8a4a10d3b32066a7f8aadce0a66094349b/research/euclid-gilbreath-bonus-simplex-sharp-center-loss-parity.md) gives full width 4006 for dimension 11 on the even ladder. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797856480836659).
+
+Unrelated old occurrence: [Split-Witt two-lie capacity](https://github.com/eliottcassidy2000/math/blob/48389544262b11fcda4767d650c631f889a9c5ee/research/split-witt-two-lie-eleven-twelve-check-capacities.md) has 4006 padded paths for the exact 77-native-bit, twelve-added-check optimum, whereas 3914 distinct terminal paths suffice. Both results distinguish an exact integer threshold from a continuous capacity approximation, but no identity of the two thresholds has been established.
