@@ -1,0 +1,5 @@
+# 75: exceptional ternary extension versus apex counts
+
+- Exact new occurrence: the unique prime elementary-translation tournament at 25 vertices with nontrivial linear stabilizer has automorphism group C5²⋊C3, order 75. [Proof](https://github.com/eliottcassidy2000/math/blob/840e8260ea76990bb6e6fcd3f4225e3bd4303bed/research/shannon-prime-p-square-cayley-sylow-unmarked-lift.md). It is one of the nine prime classes of the E[5] group appearing in the level-11 p=31 reduction.
+- Independent historical occurrence: [apex tile / H=49,75](https://github.com/eliottcassidy2000/math/blob/be7ece965e0a794bd197a65303481d6e9bf62fe9/04-computation/apex_tile_H49_75_kps.py), where 75 is a Hamiltonian-path count in the eight-vertex staircase tiling investigation, not an automorphism-group order.
+- A structural question: compare how the exceptional irreducible C3 action restricts edge orbits with the old one-arc apex perturbation of a path count. The shared number alone is not evidence of equality or a theorem connecting Chan–Pak and level 11.
