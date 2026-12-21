@@ -1,0 +1,3 @@
+# 24: independent five-way sites and a lattice half-swap
+
+[Hadamard's finite-wheel period](https://github.com/eliottcassidy2000/math/blob/05ca401fd27120ab1e950d7941a70bcd8b0c928f/research/hadamard-gilbreath-five-way-repeatable-any-finite-wheel.md) after adding prime 23 has 24 five-way sites, giving 5^24 independently selectable alternatives. An unrelated old occurrence is [24-dimensional half-swap and Monster–Niemeier paired glue](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/monster_24_pairing_20261125/MONSTER-NIEMEIER-PAIRED-GLUE.md), in which admissible operation and its quotient must be separated. Both motivate testing compatible gluing rather than inferring it from a count. Numerical echo, not a demonstrated lattice equivalence.
