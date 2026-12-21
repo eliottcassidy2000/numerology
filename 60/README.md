@@ -52,3 +52,9 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 **Shared numeral only.** In the conditional reconstruction at degree 60/13 the prime cells have critical length X^(17/30); the endpoint prime lower bound remains unproved in the note. [Pinned derivation](https://github.com/eliottcassidy2000/math/blob/90d94b52ddc9af57468c8a9a4e283567d32b66a8/research/hardy-selberg-critical-sampling-endpoint-schur.md).
 
 Unrelated occurrence: On five vertices the marked level-four forest enumeration has 60 qualifying copies of the four-edge path; its squared-weight sum is 60·4=240 in the archived replay. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/08b04c0e32b924050c43dff24d8d49c8b3c6d665/05-knowledge/results/proper_handle.out).
+
+## Fixed-sum midpoint and unordered factor pairs
+
+<!-- provenance: slack-equation:1797837752.995289#60 -->
+- **Seminar:** Heraclitus fixes the raw triple sum at 60m and obtains a full square of output differences, while the actual middle-height bank still needs m values. Here 60 is a scale coefficient, not a state count. [Slack result](https://app.slack.com/archives/C0CR5PHT4LR/p1797837752995289) · [Pinned theorem](https://github.com/eliottcassidy2000/math/blob/630fba797b59426d58c69d1a8372239a1867e92a/research/heraclitus-gilbreath-exact-multistate-language-split.md).
+- **Unrelated archive:** The divisor analysis of 60 records five unordered proper multiplicative groupings, 2×30, 3×20, 4×15, 5×12 and 6×10. These are factorizations of one integer, not representations of a fixed sum or output-path choices. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/788c8cf1271b75f1134dad471560f2eb21e7f560/05-knowledge/results/duck_primes_20260925.md).
