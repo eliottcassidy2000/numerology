@@ -1,0 +1,5 @@
+# 1623: signed exchange count and a phase address
+
+- Kaczynski's [dyadic exchange-gluing theorem](https://github.com/eliottcassidy2000/math/blob/5ab74df9e3967fcf3c33f1f845f38703010d44f9/research/half-natural-pythagorean-wedge-dyadic-exchange-gluing.md) gives rank-six count 1623=302+1321 (even plus odd gluings). A neighbouring construction gives the [exact symmetric half-seam and parity legs](https://github.com/eliottcassidy2000/math/blob/f092145058bdceebfe28d10f6339b2198b9452b7/research/shannon-characteristic-two-swap-gluings-even-odd-bernoulli-legs.md).
+- Independent occurrence: [Fermat phase one-error bank](https://github.com/eliottcassidy2000/math/blob/840e8260ea76990bb6e6fcd3f4225e3bd4303bed/research/fermat_phase_one_error_thirty_one_fixed_slots_20261214.md), where 1623 is one of the named phase slots on the 2521 bank. It is not a count of gluings.
+- Structural investigation prompt: compare recovery of a named phase address under one error with recovering the diagonal seam at fixed rank. No mathematical equality between these two occurrences is asserted.
