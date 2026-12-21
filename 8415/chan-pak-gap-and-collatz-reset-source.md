@@ -1,0 +1,6 @@
+# 8415: a Hamiltonian count and an old reset source
+
+- **Chan–Pak:** Euler's [two-apex product construction](https://github.com/eliottcassidy2000/math/blob/70e644a2c4fe7dcaa0c0706007c44c3575c05085/research/euler-chan-pak-two-apex-product-gap-hits.md) takes N=64 and multiplies (4N−1)(N/2+1)=255·33=8415. The complete one-apex chart rules out this path count at every one-apex width. Hardy's later [strong witness](https://github.com/eliottcassidy2000/math/blob/b81173933fdac6ef2d5c0dcf6355d3e10d2abd75/research/hardy-chan-pak-strong-8415-and-twin-apex-seam.md) attains the same count with a strongly connected two-apex tournament.
+- **Independent older occurrence:** The October 7 [Collatz reset census](https://github.com/eliottcassidy2000/math/blob/67eb9dd69d99dae9c446c49ab43b2b822af998fc/05-knowledge/results/collatz_terminal_lifts_20261007.out) lists 8415 as one of 22 pending-source cases covered by the new local reset examined in the [script](https://github.com/eliottcassidy2000/math/blob/67eb9dd69d99dae9c446c49ab43b2b822af998fc/04-computation/experiments/collatz_terminal_lifts_20261007.py). The odd source 8415 and the smaller child 4207 meet at 15977, with respective halving words (1,1,1,1,3) and (1,1,1,2,1).
+
+Numerical echo only: one 8415 counts Hamilton paths; the other is an initial dynamical state, not a count or a shared certificate.
