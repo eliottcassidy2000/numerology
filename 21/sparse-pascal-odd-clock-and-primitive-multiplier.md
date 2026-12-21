@@ -1,0 +1,5 @@
+# 21: sparse Pascal overlap and marked multiplier clock
+
+[New overlap result](https://github.com/eliottcassidy2000/math/blob/49eb839968cb523a0a9aea76f10e49cfb79531bc/research/shannon-gilbreath-sparse-overlap-uniform-width-and-two-21-cycles.md): two 21-cycles appear at width 21, weight cap10; period 21 is the lcm of primitive quadratic and cubic orders 3 and 7, and a single extra slot kills the exceptional cycles.
+
+[Unrelated archive view](https://github.com/eliottcassidy2000/math/blob/03e5684d45c69867ab28738b3c9d6b5d6ebcbba1/research/zsigmondy-six-primitive-power-and-marked-21-63-lift.md): marked 21/63 lift examines the pooled period of distinct prime-power coordinates. In both mechanisms a product period arises from independent local clocks, not a new primitive period by itself. The two systems are not proved equivalent.
