@@ -51,3 +51,10 @@ Shared numeral only.
 <!-- provenance: slack-equation:1797661573.076499#29 -->
 - In the [seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797661573076499), 29 is the sharp leading logarithmic exponent for the three named independent remainder menus at threshold 15. The [shared-channel follow-up](https://github.com/eliottcassidy2000/math/blob/0bcdbd6aa2253b18f4d628c03b38608647ab3634/research/hardy-erdos935-ramification-hypergraph-fractional-covers.md) lowers the optimum to 45/2 for enlarged support, not for the original support.
 - The [archived Hadwiger lattice calculation](https://github.com/eliottcassidy2000/math/blob/40dc7f8d0f6319ffc90c33eb4770b3022827b005/05-knowledge/results/hadwiger_dehn_niven_spindle_s685.out#L21-L25) uses a 29-vertex square-lattice unit-distance patch. Its radius-three disk has row lengths 1, 5, 5, 7, 5, 5, 1; unit edges switch the parity of x+y. This is a point count, not an analytic exponent.
+
+## A one-hole diameter and a square-sum path palette
+
+<!-- provenance: slack-equation:1797838875.259829#29 -->
+
+- In [Parmenides’s off-center seam](https://app.slack.com/archives/C0CR5PHT4LR/p1797838875259829), the example with diameter 29 and hole 10 has Boolean width 24 rather than 25 from central merges alone. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/050349e4d19f9de0599a7a500784e742502802c4/abstract-concepts/gilbreath-single-hole-exact-seam-past-first-third.md).
+- In the unrelated [square-sum Hamilton-path palette census](https://github.com/eliottcassidy2000/math/blob/a06a1ef1d71f6e65adb282537e0871d59c3475c5/research/gauss_square_sum_palette_exact_through_36_20261213.md), 29 is the maximum number of distinct edge differences on one Hamilton path on 35 labels and on 36 labels. Shared numeral only: it is a palette size there, not a diameter.
