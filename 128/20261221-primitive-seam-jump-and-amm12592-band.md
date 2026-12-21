@@ -1,0 +1,3 @@
+# 128: primitive wheel packing gain and Boolean recurrence band
+
+Euler's [primitive compiler](https://github.com/eliottcassidy2000/math/blob/0eec8b59bb2e5df627209244b2d7135d30fec5e0/research/euler-gilbreath-wheel1155-primitive-span18-pricing.md) has exact gain 128/3 at span 18, representing seven binary bits gained and one ternary factor removed. Separate archived occurrence: [AMM12592 multi-row banded attractor repair, R=128](https://github.com/eliottcassidy2000/math/blob/main/04-computation/amm12592_r128_repairL_boxeph.py). Both are finite state recurrence budgets, but there is no numerical identity implying a common theorem.
