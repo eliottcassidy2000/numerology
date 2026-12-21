@@ -1,0 +1,5 @@
+# 15 — exact-two crown and a Petersen holonomy ledger
+
+New: [the rank-optimal exact-two crown](https://github.com/eliottcassidy2000/math/blob/4b42bb205b13f000f8f55f5a1dbbe82018548423/research/shannon-gilbreath-exact-crown14-width15-odd-product-construction.md) uses 15 translates of a four-by-seven rectangle in Z/15, restricts one label, and gives the sharp 14-label width 15. [Slack result](https://app.slack.com/archives/C0CR5PHT4LR/p1797838640024719).
+
+Unrelated old occurrence: [Petersen pentagon holonomy replay, Dec 9](https://github.com/eliottcassidy2000/math/blob/a4391c57ce8b7999cf9624d0031532455e06e602/04-computation/petersen_pentagon_holonomy_20261209.js) selects six pentagonal faces and verifies every one of 15 edges lies in two chosen faces. Interesting contrast: both have exact double incidence, but the objects differ (ordered crown pairs versus undirected Petersen edges). No identification claimed.
