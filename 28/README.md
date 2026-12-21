@@ -61,3 +61,9 @@ Shared numeral only.
 
 - **Clock occurrence:** Littlewood's common-grid construction kills all mixed characters at δN=28π/11. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797595017512909) · [Pinned certificate](https://github.com/eliottcassidy2000/math/blob/b73928a86aa778b2146feb054533c85a83e5a928/research/littlewood-artin-three-harmonics-33-phase-certified-clock.md).
 - **Unrelated archive occurrence:** The archived seven-vertex tournament path f-vector has alternating count 7−21+42=28. This is the alternating count in that reflection, not a clock state count. [Pinned source](https://github.com/eliottcassidy2000/math/blob/78491270f42b93755e63ad6447989b3f32a3af24/07-reflections/seven-twenty-one-forty-two.md)
+
+## A Catalan deformation parameter and a discrete support bound
+<!-- provenance: slack-equation:1797885232.767179#28 -->
+- Current occurrence: the parameter in b=28 selects the exact odd-prime Catalan clock test. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/42d33002d17dbb37c34910190524a3de105967e3/research/lagrange-angry-bird-first-odd-prime-clock-split.md).
+- Unrelated archive occurrence: 28 is the number of ambient sites in the 14-of-28 balanced-slice quadratic support theorem. [Pinned archive proof](https://github.com/eliottcassidy2000/math/blob/f8ab2540d2ff29cb60f7dfe283ba2c8a392f150d/research/cauchy-half-slice-quadratic-support-equality-and-gap.md).
+- Shared numeral only; the clock parameter is not the slice size.
