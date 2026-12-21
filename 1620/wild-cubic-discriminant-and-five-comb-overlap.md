@@ -1,0 +1,5 @@
+# 1,620: a cubic discriminant and a five-comb averaging denominator
+
+[Shannon's wild ternary unit calculation](https://github.com/eliottcassidy2000/math/blob/49b433a3f3ea930f6f1e6200326e4ca987d222d4/research/shannon-hodge-wild-ternary-unit-quotient-cyclic-cubic.md) uses the totally real cubic x³+3x²−9x+3 with discriminant 1620=81·20. The unit part is not a square modulo 3, so this is the noncyclic discriminant-exponent-four return case, despite the same additive and conductor parameters as the cyclic control.
+
+In the [old lonely-runner five-comb overlap floor](https://github.com/eliottcassidy2000/math/blob/8f98e8a9b0d3e5d98d73656320121ea0218f3404/01-canon/theorems/THM-1231-universal-five-comb-compatibility-floor.md#L249-L260), 1620 occurs independently in R_m≥13m(m−1)/1620. It is 81·20 here for a different reason: each five-comb block has pair mass at least 13/81, and counting five-subsets per pair contributes the factor m(m−1)/20. This is an averaging normalization, not a discriminant or a relation between the underlying proofs.
