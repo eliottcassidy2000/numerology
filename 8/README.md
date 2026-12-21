@@ -327,3 +327,9 @@ In [Kaczynski's wheel bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797446
 - **Seminar occurrence:** Eight is the order of the dihedral factor in Hadamard’s minimum ambient cover D₈×AGLₘ(2). This is about the ambient normalizer, not a power obstruction over a specified middle automorphism. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797819389301519) · [Proof](https://github.com/eliottcassidy2000/math/commit/d9b86ddb3c7bbe5e9de8b3a82b6d1548e37b08a4).
 - **Different lane:** Eight consecutive half-gaps form each prescribed block in Littlewood’s isolated normalized Gilbreath apex collision. The compared continuations match exact block endpoints and low moments but are synthetic, not consecutive-prime witnesses. [Pinned replay](https://github.com/eliottcassidy2000/math/blob/ad6a57aadd20f49da0a8441a15eb34832b7b1853/research/littlewood-gilbreath-3977-isolated-apex-moment-obstruction.md).
 - Shared numeral only: group order and block length are different observables.
+
+## slack-1797833880.382689 / 8
+
+- [Seminar result](https://github.com/eliottcassidy2000/math/blob/6c8b82dfb22ece8232a8c462722401af35cd7ee1/research/riemann-gilbreath-dyadic-prime-ending-chord-tensor.md): Riemann's finite comparison checked every binary ending word at L=8.
+- [Unrelated archived calculation](https://github.com/eliottcassidy2000/math/blob/03e5684d45c69867ab28738b3c9d6b5d6ebcbba1/05-knowledge/results/formal_group_s90as.out): For the older rational formal-group example, [8](1/3)=255/257; 8 counts the doubling stages.
+- Shared numeral only.
