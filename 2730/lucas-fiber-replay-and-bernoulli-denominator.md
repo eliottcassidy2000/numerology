@@ -1,0 +1,5 @@
+# 2,730 Lucas address pairs and a Bernoulli denominator
+
+The [Lucas charge fiber classification](https://github.com/eliottcassidy2000/math/blob/fe0457b4a673ffc991b2c832bfa314a011ec1bae/research/gilbreath-lucas-charge-exact-fiber-count-and-adaptive-bit.md) checks 2,730 pairs of addresses (a,a+P) over widths 2 through 64. The count is exact even before reading any syndrome: in scale 2^(h−1)<s≤2^h there are 2^(h−1) widths and 2^h pairs per width. Summing through h=6 gives 2(4^6−1)/3=2730.
+
+In the earlier [Bernoulli denominator audit](https://github.com/eliottcassidy2000/math/blob/d8511618b04d2b4de1404c229251d59119075172/07-reflections/bernoulli-hurwitz.md), 2730 is the reduced denominator of B₁₂=−691/2730. Von Staudt–Clausen uses the primes p with p−1 dividing 12, namely 2,3,5,7,13. In the binary count the same factorization follows instead from (2^12−1)/3=(63·65)/3. This is an exact factorization echo, not a transfer from Bernoulli valuations to Pascal charge.
