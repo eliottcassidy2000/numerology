@@ -1,0 +1,6 @@
+# 221184: fifth wreath rung and dyadic clock lifts
+
+- In [the ordinary ternary-wreath automorphism tower](https://github.com/eliottcassidy2000/math/blob/d6fb0e8b4a8f823bd8d28c303bc6193ab27c9a44/research/gauss-ternary-wreath-fifth-ordinary-aut-rung.md), the fifth rung has order 221,184 = 432·512 = 2¹³·3³. The first factor is the unchanged complete quotient, and the second is the number of compatible lifts above the identity. Its center C₂⁴ is not a surviving copy of the original center.
+- In [the earlier ratio-32 clock audit](https://github.com/eliottcassidy2000/math/blob/329b0c1fb0e15599065d8e90e43b14b980f0106f/05-knowledge/results/kaczynski_rule30_fixed_lag_ratio32_unique_bank_24_20261211.md), 221,184 is the number of binary row lifts inserted into the even-autocorrelation banks for first active order 8 and common row weight 8. The exact replay returns the tuple (8,8,24,221184,0,0); no pair survives. It is a candidate-row count, not a count of invisible words or actual Rule 30 stripes.
+
+The methodological echo is to count lifts separately from actual compatibility. The same integer occurs at different stages (accepted group lifts versus clock candidates before the pair test), without an equality theorem between the two constructions.
