@@ -1,0 +1,5 @@
+# 89: ordinary rational tensor rank and an old seven-sector probe
+
+The ordinary rational tensor rank of the addition law on geometric E[7] is exactly 89=2·49−7−2, because the group ring has nine field factors. This is distinct from its complex rank49 and real rank73. See [proof](https://github.com/eliottcassidy2000/math/blob/2ba74a4e4cf6d60bef86601e62ee12adf4d12608/research/shannon-elliptic-torsion-arithmetic-rank-and-intrinsic-tournament-towers.md).
+
+An unrelated historical occurrence is [the Phi2 convergence probe](https://github.com/eliottcassidy2000/math/blob/main/verify_phi2_conv.py): 89 is among the consecutive Fibonacci-like generic clock frequencies (55,89), (89,144), used for the seven-sector miss-count experiment. The code computes exact interval measures and a second mixed difference, normalized by 49. Both occurrences feature a seven-axis comparison and a finite rank/second-difference register, but no equivalence between the convergence experiment and tensor rank is proved.
