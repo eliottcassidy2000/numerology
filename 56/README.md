@@ -44,3 +44,9 @@ Shared numeral only; neither construction gives the other count.
 - [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797633080674999): 56 signature multisets survive per rotation of the saturated deficiency profile (0,5,5).
 - [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/cbfdb1af52c45e4b945cb45ac076f0d22b5f5339/research/cauchy-square-sum-three-seam-first-root-defect-cycle.md): At k=6 the shortest permitted winding word in the three-seam square-sum argument has length 56. The old board has only 48 non-leaf vertices for it, so that word is not a simple cycle there.
 - Shared numeral only; neither finite check transfers to the other problem.
+
+### Moore residue Gram coefficient and Pisot feedback numerator
+
+- In a conditional degree-57 Moore equality chart, the Gram matrix of residual permutation readings has coefficient 56 on its identity term. [Pinned derivation](https://github.com/eliottcassidy2000/math/blob/2bb7f03df6ba7d61c240842a0815e5cf86aad5dd/research/riemann-moore-rectangle-two-covers-permutation-register.md); [source message](https://app.slack.com/archives/C0CR5PHT4LR/p1797874342643159).
+- Unrelated archive occurrence: 56 is the numerator of the nontrivial gain 56/103 in the cubic Pisot implicit-feedback integrality classification, using the cited cubic Thue theorem. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/8a85ce03fc439e5b88e43846f45e4c27c0673376/00-navigation/S128.md).
+- Shared numeral only; neither argument transfers to the other.
