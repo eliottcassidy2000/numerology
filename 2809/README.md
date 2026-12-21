@@ -1,0 +1,6 @@
+# 2809 = 53²
+
+- **Gilbreath width:** [the first packed hybrid suffix replay](https://github.com/eliottcassidy2000/math/blob/212e40706c58f8a8abb77060be7221e83da930b6/research/gauss-gilbreath-2809-hybrid-suffix-quota-replay.md) certifies 2,809 bounded synthetic tail half-gaps on its fixed prime-derived anchor. This is a width, not a prime or a prediction about uncertainty in an individual half-gap.
+- **Independent square modulus:** the older [Collatz second-cooling chord](https://github.com/eliottcassidy2000/math/blob/d11684247fcf32df36205b122954dea89c1a5f99/research/collatz-fourteen-odd-second-cooling-sharp-22-double-square.md) uses 2,809 as one of five fixed moduli rejecting 51 of 55 mixed inverse words before four Pell tests. Here 2,809 is an actual residue modulus, not a theorem identifier.
+
+A geometric echo with the later four-read Gilbreath candidate width: 3034=2809+15²=53²+15²=55²+3². The two representations follow from 3034=2·37·41 and the two ways to compose 37=6²+1² and 41=5²+4² before multiplication by 2. The repeated values do not transfer either certificate.
