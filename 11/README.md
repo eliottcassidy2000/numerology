@@ -229,3 +229,12 @@ The determinant-gap stability project certifies the sharp coefficient at vertex 
 Shared numeral only: permutation degree versus a named graph port.
 
 <!-- provenance: slack-equation:1797826759.844799#11 -->
+
+
+## Order-five halting clock × Lonely Runner
+
+<!-- provenance: slack-equation:1797892705.642069#11 -->
+
+- **New occurrence:** 11 is the first distinguishing word length for the halted order-five clock. Its depth-eleven tests force a marked quotient without assuming abelian translations.
+- **Unrelated archive occurrence:** The [affine-component width archive](https://github.com/eliottcassidy2000/math/blob/23ede89cee36f40d247bef029b79a26f4046fb3c/01-canon/theorems/THM-4052-lrc14-affine-component-width-escape-cones.md) gives the denominator 11 in the clearance `1/11` of the positive control at `x=1/11`. This is a pointwise speed-pack clearance, not a relation depth.
+- Shared numeral only. [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1797892705642069).
