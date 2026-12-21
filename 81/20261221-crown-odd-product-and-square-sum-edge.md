@@ -1,0 +1,5 @@
+# 81 — exact crown capacity and an old square-sum edge
+
+New: [Littlewood's area identity and restriction](https://github.com/eliottcassidy2000/math/blob/1a8086e97455da442f5f3ebd1ba52a013fc11782/research/littlewood-gilbreath-crown-port-area-and-projective-restriction.md) turns the odd-product construction on C3^4 into the exact eight-copy crown minimum 81 for 80 labels. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797838753320729).
+
+Unrelated archive occurrence: [square-sum Ferrers-routed Zeckendorf fork, Dec 9](https://github.com/eliottcassidy2000/math/blob/a4391c57ce8b7999cf9624d0031532455e06e602/05-knowledge/results/squaresum_ferrers_routed_zeckendorf_fork_20261209.md) uses the edge 40→41 with sum 81. Both are exact incidences; one is global ordered-pair multiplicity on a fourfold ternary product, the other a square-edge test. The equality of numbers does not establish an equivalence.
