@@ -1,0 +1,5 @@
+# 63: Mersenne cyclic carry and a tournament count coefficient
+
+[Fixed Mersenne apex collar](https://github.com/eliottcassidy2000/math/blob/dc6675a0ae5babfd9b091b36ae54654882655126/research/shannon-gilbreath-mersenne-two-ended-fixed-collar-complete.md): width 63=2^6−1 admits the unique one-cell fixed endpoint repair for all centered-selector block counts, even though 63 is composite. Six residue powers close a binary carry cycle. Width 63 has a universal adaptive budget of one; the no-padding exceptional polynomial has degree 61.
+
+Unrelated occurrence: [Chan–Pak common-tail spliced rays](https://github.com/eliottcassidy2000/math/blob/ade61507f05ac29bee0e0ef7330884bc49c3a3f8/research/chan-pak-common-tail-spliced-sevenfold-rays-all-odd-classes.md) uses the literal Hamiltonian-count ray 63·2^r+1, with a fixed splice and varying common binary tail. Both mechanisms use a fixed finite coefficient before a power-of-two continuation, but this is a numerical echo, not an equivalence between the tournament count and the Mersenne selector theorem.
