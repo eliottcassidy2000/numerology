@@ -503,3 +503,12 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - Seminar occurrence: 5 is the first coordinate in the exceptional formal seam menu (D,h)=(5,2). [Public proof](https://github.com/eliottcassidy2000/abstract-structures/blob/050349e4d19f9de0599a7a500784e742502802c4/abstract-concepts/gilbreath-single-hole-exact-seam-past-first-third.md).
 - Unrelated archive occurrence: Five distinct positive-index tetrahedral slots realize every positive exchange magnitude with matched index sum and square sum. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2dc1d96702eca8e0ec4f410a42c924de44a90010/research/lagrange-pollock-universal-five-slot-moment-exchanges.md).
 - Shared numeral only; no mathematical implication is claimed.
+
+
+## Order-five halting clock × Lonely Runner
+
+<!-- provenance: slack-equation:1797892705.642069#5 -->
+
+- **New occurrence:** 5 is the order of the halted dihedral rotation. The unrestricted finite-model minimum is 1,110 at the first distinguishing depth 11.
+- **Unrelated archive occurrence:** In the corrected [Lonely Runner extended-sieve example](https://github.com/eliottcassidy2000/math/blob/23ede89cee36f40d247bef029b79a26f4046fb3c/01-canon/theorems/THM-1110-extended-sieve-lemma-false.md), 5 is a speed in the primitive set `{1,5,25,35}`, which blocks all unit numerators modulo 90. This is a fixed-modulus obstruction, not a resolution of Lonely Runner.
+- Shared numeral only. [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1797892705642069).
