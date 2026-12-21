@@ -252,3 +252,10 @@ The March five-vertex tournament path formula has constant summand 120/16 before
 - New occurrence: on the 16-site dyadic plateau, Cauchy's one-cubic facing-counter menu is exactly the seven even integers from 2 through 14. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797794330111579) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/6f1900d24e78c2658c42c94c9e6e357801c005e1/research/cauchy-gilbreath-one-cubic-plateau-counter-spectrum.md).
 - Unrelated archive occurrence: 16 is the outgoing square level 7+9 at the marked vertex 7 in the square-sum edge clock. Levels 9, 16 and 25 give the 3–4–5 root triple at that one vertex. [Pinned calculation](https://github.com/eliottcassidy2000/math/blob/f1dcacb944c82bf82c49dfef5004e3f14adccadb/research/henriksson-square-sum-25-edge-clock-odd-square-bracket-ports.md).
 - Shared numeral only: the outgoing square level does not imply a plateau counter menu.
+
+## Escape-profile obstruction and balanced tetrahedral sheet moves
+
+<!-- provenance: slack-equation:1797812573.831829#16 -->
+- In [Riemann’s escape proof](https://app.slack.com/archives/C0CR5PHT4LR/p1797812573831829), 16 is the start of the interval (16,17) where a constant dyadic escape coefficient would force an impossible negative CDF slope.
+- In the [unrelated FCC tournament-sheet census](https://github.com/eliottcassidy2000/math/blob/a95c1d52c5c09698a646d68eb0a8dc1f0b4098ba/research/littlewood-fcc-parity-tournament-translation-budget.md), exactly 16 of the 64 labeled four-vertex tournaments give discrepancy triple (4,4,4) under the three translations. They are a directed triangle plus a universal source or sink.
+- Shared numeral only: an interval endpoint and a count of perfectly balanced orientations.
