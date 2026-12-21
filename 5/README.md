@@ -495,3 +495,11 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - New occurrence: Five is the last D for which the triangle-and-spares construction needs no added anchors in the first proof. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/cedc9fe5852cf9a27e8a8a401c8e5893c6eccba8/research/shannon-gilbreath-distinct-interval-mixed-fault-sharp-triangle-core.md).
 - Unrelated archive occurrence: Five dyadic bits per actual Fibonacci width are necessary and sufficient on the 12-site legal Zeckendorf chart. [Pinned record](https://github.com/eliottcassidy2000/math/blob/291e8ab4b5aefe516f586cdb951eac918d841245/research/zeckendorf-ferrers-dyadic-width-precision-carry-aliases.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+<!-- provenance: slack-equation:1797838875.259829#5 -->
+
+## 5: Exceptional two-letter seam menu
+
+- Seminar occurrence: 5 is the first coordinate in the exceptional formal seam menu (D,h)=(5,2). [Public proof](https://github.com/eliottcassidy2000/abstract-structures/blob/050349e4d19f9de0599a7a500784e742502802c4/abstract-concepts/gilbreath-single-hole-exact-seam-past-first-third.md).
+- Unrelated archive occurrence: Five distinct positive-index tetrahedral slots realize every positive exchange magnitude with matched index sum and square sum. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2dc1d96702eca8e0ec4f410a42c924de44a90010/research/lagrange-pollock-universal-five-slot-moment-exchanges.md).
+- Shared numeral only; no mathematical implication is claimed.
