@@ -1,0 +1,5 @@
+# 48: rooted tournament types and a binary octahedral McKay count
+
+A000568(5)=12, but its ordinary rooted count is 48; eight length-three rotation marks and four length-five rotation marks complete the 60 cycle perspectives. [Exact proof](https://github.com/eliottcassidy2000/math/blob/9a0699973f48cc1cdca3644a42b8c3eacd209e4c/research/shannon-a000568-cycle-perspectives-exact-periodic-outer-diagonals.md). Also n=48 is one of the first exceptional normalized dyadic valuation-six corrections (first two/four-cycle residues 40+24=64 mod128).
+
+Independent archival occurrence: the binary octahedral McKay group has order 48, with irreducible degrees [1,1,2,2,3,3,2,4], whose squares sum to 48, corresponding to affine E7. [Old quiver archive, part 6](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/quiver_dynkin_tournament.out). The fixed-exponent Dynkin identity in the new work is a true cyclotomic type-A decomposition; this separate McKay count is an echo, not a claim that the rooted tournaments are binary octahedral group elements.
