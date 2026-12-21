@@ -1,0 +1,3 @@
+# 192: ambient group cover and tournament row
+
+[Hadamard's two-seam cover](https://github.com/eliottcassidy2000/math/commit/d9b86ddb3c7bbe5e9de8b3a82b6d1548e37b08a4) has order 192 above the rank-two ambient quotient of order 96. In the unrelated [height-63 tournament core](https://github.com/eliottcassidy2000/math/blob/15e351447d5b1dcdabe48240d43ab7538e19a038/05-knowledge/results/moore_cycle_dictionary_57_61_63_20261130/README.md), 192 is the sixth outgoing mask in the displayed eight-vertex orientation; its two set bits are positions 6 and 7 in zero-based notation. A binary row encoding is not a group order. This is a numerical echo only.
