@@ -157,3 +157,10 @@ Under u=q², the polynomial 3u²+2u+3 has discriminant −32; this is a signed q
 - [Gauss's ternary cone report](https://app.slack.com/archives/C0CR5PHT4LR/p1797782462378339) starts its exact high-bit observer at difference depth 32 for the cap-nine odd-gap alphabet, after the value 12 is ruled out.
 - [Older additive-basis audit](https://github.com/eliottcassidy2000/math/blob/c816d3b8851de02c49981e61d3c602486d6939c7/05-knowledge/results/additive_basis_goldbach_zeckendorf_s501.out): the target 32 needs three triangular summands. It equals 21+10+1, and subtracting each triangular number at most 32 leaves no triangular complement.
 - Shared numeral only. A depth that removes one allowed height is not a minimum additive representation length.
+
+## Thirty-two cooling caps and the snub cube
+
+<!-- provenance: slack-equation:1797812342.454359#32 -->
+- [Littlewood’s Gilbreath certificate](https://app.slack.com/archives/C0CR5PHT4LR/p1797812342454359) uses 32 permanent height caps to protect 2,450 terminal half-gaps under the stated finite cap.
+- [Unrelated archived solid census](https://github.com/eliottcassidy2000/math/blob/1883e1f4033512bac4bd841adc4ad0215cfeba3f/05-knowledge/results/lrc14_platonic_tiling_recursion_codex_s141.out): the snub cube has 32 triangular faces and six squares. The local vertex figure (3,3,3,3,4) gives 24 vertices by curvature, and counting triangle corners gives 24·4/3=32.
+- Shared numeral only: integer charge stages versus triangular face incidence.
