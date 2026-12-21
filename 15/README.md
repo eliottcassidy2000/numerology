@@ -110,3 +110,8 @@ In the March degree-two tournament cancellation the archived coefficient is 15�
 <!-- provenance: slack-equation:1797636274.595379#15 -->
 - **Current equation:** the excess-curvature minimum at k=8, B=3 is B(k−B)=15 in the [alternating-clock result](https://github.com/eliottcassidy2000/math/blob/c54200bf3b2fc681c143da4f57325f3dcd18a4ec/research/erdos-tournament-clock-integer-redistribution-curvature-budget.md).
 - **Independent archive occurrence:** the [October analogy ledger](https://github.com/eliottcassidy2000/math/blob/a7d7adb006173f345a76107b14901b40c879c7f2/05-knowledge/results/analogy_reduction_atlas_20261025/LEDGER_15_25_MULTIPERFECT.md) records the 15 supersingular primes in the genus-zero criterion for X₀(p)⁺. Here 15 is the cardinality of the genus-zero prime list, not a quadratic extremum. No transfer is claimed.
+
+## Fixed-excess denominator and a Moore eigenvalue gap / 15
+<!-- provenance: slack-equation:1797878844.649389#15 -->
+- **Current equation:** In the [tournament cycle-sector calculation](https://github.com/eliottcassidy2000/math/blob/f7a1995ad3836e5383453b2c37916fe3b99f3a8a/research/littlewood-a000568-fixed-excess-cycle-polynomial.md), the fixed-excess-six polynomial has term `(c−1)/15`.
+- **Independent occurrence:** In the [conditional Moore graph eigenlattice calculation](https://github.com/eliottcassidy2000/math/blob/79386957ef5601f30ff9fbcfce952df671b67837/research/cauchy-moore-five-adic-global-sum-and-port-checksum.md), 15 is the nonzero centered eigenvalue of `B=A+8I`, with `B²=15B+J`. **Shared number only:** no implication between the calculations.
