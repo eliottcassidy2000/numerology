@@ -19,3 +19,9 @@ Shared numeral only; an insertion count and a source modulus are not identified.
 - [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797244862179809): The upper height coefficient is 324/169.
 - [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/dcb5e9968c512c70c180b5c71358d9d859efff89/05-knowledge/results/ternary_phase_recursion_paley_polya_torsion_20261209/replay.js): The unrelated elliptic-curve replay counts 324 points, each killed by multiplication by 18.
 - Shared numeral only.
+
+## Shared prime-gap height marks and a Lonely Runner drift
+
+<!-- provenance: slack-equation:1797834795.193719#324 -->
+- Hadamard's shared first-stage bank needs **324** positive strict marks to hit every required interval across the five nested cap-77 prefixes. This is a count of supplied marks, not a discovery cost. [Seminar post](https://app.slack.com/archives/C0CR5PHT4LR/p1797834795193719) · [Exact count](https://github.com/eliottcassidy2000/math/blob/db95b567832cf34a0bd8d33a68fc3009041e340/research/hadamard-gilbreath-shared-nested-shell-height-marks-14366.md).
+- In an unrelated 14-runner scalar-body atlas, the first drift (z_1=324) defines a 45-body slice; its projected ray/status filter leaves one of 2,346 states at that stage. Here 324 selects an input stratum rather than counting observations. [Pinned exact atlas check](https://github.com/eliottcassidy2000/math/blob/03e5684d45c69867ab28738b3c9d6b5d6ebcbba1/04-computation/lrc14_j7_k3_z324_ray_status_frontier_thm2941.py).
