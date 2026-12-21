@@ -78,3 +78,9 @@
 <!-- provenance: slack-equation:1797833816.745219#42 -->
 - **42 bits** is the reported upper bound on auxiliary label coordinates in the million-depth formal wall encoder, using compact Gray contours and shared scratch coordinates while retaining the same physical cost. [Seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797833816745219) · [Pinned construction](https://github.com/eliottcassidy2000/math/blob/5d9469d35693b065f8bdfb8913c454caa018684c/research/gilbreath-optimal-odd-cost-logarithmic-shared-labels-and-shortened-hamming-loops.md).
 - In the unrelated tournament archive, **42** is the vertex order at which the A000568 computation records a 209-digit count of unlabeled tournaments. [Pinned output](https://github.com/eliottcassidy2000/math/blob/7323e45efe03c69589f6aee797c1fe19bd01fbce/04-computation/a000568_n42_verified.txt). Here 42 indexes the objects themselves, not a budget for labeling them. Shared numeral, not a transfer between the two models.
+
+## Exceptional overlap states and the oriented complete graph
+
+<!-- provenance: slack-equation:1797834270.475859#42 -->
+- Shannon's width-21, weight-10 overlap graph has two 21-cycles, accounting for **42** states. [Seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797834270475859) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/49eb839968cb523a0a9aea76f10e49cfb79531bc/research/shannon-gilbreath-sparse-overlap-uniform-width-and-two-21-cycles.md).
+- Independently, the complete graph on seven vertices offers **42** ordered arcs before one chooses a direction for each of its 21 edges. These are labeled ordered vertex pairs, not 42 tournaments or 42 time states. [Archived arc count](https://github.com/eliottcassidy2000/math/blob/7323e45efe03c69589f6aee797c1fe19bd01fbce/04-computation/seven_21_42_70_s90ck.py).
