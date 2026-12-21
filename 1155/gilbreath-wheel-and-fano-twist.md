@@ -1,0 +1,3 @@
+# 1,155: site-residue wheel and multiquadratic twist
+
+In [Littlewood's inverse Gilbreath example](https://github.com/eliottcassidy2000/math/commit/2fba1697604b9470ff41711f350908827faf1c77), the two synthetic continuations have matching cumulative candidate-site residues modulo 1,155. In the unrelated [Fano twist tomography](https://github.com/eliottcassidy2000/math/blob/15e351447d5b1dcdabe48240d43ab7538e19a038/05-knowledge/results/fano_multiquadratic_twist_tomography_20261130/README.md), 1,155 is the squarefree label of the product of the 7, 30 and 22 quadratic characters: 7·30·22=4·1,155. One is a modulus for site observations; the other labels a twist summand. Numerical echo only.
