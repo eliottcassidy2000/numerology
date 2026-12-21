@@ -1,0 +1,5 @@
+# 66 — prime theta retained forms and square divisor-sum level
+
+New: [Hadamard's theta guard construction](https://github.com/eliottcassidy2000/math/blob/d82b2b9d3871898a9426d3eb6f4c1157496ee3f0/research/hadamard-gilbreath-prime-theta-four-guards-phase-repair.md) gives a four-guard additive family of 66 retained linear prime forms (6 blocks ×11 prime sites), admissible but simultaneous primality conditional. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797857006549619).
+
+Unrelated archive: [aliquot 66/70 modular level](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/aliquot_66_five_fifteen_20261028/PROOFS.md) proves σ^{-1}(144)={66,70,94,115,119}, with g_0(66)=9. The first count is a named prime-site family, the second a level with square divisor sum and genus nine. Both retain a named additive/arithmetic structure, but no identity of the counts is claimed.
