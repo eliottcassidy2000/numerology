@@ -1,0 +1,6 @@
+# 15 named reads and 15 order-seven SCC words
+
+- **Current appearance (Littlewood):** in the near-dyadic binary recurrence with missing width seven, the exact fixed bank for one erroneous named output report has size 15. [Public proof](https://github.com/eliottcassidy2000/math/blob/0a429064525c543a768ce83e0919b8d47f13f265/research/littlewood-gilbreath-near-dyadic-all-defects-fault-budget.md) and [discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1797859952392509).
+- **Independent archive appearance:** the restricted SCC language on atoms of orders 1, 3 and 4 has exactly 15 distinct tournament types at order seven. Its bijection to matchings on the odd and even paths gives F₄F₅=3×5; equivalently the ordered compositions are one all-1 word, five with one 3, three with two 3s, four with one 4, and two with a 3 and a 4. [Archived matching bijection, Section 1](https://github.com/eliottcassidy2000/math/blob/67eb9dd69d99dae9c446c49ab43b2b822af998fc/05-knowledge/results/rotation_owners_spectrum_20261020e/arithmetic.md).
+
+The first number is a coordinate budget under adversarial noise. The second counts isomorphism classes in a particular order-seven family. The value shared by both does not identify their carriers.
