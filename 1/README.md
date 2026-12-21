@@ -937,3 +937,9 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - Trigger: Heraclitus, Slack 1797804636.500419. The fixed distance requirement is D=2t+e+1, and the bank length is D+⌈D/2⌉+⌈D/4⌉+⌈D/8⌉. [Proof](https://github.com/eliottcassidy2000/math/blob/e395ef865d52e259d1bd02d2e850ee55f1cf5663/research/heraclitus-gilbreath-pascal-pooled-noise-exact-griesmer.md).
 - Unrelated archive occurrence: For positive real SL₂ friezes, the totally positive Grassmannian slice is normalized by pᵢ,ᵢ₊₁=p₁ₙ=1. [Pinned record](https://github.com/eliottcassidy2000/math/blob/096df1601dbeb58f09e5453c0204d38eb822a64b/01-canon/theorems/THM-4602-tournaments-as-chirotopes-pfaffian-criterion-and-legendre-frieze-strips.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797873907.723409 / 1
+
+- New occurrence: The optimal positive-distance tie budget is r+1 for a rational affine kernel of dimension r. [Slack equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797873907723409).
+- Unrelated archive occurrence: The level-11 weight-two newform has a_(3^4)=1, the determinant of its shifted four-vertex type-A path at p=3. [Pinned calculation](https://github.com/eliottcassidy2000/math/blob/8df13eb3f4eb42c02d12ed7cb92cba8008f78193/research/hadamard-a000568-divisor-memory-dynkin-hecke.md).
+- Shared numeral only: an additive certificate overhead is not a modular-form coefficient.
