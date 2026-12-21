@@ -23,3 +23,9 @@ Index key: `slack-equation:1797494672.535029#512`.
 - Shared numeral only: an omission quota is not the number of checked binary blocks.
 
 <!-- provenance: slack-equation:1797801191.577829#512 -->
+
+## slack-1797834022.546039 / 512
+
+- [Seminar result](https://github.com/eliottcassidy2000/math/blob/3a1e3c814675dd348144d007bb6da397d1124c82/research/lagrange-gilbreath-one-dyadic-chord-million-gap-spectrum.md): Lagrange's shifted dyadic band certificate applies at endpoints j≥512.
+- [Unrelated archived calculation](https://github.com/eliottcassidy2000/math/blob/03e5684d45c69867ab28738b3c9d6b5d6ebcbba1/05-knowledge/results/formal_group_s90as.out): The older rational formal-group example identifies x_512=511/513; 512 indexes the multiple.
+- Shared numeral only.
