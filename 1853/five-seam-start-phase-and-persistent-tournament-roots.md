@@ -1,0 +1,6 @@
+# 1853: a shared prime start phase and a persistent-clone count
+
+- In [Neményi’s five-site witness bank](https://github.com/eliottcassidy2000/math/blob/cdf8ccee33004de2bec59fd78dba8aeae12dd510/research/nemenyi-gilbreath-five-prime-all-seams-common-phase.md), all four marked seam choices occur on consecutive primes at slope 9 with the same initial prime residue 1853 mod 30,030. The four starting integers differ; it is their wheel phase that agrees.
+- The [archived converse-clone census](https://github.com/eliottcassidy2000/math/blob/67eb9dd69d99dae9c446c49ab43b2b822af998fc/session197/converse-clone-lengths/receipt.txt) reports 1,853 persistent sources among 5,405 rooted labeled sources through order five. In the [classification](https://github.com/eliottcassidy2000/math/blob/67eb9dd69d99dae9c446c49ab43b2b822af998fc/session197/converse-clone-lengths/PROOF.md), persistence means that every positive transitive clone length at the marked root yields a self-converse tournament.
+
+Numerical echo only. A residue shared by prime starts is not a count of marked tournament sources.
