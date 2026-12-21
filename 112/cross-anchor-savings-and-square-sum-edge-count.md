@@ -1,0 +1,5 @@
+# 112: cross-anchor savings and a square-sum path
+
+- [Euler's named fault budgets](https://github.com/eliottcassidy2000/math/blob/3732758cd66667ef8b4ad861bcc6e07b2b66770f/research/euler-gilbreath-row155-cross-anchor-sharp-112.md): allowing both opposite-anchor weak pairs to lose at least 134 separations gives a sharp net saving of 112 balanced reads, after retaining 22 normally removable masks.
+- [Earlier 15–112–113 reflection-chain archive](https://github.com/eliottcassidy2000/math/blob/a85cdee935525096fc4e2d30311119b5bd4cd518/05-knowledge/results/triple_15_112_113_20261201/README.md): the spanning path on 12,543 square-sum vertices uses exactly 112 edges with sum 225=15², one per positive unordered pair (1,224) through (112,113). This role is the edge count, not the Pythagorean leg itself or the archived threshold for the related weak-pair recursion.
+- **Numerical echo only.** The fault budget uses overlapping marked pair inequalities, while the path count records the complete matching for one permitted sum.
