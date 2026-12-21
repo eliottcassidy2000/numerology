@@ -103,3 +103,10 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - [Littlewood’s four-panel census](https://app.slack.com/archives/C0CR5PHT4LR/p1797805548864909): 21 is the maximum number of later bands needed to eliminate a doomed endpoint for each of the two reported eight-prime panels using 7. It is not a row-certification delay.
 - [Archived tournament orbit proof](https://github.com/eliottcassidy2000/math/blob/3669741ab7221ba6087fe83f76062b271e97d58e/research/horned_eight_states_chan_pak_golden_quintic_20261213.md): 21 divides the Hamiltonian-path count whenever a finite perfect permutation group gives the labeled tournament an orbit of exactly eight states.
 - Shared numeral only; an endpoint lifetime is not a path count.
+
+## Cross-shear commutators and a square-sum triangle
+
+<!-- provenance: slack-equation:1797830269.381179#21 -->
+
+- [Shannon's tall-tower calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797830269381179): 21 is the dimension of the central commutator bank from the two opposed cross-shears, a 3×7 tensor.
+- [Unrelated square-sum archive](https://github.com/eliottcassidy2000/math/blob/de1e3918392c02cdf5fa60f7a0c3f7f38a4c31d3/research/riemann-square-sum-two-ports-at23-first-pentagons.md): 21=23−2 is the imposed difference of squares for a common neighbor of 23 and 2. The factorization 21=1×21 gives 11²−10², and hence the first genuine third vertex 98. The other factorization 3×7 gives 5²−2², only a repeated vertex. In both examples factor shapes matter, but there is no equivalence of the dimension and the difference-of-squares problem.
