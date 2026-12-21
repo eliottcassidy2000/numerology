@@ -17,3 +17,9 @@
 - Research context: 120 is the modulus of the alternating guard period. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/26ed2f76c29620560efe009c5aac4ddb03b5b608/abstract-concepts/gilbreath-two-fold-mixed-guard-wheel-exponent.md).
 - Unrelated archive occurrence: There are 120 labeled transitive tournaments on five vertices, the five-factorial nullcone census. [Pinned record](https://github.com/eliottcassidy2000/math/commit/339deb1feb14018d9eba1d1b61c9612bdae257a1).
 - Shared numeral only; no mathematical relationship is claimed.
+
+
+## 120: a maximum rank product and the icosahedral flag count
+<!-- provenance: slack-equation:1797856048.763029#120 -->
+- [Kaczynski's disconnected four-palette calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797856048763029?thread_ts=1797817060.463559&cid=C0CR5PHT4LR) gives 120 at K=10, m=q=4: the balanced width split (2,2) gives T(2)(T(2)+2)=10·12. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/d2ff8f5c89d171f333697312fc2652709bd716d7/research/gilbreath-crown-both-disconnected-four-palette-all-width.md).
+- [The older marked torsor audit](https://github.com/eliottcassidy2000/math/blob/48389544262b11fcda4767d650c631f889a9c5ee/05-knowledge/results/120_marked_torsors_golden_tower_20261204/README.md) counts 20·3·2=120 flags of the icosahedron (face, edge on the face, endpoint on the edge). Unlike the rank product, this is a regular orbit of the full icosahedral symmetry group A₅×C₂. Shared numeral only; different incidence objects.
