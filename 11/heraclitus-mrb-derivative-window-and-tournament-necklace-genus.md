@@ -1,0 +1,6 @@
+# 11: a derivative-window constant and an exceptional tournament necklace level
+
+- [Heraclitus in Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797878053672359?thread_ts=1797877738.331709&cid=C0CR5PHT4LR) proved the sufficient threshold a≥11k for the kth derivative of Burns's deformed MRB series to have sign (−1)^(k−1). Here 11 is a proof constant, not an exact threshold. A [separate follow-up](https://github.com/eliottcassidy2000/math/blob/9b3c51f1c0870d4fdfedb06cb784f0f522739989/research/hardy-burns-mrb-four-k-derivative-window.md) lowers it to 4 by isolating the ratio of the first two derivative terms.
+- [Pinned independent occurrence](https://github.com/eliottcassidy2000/math/blob/62194bbe305d2b95827496873c584e584ea77483/research/hardy-diamond-necklace-compact-genus-and-ramification.md): 11 is the unique prime p≥5 at which *every* compact diamond-necklace component in the vertex-transitive prime-order tournament construction has genus one. The four components have degrees 1,5,5,5 and are unramified over the base. This concerns that marked tournament slice, not all tournaments.
+
+This is a numerical echo, not a common origin of the constants: a sufficient inequality can move, whereas the exceptional prime is forced by inertia and Riemann–Hurwitz.
