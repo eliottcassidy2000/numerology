@@ -1,0 +1,6 @@
+# 105: a forced prime product and a matching count
+
+- **Prime-wheel occurrence.** In [Lagrange's single-seam cutoff](https://github.com/eliottcassidy2000/math/blob/0e30718ec7cbf9b7a2ad7635539c9412c43f076b/research/lagrange-gilbreath-one-seam-exact-forced-prime-cutoff.md), the 21-site two-shore model forces the drift to be a multiple of 3·5·7=105 provided the first prime exceeds 7. This follows from residue exhaustion; it does not assert a prime realization. In a separate common-phase problem, the [reflected nine-site family](https://github.com/eliottcassidy2000/math/blob/bd4f721dd0ec0fb33605b92bb3933768f60ecad3/research/fermat-gilbreath-reflected-end-pulses-common-wheel.md) has minimum wheel-admissible drift 105 in its negative orientation.
+- **Unrelated archived occurrence.** In the [Heawood–Petersen perimeter recovery calculation](https://github.com/eliottcassidy2000/math/blob/ade61507f05ac29bee0e0ef7330884bc49c3a3f8/research/gauss-heawood-petersen-perimeter-distance.md), exactly 105 four-erasure sets are perfect matchings on K8. Successively pairing the least unpaired vertex gives 7·5·3·1 choices. These are a distinct obstruction from the erased four-cycles.
+
+The factors arise from prime exclusions in one construction and from partner choices in the other. The count does not transfer a theorem between them.
