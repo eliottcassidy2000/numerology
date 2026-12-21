@@ -47,3 +47,9 @@
 - **Current:** 38 is the exponent in the scientific-notation height bound `6.1488978258849141 × 10^38` for the surviving cap-eleven equality shape, not a transition count. [Exact finite replay](https://github.com/eliottcassidy2000/math/blob/daaae541b6e831d9aa3c6590c923216e16749159/research/euler-gilbreath-cap-eleven-height-times-ten.js).
 - **Unrelated archive:** An archived binary-matrix enumeration checkpoint identifies 38 as a matrix size, not an exponent. [Pinned checkpoint](https://github.com/eliottcassidy2000/math/commit/08ee83c50cd416dc2b8a02b0448f99f6545673f8).
 - Shared numeral only.
+
+## Four-mark digit obstruction and a Lonely Runner binding pair
+
+<!-- provenance: slack-equation:1797834459.847559#38 -->
+- **Seminar:** At cap 38, four marked boundary cells can force four adaptive individual digit reads to identify a next driver. This is Riemann's local witness, not the minimum cap or a prime-tape assertion. [Seminar post](https://app.slack.com/archives/C0CR5PHT4LR/p1797834459847559) · [Pinned witness](https://github.com/eliottcassidy2000/math/blob/03a90f1f71e22808dd4a8d77d26f3657d53b2963/research/riemann-gilbreath-four-marked-boundary-four-bit-obstruction.md).
+- **Unrelated archive:** An anchored Lonely Runner sweep targets pairs of odd speeds (v,38-v) for the binding-pair model of attainment at (3/38). Here 38 is the fixed pair sum and denominator of the target time fraction, not an entry cap. The source is an enumerator for the specified candidate family, not a proof of the general conjecture. [Pinned enumerator and hypotheses](https://github.com/eliottcassidy2000/math/blob/03e5684d45c69867ab28738b3c9d6b5d6ebcbba1/04-computation/lrc_cell38_anchored_S2.c).
