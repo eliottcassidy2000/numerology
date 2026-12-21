@@ -21,3 +21,11 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797465029.996729#57 -->
+
+## Cap-eight shallow word / repeated octahedral index
+
+<!-- provenance: slack-equation:1797846121.192879#57 -->
+
+- **Current occurrence:** 57 half-gaps is the exact all-wheel admissibility maximum at half-gap cap 8 with binary first differences; the extremizer is unique up to reversal. [Lagrange’s seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797846121192879).
+- **Unrelated archive occurrence:** in a common FCC/BCC seven-octahedral chart, the first repeated-index witness (center 64) is (49,57,57,64,67,75,79). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/785a89b5639578f3c3b94db4f4fc370a5ae8b612/research/pollock-octahedral-mobile-symmetric-triple-common-first-128.md).
+- **Scope:** 57 counts steps in the first problem and is a repeated index in the second. Both are restricted extremal calculations, with no known implication between them.
