@@ -92,3 +92,11 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 
 - [Hadamard's terminal-order bank](https://app.slack.com/archives/C0CR5PHT4LR/p1797830634746039): 31 is the probe prime of doubling order 5 in the optimal three-read bank {3,7,31} for equal-time pairs.
 - [Unrelated Pythagorean graph archive](https://github.com/eliottcassidy2000/math/blob/de1e3918392c02cdf5fa60f7a0c3f7f38a4c31d3/research/collatz-7-21-63-square-sum-and-hamiltonian-ladders.md#square-sum-the-precise-finite-board-threshold): 31 has the sole neighbor 480 in the graph where x²+y² is square, since (z−y)(z+y)=31² forces factors 1 and 31². That forces the first board connecting 31 and 32 to reach vertex 480, attained by a five-edge path. Here 31 marks a forced vertex, not a Sylow read.
+
+<!-- provenance: slack-equation:1797838878.952229#31 -->
+
+## 31: Cyclic crown modulus
+
+- Seminar occurrence: 31 is the prime modulus p=31 where binary crown factors survive but no binary opposite shore lifts. [Public proof](https://github.com/eliottcassidy2000/math/blob/aad17c5b5700a53d9a1f6fe9cc28e79124e338da/research/gilbreath-cyclic-exact-two-crown-prime-obstructions-through31.md).
+- Unrelated archive occurrence: The joint conic test excludes common-seed pairs of raw-square Collatz joins with maximum shortcut length 31; length 32 is attained. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2dc1d96702eca8e0ec4f410a42c924de44a90010/research/collatz-shared-square-joins-sharp-31-32-pell-witness.md).
+- Shared numeral only; no mathematical implication is claimed.
