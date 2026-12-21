@@ -21,3 +21,11 @@
 - [Seminar occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797487272311129): the prime-valued tail 107,109,113 gives wall height 97 at depth four before rejoining the exact row (1,2). This tape skips primes.
 - [Unrelated archive computation](https://github.com/eliottcassidy2000/math/blob/8dda9c4459a18777ad9e6c487c7ba9c1602c8660/04-computation/a000568_n97_verified.txt): 97 is the vertex order for the verified A000568 count of unlabeled tournaments. This is an order, not a difference height.
 - [Replay of the wall calculation](https://github.com/eliottcassidy2000/math/blob/8e1bbd23e72df11defb53d13f0581d8ebe3973bf/research/gilbreath-anchored-three-prime-tail-first-hit-and-exact-row-rejoin.md).
+
+## Guard-wheel cutoff and native Collatz refill clock
+
+<!-- provenance: slack-equation:1797846309.205849#97 -->
+
+- [Hadamard’s seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797846309205849): allowing every guard prime through 97 still cannot cover the cap-eight extremizer's skipped sites.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/455e50c248954da4a2bf6c299b3151ee890f965f/05-knowledge/results/shape_ports_20261025/collatz_audit.md): ordinary Collatz time 97 is the even step immediately after the 59-shortcut word has ended at ordinary time 96; at that step the residue construction refills exactly (h) whole words for arbitrary (h).
+- Shared numeral and a narrow methodological analogy: in each case a residue record has to preserve a boundary event. The wheel cutoff is a prime label; the Collatz clock counts operations. Neither result implies the other.
