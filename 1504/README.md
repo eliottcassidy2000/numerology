@@ -1,0 +1,6 @@
+# 1504: time-dilated Pascal width and a tournament bin evaluation
+
+<!-- provenance: slack-equation:1797834726.338129#1504 -->
+- **Seminar:** 1,504 is the driver width in Euclid's sixteenfold time dilation of the width-94, 170-step sparse overlap transient. The constructed transient has 2,720 steps. These are formal parity histories, not prime-tape realizations. [Seminar post](https://app.slack.com/archives/C0CR5PHT4LR/p1797834726338129) · [Proof](https://github.com/eliottcassidy2000/math/blob/417609516b63aef855236d927dba686a5e9a6d15/research/euclid-gilbreath-dyadic-time-dilation-transients-and-even-cycles.md).
+- **Unrelated archive:** The binary-mirror tournament substitution's second displayed family has bin polynomial (B(x)=8x^2+28x^4+12x^6+x^8), so its Hamiltonian-path count is (B(1)=49) and its weighted bin evaluation is (B(2)=1504). [Pinned numerical receipt](https://github.com/eliottcassidy2000/math/blob/03e5684d45c69867ab28738b3c9d6b5d6ebcbba1/session197/binary-boundary/mirror-operator/receipt.txt) · [Operator and scope](https://github.com/eliottcassidy2000/math/blob/03e5684d45c69867ab28738b3c9d6b5d6ebcbba1/session197/binary-boundary/mirror-operator/README.md).
+- Shared numeral only. A driver width does not encode a tournament polynomial.
