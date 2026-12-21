@@ -144,3 +144,12 @@ Shared numeral only: a count of choices versus a quadratic norm coefficient.
 The first occurrence measures a word length; the second is a rational label. No structural implication is asserted.
 
 <!-- provenance: slack-equation:1797892639.209709#27 -->
+
+## Affine triple count and integral optimal hexagon
+
+<!-- provenance: slack-equation:1797896436.840999#27 -->
+
+- [Current public proof](https://github.com/eliottcassidy2000/math/blob/68f2e848378ba143dc8c3f1aaf6bc92c321475da/research/euclid-collatz-six-extras-triple-generating-function.md): 27 is the subtracted constant in the all-depth unordered triple count 9r−27 for valuation words at budget r+6, r≥8. The count counts triples rather than distinct fibers.
+- [Unrelated pinned frieze archive](https://github.com/eliottcassidy2000/math/blob/dc700506753730d075d64299898a3339fb475138/research/integer-frieze-exact-optimal-hexagon-and-rational-size-cutoff.md): 27 is the larger alternating length-two bracket magnitude in an optimal rational hexagon with (Q,A,B)=(15,25,27), since AB=3Q² and 3Q/2≤A,B≤2Q.
+
+Shared numeral only. An affine combinatorial intercept is not a projective determinant.
