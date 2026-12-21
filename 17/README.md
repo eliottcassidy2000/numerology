@@ -72,3 +72,9 @@ Unrelated occurrence: The archived n=7 exact coefficient computation uses the co
 - Research context: 17 is the denominator of the third persistent disagreement, 6/17. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/f13c6b8a5a8b14b4e34acfd10334fc2546bda857/research/euler-erdos935-diamond-third-persistent-isolation.md).
 - Unrelated archive occurrence: The archived Jacobsthal prime index list includes n=17, where J(17)=43691. [Pinned record](https://github.com/eliottcassidy2000/math/commit/8023541e1e7f2cff3df24827e9ec0e25fa8316cc).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## slack-1797823180.661619 / 17
+
+- **Seminar occurrence:** Seventeen partial assignments with exact integer weight deficits exclude the rephased row-238 integer fence at cap 607. This is a finite cap exclusion, not a statement about whether the marked sites are prime. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797823180661619) · [Pinned proof](https://github.com/eliottcassidy2000/math/commit/1a7310428a4772a5a75c9ba7fe521f8ad562e2d7).
+- **Unrelated archive occurrence:** Seventeen is the temporal column height in the moving-frame trit Rule 30 comparison; the branching component has one orbit of 17 outdegree-two vertices. This concerns a marked trit ring, not the binary single-seed problem. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/hardy_rule30_trit_characteristic_17_twisted_rings_20261211.md).
+- Shared numeral only: count of exclusion branches versus clock height.
