@@ -72,3 +72,10 @@ The marked QR_127 example has 14 vertices and every arc lies on an odd number of
 - In [Gauss’s exponent audit](https://app.slack.com/archives/C0CR5PHT4LR/p1797808762378519), fourteen is the number of fixed final modulus pairs that reject every one of the 1,856 surviving additive hypotheses in the specified 19-guard family. [Pinned census](https://github.com/eliottcassidy2000/math/blob/2630f9f8b858caa52b95581bca7c86031b3bfa4f/research/gauss-brier19-additive-uniform-probe-pair-census.md).
 - Independently, [Cauchy’s hexagon audit](https://github.com/eliottcassidy2000/math/blob/38fa2ed7d7ba18f46363f742c69eea85ea4b6b20/05-knowledge/results/cauchy_clebsch_six_slot_one_lie_outerplanar_20261211.md) enumerates all fourteen triangulations, each of which permits identifying one of six boundary labels in six nonrepeating adaptive pair queries against one lie. Fourteen counts outerplanar routing menus, not reads.
 - Shared numeral, different uniformity: the arithmetic needs one pair that works across every surviving case; the hexagon may use a different decision tree for each routing menu. Neither claim implies the other.
+
+## Fourteen fixed-sum labels and a rotation gap
+
+<!-- provenance: slack-equation:1797838329.883249#14 -->
+
+- [Littlewood's fixed-sum crown](https://app.slack.com/archives/C0CR5PHT4LR/p1797838329883249) has 14 output labels and exact one-erasure width eight. Fourteen counts the affine planes of the binary three-cube in that construction.
+- In the unrelated [archived Ostrowski rotation at the 14th rung](https://github.com/eliottcassidy2000/math/blob/f4274594106a7bd766eb93ea14a3286310af884a/05-knowledge/results/lrc14_rotation_orbit_tournament_macmini_S65cont56.out), the thirteen marked residues modulo 183 are 14,28,…,168,169. Their cyclic gaps have lengths 1,14,28 with multiplicities 1,11,1. Here 14 is a cyclic spacing (distinct from the separate 1/14 witness elsewhere in this file). No equivalence asserted.
