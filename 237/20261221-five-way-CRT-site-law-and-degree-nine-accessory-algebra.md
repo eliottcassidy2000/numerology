@@ -1,0 +1,3 @@
+# 237: five-way CRT site count and cubic accessory coefficient
+
+[Euler's four-history CRT site law](https://github.com/eliottcassidy2000/math/blob/b56572c5932a68cc07228cb64e5c2ec808d26612/research/euler-wheel1155-four-history-crt-site-law.md) obtains 5^237 choices per period after incorporating all four histories through prime29. An unrelated archive occurrence: [THM-3237 degree-nine infinity-wall companion](https://github.com/eliottcassidy2000/math/blob/main/04-computation/jc_heptic_degree_nine_infinity_wall_thm3237.py), case 4111, cubic accessory algebra configured with coefficients 100,244,237,44. Both constructions use exact finite algebraic or residue calculations rather than a numerical limit. This is a numerical echo, not a proof bridge between the two subjects.
