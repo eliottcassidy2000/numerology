@@ -16,3 +16,11 @@ The same number is invisible to one particular query process and explicitly addr
 - [Hadamard’s three-gate example](https://app.slack.com/archives/C0CR5PHT4LR/p1797781559926559) has 53 no-detour outcomes among 64 uniform ordered endpoint pairs. This is a synthetic face calculation.
 - [Archived Collatz finite sweep](https://github.com/eliottcassidy2000/math/blob/ae78e8ccefe907d44ce77f3beb993e4cdb2589a8/05-knowledge/results/sumner_t5_petersen_collatz_20261005.md) finds the largest ratio 2^84/3^53 among tested last-dip segments below 2^20. Here 53 is a segment length and the denominator of the convergent 84/53 to log₂ 3, not a probability numerator or an all-height claim.
 - Shared numeral only. A gate experiment counts outcome pairs; an excursion records the lengths of marked orbit words.
+
+
+## 53: a carrier modulus and a Pell clock period
+<!-- provenance: slack-equation:1797852817.066779#53 -->
+
+- In [Cauchy's wheel census](https://app.slack.com/archives/C0CR5PHT4LR/p1797852817066779?thread_ts=1797817060.463559&cid=C0CR5PHT4LR), the extra modulus 53 kills the selected old fourth-row words, while optimizing again gives 113,246,208 at root phases 31 and 38 in the same finite frame. [Pinned census](https://github.com/eliottcassidy2000/math/blob/96b753a952173a757ea3119d9e8e02983266c1ee/research/cauchy-gilbreath-wheel-restriction-primitive-exactness.md).
+- In the unrelated [centered Pollock Pell branch](https://github.com/eliottcassidy2000/math/blob/5b5af2de68a80dd9ca4dc01191fc000e83f9b6c0/research/cauchy-pollock-centered-pell-joint-eleven-prime-clocks.md), 53 is a recurrence period **modulo 107**, and exactly iterations 21 and 24 mod 53 hit the first divisibility condition for the paired-chart obstruction.
+- Contrast: one 53 is the modulus of an input root; the other is a clock period for an integer matrix at a different prime. Neither local census proves the corresponding conjecture.
