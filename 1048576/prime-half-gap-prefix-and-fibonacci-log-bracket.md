@@ -1,0 +1,5 @@
+# 1,048,576: prime-prefix length and an approximation denominator
+
+- Gilbreath: [the coarse collar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797833816745219) tests 1,048,576 consecutive half-gaps from odd prime 3 to 16,290,089, using the indicated finite cap and reset. Here 1,048,576 counts the half-gaps, not the number of driver reports per endpoint.
+- Independent occurrence: [AMM 12592 linear-slack note](https://github.com/eliottcassidy2000/math/blob/fdaeb1e05e910c28427985a21ef6a1d19e0ede51/05-knowledge/results/amm12592-Elin-theorem-boxeph.md) brackets gamma*=log_5(phi^2) between 627035/1048576 and 156759/262144=627036/1048576 by exact Lucas/Fibonacci comparisons. Here 1,048,576 is the denominator of the dyadic approximation and the reciprocal width.
+- The echo is dyadic indexing, with different semantics: a count of consecutive prime increments versus exact precision for an irrational logarithm. The second certificate does not imply the first or the linear-slack hypothesis.
