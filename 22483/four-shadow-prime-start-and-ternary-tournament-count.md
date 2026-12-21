@@ -1,0 +1,6 @@
+# 22,483: a four-shadow prime start and a ternary tournament count
+
+- In [Euler’s four-shadow trade](https://github.com/eliottcassidy2000/math/blob/b1083623c56eaea99160147c304e5532244dc7a1/research/euler-gilbreath-four-shadow-eight-site-trade.md), 22,483 starts the verified prime block 22483,22501,22511,22531,22541. A second block has the same four histograms but a different parity read. Its half-difference row is not another literal binary row.
+- In the older [order-ten ternary tournament witness table](https://github.com/eliottcassidy2000/math/blob/67eb9dd69d99dae9c446c49ab43b2b822af998fc/05-knowledge/results/ternary_metagraph_20261109/witnesses_order10.txt), 22,483 is an achieved weighted packing count H₃, paired with witness code 9015193244452. The [census and audit](https://github.com/eliottcassidy2000/math/blob/67eb9dd69d99dae9c446c49ab43b2b822af998fc/05-knowledge/results/ternary_metagraph_20261109/README.md) define H₃ as the packing independence polynomial evaluated at 3. It is not a count of ordinary Hamilton paths.
+
+Numerical echo only: the prime start and the weighted packing total have independent roles.
