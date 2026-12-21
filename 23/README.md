@@ -124,3 +124,11 @@
 - [QR port census](https://app.slack.com/archives/C0CR5PHT4LR/p1797777642076229): 23 is the putative bank size for which the combined zero-/one-port constraints were derived. This local census does not exclude the bank.
 - [Unrelated Mondrian aspect audit](https://github.com/eliottcassidy2000/math/blob/152dd9e5fb1c749118dceed7b84d8c26d76a0766/research/mondrian-24-aspect-exclusions-and-24-unit-seam.md): the older archive cites a computer-assisted exclusion through 23 equal-area pieces; the displayed 24-piece rectangle is a construction, not a Lean minimality proof.
 - Shared numeral only: both 23s are finite size rungs, but the underlying constraints differ.
+
+<!-- provenance: slack-equation:1797841257.279619#23 -->
+
+## 23: The two-orbit budget and an exceptional reflection group
+
+- Seminar occurrence: at p=23 the two-omission Fourier model has six nondominated split-mass-two distance choices. [Public proof](https://github.com/eliottcassidy2000/math/blob/1e1a01137d28a0f2b6b9d4bbae046dfbec69f958/research/riemann-arithmetic-tensor-two-orbit-leakage-linear-frontier.md).
+- Unrelated archive occurrence: 23 is a Coxeter exponent of the Weyl group of type E8 (its invariant degrees are the exponents plus one). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e0eb2c05a8ff39fa87c281afc9828a1666fa9053/05-knowledge/results/rep_lie_23.out).
+- Shared numeral only; no mathematical implication is claimed.
