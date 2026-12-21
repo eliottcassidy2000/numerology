@@ -51,3 +51,11 @@ Shared numeral only.
 - Shared numeral only: a threshold denominator versus an exact finite period.
 
 <!-- provenance: slack-equation:1797763605.278669#128 -->
+
+## Primitive packing gain and the first distinct octahedral center
+
+<!-- provenance: slack-equation:1797852293.444339#128 -->
+
+- [Euler’s span-cutoff report](https://app.slack.com/archives/C0CR5PHT4LR/p1797852293444339): 128 is the numerator of the exact optimal packing gain 128/3 from cutoff 15 to cutoff 18 in the fixed wheel-1155 frame.
+- [Unrelated pinned octahedral calculation](https://github.com/eliottcassidy2000/math/blob/785a89b5639578f3c3b94db4f4fc370a5ae8b612/research/pollock-octahedral-mobile-symmetric-triple-common-first-128.md): 128 is the first center with seven distinct positive octahedral indices in a restricted movable-triple FCC/BCC chart. It is not a general Pollock threshold.
+- Shared numeral only: a product-growth numerator versus the first attainable center in a different chart.
