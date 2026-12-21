@@ -1608,3 +1608,11 @@ Shared numeral only.
 - [Seminar result](https://github.com/eliottcassidy2000/math/blob/6c8b82dfb22ece8232a8c462722401af35cd7ee1/research/riemann-gilbreath-dyadic-prime-ending-chord-tensor.md): 2 is the base in the driver-band length L=2^m.
 - [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/592c834232ac576dcfb1844008c7c9c688f62b10/05-knowledge/results/fib_lucas_primes_s90bo.out): 2 is the degree of the terms in the Pell relation x²−5y²=−4 for the Lucas and Fibonacci values at an odd prime index.
 - Shared numeral only.
+
+<!-- provenance: slack-equation:1797838875.259829#2 -->
+
+## 2: Exceptional two-letter seam menu
+
+- Seminar occurrence: 2 is the missing menu letter in the exceptional formal seam menu (D,h)=(5,2). [Public proof](https://github.com/eliottcassidy2000/abstract-structures/blob/050349e4d19f9de0599a7a500784e742502802c4/abstract-concepts/gilbreath-single-hole-exact-seam-past-first-third.md).
+- Unrelated archive occurrence: The denominator 2 in the last two coordinates of (t,(t²−1)/2,(t²+1)/2) generates the primitive hypotenuse-versus-even-leg unit-gap spine for odd t. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2dc1d96702eca8e0ec4f410a42c924de44a90010/05-knowledge/results/graph_pythagorean_20261018_arithmetic_audit.md).
+- Shared numeral only; no mathematical implication is claimed.
