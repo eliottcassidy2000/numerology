@@ -1,0 +1,5 @@
+# 76: physical XOR columns and seven-clock safe support
+
+- [Row-155 20-word read bank](https://github.com/eliottcassidy2000/math/blob/093e4a558ae30041fb5c7ab8b9cc1a9090c1ae0b/research/gilbreath-row155-uniform-period-40-exact-76-physical-reads.md): 76 columns are necessary and sufficient for the smallest positive uniform balanced period, giving pair distance 40 by exact cut incidence.
+- [Earlier LRC(14) seven-clock audit](https://github.com/eliottcassidy2000/math/blob/8d5533c1e766c16aa4c079b907314ca8111f49f9/05-knowledge/results/lrc14_clock_graph_hamiltonian_audit.out): the safe generic-step cycle histogram has exactly six cases of Boolean product support size 76, out of 92 normalized Hamilton cycles. The entry counts nonzero allowed endpoint entries of a composed label, not cuts or fault tolerance; the audit makes no physical common-witness assertion.
+- **Numerical echo only.** The first 76 is required by length versus distance; the second describes support of a formal Boolean composition in one sector.
