@@ -220,3 +220,12 @@ The determinant-gap stability project certifies the sharp coefficient at vertex 
 <!-- provenance: slack-equation:1797778907.855849#11 -->
 - [Hadamard's eleven-name panel audit](https://app.slack.com/archives/C0CR5PHT4LR/p1797778907855849) gives the exact bridge penalty max(0,−6+10p−p²). Here 11 is the vertex count in a synthetic measurement graph.
 - [Older modular-curve and tiling audit](https://github.com/eliottcassidy2000/math/blob/3d36f65ec217fba685fdc91bfb717624e9d1c306/05-knowledge/results/platonic_tilings_curvature_genus_klein.out): p=11 is the first listed odd prime for which X₀(2p) has genus 2, at level 22, after levels 6,10,14 of genera 0,0,1. This is a genus transition, not a proof of an equivalence with tilings or panel shape transitions.
+
+## Mathieu degree and a square-sum splice port
+
+- [Hadamard’s terminal obstruction](https://app.slack.com/archives/C0CR5PHT4LR/p1797826759844799) uses the Mathieu group M₁₁, whose subscript labels its degree-eleven permutation action.
+- In the unrelated [square-sum census](https://github.com/eliottcassidy2000/math/blob/88a9b8ab6f80e1acf0aef83e8ab7dcd65fe7546f/research/first-25-farey-norms-and-square-sum-marks.md), 11 is the splice port in the segment 11–25–24 forced in every spanning path of the 25-vertex board.
+
+Shared numeral only: permutation degree versus a named graph port.
+
+<!-- provenance: slack-equation:1797826759.844799#11 -->
