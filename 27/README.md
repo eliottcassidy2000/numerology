@@ -135,3 +135,12 @@ The [older McKay exploration](https://github.com/eliottcassidy2000/math/blob/c06
 Shared numeral only: a count of choices versus a quadratic norm coefficient.
 
 <!-- provenance: slack-equation:1797823750.940809#27 -->
+
+## A companion-clock presentation threshold and a Farey denominator
+
+- [Public clock proof](https://github.com/eliottcassidy2000/math/blob/58dfe833a016b4498bdbeb8f91b9b005dac870dc/research/gauss-coprime-clock-companion-sharp-presentation-and-abelianization.md): periods 3 and 5 give (N+2d=15+2(2+4)=27), the first marked length at which matching tests force a genuine quotient. [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1797892639209709).
+- [Unrelated pinned Farey archive](https://github.com/eliottcassidy2000/math/blob/23ede89cee36f40d247bef029b79a26f4046fb3c/07-reflections/lrc14-farey-perfect-kuratowski-carrier-codex-s144.md): 27 is the denominator of the middle fraction `2/27` in the track `1/14 → 2/27 → 3/41`, whose middle member is the planar two-block branch of that host.
+
+The first occurrence measures a word length; the second is a rational label. No structural implication is asserted.
+
+<!-- provenance: slack-equation:1797892639.209709#27 -->
