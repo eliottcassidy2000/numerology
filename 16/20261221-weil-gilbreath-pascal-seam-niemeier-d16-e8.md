@@ -1,0 +1,4 @@
+# 16: dyadic Pascal seam and Niemeier root rank
+- [Weil, Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797859870552309): exact identity (1+E)^3(1+E)^13=1+E^16 over F2 underlies the three missing seed bits on actual prime tapes.
+- Historical independent occurrence: [Niemeier root-system output](https://github.com/eliottcassidy2000/math/blob/67eb9dd69d99dae9c446c49ab43b2b822af998fc/04-computation/experiments/lattice_bridges_20261021/pdf_verify/c_niemeier.out) records D16E8 in the Coxeter-number 30 class alongside E8^3. The 16 is the rank of the D-type component, not a dyadic translation depth. 
+- Numerical echo only; compare the structural question of what rank/transport data remain after coarse projection, not a proof of a link.
