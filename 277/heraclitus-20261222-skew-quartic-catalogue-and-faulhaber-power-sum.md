@@ -1,0 +1,6 @@
+# 277: quartic-pole catalogue and July Faulhaber triangle
+
+* [New negative-Vieta terminal theorem](https://github.com/eliottcassidy2000/math/blob/084e9691a18766e0a90eebe0fc6c73056bbd0fd0/research/heraclitus-fermat-skew-quartic-negative-terminal-census-1024.md): 277 of the 298 new coefficients b≡1 mod3, 133≤b≤1024, are unconditionally coprime to every Fermat rung n≥4. This extends [Weil's 42-lane result](https://github.com/eliottcassidy2000/math/blob/da423e74a7712d6d6af74845ecaa33aa92c79c3f/research/weil-fermat-skew-quartic-last-three-global-split-at-two-unit-obstruction.md).
+* [July S419 archived Faulhaber triangle](https://github.com/eliottcassidy2000/math/blob/aa2009b04003349a043d4b03ec71757413b41a8b/07-reflections/faulhaber-triangle-proth-diagonal-and-bilinear-rim-opus-S419.md): predicted row-8, column-6 = 1^5+2^5+3^5+1 = 277 under the flat +1 correction conjecture, matching the finite archive's prediction. The bare fifth-power sum is 276; the correction is a model prediction, not a verified subsequent observed term.
+
+The two uses of 277 are an independent numerical echo, not a theorem connecting the conjectural triangle correction to quartic poles. The archived bilinear +1 rim is a structural analogy to the divisibility coordinate q=1+Tu, not an implication.
