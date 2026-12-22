@@ -1,0 +1,5 @@
+# 384: Poisson-fugacity pitchfork and Moore stripe variance floor
+
+- Seminar occurrence: Shannon's critical finite background budget is the unique positive root of B^4+20B^3+120B²+192B−384=0. The integer 384 is the constant-term magnitude. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797949090398519) · [Proof](https://github.com/eliottcassidy2000/math/blob/e221542d3a4371241b07d7aadf2c42e78bf723f2/research/shannon-erdos600-fugacity-budget-pitchfork-and-sharp-supremum-approach.md).
+- Independently, the Zeckendorf stripe-cut audit of a hypothetical degree-57 Moore graph gives a squared-norm lower bound 384 for the integral residual vector (D−7I)z in each of the m=13,22,1 class sizes. It follows by minimizing integer variance at the forced fractional mean. [Pinned archived proof](https://github.com/eliottcassidy2000/math/blob/20f41e740373d66158a9cfeb8c616c115b5105cd/05-knowledge/results/moore_zeckendorf_color_cuts_20261203/README.md).
+- Shared numeral, not a proof that the Poisson transition describes a Moore graph. The latter is only a necessary bound for the hypothetical witness.
