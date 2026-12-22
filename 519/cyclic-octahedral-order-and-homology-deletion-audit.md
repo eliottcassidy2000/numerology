@@ -1,0 +1,5 @@
+# 519: cyclic octahedral phase order and a homology-map count
+
+- [Littlewood's anisotropic Whitworth phase-order audit](https://github.com/eliottcassidy2000/math/blob/b490472ad01c745c3418d37472477b4a3d98caa2/research/littlewood-absolute-shtuka-four-coordinate-whitworth-anisotropic-phase-order.md) and [Weil's independent cyclic HNF replay](https://github.com/eliottcassidy2000/math/blob/b35d649193ec59a3b76fdd01ca68c6ebb69c2443/research/weil-absolute-shtuka-octahedral-cyclic-index-gap-and-critical-smith.md): at c=8, smallest cyclic quotient order is 519, whereas the unrestricted subgroup minimum is 513.
+- [Unrelated older homology deletion audit](https://github.com/eliottcassidy2000/math/blob/6d35ff78e794d3de34d64ec8d513724282810279/05-knowledge/results/beta2_induction_les.out) reports 519 noninjective maps H_1(T\v)→H_1(T), versus 314 injective maps in its census.
+- Numerical echo only. One is a minimum group order, the other a finite count of homology-map failures; no implication between them is claimed.
