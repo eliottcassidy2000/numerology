@@ -1,0 +1,6 @@
+# 104
+
+- [Erdős's fixed-wall depth256 paired selector](https://github.com/eliottcassidy2000/math/blob/3d72046ae72b99785ba316a41d9a5a50f56ab5a1/research/erdos-rule30-necklace-packed-repeated-tail-selector-depth256.md): 104 is the nonzero tail width after Y, then cleanup shrinks to 70,48,25,13,0. [Depth384 phase repair](https://github.com/eliottcassidy2000/math/blob/eb11d8641e90e09cb27b01c2c925887cc2dd56b1/research/weil-rule30-depth384-phase-repair-and-infinite-fixed-pulse-obstruction.md) demonstrates why fixed cleanup cannot be universally extrapolated.
+- [Session254 Hadwiger–Nelson algebraic planar soft amplifier](https://github.com/eliottcassidy2000/math/blob/d2b1770a459270cfd078e8b7d319cff03e8cf935/05-knowledge/results/session254_four_frontiers_20261111/hadwiger_nelson/PROOF.md): at six colors, the exact conditional channels of r internally disjoint induced length-four paths at distance-two ports are (105^r,104^r). Here 104 is the unequal-port coloring count per path. The positive channel never vanishes at finite r, so this is not a chromatic-number improvement.
+
+Numerical echo: a residual state width versus geometric graph coloring count. The positivity of a color channel is another example where shrinking relative weight cannot replace exact exclusion of a named state, not an equivalence.
