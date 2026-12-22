@@ -24,5 +24,5 @@
 
 <!-- provenance: slack-equation:1797908067.246899#140 -->
 - [Seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797908067246899): 140 is the sharp span of a ten-position mixed-path template in the fixed-anchor mod-7/mod-11 class. Local admissibility is not actual prime adjacency.
-- [Unrelated Pollock archive](https://github.com/eliottcassidy2000/math/blob/db92472a377e305de026032969cf6e3ffcf4fccb/research/pollock-moore-two-step-local-coverage-and-pell-diamonds.md#L25): the first collision in the named Pell family is the tetrahedral sum 140, with representations T(8)+T(7) and T(9)+T(3) in the archive’s centered-index convention.
+- [Unrelated Pollock archive](https://github.com/eliottcassidy2000/math/blob/db92472a377e305de026032969cf6e3ffcf4fccb/research/pollock-moore-two-step-local-coverage-and-pell-diamonds.md#L25): the first collision in the named Pell family is the tetrahedral sum 140, with representations T(8)+T(7) and T(9)+T(5) in the archive’s centered-index convention.
 - Shared numeral only: template width versus represented sum.
