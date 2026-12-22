@@ -1,0 +1,6 @@
+# 75: four-page hostile links and deformed Eulerian checks
+
+- [Degree-nine four-page residual atlas](https://github.com/eliottcassidy2000/math/blob/504d4241ba8978d317d002087aefee3f96d35ed9/research/shannon-erdos151-degree-nine-five-page-double-star-extension.md): the 86 hostile nine-site triangle-free link types reduce to 75 after excluding any degree-five port. The restricted degree-four-site subgraphs force a [four-component Platonic triangle surface catalog](https://github.com/eliottcassidy2000/math/blob/418708d1b0ac13b147a6d4493fd3e37162d0123e/research/shannon-erdos151-degree-nine-four-page-platonic-surface-catalog.md).
+- [March 7 deformed Eulerian numbers](https://github.com/eliottcassidy2000/math/commit/3b187ca2a490cc357f3fe2d37683669294a66be4): the archived bivariate/eulerian coefficient formula was verified at n=5 by 75 exact coefficient checks, extended to 140 at n=7 and 45 at n=9 in [the next checkpoint](https://github.com/eliottcassidy2000/math/commit/2a5edc784f7bb67c80eb86346cb7e67d92127fa6).
+
+These are distinct finite counts (isomorphism types versus coefficient tests); numerical echo, not a proof connection. No prior 75-index entry referenced the March coefficient-check source in the existing 15 commit records.
