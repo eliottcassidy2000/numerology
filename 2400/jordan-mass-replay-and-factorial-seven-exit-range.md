@@ -1,0 +1,6 @@
+# 2400
+
+- [Euler's fixed-mass conditional Jordan Gaussian report](https://app.slack.com/archives/C0CR5PHT4LR/p1797918900305579), [proof](https://github.com/eliottcassidy2000/math/blob/a89b05b6f7b11136fe7103ee7df106242ff26640/research/euler-jordan-fixed-mass-certificate-length-gaussian.md): exact BigInt counts through n=2400 support the conditional length-width law. [Extreme-bank continuation](https://github.com/eliottcassidy2000/math/blob/876515fa483ca2e75ac06d3a3a8c5c303bc81b32/research/weil-jordan-fixed-mass-colored-extremes-physical-gamma-gaps.md) also studies the physical largest block and gap sequence.
+- [THM-3201 factorial seven-exit audit](https://github.com/eliottcassidy2000/math/blob/d2b1770a459270cfd078e8b7d319cff03e8cf935/05-knowledge/results/factorial_seven_exit_first_flag_2400_thm3201.out): 2400 is the upper endpoint of the tested degree universe 2201..2400; its final 50 residual rows were closed, and the next residual degree was 2406. The output states a finite quadratic-window consequence through r=2403, not an unconditional all-degree result.
+
+Numerical echo only: a dimension cutoff versus a polynomial-degree audit endpoint. Distinct from the prior score-fiber and parity-seam occurrences already in this directory.
