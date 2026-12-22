@@ -31,3 +31,11 @@ Shared numeral only.
 <!-- provenance: slack-equation:1797572877.401649#59 -->
 - Shared numeral only. In the Armstrong computation, 59 = 113₇ = 1³+1³+3³; it can also pin a read-only suffix below a wheel-mixing switch. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/39d7ecfa336e945fa372f45ccd0ebd03d1857085/research/littlewood-narcissistic-prouhet-exact-twin-wheel.md).
 - Unrelated archive occurrence: The exact endpoint-cocycle verifier checks that its frozen arithmetic band has cardinality 59, independently of any radix suffix. [Pinned checker](https://github.com/eliottcassidy2000/math/blob/82f012e953c7221549830f1272d2e05f498ff00d/04-computation/cascade_prefix_union_exact_verifier.cpp).
+
+## Signed-clause reciprocal tariff and regular-tournament circuit count
+
+<!-- provenance: slack-equation:1797968049.433609#59 -->
+
+- [Erdős's public mixed-page slack result](https://github.com/eliottcassidy2000/math/blob/508e14d5226b463744fc76e198d79dac67e72e5a/research/erdos151-ternary-fourth-leg-budget-and-mixed-page-slack.md): a name occurring at clause widths (3,4,5,5) has reciprocal tariff 1/3+1/4+1/5+1/5=59/60, strictly less than one.
+- [Unrelated March S67k archive](https://github.com/eliottcassidy2000/math/commit/b4e949a78a24461a8085f65983d0a147d20645ad): a regular seven-vertex Type B tournament has 59 directed odd cycles, with lengths 3,5,7 occurring 14,28,17 times. Its Hamilton count is 1+2·59+4·14=175.
+- Shared numeral only: reciprocal incidence load versus count of directed circuits.
