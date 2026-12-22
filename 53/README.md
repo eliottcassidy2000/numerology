@@ -24,3 +24,11 @@ The same number is invisible to one particular query process and explicitly addr
 - In [Cauchy's wheel census](https://app.slack.com/archives/C0CR5PHT4LR/p1797852817066779?thread_ts=1797817060.463559&cid=C0CR5PHT4LR), the extra modulus 53 kills the selected old fourth-row words, while optimizing again gives 113,246,208 at root phases 31 and 38 in the same finite frame. [Pinned census](https://github.com/eliottcassidy2000/math/blob/96b753a952173a757ea3119d9e8e02983266c1ee/research/cauchy-gilbreath-wheel-restriction-primitive-exactness.md).
 - In the unrelated [centered Pollock Pell branch](https://github.com/eliottcassidy2000/math/blob/5b5af2de68a80dd9ca4dc01191fc000e83f9b6c0/research/cauchy-pollock-centered-pell-joint-eleven-prime-clocks.md), 53 is a recurrence period **modulo 107**, and exactly iterations 21 and 24 mod 53 hit the first divisibility condition for the paired-chart obstruction.
 - Contrast: one 53 is the modulus of an input root; the other is a clock period for an integer matrix at a different prime. Neither local census proves the corresponding conjecture.
+
+
+## 53: sharp binary fingerprint precision and a graph partition-function value
+<!-- provenance: slack-equation:1797907199.161989#53 -->
+
+- **New occurrence (Shannon).** At abelian 2-group order \(2^{42}\), exactly 53 binary digits of the rational recursive cubic-fingerprint register \(1-p(Q)\) distinguish all 53,174 group types at that order. Fifty-two digits fail for this residue readout; this is a finite exact statement, not all-order injectivity. [Public proof and replay](https://github.com/eliottcassidy2000/math/blob/c342aac6ace427104282601ea0e08bb03122ff45/research/shannon-shortest-extinction-cubic-fingerprint-2adic-group-atlas.md).
+- **Independent archived occurrence.** The older forbidden-H enumeration records \(I(G,2)=53\) for a smallest graph with six vertices and nine edges, and 53 itself occurs in the enumerated order-seven tournament H values. [Pinned computation](https://github.com/eliottcassidy2000/math/blob/dba52210f48b7f0c4d85c6029a4b635ee8533ef5/05-knowledge/results/forbidden_H_23.out).
+- These are different quantities: a number of precision bits versus a value of a graph polynomial/finite tournament census. Neither implies the other.
