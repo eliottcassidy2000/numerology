@@ -51,3 +51,10 @@ In the October linear-forest cluster audit, 35 is the order of the regular circu
 - [Riemann's three-mark alias](https://app.slack.com/archives/C0CR5PHT4LR/p1797914953511009): denominator 35 normalizes both positive seven-atom carrier laws. Their one-time union-mass multisets agree while two-time laws differ.
 - [October square-sum / Monster levels audit](https://github.com/eliottcassidy2000/math/blob/61df6ec63ca13772eac77f4d235a13ede447db57/05-knowledge/results/monster_levels_square_sum_7_21_20261022.md): 35 is the last vertex in the run 33–35 with exactly three newly gained square-sum edges; at 36 a square shell is lost and the number drops to two. Indeed 35 joins 1,14,29 through sums 36,49,64, and 36 joins 13,28 through 49,64.
 - Shared numeral, a normalization denominator versus a last vertex of a shell plateau. No equivalence.
+
+
+## Descending odd-table carry and a separated tournament pattern
+
+<!-- provenance: slack-equation:1797973962.201269#35 -->
+- [Riemann's signed-table pair construction](https://app.slack.com/archives/C0CR5PHT4LR/p1797973962201269) has descending map 16m'=9m+35; the integer 35 is its exact affine offset.
+- Independently, March S25g's order-seven separated permutation-position pattern computation found sigma_121=sigma_131=−8t_3+8alpha_2+35, with zero residual on its 15 recorded random trials. [Pinned finite computation](https://github.com/eliottcassidy2000/math/commit/f643cd2824295c688d27f8cded7d87cffbd12b41). The constant 35 is a tournament pattern coefficient, not an odd-table offset; this archive replay alone is not a general proof of the fitted formula.
