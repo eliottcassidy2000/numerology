@@ -1,0 +1,5 @@
+# 511 — physical cut atlas and a Mersenne Hamilton-path count
+
+- [Shannon's actual nine-gap atlas](https://github.com/eliottcassidy2000/math/blob/0d7ba20ea981b975858e91950c53667512eb0afc/research/shannon-gilbreath-all-physical-cuts-nine-ten-and-eleven-atlas.md) certifies all 511=2^9−1 nontrivial physical cuts on ten ordered consecutive-prime sites, modulo shore reversal. Each has an actual opposing-apex witness.
+- [October S51 Fibonacci fan uniqueness census](https://github.com/eliottcassidy2000/math/blob/416b090462533bf38be296e20500124e8f475a2a/04-computation/experiments/repunits_hyp9357_20261021/fan_uniqueness.out) gives H(F_9)=511. The exact strong inventory below H=2100 has only two classes with H=511 and feedback arc number at most three, both of order 11: the Fibonacci fan and its converse. This is an inventory/classification, not an assertion about prime gaps.
+- Both are Mersenne numbers, but here the natural roles are a binary cut count and a Hamilton-path count. The minimal-feedback fan offers a distinct historical mechanism for realizing the numeral, not a bijection with the cut atlas.
