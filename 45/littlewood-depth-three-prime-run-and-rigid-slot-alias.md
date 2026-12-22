@@ -1,0 +1,4 @@
+# 45 — two distinct exact invariants
+
+1. [Dec 22 exact arithmetic sieve](https://github.com/eliottcassidy2000/math/commit/ebb4771e6d6d8c2f1c808a5d453d9b74b46c3015): 45 is the sharp all-prime-admissible positive mod-3 run length at depth 3 with all raw half-gaps ≤10. Actual occurrence not proved; Dickson conditional.
+2. [November 13 S28, THM-5153](https://github.com/eliottcassidy2000/math/commit/10f8bd797e6d0563567f4b952144a842c557c861): the rigid order-eight self-converse tournament (code 167804930) has H=45; unique self-converse strong member of strong/decomposable exact slot-profile pairs through order nine. This is a separate count, not a numerical proof of either theorem. Both involve a coarse state losing a named coordinate.
