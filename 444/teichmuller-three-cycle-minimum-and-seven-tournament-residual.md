@@ -1,0 +1,6 @@
+# 444: disjoint three-clock roots and the seven-tournament cut-cycle residual
+
+* [The sharp three-cycle local Teichmüller fixture](https://github.com/eliottcassidy2000/abstract-structures/blob/4c007674b102d46b9c9030ff0535e75019a812be/abstract-concepts/project03-cycle-minor-polytope-and-sharp-disjoint-three-cycle-prime.md) proves 444 is the minimum root count in its stated pairwise-coprime (m,n,4), q=2, three vertex-disjoint nonblind cycle subclass. At p=404969, half-lengths (72,75,75) give 2(72+75+75)=444 distinct roots by CRT. The post-forest determinant is p. This is not a global three-clock minimum.
+* [March 23 S263 corrected twin-SL census](https://github.com/eliottcassidy2000/math/blob/b83fa29526712f14449dad1d3ab8733e99335d4f/05-knowledge/results/factored_twin_sl_s263.out): at n=7, the metagraph transition tally is T=8912, twin_SL=296, and known undirected edge count E=4086. Its residual T−twin_SL−2E=444. This is a quotient collision correction, not a count of Teichmüller roots.
+
+Both examine what a naïve independent edge model omits: the first preserves an integral cycle minor after tree elimination; the second counts the transition surplus beyond twin loops and two contributions per undirected edge. Their common numeral is not an identification of the objects, nor evidence that the 7-vertex metagraph has the same torsion.
