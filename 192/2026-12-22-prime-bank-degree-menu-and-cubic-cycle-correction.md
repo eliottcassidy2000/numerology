@@ -1,0 +1,5 @@
+# 192 — degree-feasible banks and cubic fugacity correction
+
+- [Cauchy's actual sharp-width census](https://github.com/eliottcassidy2000/math/blob/a6b8a8879ecdadd5f70b5e5002b99451b2345355/research/cauchy-gilbreath-sharp-width-all-defective-cuts-actual-prime-witnesses.md): 192 named degree-feasible 22-read banks exist at maximum interval length three on eleven gaps with trusted exact span. Four are defeated by actual nonsingleton opposite-apex prime pairs, leaving 188.
+- [May oracle S3 cubic-family coloring](https://github.com/eliottcassidy2000/math/blob/47632df62c399a2764ca4fb5c505238ae966a130/07-reflections/cubic-family-x6-coloring.md): 192 is the coefficient of alpha_3 in I(Omega(T),6)−3H(T)+2, since 6^3−3·2^3=216−24=192. Here alpha_3 counts families of three pairwise disjoint directed odd cycles.
+- Distinct roles: a degree-constrained inventory count versus a polynomial-evaluation correction coefficient; no equality of the underlying objects is implied. The structural analogy is the need to retain the higher-order named configurations beyond the first constraint.
