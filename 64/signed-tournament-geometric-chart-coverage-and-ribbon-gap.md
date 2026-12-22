@@ -1,0 +1,5 @@
+# 64: signed geometric charts and ternary ribbon words
+
+[Current signed chart theorem](https://github.com/eliottcassidy2000/absolute-shtuka/blob/54117b10211fd3534873be163ba47cea7fa12287/research/shannon-project03-signed-tournament-graph-chart-erasure-distance.md): fixing signs incident to a root of K5 leaves six independent edge choices, hence 64 labeled switching classes. For an abelian surface, one chart per signed edge gives 1 class with two guaranteed nonzero sections, 10 with one, 53 with none. The ten equals the number of edges, since single-edge errors in the cut code are distinct. This is a precise structural 64-to-10 selection, not an unmarked metagraph count.
+
+[November 8 archive, THM-4952](https://github.com/eliottcassidy2000/math/commit/844706ab1cd3e8372a5010ead563390a55600d16): 64 is the omitted base-3 count for strong ribbon tournaments in the span-2 ribbon family. This is an independently sourced arithmetic echo, not a demonstrated equality of the two mechanisms. The other archive's finite-state counts 4/20/112 suggest asking whether cut-defect distance can be retained in a ribbon-state transfer.
