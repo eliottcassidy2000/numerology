@@ -1,0 +1,6 @@
+# 28: anchor-path attachments and toothpick torus cells
+
+- **Current occurrence.** In Euler's exact exclusion of an eleven-read protocol for eight binary shores and one silent lie, 28 counts all pairs of attachment indices for the two leaves on the anchor-centered six-edge path. Once those indices are ordered, there are 28 physical path/leaf shapes to test. His unrestricted altered-transcript replay excludes all of them. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/7d0a2585abe3fe68b4270c31fa0bce18716be67b/research/euler-gilbreath-one-lie-eight-shores-exact.md).
+- **Independent archive occurrence.** In S73's fixed-ray toothpick self-similarity audit, 28 is the number of torus core cells for the core `[1,2,4,5,7,9,11,12]` with offsets `[0,4,5,9]`. The referee counts 53 raw walls and 28 core cells in this particular torus chart, not uniformly across all rank-five runner inputs. [Pinned audit](https://github.com/eliottcassidy2000/math/blob/dba52210f48b7f0c4d85c6029a4b635ee8533ef5/05-knowledge/results/lrc14_r5_toothpick_self_similarity_exact_codex_S73.out).
+
+**Numerical echo only.** The first occurrence enumerates attachment shapes of a finite readout graph; the second counts cells of a fixed arithmetic-geometric chart. Neither proof follows from the other.
