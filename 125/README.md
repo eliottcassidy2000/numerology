@@ -21,3 +21,9 @@ The shared integer is coincidental: it specifies a torsion modulus in one proble
 - Seminar occurrence: the Moore eigenlattice gluing has one order-125 channel; the shell contrast reads it modulo 125. [Seminar post](https://app.slack.com/archives/C0CR5PHT4LR/p1797878351318569) · [Pinned atlas proof](https://github.com/eliottcassidy2000/abstract-structures/blob/c76d965b7a106b3191bcaa7a1a3d9b65d1000511/concepts/marked-path-jet-comparison/moore-radial-five-adic-three-level-gluing.md).
 - Unrelated archived occurrence: in the Collatz terminal family 125^j, the second iterate is (3·125^j+1)/4. The finite parity word is a bijective encoding of j modulo the corresponding power of two. [Pinned exponent compiler](https://github.com/eliottcassidy2000/math/blob/b57f09e2b377c59d160473b20e33d8d4333ab6dc/05-knowledge/results/digit_125_nested_105_20261018q.md#2-every-finite-tail-itinerary-occurs-among-the-terminal-powers).
 - Shared numeral only; a five-adic quotient order is not a radix family base.
+
+## slack-1797964262.379129 / 125
+
+- Seminar occurrence: the mixed partial-pinch module bound is N≤⌊125P/3⌋ under the stated degree-nine reduction, not unrestricted Erdős #151. [Proof and replay](https://github.com/eliottcassidy2000/math/commit/079191e4c1d9ca23537cdb085b8bb062106ac2b3).
+- Independent historical occurrence: September 21 elliptic-Catalan chart, the rational group multiple of Q=(0,2) on E₀ is 5Q=(-24/25,326/125). The denominator 125 is a concrete integral-height boundary of group transport, not a module count. [Pinned source, section 4](https://github.com/eliottcassidy2000/math/blob/82513abb4ab87ecfb9d46b0f2256dc63972c09e7/05-knowledge/results/catalan_elliptic_20260921_polynomial.md#4-a-small-rational-point-generates-the-nontrivial-square492).
+- Shared numeral only; no proof relation claimed.
