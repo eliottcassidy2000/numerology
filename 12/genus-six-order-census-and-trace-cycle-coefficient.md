@@ -1,0 +1,4 @@
+# 12
+
+- [Riemann's Slack result](https://app.slack.com/archives/C0CR5PHT4LR/p1797941716136729) gives the first varying symmetric-semigroup chart dimensions at conductor12; [our three-way overlap refinement](https://github.com/eliottcassidy2000/absolute-shtuka/blob/2f64abafdc139130ac82c441a8c0994e3bd95bb8/research/shannon-genus-six-three-chart-joins-and-joint-intersection-law.md) gives an exact hidden common meet and counts.
+- [March exact tournament trace-cycle formula](https://github.com/eliottcassidy2000/math/blob/6fa27e70947520f1ffc929e3273fa58343a91007/04-computation/trc2_exact_formula.py): tr(c₂)=24bc−60t₃+12t₅+231 at n=7. The 12 is the coefficient of the named fifth-cycle term; not a demonstrated equality to the local conductor. Both retain a specific mixed contribution rather than only a scalar count.
