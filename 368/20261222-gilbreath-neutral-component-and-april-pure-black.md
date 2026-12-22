@@ -1,0 +1,4 @@
+# 368: terminal recurrent chart and pure-black census
+
+- [Integer-neutral Gilbreath certificate](https://github.com/eliottcassidy2000/math/blob/c4295d35befe97914bf559b698da7a0cfcd34332/research/weil-gilbreath-single-active-balanced-scc-smooth-period-fence.md) excludes 84 active mean parameters; the largest retained integer-neutral bank has 368 states (q23, means ±7, zero 3,5,7).
+- [April 3 edge-overlap structural census](https://github.com/eliottcassidy2000/math/blob/66eac1c3580a720ef19b29cd9fc9b8f8fede689c/05-knowledge/results/edge_overlap_n3_7.md) records 84 mixed and 368 pure-black n=7 classes in explorer conventions. This is a distinct historical occurrence, not a demonstrated bijection. The separate two-way distinction between class label and aggregate count motivates retaining labels before pruning.
