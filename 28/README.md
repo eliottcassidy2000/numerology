@@ -67,3 +67,11 @@ Shared numeral only.
 - Current occurrence: the parameter in b=28 selects the exact odd-prime Catalan clock test. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/42d33002d17dbb37c34910190524a3de105967e3/research/lagrange-angry-bird-first-odd-prime-clock-split.md).
 - Unrelated archive occurrence: 28 is the number of ambient sites in the 14-of-28 balanced-slice quadratic support theorem. [Pinned archive proof](https://github.com/eliottcassidy2000/math/blob/f8ab2540d2ff29cb60f7dfe283ba2c8a392f150d/research/cauchy-half-slice-quadratic-support-equality-and-gap.md).
 - Shared numeral only; the clock parameter is not the slice size.
+
+## Euler’s one-lie eight-shore result / 28
+
+- **Current.** Euler’s 28 cases are the possible unordered attachment locations for the last two leaves on the seven-vertex path, allowing equal attachment locations. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797907024460589) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/7d0a2585abe3fe68b4270c31fa0bce18716be67b/research/euler-gilbreath-one-lie-eight-shores-exact.md).
+- **Archive.** The size-six saddle census lists 28 wiggly edges with absolute change 10 in its Hamilton-path statistic. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/dba52210f48b7f0c4d85c6029a4b635ee8533ef5/05-knowledge/results/saddle_metagraph_s28.out).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797907024.460589#28 -->
