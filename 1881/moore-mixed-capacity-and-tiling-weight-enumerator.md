@@ -1,0 +1,4 @@
+# 1881 = 57*33 = 3²*11*19
+
+- [Shannon's public deficit29 proof](https://github.com/eliottcassidy2000/math/blob/161587521bf267d7164c3b3a57316888a5fa4ac1/research/shannon-moore57-deficit29-mixed-matching-common-omission-exclusion.md) obtains a capacity 1881 for a shore requiring at least2271. [Independent companion](https://github.com/eliottcassidy2000/math/blob/3dd5ec5e3bcc3164a715505a2a15655911c0eb2b/research/weil-moore57-deficit29-complete-mixed-matching-extinction.md).
+- [Earlier tiling coding output](https://github.com/eliottcassidy2000/math/blob/0364656193825d6e2c0467ac42679cf55bf879c0/05-knowledge/results/tiling_coding_deep.out), n=9, m=28, dimension16: W(z)=(1+z)^4(1+z²)^12. The coefficient at degree8 is binom(12,4)+6 binom(12,3)+binom(12,2)=495+1320+66=1881, repeated at degree20 by symmetry. Historical numeric echo rather than equality of the two underlying constructions. This is an exact coefficient calculation, distinct from the active-shore capacity.
