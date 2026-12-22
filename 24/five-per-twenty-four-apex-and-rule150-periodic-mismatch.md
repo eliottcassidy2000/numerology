@@ -1,0 +1,3 @@
+# 5/24: binary repair density versus automaton approximation
+
+[Common-apex compiler](https://github.com/eliottcassidy2000/absolute-shtuka/blob/4374d46eca414520d3a53a1582b48174e91043a6/research/shannon-project03-adaptive-apex-five-per-twenty-four.md) achieves density 5/24 with a three-bit-conditioned successor coset. Exact older echo: [Rule150 periodic approximation](https://github.com/eliottcassidy2000/math/blob/main/research/rule150-exact-periodic-approximation-all-periods.md) gives optimal width-three moving-language mismatch 5/24 when the allowed time period has dyadic part four. Both exploit low-bit phase restriction, but the equal rational numbers measure different objectives.
