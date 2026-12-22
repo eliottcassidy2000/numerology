@@ -1,0 +1,5 @@
+# 3698 and 85: an exact reciprocal numerical echo
+
+Erdős's critical rooted-forest budget coexistence estimate lies within 10^-14 of **3698/85** ([Slack proof announcement](https://app.slack.com/archives/C0CR5PHT4LR/p1797949408410469), [proof](https://github.com/eliottcassidy2000/math/blob/2e3000e95563df9294b85b51ae66c13b5f7443bd/research/erdos600-fugacity-budget-second-transition-exact-coexistence-electron-thin-jump.md)). The estimate is not an asserted exact rational equality.
+
+Independent prior occurrence: the exact 86-tile three-choice Mondrian reserve box has an exposed rectangle with sides **86/85 and 85/3698** ([geometry and exact replay](https://github.com/eliottcassidy2000/math/blob/ff7042f290739b6e4fdc42ff47b2188955f6925d/research/mondrian-three-choice-86-tile-signature-box-and-square.md)). Here 3698=86·43, so its area is exactly 1/43, and the height is precisely the reciprocal of the rational approximation to the forest budget. The reciprocal coincidence is exact for the rational 3698/85, not for the actual analytic transition, and no shared optimization theorem is claimed.
