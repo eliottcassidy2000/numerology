@@ -1,0 +1,5 @@
+# 5065: named prime-wheel tails and a Pollock tournament endpoint
+
+The cap15 19-wheel [named-tail bound](https://github.com/eliottcassidy2000/math/commit/ae173b11bd0b545daa9b49dfc538cf35adf4e611) is 5065. Its cap14 counterpart is 5064: the common recurrent core has the same end label 5054, while the relaxed exterior tail grows from 10 to11. This is an upper bound, not a confirmed exact full-wheel maximum.
+
+Completely unrelated archived occurrence: [November Pollock–Chan–Pak literal parity cube replay](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/pollock_chanpak_literal_parity_cube_20261126/replay.out) reports common Pollock endpoints 2532,2548 and corresponding strong tournament endpoints 5065,5097, from index vectors (11,15,17,17,9) and (13,13,15,19,9). The identity 5065=2·2532+1 is part of that construction. The number in the wheel tail is a path bound, not a Hamilton path count or a demonstrated equivalence.
