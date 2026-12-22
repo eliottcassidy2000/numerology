@@ -1,0 +1,3 @@
+# 84: seven-label canonical code and Collatz near-resonance
+
+[The canonical seven-label Kummer support code](https://github.com/eliottcassidy2000/math/blob/a37b9f7d0d506e2b748ad16360b53540e7168490/research/shannon-kummer-generic-rational-second-chains-full-support-rank-law.md) has rank 84. The old [Sumner/Petersen/Collatz analysis](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/sumner_t5_petersen_collatz_20261005.md) records an extremal last-dip ratio 2^84/3^53=0.997914 in its finite scan, with convergent 84/53 of log2(3). One is a dimension of marked arithmetic lifts, the other a logarithmic stopping-time resonance; only a numerical echo.
