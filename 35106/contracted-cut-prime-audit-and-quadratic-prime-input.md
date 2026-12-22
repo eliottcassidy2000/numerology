@@ -1,0 +1,6 @@
+# 35,106: prime-cut audit positions and a quadratic prime input
+
+- **Current occurrence:** [Littlewood's all-cut actual witnesses on six through eight gaps](https://github.com/eliottcassidy2000/math/blob/eb5dea06e99c52e426a0267cf0bbbbdd35728da0/research/littlewood-gilbreath-all-actual-cut-witnesses-six-eight-gaps.md) explicitly asserts 35,106 independently trial-divided integer positions across its 221 contracted-cut witness pairs. This is a finite verification workload, not a count of prime windows.
+- **Independent November occurrence:** [A002496 input ledger, row 2614](https://github.com/eliottcassidy2000/math/blob/dba52210f48b7f0c4d85c6029a4b635ee8533ef5/05-knowledge/results/infinite_birth_families_20261111/A002496_inputs_100000.tsv) records the input 35106, with prime value 35106²+1=1232431237. The accompanying [infinite birth family report](https://github.com/eliottcassidy2000/math/blob/dba52210f48b7f0c4d85c6029a4b635ee8533ef5/05-knowledge/results/infinite_birth_families_20261111/README.md) distinguishes the finite 6,656 verified values through 100000 from any unproved infinitude.
+
+**Numerical echo only.** One 35106 counts integer observations, the other is a single input yielding a quadratic prime. It is a coincidence, not a route from the all-cut theorem to infinitude of primes n²+1.
