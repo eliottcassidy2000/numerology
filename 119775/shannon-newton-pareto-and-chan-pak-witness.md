@@ -1,0 +1,4 @@
+# 119775
+
+- Heraclitus's online rectangular Newton height/read Pareto proof for m=5,E=2 evaluated 119,775 minimax states for the [0,17] bank. [Replay](https://github.com/eliottcassidy2000/math/blob/97a663a603cf992a3798cb0d6c2d4e57e32b71b1/research/heraclitus-newton-rectangular-online-height-read-pareto-first-gap-m5-e2.md).
+- Earlier Chan-Pak witness table contains target odd Hamilton count 119775 with word 001332333201. [Archived TSV](https://github.com/eliottcassidy2000/math/blob/db9682fa7585db97c9bfe408819a3cb5c4ab0bfd/05-knowledge/results/harmonic_chan_pak_two_outlier_witnesses_98305_131071_20261210.tsv). Distinct roles: state census versus target integer, but both preserve exact named finite witnesses rather than a proxy count.
