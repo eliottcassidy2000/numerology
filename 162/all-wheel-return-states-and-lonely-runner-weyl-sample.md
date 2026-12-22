@@ -1,0 +1,6 @@
+# 162: extended integer return component and separate Weyl test sample
+
+* [Gauss's delayed rank-one corridor](https://github.com/eliottcassidy2000/math/blob/cecfe51277ac75b23264ea9e4b0534d2c0519544/research/gauss-gilbreath-all-wheel-162state-delayed-rank-one-corridor.md) extends an 88-state all-wheel admissible integer return component to 162 states while preserving old physical returns. First new return at 88 pulses, exact rational resolvent. The integer language is an admissible residue model, not a prime occurrence result.
+* Unrelated [July S64 first-moment output](https://github.com/eliottcassidy2000/math/blob/ba05188c6e4864107a7c5636346f548c75203924/05-knowledge/results/lrc14_first_moment_vanishing_macmini_S64.out) records 162 sampled thirteen-speed seven-structured sets with gcd(7,Vmax)=1: 109/162 have full-grid average below (6/7)^13. The [typed result](https://github.com/eliottcassidy2000/math/blob/ba05188c6e4864107a7c5636346f548c75203924/05-knowledge/hypotheses/HYP-5600-mod7-decomposition-7structured-good-period.md) rules out a nonnegative-correction shortcut, not the general lonely-runner problem.
+
+A graph state count and a finite sample size; their shared numeral is not a theorem connecting these models.
