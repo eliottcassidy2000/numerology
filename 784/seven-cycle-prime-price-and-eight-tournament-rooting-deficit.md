@@ -1,0 +1,6 @@
+# 784: the disjoint tame prime-price base and eight-vertex rooting deficit
+
+* In [Heraclitus's seven-cycle third-depth bound](https://github.com/eliottcassidy2000/absolute-shtuka/blob/243e9e64974fff1a43f4a20ce9e99a256808d346/research/heraclitus-project03-seven-cycle-sharp-third-depth-and-prime-price.md), 784=2(7+1)7² is the base of the necessary prime price p>784⁷ for the rank-optimal disjoint q=2 subclass. [Exact minimal fixture](https://github.com/eliottcassidy2000/absolute-shtuka/blob/89d9bac86053c009540f4152c825aa75daa88db5/research/erdos-project03-exact-minimum-prime-and-root-budget-seven-disjoint-cycles.md) attains within relative 1.601e-8.
+* In [March 20 S8 periodicity universality census](https://github.com/eliottcassidy2000/math/blob/38239e22efdff2236c21cb8fabf3fbce701ae55a/05-knowledge/results/periodicity_universality.out), D(8)=8·6880−54256=784, the deficit between eight marked choices for each tournament isomorphism class and actual rooted classes.
+
+The first number is the product of a local clock-volume parameter and the square of the residual rank; the second is an orbit-count correction. A conceptual echo is the difference between treating physical choices independently and keeping their shared constraints, but there is no demonstrated identity of these invariants.
