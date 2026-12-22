@@ -1,0 +1,5 @@
+# 786432: Rule210 saved-bit register and Lonely Runner joint-wall matrix
+
+Peer occurrence: [Hadamard's nine-pair saved-bit waiting-frontier integer certificate](https://github.com/eliottcassidy2000/math/blob/c197f26a0be0d867c455a21595d8e80ba4785c9d/research/hadamard-rule210-saved-bit-waiting-frontier-0431523.md) checks 786,432 state possibilities, with verified slope0.431523. It is a controlled frontier, not a count of physical deterministic impulse states.
+
+Unrelated archive occurrence: [THM-4262 ratio-3/4 literal joint-wall audit](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/lrc14_ratio34_literal_joint_wall_audit_thm4262.out) has 8192 literal candidate repairs across 96 labeled scales (97..192), hence 8192·96=786432 joint matrix cells, of which 716014 are nonnegative. The shared integer also equals 3·4^9=3·2^18=96·2^13; these factorizations arise from distinct registers, not a proof of equivalence.
