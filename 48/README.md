@@ -46,3 +46,11 @@
 - [Brier template classification](https://github.com/eliottcassidy2000/math/blob/8018e21f75f64d6b1412782afdf527f60e364d9c/research/hardy-brier240-six-guard-repairs-and-redundancy.md): 48 full assignments need all six new guards and retain prime 61681.
 - [Archived regular-map flag calculation](https://github.com/eliottcassidy2000/math/blob/a247d733e2234239736417d98291c21e91e49b09/05-knowledge/results/prime_hexagon_petersen_flag_atlas_20261209/README.md): the square Platonic type (cube and its octahedral dual) has 48 vertex–edge–face flags, from the positive-curvature Euler calculation.
 - Shared numeral only. The exceptional count comes from choices 2×2×2×3×2, not from a proved cube action.
+
+
+## 48 — largest one-erasure checksum class and lattice roots
+
+- [Public proof](https://github.com/eliottcassidy2000/math/blob/0db161b5ce7d2ff2c58b405ee503e3d7f6edbf87/research/gilbreath-1440-erasure-optimal-prefix-storage-13-over-8.md): the one-erasure confusion graph on 128 named words has maximum independent class size 48.
+- Unrelated [archival lattice calculation](https://github.com/eliottcassidy2000/math/blob/d6c3e077145f8f31cc540d59bd4bda6d1fb54dd1/05-knowledge/results/session27_repunits_lattices_20261022/session27-modular/report.md): ordinary binary Construction A applied to extended Golay has 48 norm-two roots, unlike the rootless Leech lattice. This arises from the 24 coordinate pairs, not checksum classes.
+- Shared numeral only.
+<!-- provenance: slack-equation:1797899695.862619#48 -->
