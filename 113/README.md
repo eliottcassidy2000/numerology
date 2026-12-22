@@ -14,3 +14,10 @@
 - Shared numeral only; no proof transfer.
 
 <!-- provenance: slack-equation:1797617481.242339#113 -->
+
+## Signed suffix range and a finite unit-distance Petersen witness
+
+<!-- provenance: slack-equation:1797914757.906429#113 -->
+- Seminar occurrence: N=113 is the exact target in the shared-hub signed-suffix example with length bank (2,3,7). The least window containing zero has length four, versus six if the suffixes are nonnegative. [Pinned optimizer proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/6b4b0fa256aec497a740d023b2efd3282150ec0d/research/nemenyi-project03-shared-hub-exact-signed-suffix-window-and-smaller-rank-seven.md).
+- Unrelated October 18 archive occurrence: at finite-field parameter q=113, the unit-circle Cayley graph contains an injective Petersen embedding taking the fixed directed edge to 0→1. [Pinned exact existence census](https://github.com/eliottcassidy2000/math/blob/b75f4939293794c04521a88a0dd4b620621f034a/04-computation/experiments/kuratowski_petersen_20261018/petersen_census_exist113.out).
+- Shared numeral only; no mathematical implication between these two constructions.
