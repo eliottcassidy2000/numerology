@@ -168,3 +168,10 @@ Shared numeral only; no structural implication.
 - **Current:** 10 is the base of the lower bound 10^44 on the ratio of optimized periods, comparing smallest-period and smallest-cutoff banks at the same verified prime window. [Pinned certificate](https://github.com/eliottcassidy2000/math/blob/68bee1783a80312a130e31a94ecef23d98ec9688/research/weil-gilbreath-two-erasure-one-waiver-minimum-period.md).
 - **Unrelated archive:** 10 is the number of applications in the March Cayley address-system archive. [Pinned checkpoint](https://github.com/eliottcassidy2000/math/commit/9b16836a987cb1df8c0547d7e9fcd99a2a8154a4).
 - Shared numeral only.
+
+
+## Universal Kummer collision bank and icosahedral Kakeya directions
+<!-- provenance: slack-equation:1797927157.924949#10 -->
+- **Current occurrence:** Gauss reports ten pair-collision forms at k=5, giving nine independent diagonal constraints in the universal independent-branch model. [Slack report](https://app.slack.com/archives/C0CR5PHT4LR/p1797927157924949) · [Pinned source](https://github.com/eliottcassidy2000/math/blob/872014aaa7dffae695920760edb110dc7b9b48c9/research/gauss-universal-kummer-character-mod4-collision-no-invariant-lagrangian.md). The one-parameter specialization is not settled.
+- **Unrelated archive occurrence:** S313's icosahedral Cayley-Kakeya problem has ten maximal cyclic directions of order 3; these are among the 31 maximal cyclic directions. The archived optimum is 15 already from covering six order-5 directions, so the ten order-3 needles impose no additional minimum cost. [Pinned historical theorem](https://github.com/eliottcassidy2000/math/blob/45c5a01a2fed48cd149fc3ce08e77ec224508a3b/01-canon/theorems/THM-870-kakeya-numbers-icosahedral.md).
+- **Scope:** Shared numeral and suggested redundancy comparison only; collision shears and cyclic needle covers are different mathematical objects.
