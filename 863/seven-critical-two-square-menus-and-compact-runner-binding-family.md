@@ -1,0 +1,6 @@
+# 863: exact critical Egyptian exceptional count and bounded Lonely Runner census
+
+* Parmenides' concurrent seven-critical classification and [the exact two-square extension](https://github.com/eliottcassidy2000/absolute-shtuka/blob/0d7e4023e5e44a60b253fd24d0e916a24d00c09d/research/weil-project03-seven-critical-exact-two-square-rank-drop-spectrum.md) identify 863 of 294,314 sorted critical degree tuples whose rank-six quotient cannot lose rank by one integral square. Each admits exactly two; 99 can repeat a square, 764 need two different squares.
+* Independent older occurrence: [July S316 output](https://github.com/eliottcassidy2000/math/blob/a71c9846a9cfd32aac7a056ffbfd76063894b35d/05-knowledge/results/lrc14_hyp7355_compact_klein_S316.out) reports exactly 863 compact members of a finite 894-member primitive covering sample in the dilated AP family d·{1,…,12}∪{k}. The [binding-family theorem](https://github.com/eliottcassidy2000/math/blob/a71c9846a9cfd32aac7a056ffbfd76063894b35d/01-canon/theorems/THM-1014-dilated-AP-family-of-the-compact-covering-floor.md) proves M=1/13 on that compact family; the finite census is not all compact runner sets.
+
+Numerical echo only: one is a complete Egyptian critical census, the other a bounded runner sample. Both use an explicit exceptional-set criterion, not an identity between the two problems.
