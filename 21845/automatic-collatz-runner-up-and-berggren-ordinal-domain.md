@@ -1,0 +1,4 @@
+# 21845
+
+- Six-state alternating-tail positive Collatz census: 21,845 is its second-largest non-power-of-two source, equal to (2^16−1)/3. [All-state law](https://github.com/eliottcassidy2000/math/blob/37e8aec8a466fa018f5ae9ef3f5f13d5b0270670/research/weil-collatz-alternating-tail-dfao-sharp-nonpower-extremals.md), [Hadamard census](https://github.com/eliottcassidy2000/math/blob/5a3351d9bf37a021046cb1620c12c72e66c93000/research/hadamard-collatz-automatic-periodic-sources-six-state-pairgraph-sharp-height.md).
+- Unrelated September ternary Berggren audit: exactly 21,845 admissible ordinal addresses k<=65,535 with k=3 or 5 mod6; [pinned output](https://github.com/eliottcassidy2000/math/blob/b81bb356ff8589a18ff54748c0a0fdd4490131a7/05-knowledge/results/ternary_berggren_20260925.out). Both counts evaluate the same geometric repunit identity, since 65,535/3=21,845, but no equivalence of the underlying state and ordinal objects is claimed.
