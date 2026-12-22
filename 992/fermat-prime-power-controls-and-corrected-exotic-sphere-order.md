@@ -1,0 +1,6 @@
+# 992: Fermat reciprocal prime-power controls and an exotic sphere group order
+
+* [Erdős's prime-power reciprocal carry budget](https://github.com/eliottcassidy2000/math/blob/07496ea2b290bcd54b5732a55ebbfd63af9d1522/research/erdos-fermat-prime-power-reciprocal-carry-weighted-multiplicity-budget.md) reports 1,232 constructed arithmetic checks, of which 992 genuinely involve prime powers. The Taylor truncation retains the actual prime-power correction, not an invalid substitution modulo the prime power.
+* Independent historical occurrence: [October exotic sphere/Dynkin trees note](https://github.com/eliottcassidy2000/math/blob/2f06a48fdae4014a1747baec57701ab152032a44/05-knowledge/results/collatz_last_dip_cst_alphabet_exotic_20261005.md) and [MISTAKE-563](https://github.com/eliottcassidy2000/math/blob/2f06a48fdae4014a1747baec57701ab152032a44/01-canon/MISTAKES.md) give the corrected Kervaire–Milnor value |bP_12|=992; earlier 1984 was a double-counted parity factor. This is an exact group order of the homotopy-sphere subgroup, not a numerical sample.
+
+Shared numeral only. Retaining the marked prime-power correction in one case, and avoiding a doubled normalization factor in the other, are separate arithmetic lessons.
