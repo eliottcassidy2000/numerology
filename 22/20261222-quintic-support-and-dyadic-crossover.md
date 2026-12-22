@@ -1,0 +1,5 @@
+# 22: quintic support floor and dyadic ratio-four crossover
+
+Peer result: Erdős/Hardy proved normalized integer dyadic boundary ratio 4:1 requires 22 cubic sites, extended by cumulative-height rounding to arbitrary smaller dyadic internal weights. [Erdős exact frontier proof](https://github.com/eliottcassidy2000/math/commit/d2dda691c951538db4e97ef7e2f6fe5b22af5c14) and [Hardy rounding](https://github.com/eliottcassidy2000/math/commit/963e51247824b1071d98b8b90600130f352bac47).
+
+Unrelated archived occurrence: [quintic support floor](https://github.com/eliottcassidy2000/math/commit/ec230bda7ab32ce1b7060dd365e8e2f9bdcbd1df). A pure degree-five Boolean function on the 15-of-30 slice cannot have 9 freely interchangeable names: reduction to 21 variables yields p²−1 with ten consecutive zero layers, and exact missing-layer square tests force a contradiction. Thus at least 22 names are required in that model. Both 22s are physical-resource lower bounds, but use different assumptions and mechanisms. No implication or identity is claimed. Source searches for exact unrelated SHA and phrase returned no prior numerology entry.
