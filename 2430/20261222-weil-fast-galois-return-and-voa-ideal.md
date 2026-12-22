@@ -1,0 +1,3 @@
+# 2430
+
+Parmenides's weighted Fano chart: the fastest scalar normalized discriminant cost is 11*13*17-1=2430, while an unconstrained optimum is 166. [Closed weighted tariff theorem](https://github.com/eliottcassidy2000/absolute-shtuka/blob/6b0464b520ef40f47dff0b00616f0b6ce7bf51ad/research/weil-project03-fano-exact-weighted-return-and-second-digit-quadratic-spectrum.md). Unrelated archive occurrence: [sl2 VOA level -8/5 singular-support computation](https://github.com/eliottcassidy2000/math/blob/3c800aab8363debd355953a6dcd59a430cbf3e67/04-computation/voa_singular_support/out/sl2_k-8_5_D14.txt) lists ideal dimension 2430 at D=13 (13209 ambient minus 10779 simple quotient). This numerical echo was not previously indexed here; not a mathematical transfer.
