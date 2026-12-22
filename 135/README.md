@@ -15,3 +15,9 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797342098.241219#135 -->
+
+## 135: polynomial arc phases and the Hamilton-path landscape
+
+- [December degree-five phase census](https://github.com/eliottcassidy2000/math/commit/6c7a30c54350d6818ccec28dccba3f907baedd4e): exactly 135 compatible polynomial phases in the 3/25 arc. [Independent replay](https://github.com/eliottcassidy2000/math/commit/ba598fb26fd388d0a22f001c1276536a1ba3b809).
+- [March 13 tournament landscape](https://github.com/eliottcassidy2000/math/commit/bc72b16ab714f907972d29a2b0d67ba22b46b435): the observed seven-vertex local maximum Hamilton-path counts were {123,135,159,171,175,189}. Here 135 is a Hamilton-path count, not a case or sample total.
+- Shared integer only; no equivalence claimed.
