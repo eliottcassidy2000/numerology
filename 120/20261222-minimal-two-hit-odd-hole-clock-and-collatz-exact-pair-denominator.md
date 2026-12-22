@@ -1,0 +1,5 @@
+# 120: global ten-guard two-hit prime clock and exact Collatz pair denominator
+
+- [Hadamard's global nonbipartite two-hit prime-cover minimum](https://app.slack.com/archives/C0CR5PHT4LR/p1797943112514489) has ten guards at period 120=8·3·5; the literal certificate has 72 single and 48 double hits, no triples. [Hardy's independent lower-bound audit](https://app.slack.com/archives/C0CR5PHT4LR/p1797943193956249) confirms no smaller count, and that period120 is forced at size ten.
+- In the independent [Collatz exact fractional-pair Farey clock frontier](https://github.com/eliottcassidy2000/math/blob/c3744f0c742ac0e685f5f13b3a3cec63e23abea5/research/heraclitus-collatz-exact-fractional-pair-clock-farey-cut-frontier.md), common denominator 120 is the largest necessary per-table scale over the canonical density-one five-state slice, achieved at transition 4332, mask2. That result concerns exact limiting ordered pair match weights, not a period of a covering system.
+- Same numeral; independent carriers and no implication claimed.
