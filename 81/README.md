@@ -63,3 +63,10 @@
 - [Hadamard’s central-extension marked tournament census](https://app.slack.com/archives/C0CR5PHT4LR/p1797915316414749): at 81 vertices, the added central direction revives 48,384 prime boards out of 65,536. [Hardy's dual-shear independent replay](https://github.com/eliottcassidy2000/math/blob/712f03a84f30986fa12b8c7d176e2df9d24d78ea/research/hardy-a000568-contragredient-prime-flag-duality-rectangular-shears.md) gives the identical count in the dual rank-two shear.
 - [Signed 24-step adjacent Collatz bank](https://github.com/eliottcassidy2000/math/blob/3d99301e0b11a9cd568581b9230ee366a4f6287f/research/collatz-signed-adjacent-24-mod81-and-square-asymmetry.md): 81 is the modulus of the two signed spill receipts: nine classes from 9|u and two further classes, used together with the dyadic bank on the original parameter.
 - A finite vector-space carrier size versus an arithmetic ternary precision, not an equivalence or descent proof.
+
+
+## 81 heterogeneous-read example and eight-vertex Hamilton count
+<!-- provenance: slack-equation:1797918322.797679#81 -->
+- [Weil's equal-shore cover law](https://github.com/eliottcassidy2000/math/blob/b25d6bba86b43da3a1eac661bcbc65c4eea144f3/research/weil-cartesian-shore-multicover-online-offline-all-erasure-budgets.md) gives exactly 81 attempts with eight shores of 20 names, two choices per register, one lie and six erasures.
+- [Unrelated archived eight-vertex tiling census](https://github.com/eliottcassidy2000/math/blob/d2b1770a459270cfd078e8b7d319cff03e8cf935/05-knowledge/results/h_dist_n8.out) finds 2,376 of all 2^21 tilings have Hamilton-path count 81 (1,182,720 labeled tournaments by its accounting). Here 81 counts paths, not physical tuple attempts.
+- Shared numeral only; no theorem of equivalence.
