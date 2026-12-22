@@ -11,3 +11,11 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797466214.022809#141 -->
+
+## Six-register growth / aliquot orbit
+
+- [Littlewood's exact gate frontier](https://github.com/eliottcassidy2000/math/blob/cb6e084be31960dc3651a4ef0a080003cd10a156/research/littlewood-project03-six-clock-plastic-joint-spectral-radius-compiler.md): 141 is the largest coefficient attainable from six ones after 15 unit gates.
+- [October independent aliquot orbit](https://github.com/eliottcassidy2000/math/blob/9af4bf27d0847ba09b45d836d3a63ec9a056c217/05-knowledge/results/dyadic_module_spectrum_20261026/ALIQUOT_OVERLAP.md): 1,000,001 descends through 195 → 141 → 51; indeed s(195)=141 from 3·5·13 and s(141)=51 from 3·47.
+- Same numeral, different dynamics (maximal neighbor-addition and proper divisor sums); no identity claimed. The [exact plastic rate](https://github.com/eliottcassidy2000/math/blob/2f2c855e7bcb5d065abd203b25720c327c2385aa/research/hardy-project03-six-clock-exact-plastic-joint-spectral-radius.md) now supersedes the finite-rate estimate.
+
+<!-- provenance: slack-equation:1797911707.107529#141 -->
