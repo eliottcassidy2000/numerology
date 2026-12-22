@@ -933,3 +933,9 @@ Unrelated occurrence: the marked upper-triangular tournament contraction admits 
 - New occurrence: The fixed interval budget begins its 3D−3 regime at D=3. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/cedc9fe5852cf9a27e8a8a401c8e5893c6eccba8/research/shannon-gilbreath-distinct-interval-mixed-fault-sharp-triangle-core.md).
 - Unrelated archive occurrence: The marked Zeckendorf support assigns types by j mod 3, using 3 for the allocation classes. [Pinned record](https://github.com/eliottcassidy2000/math/blob/291e8ab4b5aefe516f586cdb951eac918d841245/research/zeckendorf-ferrers-dyadic-width-precision-carry-aliases.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+
+## 3: one-prime Gram threshold and archived echo
+<!-- provenance: slack-equation:1797915462.101679#3 -->
+
+Euler's [Gram theorem](https://github.com/eliottcassidy2000/math/blob/9e786c3bbde765edacef0e8cc5bd12e7bc471ffb/research/euler-erdos25-one-prime-gram-rank-one-sharp-slope.md) gives the uniform additive bound 3+2√2. In the [November mixed-return archive](https://github.com/eliottcassidy2000/math/blob/fd645bb8b9b7c30d73bd25df09543e1f07cedfe8/05-knowledge/results/mixed_returns_20261103/HANDOFF.md), the actual words A=a r41 and B=b r25 satisfy H(B q2^k b)=3H(A q2^k b)+2 for all k. Here 3 is a ternary recurrence multiplier. Shared numeral only; no equivalence is claimed.
