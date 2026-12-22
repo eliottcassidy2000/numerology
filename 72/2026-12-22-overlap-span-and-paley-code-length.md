@@ -1,0 +1,5 @@
+# 72 — four-gap overlap span and Paley QR code length
+
+- New occurrence: three actual consecutive-prime windows in Weil's K=4 overlapping-sum simplex all have span 72, common mod-6 residue word, and identical overlapping four-gap sums. [Public replay](https://github.com/eliottcassidy2000/math/blob/0877ff6ff50eb5d0ff0ffc6643d92f8ce2df2065/research/weil-gilbreath-periodic-overlap-simplex-and-parity-extinction.md).
+- Unrelated archive occurrence: in THM-487, length 72 = 71+1 is the first failure in the bordered Paley extended quadratic-residue Type II code ladder to reach the extremal minimum distance. The code is [72,36,12], not [72,36,16]. [Pinned archive, section B](https://github.com/eliottcassidy2000/math/blob/8891085c0414666dff59a8f5fdefa6bde65014bc/01-canon/theorems/THM-487-the-72-frame.md).
+- Numerical echo only. The shared mechanism worth testing is loss of information despite a structured local observer, not an equality of prime gaps and codewords. Prime span and code block length are different quantities.
