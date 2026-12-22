@@ -209,3 +209,11 @@ Unrelated occurrence: The corrected circulant chart at n = 13 uses step set {1,2
 Shared numeral only: a local unit norm residue versus a vertex label.
 
 <!-- provenance: slack-equation:1797823933.819749#13 -->
+
+
+## Bi-unit 1440 erasure budget / 13
+
+- The optimal average trusted prefix storage under a uniform seven-bit switch word and one announced erasure is 13/8 bits. [Public proof](https://github.com/eliottcassidy2000/math/blob/0db161b5ce7d2ff2c58b405ee503e3d7f6edbf87/research/gilbreath-1440-erasure-optimal-prefix-storage-13-over-8.md).
+- Unrelated occurrence: In the March Eulerian tournament average, the coefficient counting Hamilton paths with exactly one ascent is 26/16=13/8, uniformly over all labelled five-vertex tournaments. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/0a6e958bb50ecff1e6d4f9e2b66f4c62b43d308b/05-knowledge/results/eulerian_worpitzky_H.out).
+- Shared numeral only; neither result transfers primality or geometry to the other.
+<!-- provenance: slack-equation:1797899695.862619#13 -->
