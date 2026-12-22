@@ -1,0 +1,6 @@
+# 34
+
+- New occurrence: Parmenides's genus-17 character kernel has 34 nontrivial cyclic factors, 9+16+9=34, and hence the entire 34-dimensional A[2] sits inside it. [Pinned kernel proof](https://github.com/eliottcassidy2000/math/blob/362bbf2cdd9b642aa5c42593e00070b13f815882/research/hadamard-erdos-star-genus17-full-integral-elliptic-gluing-kernel.md). The complete [four-stage quotient-chain calculation](https://github.com/eliottcassidy2000/math/blob/5de2f135aec3c110be35df54277a336fb1e2ae54/research/weil-erdos-star-all-four-polarized-dyadic-quotient-chains.md) uses these dimensions.
+- Unrelated occurrence: in the [42-piece Mondrian primitive profile area spectrum](https://github.com/eliottcassidy2000/math/blob/f12f2d539bbec3e0331b5feeb27d94f71bdd02a1/research/mondrian-42-profile-all-integral-rectangle-areas-without-factoring.md), tile 34 collides with tile 31 when the height-only scale is multiplied by 3. Direct check: widths 221760 and 277200 multiply to 3·20490624000. Both endpoints of that marked multiplier fail; this is a geometric tile label, not a rank.
+
+Numerical echo only. The general structural cue is to preserve both physical axes and the named pair, rather than only the total scale.
