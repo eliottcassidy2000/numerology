@@ -1,0 +1,7 @@
+# 2025: variable-ear determinant and six-vertex tournament mean square
+
+Peer occurrence: [Shannon's variable-ear Gaussian norm threshold](https://github.com/eliottcassidy2000/math/blob/2eb154d16ecbed00d28399b46a023ef240981fbd/research/shannon-ten-guard-variable-ear-gaussian-norm-gluing-threshold.md) gives determinant D=51t+36; its first positive square rung t=39 has D=2025=45². A square determinant does not remove its ternary anisotropic plane.
+
+Unrelated prior occurrence: [March S105e exact variance-ratio analysis](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/var_ratio_analysis.out) records E_0=2025/4 for the Hamiltonian-path count H of a uniform labeled 6-vertex tournament. This follows directly by linearity: each of 6! directed vertex permutations has its five forward arcs independently present with probability 2^−5, so E H=45/2 and (E H)²=2025/4. The raw mean-square numerator is exactly the determinant at the square ear rung. The previous 2025 directory already has an unrelated tournament path-count atom; this entry is specifically the uniform ensemble squared mean and its variance-ratio carrier, not a path count in an individual tournament.
+
+Independent numerical echo; there is no implied equivalence of these two objects.
