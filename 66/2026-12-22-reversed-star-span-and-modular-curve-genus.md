@@ -1,0 +1,5 @@
+# 66: reversed-star prime span and modular-curve level
+
+- [Actual reversed-star prime windows](https://github.com/eliottcassidy2000/math/blob/a828b4478343d17d70489c04d995d296b00498e2/research/euclid-gilbreath-66-span-prime-reversed-star-apex-phase-obstruction.md): the ordered CRT template of span 66 realizes all 18 allowed tape/phase pairs as six consecutive primes. The phase bank costs 5 clean or 10 with one erased pair.
+- [October aliquot and modular genera](https://github.com/eliottcassidy2000/math/blob/dba52210f48b7f0c4d85c6029a4b635ee8533ef5/05-knowledge/results/aliquot_66_five_fifteen_20261028/PROOFS.md#p2-the-sigma144-fibre-has-modular-genera9-and11): 66 is a squarefree level in the sigma-inverse fiber of 144. X_0(66) has genus 9 because the index is 144, there are eight cusps, and neither elliptic-point term survives.
+- Shared numeral only, not a genus interpretation of a prime-gap span. Both examples retain local residue information that a scalar total forgets: the marked missing phase in the former, the cusp and elliptic-point terms in the latter.
