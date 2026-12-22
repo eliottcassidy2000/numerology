@@ -1,0 +1,6 @@
+# 5: geometric chart cover and rectangular omission Hall example
+
+* Current [Heraclitus binary graph-law construction](https://github.com/eliottcassidy2000/absolute-shtuka/blob/eec8e7e67acd37d916763896e5f4a7e86e9642a5/research/heraclitus-project03-multihomogeneous-group-law-mixed-degree-graph-cover-frontier.md): at abelian surface dimension 2, if fewer than three critical charts are chosen, five total charts are necessary and sufficient for full geometric coverage. In the [erasure extension](https://github.com/eliottcassidy2000/absolute-shtuka/blob/21ee4bd4a722cd46688bfdd081791cca0a69aa5c/research/weil-project03-mixed-cover-exact-erasure-distance-and-forest-packing.md), K5 is the first simple complete graph supporting coverage at g=2, and withstands any one deletion generically.
+* Unrelated archived occurrence: [Nemenyi's rectangular omission construction](https://github.com/eliottcassidy2000/math/blob/7dd0a905a6dbae76bfa2a56d7104ab0a0791c618/research/nemenyi-erdos-stable-rectangular-spread-three-hall-family.md) takes b=4, q=5, c=(b−1)q−1=14, a0=bq+1=21. Separate margins permit spread two but the shared cut forces spread three at residues 21 and 35 mod 56.
+
+The common structural language is a joint rank/capacity obstruction; the two appearances of 5 are not an identity between the hosts.
