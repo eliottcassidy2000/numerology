@@ -1,0 +1,6 @@
+# 40320: phase layouts and signed tournament leading coefficient
+
+- [New arithmetic-cover occurrence](https://github.com/eliottcassidy2000/math/blob/b7b86f42950cabbfd3fed6632e7d6a6fb928a36e/research/nemenyi-ten-guard-period120-six-core-four-hole-affine-classification-and-coefficient-minima.md): the minimum ten-guard nonbipartite two-hit family has 42 affine phase orbits of 960 unlabelled records each, giving 40,320 unlabelled phase configurations (the prime-labelled count is 74,880).
+- [Independent March 6 tournament occurrence](https://github.com/eliottcassidy2000/math/commit/00105c56213e4f39a435e2ccd991abd541707556): the coefficient c_8 of the signed-position diagonal polynomial for a nine-vertex tournament is 40320 I. In its defining sum over permutations, the leading term of each product of eight arc weights is r^8, and for every fixed vertex there are 8! permutations at each of nine positions. The alternating sum of the nine position signs is one, hence the leading coefficient is exactly 8!, irrespective of arc orientations. The archived computation also tests lower coefficients, which are a separate matter.
+
+Shared numeral only: one is a finite arithmetic-cover orbit count, the other a polynomial leading coefficient in a signed Hamilton permutation enumeration. Neither result implies the other.
