@@ -7,3 +7,11 @@
 - Shared numeral only: an elementary symmetric product is not a graph edge count.
 
 <!-- provenance: slack-equation:1797759880.789149#208 -->
+
+## Nonrecursive shortest extinction and random-tournament second-moment excess
+
+- [Littlewood's seminar comparison](https://app.slack.com/archives/C0CR5PHT4LR/p1797904282908109): C4×C2 has 208 oriented shortest extinction words, of which 176 admit the binary coset-tree structure and 32 do not. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/8c00d1558a909fb8e0d317a1a8f7e1dccf1d6c0e/research/littlewood-shortest-extinction-coset-tree-classification.md).
+- [Unrelated archived tournament moment calculation](https://github.com/eliottcassidy2000/math/blob/5bf3f7722a07f99b492de31115f275bcec95ccb0/05-knowledge/results/crack_identity.out): D_6(2)-6!=928-720=208=192+16. Independently re-enumerated every one of the 32,768 labelled order-six tournaments by subset Hamilton-path DP: sum H(T)^2=21,381,120; hence D_6(2)=2^10 E[H^2]/6!=928. This verifies the finite value, not the speculative generic identity in the old log.
+- Shared numeral only: a group listing count versus a normalized random-tournament moment excess.
+
+<!-- provenance: slack-equation:1797904282.908109#208 -->
