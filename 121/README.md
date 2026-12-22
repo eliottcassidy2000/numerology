@@ -32,3 +32,12 @@ A June Lonely Runner reflection finds the `11→121` collar to be one of two exp
 [Unrelated pinned archive occurrence](https://github.com/eliottcassidy2000/math/blob/01da581c70cacfc06c6468790ca95c1b13800bcf/session202/edge-order/README.md): Session 202 exhausts 121 labeled module pairs of orders 1–3 when auditing the two-port Hamilton-path order formula. There are 1+2+8=11 possible tournaments on the fixed labeled sets, so a pair has 11²=121 possibilities.
 
 Shared numeral only.
+
+## Adjacent-digit lag energy and an unrelated archived invariant
+
+<!-- provenance: slack-equation:1797976642.963789#121 -->
+
+- [Neményi's all-lag adjacent-digit energy theorem](https://app.slack.com/archives/C0CR5PHT4LR/p1797976642963789): the sharp limiting mean-square lag ceiling at lag 1 is 1/121.
+- [Pinned archive](https://github.com/eliottcassidy2000/math/commit/17b3423da6e64ec24deb07fbfe92b2640bf90598): the size-six tournament metagraph has 121 nonadjacent class pairs at minimum Hamming distance exactly three; order-three connectivity fills those 121 gaps. This is a finite tournament enumeration.
+
+Shared numeral only; the lag ceiling and the unrelated archive invariant are not equated.
