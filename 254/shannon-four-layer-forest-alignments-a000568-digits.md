@@ -1,0 +1,5 @@
+# 254
+
+- Four explicit layer alignments of restricted Erdős #600 graph pair were replayed through j=6, where the vertex count is 2^(j+2)-2=254. They have three distinct limiting common-rooted-forest overlap scales. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/331e964ad2f9c6de8478ee820ad611654f87e92d/research/shannon-erdos600-layer-alignment-full-forest-three-overlap-scales.md).
+- The exact historical enumeration of A000568 at n=46 has 254 decimal digits. [Verified output](https://github.com/eliottcassidy2000/math/blob/db9682fa7585db97c9bfe408819a3cb5c4ab0bfd/04-computation/a000568_n46_verified.txt).
+- Paley(23) Hamilton path computation uses 254 masks at level seven, reflecting 2^8-2. [Output](https://github.com/eliottcassidy2000/math/blob/db9682fa7585db97c9bfe408819a3cb5c4ab0bfd/05-knowledge/results/hp_paley_23.out). The latter arithmetic structure matches the punctured binary count; the A000568 digit echo alone is not a theorem.
