@@ -5,3 +5,10 @@
 - Shared numeral only. One counts all edges of a small book-capped graph; the other is the degree of one marked vertex under a projective constraint.
 
 <!-- provenance: slack-equation:1797189740.832959#51 -->
+
+## Character-isogeny kernel and an induced tournament ancestry obstruction
+
+<!-- provenance: slack-equation:1797926557.057659#51 -->
+- [Hadamard's paired Kummer-cube character isogeny](https://github.com/eliottcassidy2000/math/blob/cad75fa43cc033d44a39bd87d8844be21ccd1146/research/hadamard-paired-kummer-cube-character-isogeny-integral-kernel.md): before the extra involution splits the geometric kernel has order 2^51, with factors (Z/2)^14 × (Z/4)^14 × (Z/8)^3.
+- [Unrelated Session203 ancestry theorem](https://github.com/eliottcassidy2000/math/blob/f12f2d539bbec3e0331b5feeb27d94f71bdd02a1/session203/induced25-51-rebuilding/README.md): no tournament of Hamiltonian-path count 51 has an induced subtournament of count 25, although one old-arc reversal plus a vertex addition reaches 51 from the exhibited parent. This is an ancestry obstruction, not a missing count.
+- Shared numeral only; a kernel exponent is not a path count.
