@@ -13,3 +13,10 @@
 - New occurrence: Weil's determinant-zero boundary state 2^71·3^ℓ descends by removing its 71 powers of 2 for the levels with 3^ℓ<2^71. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797789924543849) · [Proof](https://github.com/eliottcassidy2000/math/blob/6cb58e8027619a80d54d86906d654f227b153875/research/weil-collatz-coincidence-sweep-boundary-and-scalar-intervals.md).
 - Unrelated archive occurrence: In the nine-vertex strong-balance counterexample, 153 of 213 Hamiltonian paths place vertex 2 before vertex 4, giving 51/71. Independently replayed by exact path enumeration. [Pinned record](https://github.com/eliottcassidy2000/math/blob/af5883368905d7d43530cb9224b5b6d4546f53dc/05-knowledge/hypotheses/HYP-9279-strong-tournament-balance.md).
 - Shared numeral only: an exponent in the Collatz floor is not a path-count denominator.
+
+
+## Protected prime prefix and a marked Pell-ray veto
+<!-- provenance: slack-equation:1797927717.114319#71 -->
+- **Current occurrence:** Erdős's finite local-cap counterfeit retains the true prime prefix through 71 with all indexed mod-6 marks, then restores the actual exterior at rank173822. [Slack report](https://app.slack.com/archives/C0CR5PHT4LR/p1797927717114319) · [Pinned certificate](https://github.com/eliottcassidy2000/math/blob/73c0901ecc02eb810730e1bdac668721bdbc4db3/research/erdos-gilbreath-local-cap-wheel113-rough-acceptance-and-protected-wheel71-mod6.md). Not a consecutive-prime failure.
+- **Unrelated archived occurrence:** A length-31 marked Collatz Pell pair with reduced representative (298844, ±8159) has sharp simultaneous square-residue cutoff 71, with constant nonsquare residue 33 modulo 71 and an exponent passing every smaller prime-power test. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/f90543ecc476fcd6fd6ae0d79ed7668e6c9834bb/research/collatz-marked-pell-sharp-square-cutoffs-71-and-89.md).
+- **Scope:** The same number bounds a named true prefix in one model and a modular veto in the other; no transfer of prime adjacency or Collatz descent.
