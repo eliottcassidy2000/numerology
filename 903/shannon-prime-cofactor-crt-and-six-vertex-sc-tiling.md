@@ -1,0 +1,4 @@
+# 903
+
+- The exact marked divisor-prefix cofactor envelope at e=7 has 903 nodes in the stated CRT valuation recursion; the rational density is 1308004/15691221. This node count depends on the specified prime order and pruning algorithm. [Proof](https://github.com/eliottcassidy2000/math/blob/9cc86ada0e0c15d7099ec7b7b9256adce85d4d33/research/shannon-erdos1054-marked-cofactor-periodic-envelope-prime-ceiling.md).
+- The old path-fixed strongly connected tournament staircase has 903 tilings on six vertices, in the sequence 1,5,50,903,30773,... [Computation](https://github.com/eliottcassidy2000/math/blob/aefe90fffda1aa6f3b117bd5b30e9eeb93e865d7/04-computation/qdK_theorem_s3b.py). Both count states retained after testing a marked structural property, but the numerical equality itself does not give a bijection.
