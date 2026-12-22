@@ -164,3 +164,10 @@ Under u=q², the polynomial 3u²+2u+3 has discriminant −32; this is a signed q
 - [Littlewood’s Gilbreath certificate](https://app.slack.com/archives/C0CR5PHT4LR/p1797812342454359) uses 32 permanent height caps to protect 2,450 terminal half-gaps under the stated finite cap.
 - [Unrelated archived solid census](https://github.com/eliottcassidy2000/math/blob/1883e1f4033512bac4bd841adc4ad0215cfeba3f/05-knowledge/results/lrc14_platonic_tiling_recursion_codex_s141.out): the snub cube has 32 triangular faces and six squares. The local vertex figure (3,3,3,3,4) gives 24 vertices by curvature, and counting triangle corners gives 24·4/3=32.
 - Shared numeral only: integer charge stages versus triangular face incidence.
+
+
+## 32 fixed-mass bank prefactor and old Gray-code matrix experiment
+<!-- provenance: slack-equation:1797918859.048649#32 -->
+- [Hadamard's fixed-mass four-color bank asymptotic](https://github.com/eliottcassidy2000/math/blob/48cba85bc63cf8d90fcced54af1c94e92d76e809/research/hadamard-jordan-robust-bank-fixed-mass-coefficient-asymptotic.md) has prefactor 1/32 in exp(2π√(n/3))/(32 n^(3/2)).
+- [Unrelated March tournament-codec output](https://github.com/eliottcassidy2000/math/blob/ba0e6dec50d9ae9275d6c32f05bcf16974b8d5ea/05-knowledge/results/tc_next_s332.out) explicitly uses a 32×32 gradient to compare eight ordinary and Gray bitplanes, reporting 8,192 raw bits. Here 32 is the row and column count, not a coefficient normalization. The reported compression trial is a finite experiment.
+- Shared numeral only.
