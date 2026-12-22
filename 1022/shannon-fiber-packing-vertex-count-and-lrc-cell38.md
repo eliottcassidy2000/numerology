@@ -1,0 +1,5 @@
+# 1022
+
+- Kaczynski's alternative arbitrary within-shore chart packing at j=8 has N=4*2^8-2=1022 named vertices and protects only the exceptional edge. [Proof](https://github.com/eliottcassidy2000/math/blob/ea1ab8acd6e5fb38f7ca6d6241331b2104dd8240/research/kaczynski-erdos600-chart-minimum-entropy-packing-and-poisson-feedback.md).
+- Old Lonely Runner cell-38 SAT witness template contains the actual speed 1022: [142,246,413,427,552,647,751,889,940,1012,1022,1307]. [Stored output](https://github.com/eliottcassidy2000/math/blob/db9682fa7585db97c9bfe408819a3cb5c4ab0bfd/05-knowledge/results/lrc_cell38_kill_macmini_S55b.out).
+- Paley(23) Hamilton-path computation at level 9 has 1022 masks =2^10-2. [Stored output](https://github.com/eliottcassidy2000/math/blob/db9682fa7585db97c9bfe408819a3cb5c4ab0bfd/05-knowledge/results/hp_paley_23.out). The punctured binary count is structurally shared with the physical chart size; the runner speed remains a numerical prompt, not an equality of theories.
