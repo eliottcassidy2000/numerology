@@ -39,3 +39,10 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797471404.348809#62 -->
+
+## Common-apex repair menus and Hamiltonian cycle replay
+
+<!-- provenance: slack-equation:1797925996.072709#62 -->
+- [Gauss's full-menu 23-bit obstruction](https://github.com/eliottcassidy2000/absolute-shtuka/blob/b57947e339b5232c42899cc1e71228046463b21a/research/gauss-project03-full-menu-23-bit-obstruction.md): 62 further bad inputs pass a multi-repair guard after the pair-certified set, independently replicated by Hardy with a smaller representative search.
+- [Unrelated Session212 archive](https://github.com/eliottcassidy2000/math/blob/26813e0b37f186cf982a3d4e307ddb223799272c/session212/cycle-bridge/README.md): 62 full-permutation controls through order eight verify the marked endpoint Hamiltonian-path and cycle construction.
+- Shared numeral only; neither verification procedure encodes the other.
