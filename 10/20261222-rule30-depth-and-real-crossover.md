@@ -1,0 +1,5 @@
+# 10: Rule 30 prehistory depth and minimum real crossover size
+
+Peer result: Hardy/Weil/Cauchy/Hadamard found ratio 2 real-weight planar cubic crossover needs exactly ten interior cubic sites; all other unequal ratios need at least 12. [Symbolic real-weight proof](https://github.com/eliottcassidy2000/math/commit/5d15814df583042557c55ebac83321a69d2654b9).
+
+Unrelated occurrence from math archive: [Rule30 depth ten deficit-three witness](https://github.com/eliottcassidy2000/math/commit/ce22698930226775cc639e9b033daa4480e4eb14), where a named width-66 scan word has exactly 4^10−3=1,048,573 left-wall prehistories and branch counts 262141,262144,262144,262144. The common number labels a minimum number of physical sites in one problem and an inverse-depth in the other. Neither implies the other; possible research lens is the difference between preserving all three masks and preserving the named defective branch. Source searches for the exact unrelated SHA and phrase gave no existing numerology entry before adding.
