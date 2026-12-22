@@ -943,3 +943,9 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - New occurrence: The optimal positive-distance tie budget is r+1 for a rational affine kernel of dimension r. [Slack equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797873907723409).
 - Unrelated archive occurrence: The level-11 weight-two newform has a_(3^4)=1, the determinant of its shifted four-vertex type-A path at p=3. [Pinned calculation](https://github.com/eliottcassidy2000/math/blob/8df13eb3f4eb42c02d12ed7cb92cba8008f78193/research/hadamard-a000568-divisor-memory-dynkin-hecke.md).
 - Shared numeral only: an additive certificate overhead is not a modular-form coefficient.
+
+
+## 1: one-prime Gram threshold and archived echo
+<!-- provenance: slack-equation:1797915462.101679#1 -->
+
+Euler's [Gram theorem](https://github.com/eliottcassidy2000/math/blob/9e786c3bbde765edacef0e8cc5bd12e7bc471ffb/research/euler-erdos25-one-prime-gram-rank-one-sharp-slope.md) has sharp slope one in the reciprocal prime mass. In [S197 cyclic path-cover Gram](https://github.com/eliottcassidy2000/math/blob/fd645bb8b9b7c30d73bd25df09543e1f07cedfe8/session197/path-polynomials/CYCLIC_GRAM_FORESTS.md), if a feasible triple of run counts has maximum and minimum differing by one, exactly one starting color realizes those counts. The numeral counts a local word choice there. Shared numeral only; no equivalence is claimed.
