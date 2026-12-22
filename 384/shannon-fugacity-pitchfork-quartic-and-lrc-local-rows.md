@@ -1,0 +1,4 @@
+# 384
+
+- Fixed total fugacity threshold for the sparse-host Erdős #600 root test solves B^4+20B^3+120B^2+192B-384=0. [Proof](https://github.com/eliottcassidy2000/math/blob/e221542d3a4371241b07d7aadf2c42e78bf723f2/research/shannon-erdos600-fugacity-budget-pitchfork-and-sharp-supremum-approach.md). Independently Gauss found the same quartic after h=B/4.
+- Earlier LRC13 c21 owner-local computation stored 384 feasible rows among 2100, with 384 maximum 21-sheet unions. [Exact stored output](https://github.com/eliottcassidy2000/math/blob/db9682fa7585db97c9bfe408819a3cb5c4ab0bfd/.scratch/lrc13_c21_o0.out). Here 384 is a literal finite cardinality rather than a polynomial coefficient; no equivalence inferred.
