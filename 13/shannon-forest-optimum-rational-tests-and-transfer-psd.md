@@ -1,0 +1,4 @@
+# 13
+
+- Heraclitus's two-shore rooted-forest global TV optimum is certified by 13 rational comparisons, excluding the higher-fugacity competitors. [Proof](https://github.com/eliottcassidy2000/math/blob/ff7042f290739b6e4fdc42ff47b2188955f6925d/research/heraclitus-erdos600-subdouble-two-shore-rooted-forest-marked-optimum.md). Shannon's dimension-free full-set sufficiency and partial budget phase extend this observer result [here](https://github.com/eliottcassidy2000/math/blob/3265027034f4ce34106e28657468cec24ef570b1/research/shannon-erdos600-full-root-sufficiency-partial-observation-phase.md).
+- March tournament tiling skeleton computation recorded sharp positive-semidefinite threshold H>=13 at order five (classes 9,10,11). [Archive](https://github.com/eliottcassidy2000/math/commit/4b3319421dba45bcfcf2f39e30e3b3940280c737). Distinct finite test geometry; no derivation of one 13 from the other.
