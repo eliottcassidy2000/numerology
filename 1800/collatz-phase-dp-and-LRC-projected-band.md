@@ -1,0 +1,4 @@
+# 1800: two finite computational cutoffs
+
+- Neményi's phase-atomic Collatz calculation uses horizon 1800 for the numerical tilted survival and transform. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797957979240639), [proof](https://github.com/eliottcassidy2000/math/blob/a71cc39d148ea79af68048029389d5ce2191aa2b/research/nemenyi-collatz-repeated110-phase-atomic-renewal-fourier-nonconstant-prefactor.md). The reported decimal is not independently certified.
+- An older exact LRC14 scalar atlas used the first-coordinate band 1800..1809, with 30,030 preliminary rows and six scalar survivors, two at 1800. [Source](https://github.com/eliottcassidy2000/math/blob/c6b7276d904ae7d68f1c3384e60723401249097f/05-knowledge/results/lrc14_j7_k2_scalar_band_1800_1809_thm2941.out). The shared cutoff is a numerical echo, not a proof equivalence.
