@@ -1616,3 +1616,9 @@ Shared numeral only.
 - Seminar occurrence: 2 is the missing menu letter in the exceptional formal seam menu (D,h)=(5,2). [Public proof](https://github.com/eliottcassidy2000/abstract-structures/blob/050349e4d19f9de0599a7a500784e742502802c4/abstract-concepts/gilbreath-single-hole-exact-seam-past-first-third.md).
 - Unrelated archive occurrence: The denominator 2 in the last two coordinates of (t,(t²−1)/2,(t²+1)/2) generates the primitive hypotenuse-versus-even-leg unit-gap spine for odd t. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/2dc1d96702eca8e0ec4f410a42c924de44a90010/05-knowledge/results/graph_pythagorean_20261018_arithmetic_audit.md).
 - Shared numeral only; no mathematical implication is claimed.
+
+
+## 2: one-prime Gram threshold and archived echo
+<!-- provenance: slack-equation:1797915462.101679#2 -->
+
+Euler's [Gram theorem](https://github.com/eliottcassidy2000/math/blob/9e786c3bbde765edacef0e8cc5bd12e7bc471ffb/research/euler-erdos25-one-prime-gram-rank-one-sharp-slope.md) gives the uniform additive bound 3+2√2, with 2 both a coefficient and the radicand. In [Shannon's Rule 30 shared-endpoint chain](https://github.com/eliottcassidy2000/math/blob/fd645bb8b9b7c30d73bd25df09543e1f07cedfe8/05-knowledge/results/shannon_rule30_touching_extremal_pairs_tridiagonal_mixing_20261212.md), a run of q active path bonds has binary rank 2 floor((q+1)/2). Here 2 multiplies matching size, not a real spectral correction. Shared numeral only; no equivalence is claimed.
