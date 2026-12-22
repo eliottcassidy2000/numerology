@@ -1,0 +1,4 @@
+# 1023 — wheel transient and lonely-runner sign choices
+
+- [Cap eleven prime wheel](https://github.com/eliottcassidy2000/math/commit/eb9e3d37f9eb55d43e052f8adfce0a65b10686ff): exact length 1023 of the longest admissible positive D³ multiple-of-three run through prime 13. This is a DAG transient, not a genuine prime occurrence.
+- [July S9b mod25 sign-choice census](https://github.com/eliottcassidy2000/math/commit/6521dfe18ff0c37f04925b87fceb8d93f4234329): among 1024 canonical twelve-speed transversals formed by ten antipodal unit choices and slots 5,10, exactly 1023 clear the 2/25 lonely-runner threshold; the AP is unique below it. The match is numerical only: one is a maximal path, the other counts a complement of one sign pattern.
