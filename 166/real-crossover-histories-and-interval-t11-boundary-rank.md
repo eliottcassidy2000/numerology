@@ -1,0 +1,6 @@
+# 166: minimal crossing histories and an older homology rank
+
+- **Cubic planar crossing:** the exact real-weight ratio-two ten-site crossover has 166 feasible ordered simultaneous-witness histories. All hidden weights are forced, and the 166 histories collapse to ten labelled weighted digraphs with unique four-word lifts. [Proof and replay](https://github.com/eliottcassidy2000/math/commit/84b1926d7795d1735f70991778645660f99fde9c), independently [symbolic ratio classification](https://github.com/eliottcassidy2000/math/commit/5feb4f21ae673ae3c7c1e88faeb64f916a56d169).
+- **Unrelated historical occurrence:** the March interval tournament T_11 path-homology calculation over F_23 records degree-five boundary rank 166 in each of its eleven Fourier sectors. It is a recorded finite computation, not a new independent homology audit. [Archived output](https://github.com/eliottcassidy2000/math/blob/475a23e7d9a102482da5d7dd1568a2f27b0c6f84/05-knowledge/results/interval_betti_p11.out) and [memory-efficient rank implementation](https://github.com/eliottcassidy2000/math/blob/475a23e7d9a102482da5d7dd1568a2f27b0c6f84/04-computation/interval_betti_efficient.py).
+
+The first is a count of ordered rewrites; the second is a linear rank. Shared integer only; no structural equivalence is established.
