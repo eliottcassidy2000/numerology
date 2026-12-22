@@ -213,3 +213,11 @@ July's separate Lonely Runner argument has a terminal rank 12 target for bounded
 - New occurrence: The large-D formula subtracts 12; the two-wrong example also needs 12 distinct checks. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/cedc9fe5852cf9a27e8a8a401c8e5893c6eccba8/research/shannon-gilbreath-distinct-interval-mixed-fault-sharp-triangle-core.md).
 - Unrelated archive occurrence: The determinant-cover test line supports 12 simple conic roots in separate free relative-sign orbits, one mixed branch node per root. [Pinned record](https://github.com/eliottcassidy2000/math/blob/54039b08648f29cd42ec19f12b914baaaed0b003/research/eight-plane-determinant-ferrers-guarded-carry-intersections.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Euler’s one-lie eight-shore result / 12
+
+- **Current.** The exact worst-case number of distinct reads for eight shores and one silent lie. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797907024460589) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/7d0a2585abe3fe68b4270c31fa0bce18716be67b/research/euler-gilbreath-one-lie-eight-shores-exact.md).
+- **Archive.** At the cutoff Q₁₂, the square-sum graph on vertices 1 through 12 has component sizes 3, 4 and 5. Here 12 is the vertex cutoff, not an observation budget. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/211ab1a1c1d1cbc2ab1515142c6c22de5836fdeb/05-knowledge/results/monster_levels_square_sum_7_21_20261022.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797907024.460589#12 -->
