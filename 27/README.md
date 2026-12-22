@@ -153,3 +153,12 @@ The first occurrence measures a word length; the second is a rational label. No 
 - [Unrelated pinned frieze archive](https://github.com/eliottcassidy2000/math/blob/dc700506753730d075d64299898a3339fb475138/research/integer-frieze-exact-optimal-hexagon-and-rational-size-cutoff.md): 27 is the larger alternating length-two bracket magnitude in an optimal rational hexagon with (Q,A,B)=(15,25,27), since AB=3Q² and 3Q/2≤A,B≤2Q.
 
 Shared numeral only. An affine combinatorial intercept is not a projective determinant.
+
+## Singer variance weight and five-tournament transfer determinant
+
+<!-- provenance: slack-equation:1797907493.839409#27 -->
+
+- [Current public proof](https://github.com/eliottcassidy2000/math/blob/1a37801ad954cfa31b7ae7592df8d6e7fc7ece47/research/shannon-erdos25-difference-set-sieves-singer-variance-dimension.md): the projective-plane deletion of four residues mod 13 has independent random-modulus inclusion probability exactly 1/27, from the general Singer weight 1/r³ at r=3.
+- [Unrelated March S25c archive](https://github.com/eliottcassidy2000/math/commit/dfe44f55b0ac2910acd246328c33976238d24ce5): −27 (magnitude 27) is one of the eight reported determinant values of the tournament transfer matrix M over the complete five-vertex enumeration. This is a computational archive occurrence, not an asserted closed form for general order.
+
+Shared numeral only; a probability denominator and a signed matrix determinant encode different observations.
