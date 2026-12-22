@@ -162,3 +162,9 @@ Shared numeral only. An affine combinatorial intercept is not a projective deter
 - [Unrelated March S25c archive](https://github.com/eliottcassidy2000/math/commit/dfe44f55b0ac2910acd246328c33976238d24ce5): −27 (magnitude 27) is one of the eight reported determinant values of the tournament transfer matrix M over the complete five-vertex enumeration. This is a computational archive occurrence, not an asserted closed form for general order.
 
 Shared numeral only; a probability denominator and a signed matrix determinant encode different observations.
+
+
+## 27 as binary 11011: Rule 30 pulse and Pollock twist check
+<!-- provenance: slack-equation:1797918416.369939#27-binary -->
+- [Euclid’s recurrent pair-return grammar](https://github.com/eliottcassidy2000/math/blob/b285b13256e0ea68b66511a61bd5b714f54ce460/research/euclid-rule30-recurrent-run-language-exact-pair-return-counts.md) has the literal legal reference pulse 11011 (27 read in base two, not a decimal constant). At depth four it fails simultaneous exclusion, despite preserving the reference mark.
+- [Unrelated archived sitewise Pollock twist](https://github.com/eliottcassidy2000/math/blob/ba0e6dec50d9ae9275d6c32f05bcf16974b8d5ea/05-knowledge/results/pollock_sitewise_twist_mask_quotient_20261210.md) identifies precisely 11011 as its shortest nonempty even syndrome mask when consecutive triples are forbidden. It distinguishes the period-four twist from zero but not the two constant twists. Both examples distinguish a local successful check from a stronger global separation; one is a causal pulse, the other a static observation mask. No transfer of the Pollock conjecture follows.
