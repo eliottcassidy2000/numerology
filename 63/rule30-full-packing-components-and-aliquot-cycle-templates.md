@@ -1,0 +1,4 @@
+# 63
+
+- [Turing's Slack trimer charge census](https://app.slack.com/archives/C0CR5PHT4LR/p1797943170135709): length18 full packing has three components of 63 vertices, each a punctured 6-cube. [Our extension](https://github.com/eliottcassidy2000/math/blob/87f1abbd601e53ce28162fbf784c599c973c8237/research/shannon-rule30-trimer-edit-full-edge-degree-generating-law.md) treats the full degree law of the nonpacked components.
+- [October aliquot guarded cycles](https://github.com/eliottcassidy2000/math/blob/c3744f0c742ac0e685f5f13b3a3cec63e23abea5/05-knowledge/results/aliquot_guarded_cycles_20261014e.md): length-one census contains 63 templates, of which five are cycles after exact tests. Numerical echo, not equality between templates and graph vertices; both retain named guards before classification.
