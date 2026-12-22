@@ -1,0 +1,6 @@
+# 129541
+
+- [Cauchy's zero-private Jordan certificate theorem](https://github.com/eliottcassidy2000/math/blob/46e0e05fa686c77817e7dfcf2bccdbf82c49eef2/research/cauchy-jordan-zero-private-rows-sharp-local-certificate-mass.md) enumerates 129,541 partitions without singleton-vulnerable rows through dimension 80. [Disjoint primitive certificate factorization](https://github.com/eliottcassidy2000/math/blob/99c4146838e1f95ef1bc7e778d51b72cf8c7a63e/research/weil-jordan-disjoint-primitive-certificate-factorization.md) strengthens the target-specific enumeration.
+- In the older [two-outlier Chan–Pak witness table](https://github.com/eliottcassidy2000/math/blob/d2b1770a459270cfd078e8b7d319cff03e8cf935/05-knowledge/results/harmonic_chan_pak_two_outlier_witnesses_98305_131071_20261210.tsv#L15620) the exact path count 129541 is realized by word 00103021233. [Construction and full-verification explanation](https://github.com/eliottcassidy2000/math/blob/d2b1770a459270cfd078e8b7d319cff03e8cf935/05-knowledge/results/harmonic_chan_pak_two_outlier_spectrum_through_131071_20261210.md). Independently reconstructed literal 13-vertex tournament and recounted subset/last DP, obtaining exactly 129541 paths.
+
+Numerical echo only: census size versus Hamilton path count. Both can be checked exactly by finite arithmetic but no bijection or global Chan–Pak proof is inferred.
