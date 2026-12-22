@@ -1,0 +1,6 @@
+# 586
+
+- [Heraclitus's exact high-multiplicity recurrence screen](https://github.com/eliottcassidy2000/absolute-shtuka/blob/99de6abcc6c64587d0ea38ded997c70eb0e947b8/research/heraclitus-project03-characteristic-profile-realizability-screen-n10-m2.md) finds 586 monic degree-ten coefficient-bounded characteristic polynomials with a root multiplicity at least three. The [complete repeated-root census](https://github.com/eliottcassidy2000/absolute-shtuka/blob/70b561bc7de0c108a1f332bb2ebe12f5d7f60a73/research/weil-project03-complete-repeated-root-screen-graeffe-split-angular-radius.md) independently confirms 586 within 34,846.
+- [Archived LRC(14) endpoint-586 independent audit](https://github.com/eliottcassidy2000/math/blob/d2b1770a459270cfd078e8b7d319cff03e8cf935/05-knowledge/results/lrc14_endpoint586_independent_audit_thm4324/RESULT.md) reconstructs a twelve-row frontier at endpoint 586; 4,090 failures at pair (50,586) are then closed under the frozen typed model. This does not prove LRC(14).
+
+Numerical echo: actual polynomial count versus endpoint of a finite literal closure. In both problems exact coefficient/wall screening retains the unrejected candidates, but no implication follows from matching numerals.
