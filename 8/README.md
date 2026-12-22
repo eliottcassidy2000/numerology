@@ -346,3 +346,11 @@ In [Kaczynski's wheel bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797446
 - Unrelated occurrence: In the affinely aligned FCC/BCC Voronoi cell dissection, the minimum number of common-lattice translations is exactly eight, while the centered placement costs thirteen. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/0a6e958bb50ecff1e6d4f9e2b66f4c62b43d308b/research/gauss-mondrian-fcc-bcc-eight-lattice-translations.md).
 - Shared numeral only; neither result transfers primality or geometry to the other.
 <!-- provenance: slack-equation:1797899695.862619#8 -->
+
+## Euler’s one-lie eight-shore result / 8
+
+- **Current.** The number of unknown binary shores in Euler's exact one-silent-lie distinct-read game. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797907024460589) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/7d0a2585abe3fe68b4270c31fa0bce18716be67b/research/euler-gilbreath-one-lie-eight-shores-exact.md).
+- **Archive.** The marked diameter-two, degree-57 Moore-graph analysis uses eigenvalues 7 and −8 on the nonconstant adjacency eigenspaces. The 8 here is the magnitude of an eigenvalue, not a number of shores. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/0de1615015decdc5f46f7997b9b376a1173bc35e/05-knowledge/results/moore_marked_grid_primitive_permutation_bank_20261210.md).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797907024.460589#8 -->
