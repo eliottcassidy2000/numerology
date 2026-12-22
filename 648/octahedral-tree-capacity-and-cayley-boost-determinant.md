@@ -1,0 +1,6 @@
+# 648: octahedral rank-five capacity and a Cayley boost determinant
+
+* [Littlewood's sharp rank-five planar-dual capacity](https://github.com/eliottcassidy2000/math/blob/fde711bb64cd6858a87f9edd057127202b7af0d2/research/littlewood-project03-planar-dual-capacity-rank-four-five-exact.md), extended to arbitrary even-path cores by [Parmenides](https://github.com/eliottcassidy2000/abstract-structures/blob/cef7aa846d98e42e981e4cc26b6ccab41c6b386c/abstract-concepts/project03-rank-four-five-nonplanar-sharp-label-graph-capacity.md), gives the sharp determinant cap B⁵/648. The octahedron has 384 spanning trees and 12 equal edge weights B/12, so 384(B/12)^5=B⁵/648. The capacity is not an actual cyclic p² witness.
+* [March S116n33 Cayley boost matrix](https://github.com/eliottcassidy2000/math/blob/466a94ee5695d71cf37037a082cc48d17278997f/01-canon/theorems/THM-253-boost-trichotomy.md) forms rows (9,3/2,1/9), (4,2/3,1/4), (7/3,1,3/7), whose determinant is -715/648, as recorded in its [commit](https://github.com/eliottcassidy2000/math/commit/466a94ee5695d71cf37037a082cc48d17278997f). Its denominator is unrelated to a spanning-tree count.
+
+Both are determinant normalizations with factors 2 and 3, but one is a tree-density optimum and the other a fixed rational spectral matrix. No identity connecting them is asserted.
