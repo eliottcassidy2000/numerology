@@ -53,3 +53,10 @@
 <!-- provenance: slack-equation:1797834459.847559#38 -->
 - **Seminar:** At cap 38, four marked boundary cells can force four adaptive individual digit reads to identify a next driver. This is Riemann's local witness, not the minimum cap or a prime-tape assertion. [Seminar post](https://app.slack.com/archives/C0CR5PHT4LR/p1797834459847559) · [Pinned witness](https://github.com/eliottcassidy2000/math/blob/03a90f1f71e22808dd4a8d77d26f3657d53b2963/research/riemann-gilbreath-four-marked-boundary-four-bit-obstruction.md).
 - **Unrelated archive:** An anchored Lonely Runner sweep targets pairs of odd speeds (v,38-v) for the binding-pair model of attainment at (3/38). Here 38 is the fixed pair sum and denominator of the target loneliness fraction, not an entry cap. The source is an enumerator for the specified candidate family, not a proof of the general conjecture. [Pinned enumerator and hypotheses](https://github.com/eliottcassidy2000/math/blob/03e5684d45c69867ab28738b3c9d6b5d6ebcbba1/04-computation/lrc_cell38_anchored_S2.c).
+
+
+## Joint Artin depth two and atomic Ferrers transport
+<!-- occurrence-key: artin-depth-two-atomic-gap-38 -->
+- Current: 38 is the exact minimum local algebra dimension for two independent hidden socle positions in the (a,b)=(2,3) determinant model, via t^4=u^6. [Proof](https://github.com/eliottcassidy2000/math/commit/8b3aba79764f5117ee7b1843ad1001dc872dc1a1). It is also the number of filtered binary two-border signatures at q=8, a separate invariant.
+- Unrelated archived occurrence: 38 is the upper bound for the atomic Ferrers matching-component diameter in the marked long-clock model with at least 43 progressions fixed, from the gap profile bound. [Archived derivation](https://github.com/eliottcassidy2000/math/blob/main/research/tournament-31-fixed-gap-atomic-transport-ferrers-lattice.md).
+- Shared numeral only, different resource models.
