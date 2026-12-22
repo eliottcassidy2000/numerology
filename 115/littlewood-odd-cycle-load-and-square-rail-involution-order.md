@@ -1,0 +1,6 @@
+# 115: odd-cycle coloring load versus a square-sum involution order
+
+- Current [negative-fugacity incidence-cycle code bound](https://github.com/eliottcassidy2000/math/blob/f3ff4334091907c3ee5d933cfddffcee153afa69/research/littlewood-erdos151-odd-cycle-fugacity-parity-code-ternary-gate.md): 115 is the sufficient maximum local odd-cycle load supplied by optimizing the inequality a(1−a^g)^(K−1)≥1/3 at least odd half-length g=7. This is a particular certificate threshold under the cycle separation hypothesis, not necessary.
+- Independent November [order-56 Latin-grid square-sum rails](https://github.com/eliottcassidy2000/math/commit/4adf3c8a15de2b68d13d2d5caf96c46df5396012): the product of two square-supported fixed-point-free involutions has cycles of lengths 5,5,23,23, hence order 115. This is an actual finite permutation order, not a book-load cap.
+
+Numerical coincidence, with a useful cycle-scale contrast: one threshold depends on the shortest odd cycle and negative fugacity, the other on the least common multiple of positive cycle lengths. No common identity is asserted.
