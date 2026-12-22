@@ -1,0 +1,6 @@
+# 10 — mixed-cover coefficient and fixed Tate observation bank
+
+- Q's mixed square–pentagon cover calculation first produced `2N≤5S+10T` before the stronger contact law corrected the scope; 10 is twice the five vertex incidences of a pentagon, not a new graph invariant. [Original thread result](https://app.slack.com/archives/C0CR5PHT4LR/p1797963428119009), [corrected stronger result](https://github.com/eliottcassidy2000/math/commit/1f3aafd50ead56fddac19b245b584b743ac535b2).
+- Independent archived occurrence: in the dyadic Tate comparison model with rank g=5, a fixed linear binary bank needs all ten K5 off-diagonal edge probes, although a target-aware bank in one collision fiber needs only zero or four. [Exact linear rank argument](https://github.com/eliottcassidy2000/math/commit/0ab889c7b23a827e89d4ec445a49d427dcac4985).
+
+Numerical echo, not an identity of mechanisms. Both comparisons ask which named incidences survive a quotient, but the cover coefficient and the probe dimension arise from different constructions.
