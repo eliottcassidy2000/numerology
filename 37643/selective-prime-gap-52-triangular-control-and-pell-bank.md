@@ -1,0 +1,5 @@
+# 37643: two marked arithmetic occurrences
+
+[December 22 selective prime-control theorem](https://github.com/eliottcassidy2000/math/blob/f9444aa053d97b5f405648862cee59fd52e95bed/research/shannon-gilbreath-selective-prime-control-gaps-4-16-44-52-two-arc-gadgets.md) has an exact gap-52 example p=37591, p+52=37643. Its two triangular shores and fixed signed gadget -----++++00000++++--++ selectively obstruct p after all smaller wheels. The full word length is 75,205. This is a finite local-residue obstruction, not primality of every actual rail site.
+
+[Independent Pell relay GCD archive](https://github.com/eliottcassidy2000/math/commit/8b54ded7080d1b986d39f7b631a6f09197c20dd7) has q=37643 as a marked digit at which three first-power banks of orders 4q,8q,16q have factor-free injectivity certificates (G=1), with lengths 37,477,74,953,149,905 decimal digits. This exact numeric coincidence is not a mathematical identification of the mechanisms. Both retain a named prime instead of only a generic period or count.
