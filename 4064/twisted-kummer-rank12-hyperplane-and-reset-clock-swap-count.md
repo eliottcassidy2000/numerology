@@ -1,0 +1,3 @@
+# 4064
+[Heraclitus's new maximum projection census](https://app.slack.com/archives/C0CR5PHT4LR/p1797929073087559): the unique twisted rank12 space has 4095 hyperplanes, 31 retaining all seven socle directions and 4064 meeting them in dimension six.
+[Unrelated pinned occurrence](https://github.com/eliottcassidy2000/math/blob/6d7155819cc1257fefdf6e7e308afad6b759d107/05-knowledge/results/reset_20260926_clock.out): The September reset-clock universe q odd1..63, u odd1..255, r1..12 has exactly 4064 swap-class records. The 4064 Kummer hyperplanes meeting its socle in dimension six are 4095−31, while the reset count refers to a different predicate: compare marked swap strata, not numerical equality.
