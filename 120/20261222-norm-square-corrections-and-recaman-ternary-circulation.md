@@ -1,0 +1,5 @@
+# 120: field-product norm corrections and a Recamán circulation
+
+- [Erdős's field-polar theorem and Parmenides's all-degree extension](https://app.slack.com/archives/C0CR5PHT4LR/p1797939152206509) count q(q−1)/2 zero-free binary linear corrections to xy over F_q. At q=16, that count is 120. [Independent proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/50cec89dacb7b69bd1553fe9c6cda3323cf4729c/research/euclid-project03-field-product-norm-correction-perfect-number-count.md).
+- Independent [sixteen-layer Recamán ternary optimal circulation](https://github.com/eliottcassidy2000/math/blob/0dcdf247b61a599945d5c1d3cbda6a48c43d8a6e/research/euclid-recaman-sixteen-layer-fivefold-optimal-circulation.md): 120 named edge columns of K16 exhaust the directions of PG(4,3) except the unique all-one direction; the fivefold construction uses just 24 representatives. Here 120 is a physical ternary circulation bank size, not the number of quadratic corrections.
+- Shared numeral only, no implication between the two differently marked carriers.
