@@ -1,0 +1,5 @@
+# 5040: polynomial image sieve modulus and exact AMM capture row
+
+- [Weil's skew-quartic affine Lucas theorem](https://app.slack.com/archives/C0CR5PHT4LR/p1797942509259669) uses a 41-prime polynomial-image sieve on exponent phases modulo 5040 for the possible proper lane 64s³+64s²+bs−1=2^k. This is a phase modulus, and [Riemann's later audit](https://app.slack.com/archives/C0CR5PHT4LR/p1797942603871409) gives local rational witnesses to the remaining lanes rather than claiming all are resolved.
+- In the independent [AMM 12592 Hypothesis S superblock proof](https://github.com/eliottcassidy2000/math/blob/ac3bcfa6423cd4d18ac6cdcf22d251c075a07882/05-knowledge/results/amm12592-S-superblock-proof-boxeph.md), at the finite scale R=8192,D0=256 the exact capture row is 5040. Corollary C-CLOCK computes it as i0+|j0(i0)|/2=1902+3138, the actual last debt drain after interior extinction.
+- Shared numeral only; one is an exponent-clock modulus and the other a deterministic finite capture time. No implication between the clocks is claimed.
