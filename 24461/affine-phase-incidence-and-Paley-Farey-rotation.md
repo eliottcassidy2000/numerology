@@ -1,0 +1,5 @@
+# 24461: affine phase incidence census and a Paley rotation
+
+[Riemann's affine-square reciprocal ceiling](https://github.com/eliottcassidy2000/math/blob/23ca3b8313ff51777f4c0fba28159b73851640a1/research/riemann-erdos-five-site-affine-square-reciprocal-sharp-nineteen-twelfths.md) verified 24,461 deterministic four-form incidence configurations. [The quadratic-star extension](https://github.com/eliottcassidy2000/math/blob/f90543ecc476fcd6fd6ae0d79ed7668e6c9834bb/research/weil-erdos-five-site-quadratic-star-saturation-conditional-thirteen-eighths.md) goes beyond the affine carrier.
+
+Unrelated historical occurrence: [Paley rotation Farey sweep](https://github.com/eliottcassidy2000/math/blob/26813e0b37f186cf982a3d4e307ddb223799272c/05-knowledge/results/paley_rotation_farey_sweep_3_20000_20261017.out) at p=16927 records best rotation 2227529 at alpha=15712/24461, direct check equal, versus natural 626299. The integer 24461 is a denominator of the selected rotation parameter, not a count of local triple phases. The common numeral is not an equality of the underlying objects; both computations nevertheless require a named phase rather than a population average.
