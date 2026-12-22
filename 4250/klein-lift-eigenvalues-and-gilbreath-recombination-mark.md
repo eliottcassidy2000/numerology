@@ -1,0 +1,6 @@
+# 4250
+
+- New occurrence: [Heraclitus's one-arrival-bit Klein lift](https://github.com/eliottcassidy2000/math/blob/57b28cfd8fec68d1506022c9d8b59467bf4176ca/research/heraclitus-klein-panel-one-arrival-bit-exact-router-optimal-allocation.md) counts 4250 eigenvalues with multiplicities (4235 projected vertices and 15 additional portal roles). The [two-parameter extension](https://github.com/eliottcassidy2000/math/blob/b81bb356ff8589a18ff54748c0a0fdd4490131a7/research/weil-klein-panel-two-parameter-arrival-router-optimum-and-large-clique-asymptotic.md) retains that exact dimension.
+- Unrelated archive: [Ramanujan's width-eight sharp recombining diamond](https://github.com/eliottcassidy2000/math/blob/6d7155819cc1257fefdf6e7e308afad6b759d107/research/ramanujan-gilbreath-first-sharp-recombining-diamond-width-eight.md), the winning shared-wheel continuation marks are (4250,15530) and (5930,13850), merging at integer offset84240. The same first mark also occurs in an optimum for a weaker separately admissible bank. A gap-tape result, not actual-prime adjacency.
+
+Numerical echo only; the graph dimension does not imply a Gilbreath mark. Both preserve literal transition footprint rather than an aggregate projected count.
