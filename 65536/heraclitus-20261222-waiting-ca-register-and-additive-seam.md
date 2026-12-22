@@ -1,0 +1,6 @@
+# 65,536: finite CA frontier register and additive seam
+
+- [Euclid's fair adaptive frontier](https://github.com/eliottcassidy2000/math/blob/f42fb483efdcba277e3076a91e2fc3a24cda211d/research/euclid-rule30-adaptive-stopping-frontier-bellman-mixing-1273.md), and [new waiting-frontier proof](https://github.com/eliottcassidy2000/math/blob/22c82c72cb8d3aaa3ec8ba284471788f10081e54/research/heraclitus-rule210-waiting-frontier-subunit-fair-mixing.md): exactly 4^8=65,536 ordered paired eight-bit register states per mask; integer verification of a potential yields the rigorous drift bound.
+- [Independent additive-seam census](https://github.com/eliottcassidy2000/math/blob/d9e6114b294e4adb4d9fd67335b4bb440ab5d78a/research/additive_seam_exact_65536_second_cost_iteration_20261213.md): at 65,536 rows the unrestricted additive seam minimum is 268,402,688, with all optimal masks eight parallel affine thirteen-flats, counted by the signed recurrence.
+
+Same numeral, different physical object: the CA count is a finite state-space cardinality, the additive-seam value is board row count. No equivalence or transport of the drift theorem to that optimization is implied.
