@@ -1,0 +1,3 @@
+# 20160
+[Parmenides's full rank11 metagraph](https://app.slack.com/archives/C0CR5PHT4LR/p1797929816317849) contains exactly 20,160 unordered pairs at intrinsic distance five.
+[Archived Chan–Pak H21 cojump census](https://github.com/eliottcassidy2000/math/blob/37efc0436f900e0cd65a18e0c191e5a46b4da527/05-knowledge/results/h21_cojump_proof.out): 20,160 labeled realizations at H=17 and at H=19, zero at H=21. These are distinct finite counts; 20160=8!/2 also suggests an orbit-size test, but a genuine A8 action on the marked distance-five pairs has not been proved. A concrete comparison would determine whether the two diameter endpoints and the tournament gap flank carry equivalent stabilizer ledgers, rather than assuming the count establishes a bijection.
