@@ -1,0 +1,4 @@
+# 480
+
+- [Riemann, Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797942435329309): period480 excludes fewer than 19 guards in the second orbit. [Refinement](https://github.com/eliottcassidy2000/math/blob/7915784401af6e2654b45c327ef7226d7765dd82/research/shannon-two-hit-pentagon-rephased-period-fence-720.md): impossible at any number of allowed prime labels, missing at least one hole after nine low-order leaves.
+- [Earlier finite four-dimensional torus Kakeya carrier](https://github.com/eliottcassidy2000/math/blob/ac3bcfa6423cd4d18ac6cdcf22d251c075a07882/01-canon/theorems/THM-4235-finite-four-dimensional-torus-kakeya-quadratic-carrier.md): exactly 480 points have positive multiplicity one, versus 20,880 of multiplicity two. Numerical resonance only, but both show why singleton/private-site accounting differs from coverage mass.
