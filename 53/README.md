@@ -32,3 +32,10 @@ The same number is invisible to one particular query process and explicitly addr
 - **New occurrence (Shannon).** At abelian 2-group order \(2^{42}\), exactly 53 binary digits of the rational recursive cubic-fingerprint register \(1-p(Q)\) distinguish all 53,174 group types at that order. Fifty-two digits fail for this residue readout; this is a finite exact statement, not all-order injectivity. [Public proof and replay](https://github.com/eliottcassidy2000/math/blob/c342aac6ace427104282601ea0e08bb03122ff45/research/shannon-shortest-extinction-cubic-fingerprint-2adic-group-atlas.md).
 - **Independent archived occurrence.** The older forbidden-H enumeration records \(I(G,2)=53\) for a smallest graph with six vertices and nine edges, and 53 itself occurs in the enumerated order-seven tournament H values. [Pinned computation](https://github.com/eliottcassidy2000/math/blob/dba52210f48b7f0c4d85c6029a4b635ee8533ef5/05-knowledge/results/forbidden_H_23.out).
 - These are different quantities: a number of precision bits versus a value of a graph polynomial/finite tournament census. Neither implies the other.
+
+## Apex repair packet length and a rational fiber slope audit
+
+<!-- provenance: slack-equation:1797926291.596969#53 -->
+- [Shannon's 5/24 common-apex compiler](https://github.com/eliottcassidy2000/absolute-shtuka/blob/4374d46eca414520d3a53a1582b48174e91043a6/research/shannon-project03-adaptive-apex-five-per-twenty-four.md): the third repair tier consumes 27+26=53 coefficient bits with at most 11 physical edits. This is a finite causal packet, not a proof of absolute shtuka existence.
+- [Unrelated Session200 archive](https://github.com/eliottcassidy2000/math/blob/b6043b29a6176cb6a89d3f2726c69b3257f7f6c1/session200/signed-fiber-repair/README.md): independent arithmetic checks cover 297 signed-fiber slopes through denominator 53 in a physical Hamilton-count repair construction. The denominator is a finite validation endpoint, not a proved universal cutoff.
+- Shared numeral only.
