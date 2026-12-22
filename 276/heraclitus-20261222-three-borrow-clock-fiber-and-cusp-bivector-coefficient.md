@@ -1,0 +1,6 @@
+# 276 — two unrelated exact uses
+
+- The odd-denominator lag decoder gives M=h+2^wt(h), with wt the binary popcount. The first M with three positive lag preimages is 276, from 244,268,272. Direct integer enumeration of h<276 confirms no smaller threefold fiber; see the [related pinned full fiber law](https://github.com/eliottcassidy2000/math/blob/a2b98ab6950a6d530c10ac016cd66a67e3252887/research/hadamard-rule210-borrow-clock-fiber-distribution.md) for the general counting mechanism.
+- In the independent [cusp-square all-degree descended bivector exact output](https://github.com/eliottcassidy2000/math/blob/aefe90fffda1aa6f3b117bd5b30e9eeb93e865d7/05-knowledge/results/cusp_square_all_degree_descended_bivector_no_go_thm3556.out), N_12 contains the term +276 R T². The output belongs to [THM-3556's specific marked-root Kummer inverse-cubic packet](https://github.com/eliottcassidy2000/math/blob/aefe90fffda1aa6f3b117bd5b30e9eeb93e865d7/01-canon/theorems/THM-3556-cusp-square-packet-marked-root-kummer-owner.md), where no polynomial target projection has nonzero constant Jacobian. This does not resolve the planar Jacobian conjecture.
+
+Coincidence only: a binary-borrow record versus an integer coefficient in a descended polynomial differential obstruction.
