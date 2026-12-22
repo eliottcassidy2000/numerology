@@ -1,0 +1,3 @@
+# 4095
+[Heraclitus's new maximum projection census](https://app.slack.com/archives/C0CR5PHT4LR/p1797929073087559): the unique twisted rank12 space has 4095 hyperplanes, 31 retaining all seven socle directions and 4064 meeting them in dimension six.
+[Unrelated pinned occurrence](https://github.com/eliottcassidy2000/math/blob/6d7155819cc1257fefdf6e7e308afad6b759d107/session203/induced-extraction-barriers/CERTIFICATE.txt): For u=35, n=8, H=61 the exact finite extension census has 131072 total extensions and 4095 distinct values. Both are counts of fibers, but one counts labeled hyperplanes and the other distinct integer outputs. The common 2^12−1 count suggests testing whether the extension image has an actual projective address rather than assuming it.
