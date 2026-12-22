@@ -45,3 +45,9 @@ In the October linear-forest cluster audit, 35 is the order of the regular circu
 <!-- provenance: slack-equation:1797837919.026659#35 -->
 - **Seminar:** 35 distinct maximal candidate rectangles cover the search space for the mixed 14-port seam, where a width-nine replacement needs at least five fresh states. [Slack report](https://app.slack.com/archives/C0CR5PHT4LR/p1797837919026659) · [Pinned search](https://github.com/eliottcassidy2000/math/blob/1f7faf09c5fe825887d3daf3ca505e40e4900d0f/research/shannon-gilbreath-hybrid-cut-five-fresh-states-and-copying.md).
 - **Unrelated archive:** 35 is the final vertex order in the A052283 digraph census, a table indexed jointly by number of vertices and number of arcs. This is not the one-variable tournament order-35 enumeration already indexed here. [Pinned output](https://github.com/eliottcassidy2000/math/blob/a915abe5e83aebbb50c4436a05e11d2369a21efd/05-knowledge/results/a052283_n35.out).
+
+## One-time thinning alias and square-sum shell endpoint
+<!-- provenance: slack-equation:1797914953.511009#35 -->
+- [Riemann's three-mark alias](https://app.slack.com/archives/C0CR5PHT4LR/p1797914953511009): denominator 35 normalizes both positive seven-atom carrier laws. Their one-time union-mass multisets agree while two-time laws differ.
+- [October square-sum / Monster levels audit](https://github.com/eliottcassidy2000/math/blob/61df6ec63ca13772eac77f4d235a13ede447db57/05-knowledge/results/monster_levels_square_sum_7_21_20261022.md): 35 is the last vertex in the run 33–35 with exactly three newly gained square-sum edges; at 36 a square shell is lost and the number drops to two. Indeed 35 joins 1,14,29 through sums 36,49,64, and 36 joins 13,28 through 49,64.
+- Shared numeral, a normalization denominator versus a last vertex of a shell plateau. No equivalence.
