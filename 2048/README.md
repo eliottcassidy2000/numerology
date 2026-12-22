@@ -30,3 +30,11 @@
 - Shared numeral only; the modular obstruction is not a Collatz decoding argument.
 
 <!-- provenance: slack-equation:1797483743.154519#2048 -->
+
+## Cyclic shortest extinction and factorial-cubic power discrepancy
+
+- [Lagrange's seminar census](https://app.slack.com/archives/C0CR5PHT4LR/p1797904215298769): the number of oriented shortest extinction words on C16 is 2,048, with [Hamilton-listing proof and finite census](https://github.com/eliottcassidy2000/math/blob/4f7fabcbe0891ddd42e661885ef08574c060eb12/research/lagrange-gilbreath-shortest-extinction-abelian-two-groups.md).
+- [Unrelated old factorial-cubic power landscape](https://github.com/eliottcassidy2000/math/blob/5bf3f7722a07f99b492de31115f275bcec95ccb0/05-knowledge/results/fox_landscape.out): 2^11=2048 appears in the exact discrepancy 2^11-11^3-6!=2048-1331-720=-3. This is a scalar nonlinear approximation residual, not a count of signed step words.
+- The shared numeral is not evidence that the approximation governs extinction.
+
+<!-- provenance: slack-equation:1797904215.298769#2048 -->
