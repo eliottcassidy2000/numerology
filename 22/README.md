@@ -69,3 +69,10 @@ Shared numeral only.
 - Shared numeral, different jobs: a minimum number of reports versus a summand index in a fixed-moment digit bank.
 
 <!-- provenance: slack-equation:1797860786.746189#22 -->
+
+
+## Critical first-drop fiber / historical observer echo
+
+- [Current exact proof](https://github.com/eliottcassidy2000/math/commit/72f98eae70fb6f1900d36f8b298d065825d3585e): First double critical first-drop fiber occurs at h=22 odds.
+- [Independent historical occurrence](https://github.com/eliottcassidy2000/math/commit/5a3e102878bab7e8a0c1aab2c7832b08f4d73b62): August 15 explicit period-three degree-seven determinant word has minimal recurrence order 22, with characteristic polynomial (x−1)^8(x²+x+1)^7. The archive labels the determinant identification provisional; the explicitly defined word's Fourier degree drop is checked.
+- Both identify the first/last size at which a named register behaves differently. No mathematical equivalence follows from the shared numeral.
