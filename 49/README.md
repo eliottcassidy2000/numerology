@@ -61,3 +61,10 @@ An exact July dyadic danger cover at level 7 has 49 intervals. [Pinned evaluator
 - [Cauchy’s report](https://app.slack.com/archives/C0CR5PHT4LR/p1797848811095279): after divisibility by 3 and 5 is screened, banning endpoint 49 rules out all five bad eight-gap startup tapes.
 - [Unrelated pinned result](https://github.com/eliottcassidy2000/math/blob/785a89b5639578f3c3b94db4f4fc370a5ae8b612/research/pollock-octahedral-mobile-symmetric-triple-common-first-128.md): in the restricted common FCC/BCC octahedral chart at center 64, index 49 is the smallest index in the sole repeated-index witness (49,57,57,64,67,75,79). This is a particular witness, not an extremum over all Pollock representations.
 - Shared numeral only: an absolute excluded endpoint versus a figurate-number index.
+
+## Three-site moment fixtures and the tournament census
+
+<!-- provenance: slack-equation:1797925398.478369#49 -->
+- [Heraclitus's three-site CRT critical moment](https://github.com/eliottcassidy2000/math/blob/deab7253089429f9c629d4569b3b25c2365cce6d/research/heraclitus-erdos-three-site-critical-powerful-attraction-sqrt22.md): 49 literal residue-class fixtures in Q(sqrt(p)) verify the exact local valuation-triangle formula.
+- [Unrelated A000568 archive](https://github.com/eliottcassidy2000/math/blob/76236d00129facae0513723c9c020802aa69c62d/04-computation/a000568_n49_verified.txt): the number a(49) of unlabeled tournaments on 49 vertices is computed exactly as a 292-digit integer by the archived DP. The integer 49 here indexes a tournament size, not proof fixtures.
+- Shared numeral only.
