@@ -1,0 +1,5 @@
+# 720: complete two-hit prime-cover clock and Hamming-six first-ray bound
+
+- [Hardy's period-720 complete two-hit distinct-prime cover](https://app.slack.com/archives/C0CR5PHT4LR/p1797941823543079) partitions its 720 phases into exactly 425 singly hit and 295 doubly hit phases (425+295=720); all 22 guards have private phases and the overlap graph contains the prescribed induced pentagon. This was later shortened to a period-360 witness and is not a minimality statement.
+- In the independent [THM-861 scale-two Hamming-six exact closure](https://github.com/eliottcassidy2000/math/blob/ac3bcfa6423cd4d18ac6cdcf22d251c075a07882/01-canon/theorems/THM-861-scale-two-hamming-six-exact-closure.md), 720 is the maximum first replacement-speed cap over exactly 64 root charts, derived from their minimum longest safe interval 11/780. This makes each step-26 ray have at most 28 candidates before finer prefix caps.
+- Shared numeral only: one occurrence is a period length, the other an integer height cap in a lonely-runner proof search. No cover or runner implication is asserted.
