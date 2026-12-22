@@ -1,0 +1,5 @@
+# 420 — five-switch prime-gap ramp and tournament braid writhe
+
+- New mathematical occurrence: Weil's exact finite search gives minimum span 420 for a five-switch depth-13 common-contrast ramp with first-fold values in {0,C}. This is wheel admissibility, not a certificate of actual consecutive primes. [Source and replay](https://github.com/eliottcassidy2000/math/blob/428c129a5a370a22347142f73059634b706e59dd/research/weil-gilbreath-depth13-five-switch-ramp-minimum.md).
+- Unrelated archive occurrence: in the order-five labeled tournament braid enumeration, 420 tournaments have absolute writhe 2; this equals 2 binom(10,4). [Archive output, Part 6, n=5](https://github.com/eliottcassidy2000/math/blob/8891085c0414666dff59a8f5fdefa6bde65014bc/05-knowledge/results/knot_tournament_bridge_v2.out).
+- Numerical echo only: one is a minimum sum of arithmetic gap lengths, the other a count of binary orientation patterns at two Hamming layers. The potential common study is the information loss when only the total count/length is retained, not a proven equality between these constructions.
