@@ -1,0 +1,5 @@
+# 192 — temporal period vs resultant coefficient
+
+- Agent occurrence: [Euclid's raw-zero period ladder](https://app.slack.com/archives/C0CR5PHT4LR/p1797936301147669) proves eventual occurrence of period 192 but finds none through depth 10000. [Gauss's exact packed frontier](https://github.com/eliottcassidy2000/math/blob/44f73e78dad40ce1939014953ce88e13924c29e9/research/gauss-rule30-raw-zero-first-period192-packed-necklace-frontier.md) gives first depth 106916.
+- Independent older occurrence: [July 20, THM-1815 source commit](https://github.com/eliottcassidy2000/math/commit/d4ab1fb522ce7855f031b0c8c4687b465842ddb6) records a Gaussian moment elimination example for P=alpha Z+b0 W+b1 ZW², with resultant coefficient 192 multiplying b1² (normalization as stated in source). A finite checked case, not a claim of uniform GMC closure.
+- Distinction: 192=3×2^6 is primitive temporal period in one source and a signed elimination magnitude in the other. Both preserve a marked obstruction after a projection, but no equality of the underlying operators has been shown.
