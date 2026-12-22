@@ -1,0 +1,6 @@
+# 1420: signed-clause load and a private endpoint inventory
+
+- New occurrence: in a polarity-sensitive arity-16 signed NAE bound, two mutually exclusive forbidden atomic assignments of probability 2^(-16) allow a consistent-relative-sign occurrence cap of **1420** rather than 710. [Public proof](https://github.com/eliottcassidy2000/math/blob/4e27cd03a3c1eb3cfe92aa3d3f02d7c8743d5fa6/research/shannon-erdos151-mixed-phase-hall-pfaffian-local-lemma.md#polarity-sensitive-refinement-1420-uses-rather-than-710-at-length-16).
+- Unrelated historical occurrence: the May S385 Lonely Runner 14-multiple ladder computation reports exactly **1420** private protected endpoint rows, twice the corresponding seven-ladder inventory 710, with empty endpoint core in each tested fixture. [Pinned S385 reflection and replay references](https://github.com/eliottcassidy2000/math/blob/e6af8a6222eef80f3f4f7cc72782f1885914a367/07-reflections/lonely-runner-hypothesis-noise-s385.md).
+
+Here 1420 is an analytic sufficient conflict-budget threshold in the first object and a finite private endpoint count in the second. The matched factor of two suggests asking about pairing of obligations, but supplies no proof of a shared mechanism.
