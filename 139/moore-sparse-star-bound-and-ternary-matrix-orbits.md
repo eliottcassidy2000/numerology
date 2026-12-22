@@ -1,0 +1,4 @@
+# 139
+
+- [Riemann's r30,k58 deficit-three residual](https://app.slack.com/archives/C0CR5PHT4LR/p1797957569058929) bounds a possible active full-hole shore by 139 vertices. This is a necessary size bound, not proof of a realizing graph.
+- [Historical A242095 k=3 data](https://github.com/eliottcassidy2000/math/blob/0364656193825d6e2c0467ac42679cf55bf879c0/04-computation/b_A242095_k3.txt) gives 139 at n=3, where [the archived program](https://github.com/eliottcassidy2000/math/blob/0364656193825d6e2c0467ac42679cf55bf879c0/04-computation/a242095_gmp.c) counts n-by-n matrices over k symbols modulo row, column and symbol permutations. Independent direct orbit enumeration over all 19,683 ternary 3x3 boards using all 6^3 actions yields exactly 139 orbits. Shared integer only; marked orbits could inspire distinct-row/port classification of the residual, but no bijection is asserted.
