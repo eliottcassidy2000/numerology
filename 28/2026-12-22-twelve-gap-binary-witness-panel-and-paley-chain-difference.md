@@ -1,0 +1,5 @@
+# 28 — twelve-gap binary witness panel and chain-complex difference
+
+- [Hadamard's binary twelve-gap frontier](https://github.com/eliottcassidy2000/math/blob/b75f9819b317f7d5cc9f40159d955f2eb2a8d526/research/hadamard-gilbreath-twelve-gap-zero-test-all-singletons-both-span-frontiers.md) verifies 28 consecutive-prime windows (14 opposing-apex pairs), supplying all physical singleton and fused-endpoint zero/positive cuts in that finite panel.
+- [March S65 OCF–homology bridge](https://github.com/eliottcassidy2000/math/blob/953acfd18479843e7240ac60b43fca616e570440/05-knowledge/results/ocf_homology_bridge.out): the archived four-step allowed path counts for Paley(7) and Interval(7) are 273 and 245, differing by 28. Even though their tournament score sequences agree, that chain-group count differs.
+- Shared numeral only: number of literal prime windows vs difference of allowed chain-space dimensions. Both motivate retaining named path data beyond a scalar degree or score profile; no implication between the systems.
