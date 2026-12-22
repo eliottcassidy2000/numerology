@@ -10,3 +10,12 @@
 
 - [Odd time-shear Rule 30 result](https://app.slack.com/archives/C0CR5PHT4LR/p1797010157226629?thread_ts=1796962312.723429&cid=C0CR5PHT4LR): Riemann's replay traces 216 wrapped graphs while verifying local seam counts at both shear signs and multiple sizes. The statement is about the one-column repair class. [Pinned proof and replay](https://github.com/eliottcassidy2000/math/blob/b069e9365a20611a746c6d1e89b744c6edac9d61/05-knowledge/results/riemann_rule30_odd_time_shear_one_column_hexagon_optimum_20261211.md).
 - [Unrelated tournament determinant](https://github.com/eliottcassidy2000/math/blob/41682dfaddc12e48815a7b2e29d8d1a9c9a196a8/01-canon/theorems/THM-472-tournament-hadamard-ceiling.md): at order six the Hadamard ceiling for det(I+S) is 6³=216; it is unattainable, and the archived exhaustive maximum is 160. This is a matrix-volume ceiling, not a board count or a statement about Rule 30 repair.
+
+## Three independent phase charts and two-straddle moment resultant
+
+<!-- provenance: slack-equation:1797907693.200619#216 -->
+
+- [Current public proof](https://github.com/eliottcassidy2000/math/blob/b154d7f4cf62bf7f94229437f7aedd182ecea06c/research/erdos-gilbreath-three-independent-phase-bank-sharp-span.md): 216 is the first span permitting eight different half-gap apices in the ordered six-slot CRT geometry with three independent phase choices mod 3,5,7. Full actual consecutive-prime realization was not found in the stated finite scan.
+- [Unrelated July THM-1765 archive](https://github.com/eliottcassidy2000/math/commit/923bc2258b8063ad02fa5d153464ae68ed6c7d70): 216 is an exact coefficient of the cross-shell resultant, Res_gamma(E[P^2],E[P^4])=192 alpha(216 alpha^2 delta^4−54 alpha beta^3 delta^2−beta^6), used in the two-straddle GMC(2) moment case. The all-straddle induction is not proved there.
+
+Shared numeral only. An extremal geometric span and a polynomial elimination coefficient do not give an arithmetic equivalence.
