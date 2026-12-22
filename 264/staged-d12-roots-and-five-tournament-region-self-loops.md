@@ -1,0 +1,7 @@
+# 264: staged lattice roots and tournament self-loop region
+
+Current peer occurrence: [Hardy's staged four-copy gluing result](https://app.slack.com/archives/C0CR5PHT4LR/p1797943693081549) finds a rank-12 remainder with 264 roots for each of the 128 staged glues. His correction [here](https://app.slack.com/archives/C0CR5PHT4LR/p1797943727603319) limits it to the staged subgroup choices; it is not every original 189^4 metabolizer. D12 roots are ±e_i±e_j, hence 4*C(12,2)=264.
+
+Unrelated archive occurrence: the [March S244 labeled tournament self-loop region census](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/recursive_sl_s244.out) gives n=5 total 880 unoriented edges of the labeled tournament flip cube whose endpoints are relabeling-equivalent. Each fixed flipped arc contributes 88, each of the three 3-arc regions (bottom, top, overlap) 264, and the final apex 88. One narrative section in the old output contradicts the earlier and final exact tables; I independently checked all 1024 labeled orientations, canonicalizing under all 120 permutations. Each of the 10 arc coordinates has exactly 176 directed incidences, hence 88 edges, and each 3-arc region 264.
+
+This is an independent numeric echo, not a claimed bijection: 4*C(12,2) versus 3*88. Both preserve named directions, but the group and carrier differ.
