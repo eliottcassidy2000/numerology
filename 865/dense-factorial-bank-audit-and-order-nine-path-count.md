@@ -1,0 +1,6 @@
+# 865: crowded factorial-bank tests and a tournament spectrum value
+
+- **Current occurrence:** [Hadamard's first dense second-digit Smith band](https://github.com/eliottcassidy2000/absolute-shtuka/blob/016f52a39ff0ea13fb67f8427ab998132b2b8f6f/research/project03-dense-first-block-second-digit-smith-law.md) checks 1600 finite cases; the replay asserts that 865 have a first-digit bucket with size greater than p. This is the audited crowded subset, not a Smith invariant or an assertion about global descent.
+- **Earlier independent occurrence:** [November Genesis tournament spectrum](https://github.com/eliottcassidy2000/math/blob/dba52210f48b7f0c4d85c6029a4b635ee8533ef5/05-knowledge/results/genesis_20261109/audit/S_9.txt) lists 865 as an attained Hamiltonian-path count on nine vertices. The [independent spectrum audit](https://github.com/eliottcassidy2000/math/blob/dba52210f48b7f0c4d85c6029a4b635ee8533ef5/05-knowledge/results/genesis_20261109/audit/aud_spectra.out) records 191536 classes, 1520 distinct values and all odd counts through 2881 except 7,21. This is an attained count, not a count of classes.
+
+**Numerical echo only.** The first occurrence counts crowded test fixtures; the second is one value of an unrelated graph invariant. Both archives distinguish actual finite evidence from global structural claims; matching 865 does not transfer either theorem.
