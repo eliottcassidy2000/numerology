@@ -1,0 +1,4 @@
+# 38: cofinite affine exclusions and ribbon Z/H ratio
+
+* [Five-state Collatz cofinite affine basis](https://github.com/eliottcassidy2000/math/blob/b0758b986e46c0ed0589b021b66d4ae1088d450e/research/shannon-collatz-cofinite-affine-fractional-forest-five-state-2305.md): 38 newly excluded candidate machines, 32 from density one and six from other densities, among 39 whose clock improves.
+* Unrelated pinned [November Klein ribbon column](https://github.com/eliottcassidy2000/math/commit/e8ac9fe3f37f20a99a750831a0c077b21d5f520a): at length nine, the recorded maximum ratio is 39 with Z/H=38. This is an arithmetic echo of a finite boundary correction one below a total 39, not an identification of ribbon ratio and Collatz machine count. The possible reusable idea is testing equality of actual terminal context, as opposed to a coarse quotient count.
