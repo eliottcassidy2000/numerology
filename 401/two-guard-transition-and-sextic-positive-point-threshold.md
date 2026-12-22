@@ -1,0 +1,4 @@
+# 401: a sharp indexed-wheel threshold and an unrelated curve threshold
+
+- [Gilbreath guard certificate](https://github.com/eliottcassidy2000/each-problem/blob/99aec548ab9a38a317e2e0a204bc9273d11261d6/gilbreath/sharp-two-guard-wheel-401-and-three-guard-397.md): 401 is the smallest ordinary prime wheel supporting two composite deletions for the named finite depth-120 seed. The next prime wheel, 397, needs three.
+- [Archived Fermat sextic audit, THM-4489](https://github.com/eliottcassidy2000/math/blob/af959f085d05c995a2efc41da2992eed24cf62f8/01-canon/theorems/THM-4489-fermat-sextic-223-collatz-return-budget.md): the genus-ten Hasse–Weil lower bound p+1−20√p is positive for p≥401. This is the threshold of that sufficient inequality, not the largest prime where the sextic is empty (the exact audit finds 223). The two appearances use independent arithmetic mechanisms.
