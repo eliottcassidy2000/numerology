@@ -1,0 +1,6 @@
+# 132: a trusted prime span and an odd Cayley coordinate product
+
+- **Current occurrence:** [Hadamard's optimal length-two free-span banks](https://github.com/eliottcassidy2000/math/blob/465a05c63d766ccecd17d1e0624bf4a48eaf90ed/research/hadamard-gilbreath-free-span-endpoint-contraction-exact-17-and-8.md) exhibits opposite-apex consecutive-prime eleven-gap windows beginning 15,545,989 and 50,681,077, identical ordered mod12 residues and exact full span 132. It is a specific actual endpoint-cut witness, not a universal prime-gap bound.
+- **Independent historical occurrence:** [Cayley-coordinate audit, Stone 1](https://github.com/eliottcassidy2000/math/blob/dba52210f48b7f0c4d85c6029a4b635ee8533ef5/05-knowledge/results/cayley_coordinates_s116g.out) uses a=(n−1)/2, b=(n+1)/2. For n=23 their product is 11·12=132=(23²−1)/4, the eleventh pronic number or twice the eleventh triangular number. This elementary identity is independent of any broader interpretation in the archive.
+
+**Numerical echo only.** One value is a measured integer difference between prime endpoints; the other is the exact product of adjacent half-coordinates. Neither result explains the other. A possible future experiment is to ask which endpoint-contracted prime observers have pronic full spans, not to assume a structural equivalence.
