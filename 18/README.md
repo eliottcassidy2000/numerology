@@ -103,3 +103,10 @@
 - [Riemann’s three-erasure obstruction](https://app.slack.com/archives/C0CR5PHT4LR/p1797775141769459): 18 lanes cannot keep all nine named split-side distances at least four.
 - [Unrelated square-sum Ferrers fork](https://github.com/eliottcassidy2000/math/blob/a323700fb05db26e88bf147c7419e6d99b396bb9/05-knowledge/results/squaresum_ferrers_routed_zeckendorf_fork_20261209.md): in the fresh-site induced graph through 40, vertex 18 is in the component of port 9, not that of ports 8 and 13. Adding 41 is the first cutoff that routes a branch from 9 to either of those ports.
 - Shared numeral only: 18 is a budget in one proof and a vertex label in the other.
+
+## Eleven-gap interval bank versus the square-sum endpoint
+
+<!-- provenance: slack-equation:1797910641.623109#18 -->
+- [Fermat's actual-prime prism bank](https://github.com/eliottcassidy2000/math/blob/a1b72b5e719ab531e639ef21fc9b1084c4e2b3ab/research/fermat-gilbreath-actual-prime-eleven-gap-optimal-prism-bank.md) has minimum 18 paid intervals with one lie and no trusted total span.
+- [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/fd54a559dd4ee85d43db743d515bfed899dee28e/research/first-25-square-sum-seam-and-beatty-degree-threshold.md#L17): the unique square-sum leaf at the three sizes 23,24,25 is vertex 18. A Hamilton path must use it as an endpoint.
+- Shared numeral only: number of measurements versus a vertex label.
