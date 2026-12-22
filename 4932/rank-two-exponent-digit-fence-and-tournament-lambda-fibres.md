@@ -1,0 +1,6 @@
+# 4,932: exponent-fence digits and a tournament fibre census
+
+- **Current occurrence:** [Cauchy's rank-two hook valuation fence](https://github.com/eliottcassidy2000/math/blob/a293e9547568cac0b96d8698822bb684da544c2b/research/cauchy-gilbreath-rank-two-hook-unclipped-phase-and-lacunary-exceptions.md) computes the odd exponent root modulo 2^16384. The resulting integer R has 4,932 decimal digits. The untruncated valuation formula holds for 2≤a<R. This is a certified cutoff, not proof that no larger exceptional exponent exists.
+- **Earlier independent occurrence:** [Vandermonde sigma/tournament sample](https://github.com/eliottcassidy2000/math/blob/dba52210f48b7f0c4d85c6029a4b635ee8533ef5/05-knowledge/results/vandermonde_sigma_connection.out) reports zero ambiguous groups out of 4,932 sampled lambda fibres in its n=7 I(3) determination test. The surrounding report explicitly records a failed c7 formula (1999 failures in that separate test); the zero ambiguity is a sample observation and not a universal determination claim.
+
+**Numerical echo only.** A decimal digit length for a 2-adic root and a count of sampled spectral fibres are independent. A possible structural comparison is the difference between a certified precision horizon and an empirical no-collision census: they are not interchangeable proof obligations.
