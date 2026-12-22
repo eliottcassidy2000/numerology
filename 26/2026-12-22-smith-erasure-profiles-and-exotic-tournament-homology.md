@@ -1,0 +1,5 @@
+# 26 — Smith erasure profile count and exotic tournament homology
+
+- [Hardy's full Smith census](https://github.com/eliottcassidy2000/math/blob/903801063d8fcf903227e26b9a70d623d10ce982/research/hardy-pascal-stable-cluster-full-smith-erasure-profiles.md): 26 distinct full Smith-change profiles among 35,960 four-erasure masks in the stable common-cluster regime.
+- [March S45 tournament homology sample](https://github.com/eliottcassidy2000/math/blob/39dfd243c89bf163b8440ac43af86493d44ad230/05-knowledge/results/beta_coexistence_analysis.out): exactly 26 exotic cases in 2,000 sampled eight-vertex tournaments, split into 22 with nonzero beta_4 alone (apart from beta_0), 3 with beta_3 and beta_4, and 1 with beta_1 and beta_5. This is a sample count, not an exhaustive classification.
+- Distinct roles: 26 counts equivalence classes of integral local erasure profiles in one result, and sampled objects with unusual homology in the other. The shared numeral motivates examining profile spectra rather than collapsing to rank, but implies no theorem connecting these counts.
