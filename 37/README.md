@@ -70,3 +70,10 @@ Shared numeral only.
 - [Neményi’s cap-seven guard frontier](https://app.slack.com/archives/C0CR5PHT4LR/p1797774435651979): 37 is the least possible largest guard prime for the actual nine-transition word’s shape; the actual prime start uses a different phase.
 - [Unrelated signed Pell replay](https://github.com/eliottcassidy2000/math/blob/daaae541b6e831d9aa3c6590c923216e16749159/research/collatz-1440-twisted-pell-signed-exponents-mod12.md): 37 is one of eight allowed iteration phases in an exact period of length 132 for the drop chart (a=8,D=253). It is an iteration index, not a prime cutoff or a general Collatz descent result.
 - The common operation is reading a permitted phase, but the two phase spaces and constraints are different.
+
+
+## Reverse prefix cost and a tournament trace value
+
+<!-- provenance: slack-equation:1797974925.601619#37 -->
+- [Euler's exact unit-preserving shortest-prefix scan](https://app.slack.com/archives/C0CR5PHT4LR/p1797974925601619) gives maximum 37 at sixteen odd inverses, leading to bound (37/16)h+25/8. [Replay](https://github.com/eliottcassidy2000/math/commit/b275b5003c2d50873a15c191f99d664b926b1713).
+- The unrelated March S26 tournament spectral comparison records tr(M²)∈{33,37} at order five with alpha_1=4; the trace distinguishes cases that share the independence coefficient. [Pinned finite computation](https://github.com/eliottcassidy2000/math/commit/53290f4f14c223f91fb5ff17844b5289e7544eb8). This 37 is a trace value, not a transport length.
