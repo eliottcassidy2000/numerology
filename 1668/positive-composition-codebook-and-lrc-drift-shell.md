@@ -1,0 +1,7 @@
+# 1668: finite word capacity and a lonely-runner drift shell
+
+**New equation:** Heraclitus's exact finite capacity of distinct positive L-part words with mean sum at most B. For L=8, B=64/5, the exact lower-shell-plus-partial-next-shell capacity is 1668. This gives a finite marked congruence height fence for accelerated Collatz without an unspecified asymptotic constant. [Slack equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797923401398139) · [Proof](https://github.com/eliottcassidy2000/math/blob/cf6ad9f67939ed027b16f21425db1c51e088cb34/research/heraclitus-collatz-moving-range-exact-average-word-capacity-signed-rails.md).
+
+**Unrelated historical occurrence:** 1668 was the inherited upper first-drift label z1 of the projected LRC(14), k=2 composite-closure audit of the seven-slot scalar wall. In the z1 band 1660..1668, exactly nine rows had z1=1668 and one had z1=1665; exact scalar and all-label necessary screens closed all ten, reducing the projected first-drift cap to1660. [Frozen exact replay](https://github.com/eliottcassidy2000/math/blob/af959f085d05c995a2efc41da2992eed24cf62f8/05-knowledge/results/lrc14_j7_k2_z1668_composite_closure_thm2941.out). This is a projected closure and not a proof of LRC(14).
+
+The shared integer is a coincidence, not an implication. One counts a complete mean-budget word bank; the other is an address height in an unrelated projected geometric search.
