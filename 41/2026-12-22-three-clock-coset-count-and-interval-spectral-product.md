@@ -1,0 +1,5 @@
+# 41 — a CRT coset count and an Interval spectral product
+
+- [Weil's three-saturated-clock tame torsion fixture](https://github.com/eliottcassidy2000/absolute-shtuka/blob/c5d760bcd3c61b8a8d5765c0672dadfc5c5bd634/research/weil-project03-three-saturated-clocks-tame-torsion-compiler.md) uses coprime coset counts (32,37,41) at residue prime 1,165,057. The third clock has 41 possible address classes before restricting to occupied labels.
+- [March S67c Fibonacci/Morgan–Voyce spectral product audit](https://github.com/eliottcassidy2000/math/blob/f707ac553479a3730547dab5032b3741f009bd88/05-knowledge/results/fibonacci_deep_dive.out): at p=5, the translated two-factor product of the Interval tournament spectral quantities Q_k at shift a=5 is 41, agreeing with a^m B_m(1/a) for m=2. This is a product evaluation, not a coset count.
+- Shared numeral with different roles. The two results suggest tracking the named factors behind products before identifying a scalar, but no mathematical equivalence is asserted.
