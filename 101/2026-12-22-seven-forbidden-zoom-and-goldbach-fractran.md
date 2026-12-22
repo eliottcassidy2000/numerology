@@ -1,0 +1,5 @@
+# 101: forbidden-residue carrier and Goldbach FRACTRAN register
+
+- [Seven-forbidden modulo 101 certificate](https://github.com/eliottcassidy2000/math/blob/2edc7e7ba0dc447a1bed6ce7214cc1e113691162/research/euler-gilbreath-zoom-seven-forbidden-mod101.md): every finite signed word retains at least 52 initial bases on the 101-cycle, with an exact sharp witness.
+- [November FRACTRAN and Turing-machine session](https://github.com/eliottcassidy2000/math/blob/7dd2a29505da715f4b364b30a11df2894e6433dd/05-knowledge/results/fractran_turing_circulant_goldbach_20261101.md): the 37-fraction Goldbach counterexample search includes fractions 101/679 and 97/101. Here 101 labels a prime exponent register in a priority-ordered multiplicative program, not the size of a cyclic carrier.
+- Structural comparison: the modular walk has nondeterministic signs and a universal nonempty survivor set; FRACTRAN is deterministic under its first-applicable rule. A transfer would require preserving those different quantifiers; the shared numeral alone supplies none.
