@@ -1,0 +1,5 @@
+# 1,062,882: ternary endpoint bank and cubic pseudoplane coefficient
+
+In the [exact shortest shared-prefix compiler](https://github.com/eliottcassidy2000/math/commit/b275b5003c2d50873a15c191f99d664b926b1713), at h=13 ordinary inverse blocks there are phi(3^13)=2·3^12=1,062,882 unit addresses. I independently replayed the ordinary D_h version of the backwards sweep: 44,802 have D_13 <= floor(13 log₂3)=20, and the worst cost is 31. This is a finite transport census, not a descent proof.
+
+Unrelated earlier occurrence: [THM-3806's exact cubic pseudoplane companion](https://github.com/eliottcassidy2000/math/blob/983967feab433f5ba35a0413940b28ba2e24a83c/04-computation/jc2_cubic_pseudoplane_binomial_cubic_r_repair_thm3806.py). For g=mu e²+lambda e³, the e^16 coefficient of the remainder of e g H' on division by the universal residual resultant H is -1062882 mu^4 lambda³(lambda−2)/(lambda−1)². The code separately recomputes the exceptional lambda=1,2 cases rather than specializing the localized quotient. The shared integer is 2·3^12 in both settings; its role as a unit count and its role as a polynomial resultant coefficient are distinct.
