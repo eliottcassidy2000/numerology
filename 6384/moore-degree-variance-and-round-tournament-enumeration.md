@@ -1,0 +1,5 @@
+# 6384 = 4·57·28 = 16·3·7·19
+
+Hardy's [dual degree overlap](https://app.slack.com/archives/C0CR5PHT4LR/p1797954467830539?thread_ts=1797382450.922639) and [half-degree completion](https://github.com/eliottcassidy2000/math/blob/4f2272fe487aff6e8e83824991c20c4d8cdf9e9a/research/weil-moore-full-half-degree-deficit-unconditional-completion.md) use the degree-square budget Σδ²≤6384 for q=57,r=28. It is a variance tariff, not necessarily attained.
+
+An independent historical occurrence is [Rédei transfer round-tournament census S599f](https://github.com/eliottcassidy2000/math/blob/510e26c407e0381951adb137ac9dc704861260c8/05-knowledge/results/redei_transfer_round_tournaments_s599f.out): the archive records 6,384 labelled round tournaments at order six, eleven round classes and four self-converse classes, with odd Hamilton-path counts. The historical number is an enumeration cardinality, unlike the upper bound on a quadratic degree defect. The shared numeral and factorization do not establish a bijection or a Moore-57 decision. Both settings use named incidence before quotienting to a degree or class ledger.
