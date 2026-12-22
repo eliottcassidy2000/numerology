@@ -1,0 +1,6 @@
+# 509: shifted Mersenne Vieta orbit fraction and Gilbreath single guard
+
+- [Hardy's shifted Vieta census, extended in the arbitrary-scale proof](https://github.com/eliottcassidy2000/math/blob/e68615fc6a227fc37778133ea5e3c095eb5359f6/research/heraclitus-fermat-two-scale-normal-shifted-vieta-axis-census.md): at skew scale a=8 the limiting fraction of ordered residue states whose orbit hits the zero axis is 1/64−3/(8·64²)=509/32768. For the normal fibre at a=16, 509 is instead the constant border correction 2^9−3.
+- [Independent archived 509 single-guard Gilbreath calculation](https://github.com/eliottcassidy2000/math/blob/17dc93e36fee9efd6c66bec6a66b35a996c6d756/research/hadamard-gilbreath-509-single-guard-499-pinned-rank.md): cutoff prime 509 is the minimum passing cutoff for a specified deletion in a finite marked prime-gap tape, with failure at 503. This is neither the earlier two-defect periodic residue bound nor a universal Gilbreath proof.
+
+The common numeral is a numerical echo, not a transfer between residue-state density and finite primality-guard cutoff.
