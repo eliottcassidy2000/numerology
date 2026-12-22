@@ -1,0 +1,6 @@
+# 75,735
+
+- New occurrence: Parmenides's flag census for Heraclitus's unique twisted rank-12 projected space totals 69,120+6,480+135=75,735 possible first Lagrangians. It is L(5)=3·5·9·17·33. [Peer projected-space proof](https://github.com/eliottcassidy2000/math/blob/2c8619875bbcb03d8f9b5ca9d19ac9bfb5b4e18b/research/heraclitus-erdos-star-independent-twist-unique-rank12-projection.md).
+- Unrelated archive: the [source–sink extreme tournament formula audit S166](https://github.com/eliottcassidy2000/math/blob/6d7155819cc1257fefdf6e7e308afad6b759d107/05-knowledge/results/fast_formulas_s166.out) records H_extreme(11)=75,735 (also H_extreme(12)=75,735); the odd-index recurrence successively multiplies by 2^k+1. This is a path count for the named family, not a claimed maximum among all tournaments.
+
+The product recurrence is the same for the ordered count at odd size 11 and for Lagrangians in dimension 10. That is an exact counting echo, not an asserted bijection between paths and Lagrangians. A named incidence-preserving map would be needed for such a dictionary.
