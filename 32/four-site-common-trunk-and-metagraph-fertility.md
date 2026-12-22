@@ -1,0 +1,3 @@
+# 32: common-trunk coefficient and tournament fertility
+
+The [four-site correction](https://github.com/eliottcassidy2000/math/blob/b6043b29a6176cb6a89d3f2726c69b3257f7f6c1/research/shannon-erdos-four-site-critical-sqrt32-sqrt44-face-rigidity.md) has sharp common-gcd (and one-subpower-face) coefficient sqrt(32). In [THM-896](https://github.com/eliottcassidy2000/math/blob/main/01-canon/theorems/THM-896-level3-crossing.md), the 5→6 tournament extension fertility has Burnside shadow 32/|Aut|: 32 potential new orientation masks give as few as 7 distinct classes for regular Paley-5, as many as 24 in a mid-level class. Both are capacity-versus-gluing calculations, though the two appearances of 32 are numerological, not an equality of mechanisms.
