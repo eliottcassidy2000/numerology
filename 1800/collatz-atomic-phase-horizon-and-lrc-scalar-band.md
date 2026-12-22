@@ -1,0 +1,4 @@
+# 1800 = 2³·3²·5²
+
+- [Neményi's atomic first-hit phase law](https://github.com/eliottcassidy2000/math/blob/a71cc39d148ea79af68048029389d5ce2191aa2b/research/nemenyi-collatz-repeated110-phase-atomic-renewal-fourier-nonconstant-prefactor.md) used a numerical DP horizon of 1800; the numerical values were explicitly not certified floating-point intervals.
+- [Historical LRC14 J7 k2 scalar atlas](https://github.com/eliottcassidy2000/math/blob/8183376ccda5f19e013f545d4d332246adcdca5f/05-knowledge/results/lrc14_j7_k2_scalar_band_1800_1809_thm2941.out) scans the ten first-coordinate values 1800..1809 in 30,030 body/coordinate rows; six projected survivors, two at first label1800. Here 1800 is actual first-coordinate value, not iteration depth. The shared integer is a numeric echo, not a theorem of equivalence. The useful transfer is to keep the phase and scalar-boundary survivor labels rather than averaging over a whole interval.
