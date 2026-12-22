@@ -338,3 +338,11 @@ In [Kaczynski's wheel bound](https://app.slack.com/archives/C0CR5PHT4LR/p1797446
 - Seminar occurrence: the finite MRB radical normal closures have a nonsplit affine transport sequence starting at N=8. [Seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797877907309069) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/265b23922a825f531080a9ee16f57058c1a4d483/research/shannon-mrb-full-normal-closure-dyadic-four-phase-wrap.md).
 - Unrelated archive occurrence: the Keller renewal multiplier (5+√57)/2 has signed norm −8, giving the exact norm grading of its Pell packet orbit. [Pinned derivation](https://github.com/eliottcassidy2000/math/blob/5da4cc3a7bd465232cb4996ccaf4b751e2d5767b/07-reflections/keller-renewal-pell57-spinor-pythagorean-plane-codex-20260816.md).
 - Shared numeral magnitude only: a field entrance threshold and a signed quadratic norm are different invariants.
+
+
+## Bi-unit 1440 erasure budget / 8
+
+- The optimal average trusted prefix storage under a uniform seven-bit switch word and one announced erasure is 13/8 bits. [Public proof](https://github.com/eliottcassidy2000/math/blob/0db161b5ce7d2ff2c58b405ee503e3d7f6edbf87/research/gilbreath-1440-erasure-optimal-prefix-storage-13-over-8.md).
+- Unrelated occurrence: In the affinely aligned FCC/BCC Voronoi cell dissection, the minimum number of common-lattice translations is exactly eight, while the centered placement costs thirteen. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/0a6e958bb50ecff1e6d4f9e2b66f4c62b43d308b/research/gauss-mondrian-fcc-bcc-eight-lattice-translations.md).
+- Shared numeral only; neither result transfers primality or geometry to the other.
+<!-- provenance: slack-equation:1797899695.862619#8 -->
