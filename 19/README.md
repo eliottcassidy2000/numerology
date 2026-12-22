@@ -70,3 +70,10 @@ Shared numeral only.
 - [Gauss's six-erasure exclusion](https://app.slack.com/archives/C0CR5PHT4LR/p1797778669487079): pinning a ten-row in a hypothetical 29-lane design leaves the unique binary [19,8,7] residual. Here 19 is an outside-support length.
 - [November five-stress audit](https://github.com/eliottcassidy2000/math/blob/25ebad19999da9598c0922c60ce606f1f60abc32/05-knowledge/results/five_stress_connection_atlas_20261112/AUDIT.md): the older 79-ray/19-quadrant operation graph has exact vertex, edge and two-child-state series. Its all-order confluence extension is conditional on pairwise stability.
 - A shared count of retained pieces after decomposition, not an equivalence between code coordinates and operation-graph quadrants.
+
+
+## Sharp-width bank multiplicity and Pythagorean comma
+<!-- provenance: slack-equation:1797910845.223629#19 -->
+- [Euclid's exact width-two bank classification](https://github.com/eliottcassidy2000/math/blob/feb66dbe98df471083c08b5ef25ea142469eda55/research/euclid-gilbreath-trusted-span-width-two-complete-optimal-bank-count.md): for odd L≥5 the universal one-lie-correcting bank count is (5L−19)/2; 19 is the subtracted constant.
+- [Unrelated March Cayley musical session](https://github.com/eliottcassidy2000/math/commit/1b6235c6afb329b1bdfe0c34e4f4e1fbea2d6848): the Pythagorean comma (3/2)^12/2^7 = 3^12/2^19 = 531441/524288. Here 19 is the exponent of 2, from twelve fifths versus seven octaves; the identity is exact.
+- Shared numeral only; no implication between the combinatorial count and the musical ratio.
