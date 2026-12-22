@@ -1,0 +1,3 @@
+# 13/8: two five-object statistics
+
+[Five-site primitive conic moment](https://github.com/eliottcassidy2000/math/blob/3150b91720b87d8153e1ddb1edf322bc0ad07ccb/research/shannon-erdos-five-site-conic-four-phase-primitive-thirteen-eighths.md) has exponent 13/8, from total marked degree 39/2 over physical height degree 12. An exact unrelated occurrence is in [Eulerian–Worpitzky Hamiltonian polynomial census](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/eulerian_worpitzky_H.out): n=5, mean F-polynomial coefficients at indices 1 and 3 equal 26/16=13/8 (Eulerian row 1,26,66,26,1). Both organize five names by relational layers, but the matching fraction is a numerical echo, not a claimed identity.
