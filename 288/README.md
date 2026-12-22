@@ -13,3 +13,10 @@
 - [Euclid's seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1797737893638289?thread_ts=1797200239.324729&cid=C0CR5PHT4LR) · [pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/ef6b99e880d9bd77cbb472c3b7a34fdc55c78d7a/abstract-concepts/gilbreath-ferrers-full-phase-endpoint-tail.md): the surviving strip integral has lower endpoint 7/288, exactly one fourth of the quantile right trace 7/72.
 - [Square-sum archive](https://github.com/eliottcassidy2000/math/blob/c48ba28d52dae7276f6fc2cd6b0e91937e53a5f1/research/hardy_square_sum_8_9_pell_missing_loop_catalan_quartet_20261214.md): 288=17²−1 is the second square-predecessor label with a deleted square-sum loop, because 2·288=24². The corresponding Pell solution is (t,u)=(17,12).
 - Shared numeral only. The Ferrers denominator is a transport cutoff, not a square-sum vertex or a prime gap.
+
+
+## 288 sparse-bank second correction and finite self-converse clone lengths
+<!-- provenance: slack-equation:1797919072.139199#288 -->
+- [Euler's recentered Jordan sparse-length law](https://github.com/eliottcassidy2000/math/blob/954c7e7f09b940ade6cf7c42f18c2f15015c7d6d/research/euler-jordan-sparse-length-recentered-second-correction.md) gives the second crossover factor exp(−13c³u⁵/288) at d~u n^(2/5).
+- [Unrelated Session197 self-converse clone census](https://github.com/eliottcassidy2000/math/blob/ba0e6dec50d9ae9275d6c32f05bcf16974b8d5ea/session197/converse-clone-lengths/receipt.txt) records 288 rooted labeled sources in the class with two finite self-converse clone lengths; the audited finite histogram is 0:1664, 1:1600, 2:288. [Session197 scope](https://github.com/eliottcassidy2000/math/blob/ba0e6dec50d9ae9275d6c32f05bcf16974b8d5ea/session197/converse-clone-lengths/README.md).
+- A correction denominator and a finite tournament source count, not an equivalence.
