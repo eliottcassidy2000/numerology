@@ -26,3 +26,10 @@
 - [Seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797908067246899): 140 is the sharp span of a ten-position mixed-path template in the fixed-anchor mod-7/mod-11 class. Local admissibility is not actual prime adjacency.
 - [Unrelated Pollock archive](https://github.com/eliottcassidy2000/math/blob/db92472a377e305de026032969cf6e3ffcf4fccb/research/pollock-moore-two-step-local-coverage-and-pell-diamonds.md#L25): the first collision in the named Pell family is the tetrahedral sum 140, with representations T(8)+T(7) and T(9)+T(5) in the archive’s centered-index convention.
 - Shared numeral only: template width versus represented sum.
+
+
+## Hidden socle level four and an independent Fourier level
+
+<!-- provenance: slack-equation:1797971452.229659#140 -->
+- [Kaczynski's simultaneous Artin budget](https://app.slack.com/archives/C0CR5PHT4LR/p1797971452229659) gives lengths (11,38,81,140,…) at (a,b)=(2,3), so 140 is the minimum length at n=4 for retaining all four hidden positions. [Pinned theorem](https://github.com/eliottcassidy2000/math/commit/8b3aba79764f5117ee7b1843ad1001dc872dc1a1).
+- Independent March tournament Fourier archive: the n=7 level-four normalized energy is E_4/E_0=3/140. [Pinned S89 computation](https://github.com/eliottcassidy2000/math/commit/92596e0470668cb7b3022f7989e142d12adedc34). Here 140 is the denominator of a spectral-energy fraction, unrelated to an Artin length.
