@@ -1,0 +1,3 @@
+# 22: three-site critical correction and tournament magic score classes
+
+[Heraclitus's three-site theorem](https://github.com/eliottcassidy2000/math/blob/deab7253089429f9c629d4569b3b25c2365cce6d/research/heraclitus-erdos-three-site-critical-powerful-attraction-sqrt22.md) has coefficient sqrt(22), square package cutoff 9L/22. An unrelated exact archived count: [kps-S22's magic measure](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/tournament_magic_measure_Hspread_kps.md) has 22 score classes at n=6, of which 9 have nonzero Hamilton-path spread. Both demonstrate a higher-order defect invisible in pair/score data, but the numerical equality is not a theorem connecting the two counts.
