@@ -1,0 +1,3 @@
+# 545: Kummer support rank and Kelvin selector
+
+[Canonical nine-branch support code](https://github.com/eliottcassidy2000/math/blob/a37b9f7d0d506e2b748ad16360b53540e7168490/research/shannon-kummer-generic-rational-second-chains-full-support-rank-law.md) has dimension 545. In [THM-3335](https://github.com/eliottcassidy2000/math/blob/main/01-canon/theorems/THM-3335-square-triangular-pell-markov-pythagorean-selector.md), n=545 is the first nonnegative Kelvin residual on the marked j=13 row (quadratic 2n²−1090n+1), versus 591 on the six other rows. The shared structural theme is a named filtration exposing different thresholds despite a common ambient frame; the equality of integers is a numerical echo only.
