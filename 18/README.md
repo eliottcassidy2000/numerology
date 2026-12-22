@@ -110,3 +110,10 @@
 - [Fermat's actual-prime prism bank](https://github.com/eliottcassidy2000/math/blob/a1b72b5e719ab531e639ef21fc9b1084c4e2b3ab/research/fermat-gilbreath-actual-prime-eleven-gap-optimal-prism-bank.md) has minimum 18 paid intervals with one lie and no trusted total span.
 - [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/fd54a559dd4ee85d43db743d515bfed899dee28e/research/first-25-square-sum-seam-and-beatty-degree-threshold.md#L17): the unique square-sum leaf at the three sizes 23,24,25 is vertex 18. A Hamilton path must use it as an endpoint.
 - Shared numeral only: number of measurements versus a vertex label.
+
+
+## Three-layer exterior repair and an independent spectral tiling fiber
+
+<!-- provenance: slack-equation:1797972021.091869#18 -->
+- [Littlewood’s guarded repair](https://app.slack.com/archives/C0CR5PHT4LR/p1797972021091869) has exactly 18n minimum exterior flip masks. [Pinned proof and replay](https://github.com/eliottcassidy2000/math/commit/90822cc1fcc7592a60a548735dbf051cf57a2b35).
+- Unrelated March spectral archive: the n=5 tournament H=9 class with score (1,1,2,3,3) contains exactly 18 tilings, split into two spectral subclasses. [Pinned S11b verification](https://github.com/eliottcassidy2000/math/commit/e91bd37efe4bfe1f5f8b13631be2dbf261aedaeb). This is a tiling-fiber cardinality, not a guard replacement coefficient.
