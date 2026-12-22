@@ -1,0 +1,5 @@
+# 53,324 — binary feasible-phase cases and quadratic prime input
+
+Parmenides reports 53,324 finite checks of [the Gilbreath Rule 90 joint origin/debt entropy in every feasible binary phase](https://github.com/eliottcassidy2000/abstract-structures/blob/710d43548b6948fd5ebbf0e68fd2ef407021eeeb/research/gilbreath-rule90-joint-entropy-every-feasible-binary-phase.md).
+
+An unrelated historical occurrence in the November 11 [quadratic-prime input table](https://github.com/eliottcassidy2000/math/blob/2e8b8895df996418a66011fa587fa3dd2a8a3283/05-knowledge/results/infinite_birth_families_20261111/A002496_inputs_100000.tsv#L3836) is row 3835: x=53324, x²+1=2,843,448,977. Independent trial division through floor(sqrt(x²+1))=53324 confirms primality. Unlike the number of finite phase checks, the quadratic occurrence is a genuine arithmetic input. The two statements have no established implication; the residue x≡4 mod8 and x²+1≡17 mod64 are exact and might be useful as a comparison for the binary seam, not evidence of Gilbreath.
