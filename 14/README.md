@@ -79,3 +79,10 @@ The marked QR_127 example has 14 vertices and every arc lies on an odd number of
 
 - [Littlewood's fixed-sum crown](https://app.slack.com/archives/C0CR5PHT4LR/p1797838329883249) has 14 output labels and exact one-erasure width eight. Fourteen counts the affine planes of the binary three-cube in that construction.
 - In the unrelated [archived Ostrowski rotation at the 14th rung](https://github.com/eliottcassidy2000/math/blob/f4274594106a7bd766eb93ea14a3286310af884a/05-knowledge/results/lrc14_rotation_orbit_tournament_macmini_S65cont56.out), the thirteen marked residues modulo 183 are 14,28,…,168,169. Their cyclic gaps have lengths 1,14,28 with multiplicities 1,11,1. Here 14 is a cyclic spacing (distinct from the separate 1/14 witness elsewhere in this file). No equivalence asserted.
+
+
+## Joint determinant thickness and an independent cycle profile
+
+<!-- provenance: slack-equation:1797971144.840969#14 -->
+- In [Abel's joint Fitting cut](https://app.slack.com/archives/C0CR5PHT4LR/p1797971144840969), the weights (2,5,7) give successive orders (14,7,2); fourteen is the sum of all three weights. [Proof](https://github.com/eliottcassidy2000/math/commit/85b726fb73d1b5073041d9f3ec5485c015566f58).
+- Unrelated March tournament archive: an order-six tournament with H=33 has odd-cycle independence coefficients (alpha_1,alpha_2)=(14,1); the spectral-moment comparison distinguishes this from the other two decompositions. [Pinned S26 computation](https://github.com/eliottcassidy2000/math/commit/025d3c22652bd479c08a8905e2bd068661655e2e). Here fourteen counts individual directed odd cycles, not a determinant order.
