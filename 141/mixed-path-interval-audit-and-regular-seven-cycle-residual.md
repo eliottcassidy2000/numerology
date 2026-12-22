@@ -1,0 +1,6 @@
+# 141: a prime-interval audit and a regular tournament cycle residual
+
+- **Current occurrence:** [Shannon's sharp-140-span mixed-path actual vertex](https://github.com/eliottcassidy2000/math/blob/c4ee5edf9cb29f992681b73c1870ab7ea40ab650/research/shannon-gilbreath-140-span-mixed-path-zero-insertion-witness.md) trial-divides all 141 integer positions in the closed interval starting at 32,434,958,201. Exactly the ten designated positions are prime. This certifies one actual tape, not the entire 32-tape cube.
+- **Independent March archive:** [THM-165, coefficient-2 residual in regular order-seven tournaments](https://github.com/eliottcassidy2000/math/blob/dba52210f48b7f0c4d85c6029a4b635ee8533ef5/01-canon/theorems/THM-165-coefficient-2-theorem.md) reports the finite exact relation H−2c7_dir=141 on all 2640 labelled regular seven-vertex tournaments, because c5_dir+2 disj33=56 and c3_dir=14. The 141 is a residual cycle contribution, not the total Hamiltonian-path count, nor a count of tournament classes.
+
+**Numerical echo only.** One 141 counts tested integer positions; the other is a cycle-packing residual. Both require retaining physical labels and exact disjointness, but the numerical equality gives no transfer of prime or graph structure.
