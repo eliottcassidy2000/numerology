@@ -1,0 +1,5 @@
+# 2089: a reduced cubic-form discriminant and a three-stratum gluing count
+
+- [Erdős's skew-quartic lane](https://github.com/eliottcassidy2000/math/blob/183edb938c57d52125149abb0471c3efb6a8adf9/research/erdos-fermat-skew-quartic-two-global-thue-mahler-lanes.md) reduces the absolute discriminant 8356 to 2089 by a marked index-two lattice change. The resulting primitive Thue–Mahler line falls within a published bounded-discriminant table. This concerns the particular b=7 lane, not all Fermat numbers.
+- [Independent same-sign four-copy discriminant gluing](https://github.com/eliottcassidy2000/math/blob/90dc82ebfcb8d3302804be4203d8b929912ef5d2/research/heraclitus-mixed-ten-guard-metabolizer-count-2089-four-copy.md) has finite-field residue strata 1,16,8 with lift weights 1,9,243. Their sum 1+144+1944=2089 gives the ternary count divided by the eight possible middle Lagrangians; multiplying by 8 and then 16 gives 267392 labelled glues.
+- Shared numeral only: a binary cubic discriminant magnitude and a finite quadratic-space weighted census. No theorem identifies them.
