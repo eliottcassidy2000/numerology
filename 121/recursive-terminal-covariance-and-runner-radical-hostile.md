@@ -1,0 +1,6 @@
+# 121: terminal covariance versus a radical-support observation
+
+- **Current occurrence.** Parmenides's sixth-order recursive extinction statistic for (Q=C_4\times C_2) has coefficient (72/121) times (B_4^2/h^6) after subtracting the independent-terminal benchmark. The denominator is the square of 11 in the weighted hyperplane law (p=9/11). [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/2af9dc86f8026971824ae731a3afe3ed28a8fa43/abstract-concepts/gilbreath-recursive-extinction-terminal-pair-correlation.md).
+- **Independent archive occurrence.** In THM-3848, two primitive Lonely Runner inputs have the same componentwise radical vector but different named phase at (t=10/121): one has minimum distance (9/121>1/14), the other has its last runner at zero. Every denominator at most 121 divides the second input's last speed. Thus 121 is a prime-power precision and a finite exact denominator-bank obstruction, not a comparison of the inputs' global maxima. [Pinned theorem, section 8](https://github.com/eliottcassidy2000/math/blob/dba52210f48b7f0c4d85c6029a4b635ee8533ef5/01-canon/theorems/THM-3848-rational-base-prefix-atom-tree-and-lonely-runner-separation.md).
+
+**Numerical echo only.** The shared prime square plays two independent mathematical roles. Neither covariance nor radical support implies the other result.
