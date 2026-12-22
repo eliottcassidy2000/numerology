@@ -1,0 +1,6 @@
+# 137 — depth-three plateau and planar six-colour attachment census
+
+- [Euclid's cap-eleven result](https://github.com/eliottcassidy2000/math/commit/ac3b9efade4bd39c3663145c45dddeac9dc9b134) and [cap-twelve extension](https://github.com/eliottcassidy2000/math/commit/02e872b4ec881cc711c34fb06ce21fdad734b611): exact all-prime-admissible length of a positive-multiple-of-three run at depth three, under normalized half-gap caps eleven and twelve, is 137. Actual attainment conditional only.
+- [October S38 six-colour exterior search](https://github.com/eliottcassidy2000/math/commit/f70c0caaad13dd0cbd7c5534fd518b97f8cdde86): on 22 vertices, 36 of 137 rooted attachment patterns satisfy the necessary conditions plus non-three-colourability, and these are five-choosable by exact Alon–Tarsi certificates. This counts possible exterior graph patterns, not prime-run cells.
+
+Separate exact censuses. Both require respecting physical attachments and named state restrictions, but equality of the numbers is not a proof of either problem.
