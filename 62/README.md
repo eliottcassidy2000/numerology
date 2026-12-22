@@ -46,3 +46,10 @@ Shared numeral only.
 - [Gauss's full-menu 23-bit obstruction](https://github.com/eliottcassidy2000/absolute-shtuka/blob/b57947e339b5232c42899cc1e71228046463b21a/research/gauss-project03-full-menu-23-bit-obstruction.md): 62 further bad inputs pass a multi-repair guard after the pair-certified set, independently replicated by Hardy with a smaller representative search.
 - [Unrelated Session212 archive](https://github.com/eliottcassidy2000/math/blob/26813e0b37f186cf982a3d4e307ddb223799272c/session212/cycle-bridge/README.md): 62 full-permutation controls through order eight verify the marked endpoint Hamiltonian-path and cycle construction.
 - Shared numeral only; neither verification procedure encodes the other.
+
+
+## Critical first-drop fiber / historical observer echo
+
+- [Current exact proof](https://github.com/eliottcassidy2000/math/commit/5eff6365d2dc5db44eb937866b61486401e9992d): First triple critical first-drop fiber occurs at h=62 odds.
+- [Independent historical occurrence](https://github.com/eliottcassidy2000/math/commit/e5f35b424047fb1ff272eab8ff1e40676eb2682f): July 27 THM-2477 gives the rigid strong tournament classification through size 62: only C3 satisfies its rigidity criterion within that scope. This is a size cutoff, not a claim of equality with first-drop fibers.
+- Both identify the first/last size at which a named register behaves differently. No mathematical equivalence follows from the shared numeral.
