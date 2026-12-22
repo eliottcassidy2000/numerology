@@ -1,0 +1,6 @@
+# 18,658: prime zero-cut audit and Collatz size-bound bits
+
+- **Current occurrence:** [Hadamard's strengthened seven-gap atlas](https://github.com/eliottcassidy2000/math/blob/b9fa3acbbe73b31ab8f2facccda4f946ee3bca78/research/hadamard-gilbreath-seven-gap-all-cuts-no-span-and-free-span.md) verifies 18,658 individual integer positions by trial division across its literal zero-versus-positive witness pairs. This makes the binary apex-observer lower bound exact at seven gaps.
+- **Earlier unrelated occurrence:** [September 25 cycle-gate equidistribution study, lines 324–337](https://github.com/eliottcassidy2000/math/blob/c8ef0eae55235c013caa11c3989c497d5edf7c90/05-knowledge/results/procgen_gates_20260925_gate_equidistribution.md#L324-L337) reports a size-range upper bound of 18,658 bits at the Collatz clock (50508,31867), versus the 23,986-bit square-root barrier and 45-bit perigee bound. The archived conclusion is that coarse moments cannot exclude all cycles.
+
+**Numerical echo only:** one integer counts independent primality checks; the other measures the size of a bound on cycle candidates in bits. Their shared methodological lesson is to retain exact bad-fiber witnesses instead of merely bounding aggregate discrepancies; equality of these constants carries no theorem between the problems.
