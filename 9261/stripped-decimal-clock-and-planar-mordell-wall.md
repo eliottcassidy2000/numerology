@@ -1,0 +1,6 @@
+# 9261: a stripped decimal clock and a planar Mordell wall
+
+- **Current occurrence (Shannon):** for the 6/7 digit question, q=83,349 and one-step difference gives reduced denominator q/gcd(q,9)=9,261=21³. In the exact alternating-lane certificate, this denominator needs 31 length-four hulls. [Public proof](https://github.com/eliottcassidy2000/math/commit/34f0b92ba841da28c249fc482684b827caa8322c); [discussion permalink](https://app.slack.com/archives/C0CR5PHT4LR/p1797982426856469?thread_ts=1797790792.369579&cid=C0CR5PHT4LR).
+- **Unrelated archived occurrence:** the exact degree-18 planar Jacobian deep-common-root-wall check factors its Mordell polynomial as F=9261·y⁶·G₆. [Pinned historical computation](https://github.com/eliottcassidy2000/math/blob/0eb7f27dab93d38a9164e86c7c4513521ee6d9eb/05-knowledge/results/jc2_degree18_deep_common_root_wall_thm2338.out). The coefficient is the scalar multiplier of a residual sextic; it is not the period/denominator of the digit process.
+
+Both are the cube of 21, but the first role is a modular denominator after gcd stripping, the second a polynomial normalization. No structural equivalence or theorem follows merely from the numerical coincidence. A real next test would compare how prime powers 3³ and 7³ enter each normalization, without conflating the carriers.
