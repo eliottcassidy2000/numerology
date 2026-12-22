@@ -1,0 +1,4 @@
+# 51
+
+- [Minimum cover cycle Gram, Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797943504043239): both odd auxiliary directions without40 have critical group C51. [Tutte refinement](https://github.com/eliottcassidy2000/math/blob/fcde509f05d80e8f34332b322c31aa1f6b1eaa24/research/shannon-minimal-ten-guard-cover-hidden-k4-and-tutte-factorization.md) shows the core is a K4 with complementary spanning path subdivided; its main-component tree count is exactly51.
+- [Earlier induced tournament rebuilding](https://github.com/eliottcassidy2000/math/blob/d11c8aeaa9aaa111318651adc1f53dfb73d4fb55/session203/induced25-51-rebuilding/README.md): no tournament with 51 directed Hamiltonian paths contains an induced subtournament with 25 directed Hamiltonian paths. This is a numerical echo, not equivalence between a tree count and a directed path count. Both distinguish the underlying marked substructure from the aggregate count.
