@@ -168,3 +168,12 @@ Shared numeral only; a probability denominator and a signed matrix determinant e
 <!-- provenance: slack-equation:1797918416.369939#27-binary -->
 - [Euclid’s recurrent pair-return grammar](https://github.com/eliottcassidy2000/math/blob/b285b13256e0ea68b66511a61bd5b714f54ce460/research/euclid-rule30-recurrent-run-language-exact-pair-return-counts.md) has the literal legal reference pulse 11011 (27 read in base two, not a decimal constant). At depth four it fails simultaneous exclusion, despite preserving the reference mark.
 - [Unrelated archived sitewise Pollock twist](https://github.com/eliottcassidy2000/math/blob/ba0e6dec50d9ae9275d6c32f05bcf16974b8d5ea/05-knowledge/results/pollock_sitewise_twist_mask_quotient_20261210.md) identifies precisely 11011 as its shortest nonempty even syndrome mask when consecutive triples are forbidden. It distinguishes the period-four twist from zero but not the two constant twists. Both examples distinguish a local successful check from a stronger global separation; one is a causal pulse, the other a static observation mask. No transfer of the Pollock conjecture follows.
+
+
+## Wheel repair probability and cyclotomic density quantum
+
+<!-- provenance: slack-equation:1797967358.994849#27 -->
+
+- [Fermat's wheel repair](https://github.com/eliottcassidy2000/math/blob/c2e51f943f6f9575fda26318dc67cbefb24264e2/research/fermat-erdos151-non-ear-wheel-three-flip-rim-spoke-decoder.md): the limiting minimum-repair probabilities for one fixed rim edge are (2/3,8/27,1/27); their denominator 27 arises from three successive threefold transfer steps.
+- [Unrelated pinned THM-416 cyclotomic archive](https://github.com/eliottcassidy2000/math/commit/80b90241a972656d608f8bfb70c03f4e55b38543): at LRC index n=14, (C=2n-1=27), and the cyclotomic field has degree φ(27)=18 and 54 roots of unity; its lattice density quantum is (w/2=27).
+- Shared numeral only. The first is a probability denominator; the second measures a roots-of-unity symmetry quantum.
