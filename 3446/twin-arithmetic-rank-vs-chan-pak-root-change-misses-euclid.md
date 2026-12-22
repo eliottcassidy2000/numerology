@@ -1,0 +1,6 @@
+# 3446 — arithmetic field census and a restricted tournament grammar
+
+- Erdős's rank spectrum for one three-partner all-doubleton compiler is (8,440,3446); another named partner basis gives (8,437,3378), despite the same top fields and characteristic vector. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/25ec73e6d7aabf48a9bd056c2855537c1b65d51b/research/erdos-project03-independent-set-compiler-next-two-field-ranks-neighborhood-and-fano-lines.md).
+- Independent November 11 Session S25: in the top dyadic interval [2^17,2^18), **3,446** of 65,536 odd values are missed by the depth-≤3 restricted tournament root-change grammar with a transitive chain inserted at each join; [raw census](https://github.com/eliottcassidy2000/math/blob/ac67aecd4a692923d0c37281e1e457fff95f47e7/05-knowledge/results/kps_s25_euler_field_bridge_law_20261111/runs/depth_18.txt), [scope](https://github.com/eliottcassidy2000/math/blob/ac67aecd4a692923d0c37281e1e457fff95f47e7/05-knowledge/results/kps_s25_euler_field_bridge_law_20261111/README.md).
+
+A numerical echo only: one is a subfield count, the other is a finite count of missing Hamiltonian-path target values, not a conjectural universal exclusion. Both illustrate the importance of not replacing a named transition grammar by a coarse scalar.
