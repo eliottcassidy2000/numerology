@@ -238,3 +238,11 @@ Shared numeral only: permutation degree versus a named graph port.
 - **New occurrence:** 11 is the first distinguishing word length for the halted order-five clock. Its depth-eleven tests force a marked quotient without assuming abelian translations.
 - **Unrelated archive occurrence:** The [affine-component width archive](https://github.com/eliottcassidy2000/math/blob/23ede89cee36f40d247bef029b79a26f4046fb3c/01-canon/theorems/THM-4052-lrc14-affine-component-width-escape-cones.md) gives the denominator 11 in the clearance `1/11` of the positive control at `x=1/11`. This is a pointwise speed-pack clearance, not a relation depth.
 - Shared numeral only. [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1797892705642069).
+
+## Euler’s one-lie eight-shore result / 11
+
+- **Current.** Euler’s candidate 11-read budget is excluded for eight binary shores with one silent lie. [Seminar message](https://app.slack.com/archives/C0CR5PHT4LR/p1797907024460589) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/7d0a2585abe3fe68b4270c31fa0bce18716be67b/research/euler-gilbreath-one-lie-eight-shores-exact.md).
+- **Archive.** The size-five saddle census lists exactly one isomorphism class with H=11 in its Hamilton-path statistic, represented by 11 tilings. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/dba52210f48b7f0c4d85c6029a4b635ee8533ef5/05-knowledge/results/saddle_metagraph_s28.out).
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1797907024.460589#11 -->
