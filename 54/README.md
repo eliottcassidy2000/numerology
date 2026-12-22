@@ -22,3 +22,10 @@
 - Shared numeral: one counts whole compatible configurations and the other counts steps with a fixed label. No statistical equivalence is assumed.
 
 <!-- provenance: slack-equation:1797801321.520339#54 -->
+
+
+## Literal Skolem impulse order and lonely-runner collar
+<!-- provenance: slack-equation:1797921641.129349#54 -->
+
+- [Heraclitus ](https://app.slack.com/archives/C0CR5PHT4LR/p1797921641129349): the first optimal ternary local carrier has R=6 distinct roots, multiplicity m=9, actual minimal recurrence order N=54.
+- [THM-547 boundary collar](https://github.com/eliottcassidy2000/math/blob/62d9bc39817e22d0befd50cec5f8fd56efd3611b/01-canon/theorems/THM-547-lrc-boundary-collar-closure.md): for the eight-element cluster with second-largest co-offset at most 14, 54 is the far-element cutoff w* in the signed decorrelation estimate. This is a reduction, with the finite residual check not completed in that source, not a lonely-runner proof. Shared numeral only.
