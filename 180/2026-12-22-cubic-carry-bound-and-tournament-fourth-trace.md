@@ -1,0 +1,5 @@
+# 180 — cubic carry bound and tournament fourth trace
+
+- New occurrence: Euler proved the unrestricted critical integer carry upper coefficient limsup L_min(r)/r³≤180 by sharpening the occupied ramp moment support. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/8af1d4a877ac51503534496bc74d15e06121d1c4/research/principia-critical-integer-carry-cubic-upper-180.md). Later work improves that bound; it is recorded as a historical occurrence, not the optimal constant.
+- Unrelated archive occurrence: in the order-five tournament spectral enumeration, 384 of 1024 labeled boards satisfy Tr(B⁴)=180, the other 640 satisfying Tr(B⁴)=116 (B is the skew orientation matrix). [Pinned S117 computation, Part 2](https://github.com/eliottcassidy2000/math/blob/8891085c0414666dff59a8f5fdefa6bde65014bc/05-knowledge/results/petersen_casimir_s117.out).
+- Numerical echo only. The first is a cubic length coefficient in a signed carry model; the second is a fourth trace on a five-vertex orientation matrix. A structural comparison would have to map their support and moment tests, not just their equal numeral.
