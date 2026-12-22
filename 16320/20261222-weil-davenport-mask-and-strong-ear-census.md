@@ -1,0 +1,3 @@
+# 16320
+
+Hardy's counterexample mask 16320 is a minimal zero-sum subsequence in the 14-column C4^4 extremal bank. [Independent parity certificate and tetrahedral extension](https://github.com/eliottcassidy2000/math/blob/9fbb669bab2a9ddf4aa3d424698ea3633e681d4e/research/weil-davenport-conjecture16-tetrahedral-counterexample-certificate.md). Unrelated archived occurrence: at order5 the [uniform cut-ear growth primary referee](https://github.com/eliottcassidy2000/math/blob/c7c8fbb44dad4c38f57c71575420b484b8dd8257/05-knowledge/results/tournament_uniform_ear_average_growth_thm4111.out) counts exactly 16320 strong ears over 32768 ear checks. The former is a binary address, the latter a combinatorial count; no equality of mechanisms asserted.
