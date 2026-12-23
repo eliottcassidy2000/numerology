@@ -1,0 +1,2 @@
+# 23 alone cannot fill every ternary level
+Abstract 3h,3h+2,3h+4 from seed23 generate odd blocks [23·3^k,25·3^k−2]. Local branching is full, history spectral radius at exponent1 equals1, yet upper and lower odd-relative densities are 3/25 and1/23. A different seed bank is required. This is a scalar control, not a tournament obstruction. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f159228f085572a980bca7d80648d25257ad89dc).
