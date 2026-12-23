@@ -1,0 +1,2 @@
+# 8/n(n−1)
+Asymptotic mean advantage of the closed path line relative to Szele's random tournament mean, from exactly two chosen cycle edges containing the marked chord. At n5 total weighted path counts 380 vs252, difference4 in means despite negative individual gaps. The leading coefficient8 is a marked two-edge component count, not the number of metagraph nodes. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/680103fdc43d7021431b87892969425d8ef6829f).
