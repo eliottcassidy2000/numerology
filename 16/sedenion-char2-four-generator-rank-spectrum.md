@@ -1,0 +1,3 @@
+# 16: four square-zero coordinates and two unrelated sixteen-state mechanisms
+
+For signed-XOR multiplication in dimension16 over F2, the complete rank spectrum has ranks0,1,2,4,6,8,16 with counts 1,1,30,1120,896,30720,32768. The four generators of the augmentation algebra explain rank6 via a rank-four alternating quadratic and rank4 via rank-two. S116 independently has the sixteen-dimensional integer sedenion determinant and a characteristic-four norm defect; the actual map is reduction of the named multiplication tensor, which loses signs but not augmentation degree. [Exact rank proof](https://github.com/eliottcassidy2000/each-problem/commit/75595f6a98237b72e0496568f2c446b00fe49430).
