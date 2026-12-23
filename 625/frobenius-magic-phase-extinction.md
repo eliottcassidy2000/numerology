@@ -1,0 +1,2 @@
+# 625 = 5^4
+First precision at which the odd extension magic condition for the complete F5 trace bank loses every eventual phase. The surviving residue sets mod4,20,100 are {1,3},{3,13},{3,53}; mod500 empty. The even exponent register is different, requiring comparison of 1+v5(m) with m. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/aa3581e9a4e2c438d6676e44775f99b7c73c603e). Numerical echo: 625 as four steps in the golden-quintic uniformizer phase is a separate mechanism, not an equality of models.
