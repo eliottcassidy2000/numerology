@@ -1,0 +1,3 @@
+# 586
+
+[Peer asymmetric join signed width](https://github.com/eliottcassidy2000/math/commit/ebe30407fffc7f31d711b59841f35f750ee88927): 586 independent DP checks of the two-shore bisection formula. Independent [THM-4324](https://github.com/eliottcassidy2000/math/blob/5c18484a0cba03b2e7b470ea4f70ab937d364fc3/01-canon/theorems/THM-4324-lrc14-endpoint-586-direct-literal-closure.md): endpoint 586 of the LRC14 typed finite frontier, twelve rows with 4090 failures on q50 each closed by a strict Haar certificate. The correspondence is a finite boundary certificate, not a numerical identity or full LRC proof.
