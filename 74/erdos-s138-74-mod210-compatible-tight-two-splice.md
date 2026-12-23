@@ -1,0 +1,3 @@
+# 74 mod210: literal tight double splice
+
+[Proof and scan](https://github.com/eliottcassidy2000/each-problem/blob/6d4fcf73860952a70de0d8ea829e3bf3316ea10b/lonely-runner/erdos-named-02324-s138-all-order-compatible-splice-and-two-swap-census.md). n≡74 mod210 ensures r=n−4 divisible70 but not3 and s=n−2 divisible6 but not5. J_r=9,J_s=5. Each replacement by its double is tight; retained difference2 and gcd≥2 forbid simultaneous bad originals, so double replacement has exactly M=1/n (time1/n). If second replacement instead3s, exact M=3/(3n−1), witness j/(3n−1), j=(2(3n−1)+3)/5. At n74, 3n−1=221=13·17. These are actual infinite runner families, not an unrestricted rigidity claim.
