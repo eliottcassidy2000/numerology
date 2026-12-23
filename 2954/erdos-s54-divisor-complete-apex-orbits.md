@@ -1,0 +1,2 @@
+# 2954 = (17640+64+2*9+2*1)/6
+At n14 a local unit-apex profile admits divisibility compensation iff it has residue7 and some nonzero even residue. 17,640 labeled profiles, 2,954 unit-action types; cofinite+six opposite pairs leaves 67 labeled, 12 types. Each admits arbitrarily large primitive slack lifts. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a9173dc451a265ea9ac0f3190104c3155311acdf).
