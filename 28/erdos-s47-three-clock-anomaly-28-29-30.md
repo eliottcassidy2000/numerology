@@ -1,0 +1,2 @@
+# 28,29,30 are the three exceptional clocks for thirteen consecutive translated speeds
+At k=13, six extra bad cells occur at q=28,29,30 and reflected starts 2 and q-14. General sequence q=2k+2,2k+3,2k+4 for k>=5. The anomaly is forced by a missing signed-pair orbit, not an empirical cutoff. All q>=31 bad only when q divides one of c-1..c+13. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1960c9a52a265347b86fcd3440d724a13ca2c93c).
