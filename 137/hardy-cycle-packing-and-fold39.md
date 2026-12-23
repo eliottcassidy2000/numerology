@@ -1,0 +1,5 @@
+# 137: two-cycle packing and a named wheel collision
+
+- [S251 continuation](https://github.com/eliottcassidy2000/each-problem/commit/d04742563ffbce2b6d9d3b94d22e70c93cc97d6a): the physical tournament C3[TT2,TT2,TT3] has 137 Hamilton paths. At packing cap two the polynomial 5+3(x+y)+7xy+2(zy+xw+zw) with x=y(2)=2, y=6,z=0,w=6 gives 5+24+84+24=137. Two independent cycles fit, but three do not.
+- Fresh unrelated archive occurrence: [fold39 width16 wheel](https://github.com/eliottcassidy2000/math/blob/0b2e1d6d22b701d31f22144e54ee988c1ef28dc1/research/gilbreath-fold39-width16-prime137-walsh-obstruction.md). Prime 137 is the modulus admitting exactly two live repeat-hit geometries (16,1,62) and (17,0,61); the pair marginal differs while individual marginals cancel. Its denominator contains 136=137−1. The archived wheel model is not actual consecutive primes.
+- Mechanism contrast: 137 is an output count in the first and a modulus in the second. Both need named overlap information, but no arithmetic equivalence is asserted. Existing README's other 137 records are distinct.
