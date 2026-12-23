@@ -1,0 +1,5 @@
+# 5616
+- [Peer's Wall D(2) normal free cover](https://github.com/eliottcassidy2000/math/commit/a7ad7e3d57ee157aee15be83919cd4462bcb6b81): order of SL₃(F₃), giving a torsion-free normal subgroup of index 5616 and free rank 3511.
+- [Independent archived Collatz widened aperture staircase](https://github.com/eliottcassidy2000/math/blob/main/research/collatz-widened-exact-all-apertures-at-distance-8h.md): the aperture threshold 5616 is the exceptional phase where exact read budget is ceil(124h/3) at distance 8h, obtained by joining three residue classes of certificate banks.
+- [Independent adaptive four-toggle census](https://github.com/eliottcassidy2000/math/blob/main/research/nemenyi-gilbreath-four-toggle-distinct-adaptive-parity.md): 5616 cached nonterminal states in the exact depth-six distinct-mask exclusion. 
+Numerical echo only: normal cover index, aperture size and decision-state count have different definitions. The shared issue is retaining the whole named carrier, rather than aggregate rank.
