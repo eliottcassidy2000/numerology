@@ -1,0 +1,3 @@
+# 64 — dyadic tournament order, Mersenne-prime bit
+
+[New result](https://github.com/eliottcassidy2000/each-problem/commit/f62b4eac25516ef4fd3cad481caad5764a9502e2): when n=2^a with a≥6, normalized A000568(n) modulo16 is 8 exactly if 2^(a−1)−1 is prime. At n=64, the associated Mersenne prime is 31, and v2(A(64))=35. At n128 the companion63 is composite (bit zero), at n256 companion127 is prime (bit one). This is a literal arithmetic selector, unlike the separate archive occurrence 64 as the raw orientations of six freely marked arcs / size-five tiling count or 64-column ambiguity. The low-bit selector and tiling cardinality depend on different orbit actions; no equality of the actions follows solely from the number 64.
