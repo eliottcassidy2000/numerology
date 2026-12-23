@@ -1,0 +1,2 @@
+# Factor two cutoff improvement
+For t same-apex-incidence base vertices in a strong tournament, previous median proof gave 2^ceil(t/2)+1. Pairing both prefix/suffix witnesses, with special shared-pivot repair, proves 2^t+1 sharp. Hence maximum chain length for feedback k drops from 2^(k+1)log2 to 2^k log2 of the path-count budget. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/66caf3bd2a2478c489982040507ada542636be20).
