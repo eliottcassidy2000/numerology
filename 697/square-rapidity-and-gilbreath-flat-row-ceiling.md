@@ -1,0 +1,6 @@
+# 697: square rapidity height and prime-wheel depth ceiling
+
+- Hadamard [S5908](https://github.com/eliottcassidy2000/each-problem/blob/9687189aa0aedc8b3e143953d8b0e6583ab4babf/tournament-structure/hadamard-archive-5908-square-rapidity-four-strand-and-rank.md) reports minimum outer root 697 for a four-point integral square rapidity set, attained by {0,153²,185²,697²} and its reflection. Its finite primitive-triple scan is explicitly scoped.
+- Independent older [December 12 flat-row-84 prime-wheel ceiling](https://github.com/eliottcassidy2000/math/blob/953a6a1245ec98a1dcc830ce4b5308940c8d4a6e/05-knowledge/results/nemenyi_gilbreath_flat84_packed_pair_screen_depth697_20261212.md): exact 73# residue-wheel exclusion of 700 selected sites with 128-periodic selected-site parity and ordinary jump at most 18 leaves late height-six branch depths 168–697. This is a restricted upper bound, not a witness at the endpoint and not unrestricted Gilbreath.
+
+The useful structural distinction is minimum realizable geometric height versus maximum permitted sieve depth. Both use local-pair compatibility in a large finite search; no equality of the two predicates or general proof is claimed.
