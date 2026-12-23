@@ -1,0 +1,2 @@
+# 32: low-bit cutoff in ordinary tournament enumeration
+For A000568 at n=32 the normalized A_n/2^(n/2) is0 mod8 by the totient formula, whereas n=8 gives6 and n=16 gives4. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/tournament-class-counts/s132-two-adic-low-digit-readout.md). Distinct from the first square-sum Hamiltonian cycle at32 and the fifth-bit reflection packing. The shared theme is explicitly tracking the normalization before interpreting a residue.
