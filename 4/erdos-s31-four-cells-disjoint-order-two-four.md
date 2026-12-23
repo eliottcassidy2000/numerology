@@ -1,0 +1,2 @@
+# 4: same-size boards with genuinely disjoint Fourier orders
+On four cells 1010 has active divisor 2 while 0011 has active divisor 4. The overlap equals 1/4 for every common shift even at unit scale; neither body is constant. The four-slot echo is a cyclic phase arithmetic fact, not an assertion about four-vertex tournament classes. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f08453a47508d0f7729eacf06b76365833df78ee).
