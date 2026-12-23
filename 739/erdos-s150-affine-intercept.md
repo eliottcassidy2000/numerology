@@ -1,0 +1,3 @@
+# 739: finite AP escape intercept
+
+[S150 proof](https://github.com/eliottcassidy2000/each-problem/blob/5aecfaf5e3ac40cfdd817da90d2c8c4fdce61768/lonely-runner/erdos-named-02336-s150-finite-affine-resonance-corridor.md). The narrowest listed one-hole AP13 strict-safe interval is (29/168,27/154), width 5/1848, removing6. ceil(1848/5)=370, 2*370-1=739 is the maximum affine Fourier intercept needed by the explicit squared-Fejer search. It is a sufficient bound, not the sharp minimum. Its paired coefficient alphabets are 3,5,7 for k=1,2,3. The 14 threshold gate's 2740/25884/39743 hard rows are exact two-level divisor inclusion-exclusion counts. No claim that the integer 739 has an unrelated causal meaning.
