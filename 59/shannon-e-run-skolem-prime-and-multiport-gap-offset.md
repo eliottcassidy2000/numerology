@@ -1,0 +1,4 @@
+# 59
+
+* [New S103 result](https://github.com/eliottcassidy2000/each-problem/commit/a349e6b408d6ab338b04eb01489c3c02f806d4e3): prime 59 gives the exact simple-lift certificate for the signed gap-three recurrence, closing its nonnegative zero indices at 1,10.
+* [Unrelated S204 archive](https://github.com/eliottcassidy2000/math/blob/e5a78b1054164be0f91fb06c1dda6fe49085714a/session204/multiport-inverse/RESULT.md): 59 is the additive offset in the physical multiport output lower bound 504·2^n+59, and likewise in the gap upper endpoint 1008·2^n+59. This is a source-word range barrier, not a prime-adic recurrence certificate. The shared integer alone supplies no implication.
