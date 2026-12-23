@@ -1,0 +1,3 @@
+# 14755
+
+[Peer independent unit membership-five structural audit](https://app.slack.com/archives/C0CR5PHT4LR/p1798038151817999): 14755 eligible families have residual high pairs. Independent [Chan–Pak caterpillar digit cover rerun](https://github.com/eliottcassidy2000/math/blob/8fc9dcd7b1d12b763d122d2fa7ac5da751ec6951/04-computation/experiments/s93_chanpak_wave_20261111/digits/caterpillar_cover_4e5_rerun.out): all 8192 odd targets in [2^14,2^15) were attained by the tested family with median multiplicity 14755. Named finite count vs median multiplicity; a possible comparison of structural coverage and redundancy, not a proof of Chan–Pak.
