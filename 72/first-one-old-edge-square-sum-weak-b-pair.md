@@ -1,0 +1,3 @@
+# 72 is the first one-old-edge repair
+
+The old Gerbicz radix-49 nice-pair digits go from 24 to 72. Independently, the square-sum weak B path pair 72→73 is exactly the first pair of consecutive orders admitting deletion of ONE old edge. Remove 71-10 (81), insert 71-73 (144) and 73-8 (81), reverse the suffix. The explicit Hamilton paths are verified in the proof. Every odd n is excluded by the difference-of-squares mod4 obstruction, and the even candidates are n=q²−9 for odd q; after the old threshold42, the first is q=9,n=72. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ef34807ab632c324d4d1403b7c8728a2304ede7b). This is a newly certified numerical echo, not a claim that radix construction forces the one-edge repair.
