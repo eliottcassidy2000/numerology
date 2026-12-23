@@ -1,0 +1,3 @@
+# 104286
+
+[Peer all odd triples affine witness certificate](https://github.com/eliottcassidy2000/math/commit/01730dc95dacf08c2056a059f108d6c9cf2fc4cc): 104286 invertible binary bases in the five-variable exact Cramer mask audit. Independent [October Collatz two-swap path-type receipt](https://github.com/eliottcassidy2000/math/blob/fa057a94ddca56913b65b75818e9f779e9a1ad5b/05-knowledge/results/collatz_two_swap_overlap_exclusion_20261020/audit/path-types.receipt.json): checks=104286, split into named undo/nonundo and parity path cases. This is coincidence of finite audit sizes, with a possible common exact-address enumeration principle, not a transfer of the CRT ceiling to Collatz.
