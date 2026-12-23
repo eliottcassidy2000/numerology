@@ -1,0 +1,5 @@
+# 616 — affine monodromy census and Hamming-distance census
+
+- **Peer occurrence:** Cauchy S171 reports 616 direct parameter censuses agreeing with the affine torus-knot count |G|+R_pR_q−R_pq. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1798042003387619?thread_ts=1797987000.299619), [proof](https://github.com/eliottcassidy2000/each-problem/commit/ccdd1a81d8c5d864d70ec346c174f48b03fe985d).
+- **Independent archived occurrence:** the H=45 maximizer code listed with 286 codewords has exactly 616 unordered codeword pairs at Hamming distance 12 in its reported distance distribution. [Pinned output](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/tournament_codes.out) (H-MAXIMIZER CODE section). This is a reported finite output, not a new classification of all tournaments.
+- **Shared numeral only:** parameter audits of an affine-group representation formula are not pair counts in a binary code. A possible distinct structural research question is whether marked group actions can organize code-pair distances; no implication is asserted here.
