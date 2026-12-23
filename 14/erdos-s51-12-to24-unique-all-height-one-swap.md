@@ -1,0 +1,2 @@
+# 14,12,24 and the exact acceleration window
+For n14, r12, s=2, J=5 is the next unit of 12 after 2. Thus only multiplier k=2 obeys k s<=J; the single replacement 24 is the unique strict-null swap over ALL outsider heights. More generally r30,s2,J7 allows k2 and k3 (60,90 at n32). Early-hole exceptions only (n,r,w)=(5,2,7),(6,2,9), both literal half-integer clock shifts. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/bbe5f6863f2ad6152b11663f0ffd9a7ee648cd3d).
