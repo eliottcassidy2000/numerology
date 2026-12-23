@@ -1,0 +1,2 @@
+# 24: four-label permutohedron's parity quotient
+S4 has 24 orders, 6 parity sets, four orders each; 24 distinct one-step parity signatures. Between neighboring two-subsets exactly three native directed edges. True return probability 1/3 rather than Johnson 1/4. Thus every one of the 24 ordered states is needed for a strong refinement of the named parity partition. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/db87d7303169be53b98f3d0fc830b61a058cef22).
