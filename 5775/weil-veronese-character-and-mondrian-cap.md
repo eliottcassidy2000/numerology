@@ -1,0 +1,4 @@
+# 5775 — prime-divisor center character checks and Mondrian contact threshold
+
+[Project01 marked Veronese example](https://github.com/eliottcassidy2000/absolute-shtuka/commit/4238b1ec8046acf64ae47b18caa674c779e81151): 5775 character checks for main-coordinate and divisor-center read lattices; meeting implies admissibility in the fixture, not global shtuka.
+Independent old [Mondrian 24 seam flip spectrum](https://github.com/eliottcassidy2000/math/blob/37d88672ea536139b1579c5cbeb1843fd76ecded/research/mondrian-24-seam-flip-local-read-spectrum.md): first new horizontal side change at E=5775−d raw area-error threshold against shifted reference, d=2688..4199 under the specified safe cap. At d4096 first E1679, different from published equal-area reference. Numerical echo only: a count of character checks and a geometry threshold are not the same invariant.
