@@ -1,0 +1,2 @@
+# Six versus seven outsider gates
+At danger measure1/7, six outsider constraints leave strict union-bound slack, enough to pay for smoothing and finite frequency errors. Seven lose this budget. A fixed core 1..7 plus six arbitrarily large speeds admits logarithmic prime denominators; lcm multiples give matching lower order. This is an arithmetic coverage threshold, not a Moore graph degree transition. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ae9589cbe0aa388168f238c6663d13f4bdf864ee).
