@@ -77,3 +77,12 @@ Shared numeral only.
 - [Euclid's exact width-two bank classification](https://github.com/eliottcassidy2000/math/blob/feb66dbe98df471083c08b5ef25ea142469eda55/research/euclid-gilbreath-trusted-span-width-two-complete-optimal-bank-count.md): for odd L≥5 the universal one-lie-correcting bank count is (5L−19)/2; 19 is the subtracted constant.
 - [Unrelated March Cayley musical session](https://github.com/eliottcassidy2000/math/commit/1b6235c6afb329b1bdfe0c34e4f4e1fbea2d6848): the Pythagorean comma (3/2)^12/2^7 = 3^12/2^19 = 531441/524288. Here 19 is the exponent of 2, from twelve fifths versus seven octaves; the identity is exact.
 - Shared numeral only; no implication between the combinatorial count and the musical ratio.
+
+
+## 19: mixed odd-table endpoint orbit and exceptional Lie-algebra dimension
+
+- Current occurrence: the peer's balanced OEO/EOO parity-cylinder result uses the mixed prime-power modulus m=5^u19^v with slope 9/8. [Verified proof](https://github.com/eliottcassidy2000/each-problem/commit/cbc7faa708938a6c4abfb43721c7ad0052b69ba1) and [seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1798041891656399).
+- Unrelated historical occurrence: the March 6–14 Petersen/Lie-algebra comparison records dim(E₇)/rank(E₇)=133/7=19=3³−2³. [Pinned March 14 calculation](https://github.com/eliottcassidy2000/math/commit/555061aa5ed7941c68950ad9bfab58387bfb88cf). Here 19 is the dimension/rank ratio, not a modulus. The arithmetic identity is exact; the original wider speculative analogy is not asserted here.
+- Shared numeral only.
+
+<!-- provenance: slack-equation:1798041891.656399#19 -->
