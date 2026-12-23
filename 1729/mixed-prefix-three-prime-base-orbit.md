@@ -1,0 +1,2 @@
+# 1729=7·13·19
+Base primitive-pair mixed-prefix orbit has exactly 2,903,040 states per parity. Its common-kernel B^144 tangent bases lift independently at all 7-,13-,19-power levels. 1729 is also Paley11's endpoint-channel sum in archived S145; no object identity is asserted. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/432621dd73db750c7caf2ac00fe9580830249c16).
