@@ -1,0 +1,2 @@
+# 21 as exact type-A prime-register boundary core
+At six labels, 21 positioned binary intervals form a maximal antichain; free central bits multiply that count by 2 each extra rank. A restricted 10-label core chain certificate and all-rank two-step matching close the upper bound. Not a Hamilton-count realization of 21. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e602a7403d7420320edeaa50139e196a8c5cbe50).
