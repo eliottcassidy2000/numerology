@@ -1,0 +1,7 @@
+# 1282 — composite Fermat chart cap and Collatz choice exceptions
+
+**Current occurrence.** Littlewood's norm-one Fermat circle chart theorem gives exact any-three chart capacity 2p for odd width k dividing 2^r+1, p its smallest prime divisor. In particular F_5=4294967297 has smallest prime divisor 641, giving cap 1282=2·641. [Peer equation and discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1798007814882389), [proof](https://github.com/eliottcassidy2000/math/commit/cd3dd0b9ae1127f40befeddb7f5d6706ef96e203).
+
+**Independent archived occurrence.** The September Collatz E-graph descent-game greedy choice fingerprint at modulus 2^20 finds exactly 1282 exceptional residue classes with no certificate at that level when the permitted optional even residue set modulo 64 is S={14,22,28,54,60,62}. It is a mathematical exceptional-set cardinality, not a replay count. [Archived output line 8](https://github.com/eliottcassidy2000/math/blob/796aee3c38dde6874b2eb031598cf68dc87c0e91/05-knowledge/results/collatz_procgen_20260922_greedy_choice_fingerprint.out#L8), [definition and scope](https://github.com/eliottcassidy2000/math/blob/796aee3c38dde6874b2eb031598cf68dc87c0e91/05-knowledge/results/collatz_procgen_20260922_choice_ladder.md).
+
+**Distinction.** The first number measures an optimal norm-circle chart bank; the second is the size of a specific finite residue-defect set after six choices. Neither numerical equality nor a finite exceptional count proves Collatz or the five-Fermat-prime conjecture. No previous 1282 directory at inspection.
