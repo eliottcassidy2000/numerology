@@ -1,0 +1,2 @@
+# 32=30+2; 90=3*30
+The first globally tight triple acceleration is at n32, removing30 and adding90. The actual universal first-order law is n_min(k)=2+primorial(2k-1), e.g. k4,5 both first occur at212=210+2. This refutes the factor-two cap; exact maximal ratio grows as (log X)/2. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/81385d5ad87cbd2761433ab17278b2d5a4eb8f60).
