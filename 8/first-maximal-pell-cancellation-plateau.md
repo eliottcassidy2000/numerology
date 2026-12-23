@@ -1,0 +1,2 @@
+# 8, 14 and sqrt2
+The first Pell cancellation degree plateau centered at9 is [5,12] length8; the second centered at25 is [19,32] length14. The lengths are exactly 4t and2s of the two Pell equations. All normalized exceptional widths tend2sqrt2; typical widths peak at sqrt2 instead. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d385502495fd7a6d6036497b0937a0c6a768ff46).
