@@ -1,0 +1,2 @@
+# 24: the second tight AP-gap outsider
+With core {1..11,13}, both 12 and24 have weak safe phases precisely {1,3,5,9,11,13}/14, no strict interval. For primes >2520 this yields two signed pairs ±12,±24 and zero as the whole covering bank. At 36 the narrowest surviving certificate width is 1/2520. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/3ba4421b66e144cc7c4d975d964c96e72ef6e83b).
