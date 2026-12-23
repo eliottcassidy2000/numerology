@@ -1,0 +1,5 @@
+# 19/27: ternary guarded phase-plane density
+
+**New exact occurrence:** the actual C/D guarded tournament state orbit mod 3^e has |O_e|=19·27^(e−1)+60 for e≥2; limiting density 19/27. Three ordinary mod9 incidence lines cover 6/9 of primitive target lifts, a single exclusive critical cell survives another factor 1/3, giving 19/27. [S164 proof](https://github.com/eliottcassidy2000/each-problem/commit/920e48850fe071651fb13168b5434ca8e4734abc).
+
+**Historical occurrence:** [THM-5128](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/01-canon/theorems/THM-5128-f1-by-value-local-densities-first-order-class-law.md) observes 2^9+1=513=19·27 and ord_19(2)=ord_27(2)=18, with 2^9=-1 at both, giving a real balanced fan state at height513. The new quotient 19/27 is not proved to arise from the fan's factorization 19×27; its mechanism is the three ordinary lines plus the single ternary critical line after a 13-step matrix power. Retain these as separate precise mathematical occurrences pending an actual bridge.
