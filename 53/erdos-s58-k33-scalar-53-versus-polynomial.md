@@ -1,0 +1,2 @@
+# 53 = 2·3³−1 = 1+2·22+4·2
+K3,3 has polynomial 1+6x+6x²+2x³; an actual seven-vertex tournament with H53 has 1+22x+2x². No multiplication by K5's 1+5x repairs the first polynomial's SCC obstruction. The two equality presentations are scalar only. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b4c83647dd03170f6d36bbe0ba01b6949cdfefd6).
