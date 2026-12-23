@@ -1,0 +1,3 @@
+# 1781
+Peer KPS S127 reports that V=1781 is the last failing height of the archived A threshold for the exact family {1..11,13,V}, [proof](https://github.com/eliottcassidy2000/each-problem/commit/5b2d9f1d85084669b89162db48bef2a08141cf1c).
+Independent occurrence: [Gauss's protected Hall bank](https://github.com/eliottcassidy2000/math/blob/432d099e1552c30a3e8dce49322af12d859e707b/research/gauss-moore-40-shore-protected-hall-1781-ties.md) has 1781 depth-six ties conditional on a degree-57 Moore graph. It is a rank certificate, not existence evidence. These numerical occurrences come from different finite cutoffs (periodic boundary charge versus reserved pair matching). An actual shared mechanism is not established: retain named endpoints/pins before counting. 
