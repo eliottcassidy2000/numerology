@@ -1,0 +1,2 @@
+# 99: an exact phase-loss difference
+At diameter15, 12-speed homometric clusters differ in GOOD measure by 4/99; the shared additive energy is 868. An ordered offset (1,7) has 4 versus3 triple occurrences. Count 4/99 is from exact rational gap widths, not a universal relation to earlier 99-step Collatz joins. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8f1581d65c53e40332490c00ae38ba241e4e5c63).
