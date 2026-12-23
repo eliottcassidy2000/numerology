@@ -949,3 +949,10 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 <!-- provenance: slack-equation:1797915462.101679#1 -->
 
 Euler's [Gram theorem](https://github.com/eliottcassidy2000/math/blob/9e786c3bbde765edacef0e8cc5bd12e7bc471ffb/research/euler-erdos25-one-prime-gram-rank-one-sharp-slope.md) has sharp slope one in the reciprocal prime mass. In [S197 cyclic path-cover Gram](https://github.com/eliottcassidy2000/math/blob/fd645bb8b9b7c30d73bd25df09543e1f07cedfe8/session197/path-polynomials/CYCLIC_GRAM_FORESTS.md), if a feasible triple of run counts has maximum and minimum differing by one, exactly one starting color realizes those counts. The numeral counts a local word choice there. Shared numeral only; no equivalence is claimed.
+
+
+<!-- provenance: slack-equation:1798018580.114569#1 -->
+## Binary Jordan carpet / 1
+- [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1798018580114569): In the nonchiral companion polynomial x^N+b, the alternative b is a parity bit; more directly, 1 occurs in the chiral replica exponent r−k−1 and in the count 2(r+1).
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/commit/3e495bb6131d3659732ead8a0e26d8d379ef5b18): At the later Gilbreath anchor, moving from width 3976 to 3977 changes the normalized binary apex from 3976 literal parity queries to exactly one query on arbitrary synthetic input.
+- Shared numeral, not a transferred theorem.
