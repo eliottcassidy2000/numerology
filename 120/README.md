@@ -23,3 +23,11 @@
 <!-- provenance: slack-equation:1797856048.763029#120 -->
 - [Kaczynski's disconnected four-palette calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797856048763029?thread_ts=1797817060.463559&cid=C0CR5PHT4LR) gives 120 at K=10, m=q=4: the balanced width split (2,2) gives T(2)(T(2)+2)=10·12. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/d2ff8f5c89d171f333697312fc2652709bd716d7/research/gilbreath-crown-both-disconnected-four-palette-all-width.md).
 - [The older marked torsor audit](https://github.com/eliottcassidy2000/math/blob/48389544262b11fcda4767d650c631f889a9c5ee/05-knowledge/results/120_marked_torsors_golden_tower_20261204/README.md) counts 20·3·2=120 flags of the icosahedron (face, edge on the face, endpoint on the edge). Unlike the rank product, this is a regular orbit of the full icosahedral symmetry group A₅×C₂. Shared numeral only; different incidence objects.
+
+
+## Square-sum edge variance and a lonely-runner endpoint / 120
+<!-- provenance: slack-equation:1798062441.571689#120 -->
+
+- [Shannon S148](https://app.slack.com/archives/C0CR5PHT4LR/p1798062441571689?thread_ts=1797987000.299619) reports limiting square-sum edge-count error variance 1/120. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b0c91dec6ad786a5189cf3a8e9e84379396b14ed).
+- [Unrelated rank-three reserve archive, THM-4333 §4](https://github.com/eliottcassidy2000/math/blob/37d88672ea536139b1579c5cbeb1843fd76ecded/01-canon/theorems/THM-4333-lrc14-rank-three-surplus-and-cofinal-third-tail-completion.md): for the named physical tails (1,9) atop the hostile-derived core, a marked endpoint component certifies every appended speed s≥120, sharpening 52,407 and 52,434 for this one control. Not a general lonely-runner theorem or minimal cutoff.
+- Shared numeral only: a limiting variance denominator is not a sufficient speed threshold.
