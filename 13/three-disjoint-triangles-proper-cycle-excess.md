@@ -1,0 +1,2 @@
+# 13: forced extra determinant margin
+At order9 with three disjoint triangles, the proper-cycle determinant-gap excess is at least13 by the all-packing support formula, beyond the earlier constant2 for two disjoint triangles. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/chan-pak/s137-odd-packing-determinant-deficit.md). Distinct from the actual attainable H=13 tournament and from the thirteen-speed LRC certificate; the numeral is an index into mechanisms, not a common count.
