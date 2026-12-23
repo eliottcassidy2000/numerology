@@ -86,3 +86,10 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1798041891.656399#19 -->
+
+
+## Haar difference patterns and an independent Pell clock
+<!-- provenance: slack-equation:1798066209.430409#19 -->
+- [Erdős S166](https://app.slack.com/archives/C0CR5PHT4LR/p1798066209430409?thread_ts=1797987000.299619): at half of the critical Boolean rectangle modulus NM, exactly 19 physical difference patterns survive. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/73fb1b4c5a9412def7b2f00340ac19b17f44ab01).
+- [December marked ray height](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/absolute_shtuka_ray_mark_height_20261209/README.md): the totally positive fundamental unit of Q(√10) is 19+6√10, and its exact inert prime 19 clock order is 4·19^(k−1). This is a norm-one unit valuation clock, not a count of Boolean contrasts.
+- Shared numeral only; no mathematical transfer follows from matching 19.
