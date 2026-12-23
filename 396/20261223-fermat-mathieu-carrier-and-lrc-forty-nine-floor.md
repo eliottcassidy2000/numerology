@@ -1,0 +1,7 @@
+# 396: Mathieu pairing carrier and a distinct LRC orbit-floor numerator
+
+- [Hadamard 5882](https://github.com/eliottcassidy2000/each-problem/commit/3e268c52349aa9173c08045eff42da5239fa35b7): the Monster-11/Mathieu pairing carrier has 396 actual marked pairings; 156,816 ordered pairing types, ten actual ordered orbitals. This is a finite permutation carrier, not a claim that all its labels are independent coordinates.
+- [Archive THM-2396, equation (20)](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/01-canon/theorems/THM-2396-common-core-forty-nine-orbit-word-incompatibility.md): the common-core path of a lonely-runner packet has a coefficient-independent lower measure floor 66/(91·49)=396/26754, obtained by actual orbitwise localization on forty-nine roots. Here 396 is an intentionally shared-denominator numerator against the other packet floor 1/26754, not a reduced intrinsic numerator.
+- Distinct historical occurrence: [THM-1862](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/01-canon/theorems/THM-1862-order-join-reduction-principle.md) reports 396 strong tournament classes in the exhaustive n<=7 order-join census (530 total representatives in its stated audit). Different carrier from Mathieu pairings.
+
+Do not infer equivalence of orbits, floor values or tournament counts from the equality of the written number. The common useful question is how a marked orbit read differs from its compressed total.
