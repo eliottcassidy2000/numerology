@@ -1,0 +1,5 @@
+# 7 as the seven-apex boundary with eight run slots
+
+In [S192 extension](https://github.com/eliottcassidy2000/each-problem/commit/716375c1ceb0e29fff2e8374b5a27c313523b153), r=7 gives s=8, all-slot lower-tail exponent 7/3 and strong conditional exponent 6/log2(4)=3. Actual nested normalized Hamilton count valleys have exponents −3/7 and −1/3. At r=3, slots4 yield −2/3 and −1/2. The dyadic slot counts cause these rational ratios exactly.
+
+An unrelated old occurrence is S185's [seven-name SCC bank](https://github.com/eliottcassidy2000/each-problem/commit/b3e2d2aa321512e70253cbf14b3a2f959b472769): it enumerates 353 strong types at size seven and rules out marked 242/244 through that core size. Both numbers are indexed by seven physical names/apexes but impose different states and no implication is known. Use as a retrieval key, not as evidence of a shared spectrum theorem.
