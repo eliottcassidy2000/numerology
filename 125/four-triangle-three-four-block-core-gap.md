@@ -1,0 +1,2 @@
+# 125: first same-residue core exchange
+At fixed core order, replacing four triangles (factor81) by three strong fours (factor125) is the first possible defect in residues0,1 once four triangles are available. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/chan-pak/s133-near-minimum-core-spectrum.md). Independent archived echo: 125=5³ in the degree3/Moore–Pollock theme; here the factor arises from actual SCC multiplicativity, not a claimed equivalence with solid numbers.
