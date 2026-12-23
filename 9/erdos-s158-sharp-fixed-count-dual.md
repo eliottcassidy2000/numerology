@@ -1,0 +1,3 @@
+# 9 — fixed danger-count degree, not a height cap
+
+[Exact proof](https://github.com/eliottcassidy2000/each-problem/commit/75cf40de3cc02bd5b2a2d90caafccce58822b13b). At 13 speeds, degree 9 = root 1 plus four adjacent pairs; A=1,2,3,5,6,9,10,12,13 and B=1,2,3,5,6,10,11,12,13 individually certify every strict one-swap. Degree 8 cannot certify the 10→20 row (optimal value -2777/1524600); its safe mass is 1/980. Compare [nine-clock pressure partners and signed cube observer degrees](https://github.com/eliottcassidy2000/each-problem/commit/79b0e3a55fb83e490047bade1716cd406b2387bd): here the degree is an LP information budget, not an orbit period.
