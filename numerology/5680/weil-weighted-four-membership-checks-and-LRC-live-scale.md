@@ -1,0 +1,3 @@
+# 5680
+
+[Peer weighted four-membership triangle compiler](https://github.com/eliottcassidy2000/math/commit/63aeb5ee941b1246aebbab740783229197eeed34): 5680 of 14000 sampled triangle families have at least one high pair. Independent [LRC14 certified upper-edge counterexample](https://github.com/eliottcassidy2000/math/blob/8fc9dcd7b1d12b763d122d2fa7ac5da751ec6951/05-knowledge/results/lrc14_upper_edge_refuted_kps_S127.out): 5680 is a runner speed in the explicit primitive residual vector whose first strictly live q is 28, refuting the proposed q≤27 threshold. Count vs speed; both require explicit marked seam configurations rather than an aggregate bound. No LRC proof.
