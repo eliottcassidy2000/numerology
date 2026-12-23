@@ -1,0 +1,5 @@
+# 33864: a shifted character census
+
+Peer [S20aw](https://github.com/eliottcassidy2000/each-problem/commit/06503ac67166f16fe550fa878255f061a1319a2f) checks 33,864 tournaments in the score-multiset flip second-moment calculation.
+Historical independent occurrence: [THM-4083 even-graph direct classifier](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/even_graph_cumulative_d3_d4_gap_thm4083.out) reports 33,864 direct characters at orders 4 through 7, with cycle parity gates, balanced deletion, and d3/d4 minimizers. It counts 8+64+1024+32768.
+Structural numerical echo: complete graph K_(m+1) cycle space has dimension binom(m,2); its star at a distinguished apex is a spanning tree, and one fundamental cycle for each nonapex edge gives the cycle basis. Characters on these cycles correspond to binary orientations of K_m (using a fixed label order), while scores and even-graph cycle minima are not the same observable. Thus both census counts arise from literally the same dimension shift, not from a claim the two theorems transfer.
