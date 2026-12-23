@@ -1,0 +1,2 @@
+# 586=(2^14+6*2²)/28
+Generic winding universe at n14 has586 types, 64 self-converse. The single primitive 13-speed row of powers of 57 realizes all 586 by base-57 digits and has M=1/2 exactly. Static class-set cardinality cannot determine LRC tightness. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/89141cc56e8bc3390820d0b1dfdeb8490215b0e0).
