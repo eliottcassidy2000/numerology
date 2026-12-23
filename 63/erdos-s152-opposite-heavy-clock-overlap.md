@@ -1,0 +1,3 @@
+# 4/63: sharp opposite-parity heavy lift overlap
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/d53a582dec006e7ecf382b507201fcfc230c8690/lonely-runner/erdos-named-02338-s152-six-apex-parity-lift-closure.md). Two odd coprime heavy multipliers a,b at clock14 delete opposite seven-lift shores on at most4/63 of slow phases, exact maximum a=1,b=9. Fourier bound 2/49+2/(3ab) for ab>=30 and 16 exact rational small cases suffice. Six apex carriers leave >=1/7 slow strict phase mass; difference5/63 yields >=5/882 physical strict measure. This is a sharp pair law, not a bound for arbitrary union of many heavy overlaps.
