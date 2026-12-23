@@ -1,0 +1,3 @@
+# 1729 — three-prime local transport clock
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/5c3192cae8dec15057cb501c891a420a3c8ae530): 1729=7·13·19 is the squarefree base for a literal mixed tournament-prefix state orbit. Three explicitly isolated transvections give independent SL₂ factors; tangent directions repair all higher powers. The marked base orbit has exactly 2·48·168·360=5,806,080 states. The Paley11 1729 endpoint-channel sum was already indexed in [this other card](cubic-secant-register-and-paley11-tiling-count.md); the taxicab and Moore pentagon occurrence is also separate. This is a real CRT multiplication structure, not a proof of equality with those counting mechanisms.
