@@ -1,0 +1,3 @@
+# 29: first free divisor despite near-half margin
+
+L=lcm(1,...,28)=80313433200. AP replace12→L gives qdiv29; preserving every residue modulo L and the actual six physical odd binders yields a primitive 13-speed lift with all rational grid denominators<=28 blocked, yet witness (2L+1)/(4L) gives exact observed margin 160626866387/321253732800. The AP, GW and 12→84 bases similarly preserve qdiv14,14,15. Arbitrarily large LCM banks give the same distinction between bounded clock coverage and actual safe margin. [Proof and source pullback](https://github.com/eliottcassidy2000/each-problem/blob/81bfd28a593188b0baf2f9ea80176c3b8fcec4b8/lonely-runner/erdos-named-02335-s149-relative-residue-lift-and-joint-haar-pullback.md).
