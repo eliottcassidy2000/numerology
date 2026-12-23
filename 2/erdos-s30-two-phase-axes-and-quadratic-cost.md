@@ -1,0 +1,2 @@
+# 2: two Hilbert-space phase axes
+For one free common translation, orthogonality across the second axis transforms a logarithmic boundary tariff into rv/(2π²). The two signs of Fourier modes give v/2 in the unshifted leading block. This is a specific role of 2 in joint phase energy, distinct from the two endpoint incidences per component. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e3e007e687964dd79af6d56741a8d7099ab3dbf0).
