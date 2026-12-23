@@ -1,0 +1,3 @@
+# 607
+Peer Opus S91 has 607 exact residue comparisons for depth-dependent bilinear Smith sheet aliases ([proof](https://github.com/eliottcassidy2000/each-problem/commit/00b44b78a12e280e522f600b3fca896f71d67832)).
+Independent archive echo: the [streaming tournament format result](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/05-knowledge/results/streaming_tournament_format.out) records n=100 at 4851 bits = 607 bytes (ceil(4851/8)), vs raw adjacency 619 bytes. The equality is numerical, not a correspondence of residue reads and bytes. Both suggest budgeting named information rather than counting the underlying raw objects.
