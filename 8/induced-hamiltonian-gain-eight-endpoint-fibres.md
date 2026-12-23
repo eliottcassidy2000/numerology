@@ -1,0 +1,2 @@
+# 8: complete physical induced-gain fibre
+Exactly (1,9),(3,11),(5,13),(9,17),(11,19) are possible H(A),H(T) pairs with induced gain8. Complete core cutoff≤8 and maximal actual core order6. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/chan-pak/s134-sharp-gain-six-and-kernel-wall.md). Distinct from the S131 even-root-eight seam budget; both are literal constraints on edges but their counts encode different operations.
