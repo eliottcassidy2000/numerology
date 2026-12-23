@@ -1,0 +1,3 @@
+# 120 — exceptional 11-adic marked prefix group
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/a8a97f8ad5d026ababc2148f46cd2f58eab4faec): the even prefix group mod11 has order120=11²−1 and is sharply transitive on nonzero coordinate pairs. Its determinant-one subgroup has order24 and derived series orders120→8→2→1. At every prime≥7 other than11 the image contains SL₂, while this solvable exceptional prime still admits full primitive-pair coverage at all depths. This is distinct from the 120 labeled icosahedral presentations / S5 order and the prior level-11 newform theme. Numerical coincidence alone gives no isomorphism; the group here has the explicit derived-series certificate above.
