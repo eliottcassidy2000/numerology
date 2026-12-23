@@ -1,0 +1,3 @@
+# 19 — complete penultimate-precision mixed Haar differences
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/73fb1b4c5a9412def7b2f00340ac19b17f44ab01). For every dyadic N×M with N,M≥4, exact margins plus mixed Haar contrasts modulo NM/2 admit only nineteen Boolean difference patterns: zero, two root checkerboards, eight nonzero row-half choices, eight column-half choices. Never mixed orthogonal flips simultaneously. At balanced4×4 the 90 tables split as48 singles,17 pairs,2 quartets. This is an exact finite residual alphabet, distinct from 19's Collatz or prime-clock occurrences.
