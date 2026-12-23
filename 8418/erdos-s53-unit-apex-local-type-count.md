@@ -1,0 +1,2 @@
+# 8418 = (50388+84+2*15+2*3)/6
+At n14, six mandatory unit residues and seven extra occurrences give 50,388 labelled multisets. Unit rotations yield 8,418 orbits. Every one has at most three positive gap sizes, but each has primitive slack realization. Thus this is the exact local apex profile count, NOT the tight-locus count. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/69700a8f34581b29b6176a37e4d7afd50e04c947).
