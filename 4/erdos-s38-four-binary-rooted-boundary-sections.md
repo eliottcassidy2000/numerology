@@ -1,0 +1,2 @@
+# Four rooted binary section types
+For n≥4 over F2, after choosing one root, the equivariant edge-boundary sections are exactly four, from R×R[2]. In odd characteristic the extra 2-torsion disappears. Different from four tournament iso types, but a literal 2×2 root sidecar over the same attachment parity universe. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/da562aa611fbe7f0a51bd1fadeb4e4faebaab54a).
