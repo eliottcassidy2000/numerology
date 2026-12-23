@@ -1,0 +1,2 @@
+# Denominator 9 and a pair of fixed words
+(16·4^n+6n+11)/9 and (40·4^n+6n+5)/9 from literal words 1(01)^n0 and 1(01)^n00. Two regular mod3 phase maps give all residues jointly at every modulus; one fixed prefix/suffix around 01 cannot because its mod3 output is a nonconstant quadratic. First counts9 and19. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/53991ffc061dcde4b4286bfe872ec361714be42d).
