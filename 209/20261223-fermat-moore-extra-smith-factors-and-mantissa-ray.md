@@ -1,0 +1,5 @@
+# 209: excess shifted-eigenvalue factors versus a dyadic Hamilton count
+
+- [Hadamard 5883](https://github.com/eliottcassidy2000/each-problem/commit/02d78ff1b3d65bdd936ecd7dd97565264f3bbaaa): in a hypothetical degree-57 Moore graph the nonzero Smith factors of A+8 are those of A-7 followed by 209 copies of 15, because the shifted eigenvalue multiplicities differ by 209 on a shared integral comparison lattice. Conditional on the graph existing.
+- [Archived prime-mantissa ray](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/logarithmic_repairs_covers_20261116/RAY.md): 209 occurs as 1+13*2^4, the third successor on 27->53->105->209->417. The source gives an explicit changed-core physical continuation; it is a Hamilton path total 11*19, not an eigenvalue multiplicity difference.
+- The two numbers price different registers: a dimension excess of a conditional spectral module and a realized arithmetic count on a dyadic ray. The common methodological question is to retain the shared actual interface. No equality of the carriers is inferred.
