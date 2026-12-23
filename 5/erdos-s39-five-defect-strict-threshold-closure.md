@@ -1,0 +1,2 @@
+# Five AP defects
+All 13-speed sets containing exactly eight sites of {1..13} and five arbitrary outside speeds have positive strict-safe measure at threshold1/14. This extends prior defect≤4 closure; total 1287 starting cores and 23,551 final leaves. The number five is the depth of an exact finite pruning proof, not a Fermat-prime count. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c7587d5a5bc9f05104b60001cdfb4327dadb9f86).
