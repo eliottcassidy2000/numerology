@@ -1,0 +1,3 @@
+# 5: first Farey clique-minor wall F5
+
+K_{m,n} has maximum complete minor order min(m,n)+1. Thus F4 reaches K33 at 3/4, F5 reaches K5 at 4/5. For K4,n excluding K5 minor costs n−1 edges, excluding both Kuratowski obstructions (planarity) costs 2n−4. For n=4 both differ (3 vs4 edges); precisely 32 maximal K5-free column multisets on four named rows. [Exact owned-star proof](https://github.com/eliottcassidy2000/each-problem/blob/28f2ac9d1f77d2b853285912d19e4d6485813205/graph-theory/erdos-named-02330-s144-k5-minor-four-shore-exact-deletion.md). The next Farey rung is genuinely different in minor geometry, not just a change of scalar product.
