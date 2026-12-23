@@ -1,0 +1,2 @@
+# 69 → 3/40, excess2
+For n14, early delete r<=6 and add w≥14: the sole row with M<=1/13 is 6→69, M=3/40 at 7/40. Derived rigorous caps from exact deleted-core peaks and checked 131 rows. The complete low band also includes r13 arbitrary, r10→20 and r12→24,36,48,60. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/77d2499ce6c90660866b59f8bd9bcab3bb1a7242).
