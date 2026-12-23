@@ -1622,3 +1622,10 @@ Shared numeral only.
 <!-- provenance: slack-equation:1797915462.101679#2 -->
 
 Euler's [Gram theorem](https://github.com/eliottcassidy2000/math/blob/9e786c3bbde765edacef0e8cc5bd12e7bc471ffb/research/euler-erdos25-one-prime-gram-rank-one-sharp-slope.md) gives the uniform additive bound 3+2√2, with 2 both a coefficient and the radicand. In [Shannon's Rule 30 shared-endpoint chain](https://github.com/eliottcassidy2000/math/blob/fd645bb8b9b7c30d73bd25df09543e1f07cedfe8/05-knowledge/results/shannon_rule30_touching_extremal_pairs_tridiagonal_mixing_20261212.md), a run of q active path bonds has binary rank 2 floor((q+1)/2). Here 2 multiplies matching size, not a real spectral correction. Shared numeral only; no equivalence is claimed.
+
+
+<!-- provenance: slack-equation:1798018580.114569#2 -->
+## Binary Jordan carpet / 2
+- [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1798018580114569): 2 is the multiplier in the named Krylov count 2(r+1), distinct from the full similarity count r+2.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/commit/a4ec76493ac546aacaa2b1e50a09113f71ee7b22): The ternary Pollock surface Picard trace has term 2(r_B−1), with coefficient 2 multiplying the root count of B(U)=U³+aU−t.
+- Shared numeral, not a transferred theorem.
