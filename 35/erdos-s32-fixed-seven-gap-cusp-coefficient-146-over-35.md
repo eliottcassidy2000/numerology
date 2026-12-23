@@ -1,0 +1,2 @@
+# 146/35: seven-sector fixed-threshold cusp coefficient
+For consecutive cluster size N+1, the measure with largest gap >1/7 is (146/35)/N+O(N^-2). Numerator comes from 2Σ_{b=1}^6 φ(b)(1/b−1/7); denominators 5 and 7 are not twin-prime or tournament invariants. At N=56 exact measure 49527033/639100924. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/495d1ad16c2c506ff3ad8d457e15c54a8496d9f1).
