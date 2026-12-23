@@ -1,0 +1,5 @@
+# 83: root-budget target versus four-set parity coefficient
+
+- [Littlewood S150](https://github.com/eliottcassidy2000/each-problem/commit/8f57a704bf3c0663416999aab053c9e35337ac9b): in the reported finite triangle-seed rooted-block bank, exact target count 83 requires four blocks. This is an actual construction budget, scoped to that seed and move family.
+- Distinct archival occurrence: [THM-1455, §§1–3](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/01-canon/theorems/THM-1455-why-eleven-spectra.md). For a 7-vertex skew tournament matrix the fourth elementary spectral coefficient is 35+8k, with k the number of four-sets containing odd cyclic-triple parity. k=6 gives **83**, reported in 5,040 switching classes and paired with c1=23. This is a spectral coefficient, not a Hamilton count. The preserved mark is the Pfaffian parity of a four-set. Compared to S150 it suggests retaining four-site parity as an extra reader register, not inferring a four-block lower bound from it.
+- Both are exact occurrences with different carriers and definitions. No equality of counts or connecting theorem is claimed.
