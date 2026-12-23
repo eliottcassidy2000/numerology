@@ -1,0 +1,3 @@
+# 3: exact triangle repair and partner-trade base
+
+In the one-seam chain of m directed triangles, Hamilton cycles number 3^m, and minimum deletion repairs to one cycle also number 3^m. Against a fixed triple partition, the bipartite difference trades moving k triples number C(m,k)3^k !k. This 3 is the number of singleton ownership choices, not a generic ternary metaphor. At sizes 6/9/12 trade totals are 9,81,999. The 999 numerology is a consequence of the k=2,3,4 counts 54+216+729, not decimal repunit arithmetic. [Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/064abf5537930a4477bf84c4f18e2ba85f94241f).
