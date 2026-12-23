@@ -1,0 +1,6 @@
+# 361: square branch mass and a binary–ternary returning seed
+
+- [S287 exact C5 inflation closure](https://github.com/eliottcassidy2000/each-problem/commit/0f70b7ef39a249dbeb6863d8f47ff67b990c4536) at prime17 has Haar measure 361/612. Its numerator arises from ten full residue balls plus one critical square branch: 10/17+1/612=(360+1)/612. This is a p-adic measure, not a count of classes.
+- [Archived S197 binary–ternary bridge](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/session197/binary-ternary-bridge/PROOF.md) gives actual H(m,t)=60*2^t*3^m+1, positive seed H(1,1)=361; fixed five ports implement returning births 2H−1 and3H−2, while the first binary birth moves from H=179 to361 via2H+3. Literal nine-vertex source and grid counts are certified there.
+
+Both mechanisms involve the bases 2,3 but their roles differ: independent exponent clocks in S197 vs additive two-mode interference in S287. The number 361=19² and additive split360+1 coexist naturally here. A concrete future test is the p-adic closure of the two-parameter positive seed family, with the actual five-port sidecar retained; equality of the two occurrences supplies no theorem by itself.
