@@ -1,0 +1,2 @@
+# 126 = C(10,5)/2
+Exactly the rank of the 945×945 matching closure matrix at two colors on ten named endpoints. Grade dimensions 1+35+90=126; eigenvalues 3840,384,144. This matches the numeral in S145's five-vertex pooled-parity carrier, but the two spaces have different operations and no established isomorphism. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c4e4614fbe46bb996d7d946924f18251a2b5ea5a).
