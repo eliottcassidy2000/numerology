@@ -1,0 +1,3 @@
+# 7 — sharp fixed-core size for uniform negative Fourier degree
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/119b3d68860335ba5b941b91393310997aa67fed). Seven fixed speeds and six arbitrary ones imply bounded-degree completeness of the negative Toeplitz test, explicit degree ≤84^127 v7^128 and uniform negative normalized margin5/378 on every strict row. For six fixed speeds the [S156 family](https://github.com/eliottcassidy2000/each-problem/commit/98bbe7c375412f4ab41adb702f1e120db5f57362) has unbounded degree, proving the threshold sharp for this observer. Exactly 1716 seven-subsets of1..13 have minimum largest-safe width16/1001; all six outsiders >374 then certify. No general LRC proof implied.
