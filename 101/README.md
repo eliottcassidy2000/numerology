@@ -39,3 +39,10 @@ A separate quadratic reading: 101=10²+1² is Gaussian split, but 101 is inert f
 - [Pinned archive](https://github.com/eliottcassidy2000/math/commit/55557c6a309c705a5bc9c6b11739a557b73e3dfc): the archived square-lattice disk-patch unit-distance crossover is N=101 (correcting 121), under its enumerated patch model; this is a geometric finite threshold, not a global lattice optimum.
 
 Shared numeral only; the lag ceiling and the unrelated archive invariant are not equated.
+
+
+## Primitive H101 valuation staircase and a poset collar deficit
+<!-- provenance: slack-equation:1798063356.731089#101 -->
+- [Cauchy S247](https://app.slack.com/archives/C0CR5PHT4LR/p1798063356731089?thread_ts=1797987000.299619) finds exact switch valuations v₁₀₁(g_i/2)=i−1; a residue mod 101^k recovers k marked bits despite missing 99/101 classes at depth one. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6290666dd0babce115331f8271721819155bdc1b).
+- [Unrelated October four-collar poset calculation](https://github.com/eliottcassidy2000/math/blob/37d88672ea536139b1579c5cbeb1843fd76ecded/05-knowledge/results/gold_four_collar_20261019.md): 101 is the second cell of the four deficits (167,101,246,430) in the context corner (1,0). This comes from exact linear-extension flag counts in a nine-site poset and two sequential comparisons.
+- Shared numeral only: the linear-extension deficit does not imply the tournament valuation staircase.
