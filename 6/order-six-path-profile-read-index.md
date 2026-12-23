@@ -1,0 +1,2 @@
+# 6: fixed-order integral profile read index
+At tournament order6 the complete path-cover profile is determined by the first two coordinates, since the OCF contraction polynomial has even powers and known leading x^6. The ambient coefficient-to-prefix integer determinant is6 (at order5 it is3). [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/chan-pak/s136-odd-cycle-contraction-profile-tomography.md). Independent echo: six free arcs in a fixed path on five vertices encode64 tilings, not the same lattice as this two-coordinate profile quotient.
