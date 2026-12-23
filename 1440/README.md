@@ -19,3 +19,10 @@
 - [December degree-four phase theorem](https://github.com/eliottcassidy2000/math/commit/c0f160b0dd4ccb446f4014324f1a7ab74af90886): the two pure dyadic phases first admit an approximate common 6/7 lift at the sharp tolerance 19/1440.
 - [March 23 translucent-line census](https://github.com/eliottcassidy2000/math/commit/922e87d890ae685613b01ab43c3d5e0c596fdbd4): 1440 = 2·6! is the number of lines on 110 edges (76.9%) of the six-vertex tournament metagraph, and its median line count. This is a literal edge multiplicity.
 - Shared integer only, no transfer of the tolerance to tournament lines claimed.
+
+## Marked repair census versus guard-overlap chromatic evaluation
+
+- [Littlewood S183](https://github.com/eliottcassidy2000/each-problem/blob/90375825ef30b6b3a46fe5b387b4c964b114f0d4/chan-pak/2026-12-23-s183-positive-terminal-context-gate.md): 1440 labeled marks for each requested digit, split into two pointed types of size720; also every member of the old H17 bin has a unique +2 mark.
+- [Gauss ten-guard odd-hole chromatic factor archive](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/research/gauss-ten-guard-odd-hole-chromatic-factor-dictionary.md): 1440 is the exact number of named three-color assignments for the actual ten-guard overlap graph with extra orders 30,60,60,120. This follows from the common-core tree chromatic factorization, and is the largest among the nine guard types.
+- The latter is a chromatic evaluation, not a marked Hamilton-repair census or inference about Sierpiński minimality. Shared numeral only.
+<!-- slack-equation:1798055263.850199#1440 -->
