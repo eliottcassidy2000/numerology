@@ -1,0 +1,3 @@
+# 64: a normalized census and its complementary 31
+
+At tournament order 64, the fourth bit of A(64)/2^32 is 1, and v2(A(64))=35. The structural reason is the complement 64/2−1=31, a Mersenne prime: for every k>=6 the analogous bit at 2^k equals the primality indicator of 2^(k−1)−1. This is an exact Burnside-shell result. Contrast the independent 64 tilings of the size-5 metagraph, a rooted binary address space, not the count of all classes on 64 vertices. The [proof](https://github.com/eliottcassidy2000/each-problem/commit/7d9bb34267a619ac71d1e3657dc22adc9263be7a) includes the old Mersenne–Pascal rank and dyadic reversal sources; no numerical coincidence is used as proof.
