@@ -1,0 +1,2 @@
+# 20 and 21: first named-port deficit
+P3 starts with eight rooted forests. A single center leaf gives 20, an endpoint leaf 21; with k simultaneous leaves at a single port the difference becomes k·2^(k−1). [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/rooted-forest-numeration/s125-all-port-leaf-arrival-and-sharp-center-law.md). Independent aliquot echo: σ(20)=42 and s(20)=22, while 21 bridges the preceding 20 and the next integer22; do not identify these distinct counts. The exact transferable idea is registering the port before taking an aggregate.
