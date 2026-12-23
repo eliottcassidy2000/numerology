@@ -1,0 +1,3 @@
+# 17: an exact automaton size
+
+The 4-label word language from S117 alternating skew-double transitivity has 432 reachable accepting seen-letter/pair states and precisely 17 accepting Myhill–Nerode classes under arbitrary label continuations (plus one rejecting state). This is a real automaton count; 17 also appears as the Fermat prime and constructible polygon order in the historical centered-phase register, but no mechanism identifies these occurrences. The alternating position restriction might admit a smaller specialized compiler. [Proof and complete transfer table](https://github.com/eliottcassidy2000/each-problem/commit/bd46ba2b43b34b63c34b828c50b08aa6dd23ffaf).
