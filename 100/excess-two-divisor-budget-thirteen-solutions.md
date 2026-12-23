@@ -1,0 +1,2 @@
+# 100: all-size divisor-budget classification
+Exactly thirteen n satisfy σ(n)=2n+2 with τ(n)≤100. Every solution other than650 belongs to 2^a(2^(a+1)−3) with the displayed prime guard; the largest τ is58. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/aliquot-excess-two/s141-divisor-budget-100-classification.md). This is a budget on divisor count, not a search up to n=100 or a global quasiperfect classification.
