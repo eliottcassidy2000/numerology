@@ -1,0 +1,3 @@
+# 4 — the only nontrivial squarefull layer with positive first-order excess
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/2775a452fd307781f72c4090c14b8e1b1a38c465). The signed correction to inverse-unit squarefull-part distribution is ν(s)(B−β(s))/log X, β(4)=3 log2/2 and β(8)=5 log2/2. The exact Euler mean B lies strictly between those values; hence 1 and4, no other squarefull s, gain at first order. TV coefficient is (5B−β(4))/(4Z)≈0.74334. Contrast the [3-power shell classifier](https://github.com/eliottcassidy2000/each-problem/commit/6b8b589cf06c773b22cc10d38dfabc0dacc4364b) where the valuation sector carries actual phase labels, rather than a weighting asymptotic.
