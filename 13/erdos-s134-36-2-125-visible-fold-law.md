@@ -1,0 +1,3 @@
+# 13 speeds: 36 → 2 → 0 visible folds, 125 balanced collisions
+
+[Exact shifted AP spectrum](https://github.com/eliottcassidy2000/each-problem/blob/d5a407de7740720db9dc87fad6682d8722e139bf/lonely-runner/erdos-named-02320-s134-exact-eventual-translation-spectrum-and-fold-decoy.md). For c..c+12 visible unordered a+b=c' count floor(max(0,13−c)^2/4), so c1:36, c10:2, c≥12:0. Equal-sum pair collisions always125=4*C(6,3)+3*C(6,2). At c≥6, M=c/(2c+12), increasing to1/2; for c>6 only maximizing times ±1/(2c+12). Thus neither 125 nor the vanishing fold count is a physical margin. [S182 Schur resonance](https://github.com/eliottcassidy2000/math/commit/5820f9dba81eb5824034c55257dee466f6992fb0) gives another use of the order-three register.
