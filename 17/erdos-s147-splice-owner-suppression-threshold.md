@@ -1,0 +1,3 @@
+# 17: exact first suppression in the C27 two-swap fronts
+
+Both 10,12→20,24 and 10,12→20,36 are literal unions of their single-row safe sets at every threshold >=1/17. Below 1/17 their first removed Haar mass equals 323h/420 or 68h/45 at 1/17−h. Named side slopes are (7,24),(3,20) or (3,20),(2,36), with reflected contacts. No double-new pocket is possible at any threshold because 10 and12 are neither doubled nor coprime Farey neighbors. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/0a6d9ab02049f8f18338dda141d29701815130cd/lonely-runner/erdos-named-02333-s147-top-two-owner-farey-complete-classifier.md).
