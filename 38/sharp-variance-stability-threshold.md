@@ -1,0 +1,2 @@
+# 38: new all-order sharp weighted stability threshold
+The maximal fair-pair coefficient is proved at n36 and every n≥38 via a finite rational scalar bank of185 cases on n36,38…47 and the inherited n≥48 theorem. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/chan-pak/s139-stability-n38-joint-product-and-light-bank.md). Distinct from the n38 graph order in square-sum/multiplication-table work: this is the endpoint of a proof range, not a common combinatorial count.
