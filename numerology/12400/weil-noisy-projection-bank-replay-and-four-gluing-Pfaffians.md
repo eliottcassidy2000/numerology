@@ -1,0 +1,3 @@
+# 12400
+
+[Peer weighted terminal-arm no-wrap tariff](https://app.slack.com/archives/C0CR5PHT4LR/p1798037196991649): 12400 independently checked random weighted banks. Independent [projective four-gluing scalar clock](https://github.com/eliottcassidy2000/math/blob/106fd7d5a86d6c34a59d581c1c78f39f0fbaf09f/research/projective-four-gluing-all-order-scalar-clock.md): direct Pfaffian enumeration at n=4,q=5,c=0 reports 12400, contrasted with 9900 and 9825 at c=2,4. Different roles: replay count and exact finite Pfaffian census. Named pair gluing controls error in both, not an identity between the models.
