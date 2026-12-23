@@ -1,0 +1,4 @@
+# 14208 — simultaneous clock and sixteen-event star
+
+[Peer S152–155](https://github.com/eliottcassidy2000/each-problem/commit/321a2caaf023d07c82e688e36037162ab8fdd609): 14208 exact orbit states in lifting three additional prime clocks, reaching all primitive pairs at simultaneous powers of seven primes.
+Independent archive: [Euler sixteen-event ceiling](https://github.com/eliottcassidy2000/math/blob/6005a16ca950100b37812b397a21bcf477f79547/research/euler-erdos151-sixteen-event-ceiling.md), optimal named bank [212,201,90,71,43,54,165,184]; among 8! row orders exactly 14208 yield cost 21 in the exact Ferrers repair histogram. Cost minimum is 20, not 21. Numerical echo only. Both retain physical orbit multiplicity before scalar reduction, but no equality of the underlying mechanisms is established.
