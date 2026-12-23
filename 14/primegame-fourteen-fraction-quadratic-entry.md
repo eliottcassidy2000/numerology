@@ -1,0 +1,2 @@
+# 14: actual fixed program, quadratic phase bound
+The 14 ordered fractions admit a positive-control entry bound (2Q+k+1)(5Q+9T+k+10), improving the O(ℓ⁹) state-box enumeration to O(ℓ²) primitive steps. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/fractran-primegame/s135-quadratic-entry-bound.md). Separate archive echo: square-sum connectivity begins at14, but FRACTRAN instruction order and graph-order cutoff are distinct mathematical objects.
