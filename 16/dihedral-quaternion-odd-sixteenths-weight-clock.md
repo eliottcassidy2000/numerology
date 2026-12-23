@@ -1,0 +1,3 @@
+# 16: distinct Sylow covers, matched endpoint profiles
+
+At Sylow order 16, dihedral E values are 7/16, 11/16, 15/16; generalized quaternion E values are 11/16, 13/16, 15/16. Shared endpoints do not identify the fusion or lift weights. Independently, S115's sixteen Fano norm gauges have linear-coordinate orbit sizes 1,7,7,1 ([archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session115_odd_eighth_classifications_20261030/quadratic/ODD_EIGHTH_PHASES.md)). The new group result is a precise dyadic continuation, not a claim these objects are identical. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/bb24974d23ca5a5beff1040d52c09c09f01e9c00).
