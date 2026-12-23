@@ -1,0 +1,2 @@
+# 81 = 9*9: strictness for the ninth minimum-height apex shell
+h=9 gives binding pair 45,81 and six reflected unit phases. All pass the exact owner-mask certificate (2,508,255 nodes); jointly h=2..9 pass. This is strictness for minimum-height local 1/14 atoms, not a general height-81 LRC theorem. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/264dd8660dcab9876f7b8b1c4fe04f9084e3177e).
