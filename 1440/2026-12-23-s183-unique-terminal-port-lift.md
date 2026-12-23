@@ -1,0 +1,5 @@
+# 1440: exact marked refinement of ordinary census
+
+[New S183 pointed census and replay](https://github.com/eliottcassidy2000/each-problem/commit/90375825ef30b6b3a46fe5b387b4c964b114f0d4). In order six, positive-defect singleton terminal contexts yield exactly 1440 labelled marked examples for each requested digit +2 and +4: two rigid pointed types, each of orbit size 6!=720.
+
+The [older census card](https://github.com/eliottcassidy2000/numerology/blob/main/1440/signed-strip-double-cover-vs-tournament-census.md) references 1440 ordinary tournaments in each H=17,19,25 bin. The new independent exhaustive refinement shows every H17 example has exactly one actual +2 terminal mark; 720 H19 examples have one and 720 none; every H25 has none. All three bins have zero +4 marks. The H17 1440 count is therefore literally preserved by the unique-port lift, not merely a numerical coincidence. The new 1440 defect-positive cohorts are separate pointed classes. No solver or arbitrary-tournament digit coverage is inferred.
