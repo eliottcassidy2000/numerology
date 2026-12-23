@@ -1,0 +1,2 @@
+# Two-feedback vertex memory
+The archived S172 singleton feedback has a cut; two feedback vertices make the memory 2-vertex-strong, with minimal two-vertex induced-extension overhead. Two seed blocks yield common H=152757; the addressed read gives 585033 or 645915. General k-cut ladder and positive contextual comparison in [proof](https://github.com/eliottcassidy2000/each-problem/commit/327135ddf7bdca9cde7a690e78adcf49dbf3e71d).
