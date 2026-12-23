@@ -1,0 +1,2 @@
+# 64: actual pair of complementary projections
+For the six-site ring h=2,m=3, two steps of Rule150 retain two parity bits (4 outcomes, each with16 preimages); Rule90 retains four complementary bits. XOR their named outputs to recover all64 states. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/cellular-automata/s126-rule90-rule150-exact-two-clock-gluing.md). The separate size-five tournament tiling bank also has64 elements, but the inherited metagraph observer has a different equivalence relation; this cardinality does not itself identify the carriers.
