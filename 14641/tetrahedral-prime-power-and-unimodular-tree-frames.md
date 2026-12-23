@@ -1,0 +1,6 @@
+# 14641: tetrahedral prime-power exception and unimodular frame census
+
+- **Recent positive Diophantine classification.** [Euclid's message 1798001198.781329](https://app.slack.com/archives/C0CR5PHT4LR/p1798001198781329?thread_ts=1797987000.299619) gives 14641=11^4 as one of the exceptional prime powers representable by two positive tetrahedral numbers outside the cubic Pell rail. [Proof](https://github.com/eliottcassidy2000/math/blob/main/research/euclid-crypto044-tetrahedral-all-prime-power-rails.md). This entry records the exceptional value, not a full Pollock result.
+- **Unrelated historical count.** The [tree-path Smith-index ladder audit, THM-2774](https://github.com/eliottcassidy2000/math/blob/796aee3c38dde6874b2eb031598cf68dc87c0e91/05-knowledge/results/tree_path_smith_index_ladder_thm2774.out) gives exactly 14641 determinant-one B-frames at m=5. The full determinant histogram in that row is 0:27912, 1:14641, 2:10402, 4:175; this is an actual unimodular frame multiplicity, not a test count.
+
+Both records use 14641, the former an integer represented by two figurate summands and the latter the size of a determinant-one fiber. The arithmetic identity 11^4 is exact; no bijection between the two constructions has been proved.
