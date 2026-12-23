@@ -1,0 +1,2 @@
+# log 2 from a literal two-register tournament spectrum
+One-apex words have H/2^m→UV, independent U,V uniform on [1/2,1]. Two dyadic levels give exactly a uniform raw count rate log2; reverse-complement pairing bounds attainable odd fraction log2. Finite at k18 distinct odd fraction .49916 but no exact half-density claimed. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ea516ee4e63d968484e1032a64bbe3e3a5ba7222).
