@@ -1,0 +1,2 @@
+# 265 source count, strong wrapper of order43
+Original square-sum core has H265, P13672. Choose k32; cyclic strong wrapper W=57582626524595 intrinsically decodes original count265. For input1 source4505 gives k64 and W29366607822791173755885715. Source digits peeled via v2. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/cb23a591a4f75aa12f54ed6222a5b95953d1f2a0).
