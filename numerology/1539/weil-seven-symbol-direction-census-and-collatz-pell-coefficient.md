@@ -1,0 +1,3 @@
+# 1539
+
+[Peer seven-symbol equality classification](https://github.com/eliottcassidy2000/math/commit/aac8016d2d8e0c19e8b41fe7ae9e9a6ee9de35d6): 1539 sorted primitive direction representatives in the bounded cofactor enumeration. Independent [Collatz square-exit result](https://github.com/eliottcassidy2000/math/blob/2b763af2d1537a725c1279b5696af967ca0fc983/research/collatz-ordinary-square-exit-separation-and-cycle-budget.md): a genuine odd itinerary with valuation word (8,1,1,1,4) yields co-root equation 33152u²−1539t²=96084 and a Pell continuation. Both retain named directions until exact arithmetic verification; numerical coincidence, not an implication between signed code reliability and Collatz descent.
