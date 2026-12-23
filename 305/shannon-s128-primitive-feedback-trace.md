@@ -1,0 +1,3 @@
+# 305: exceptional Tribonacci marked trace
+
+The S128 unit gain 56/103 has primitive generator η=(λ+103c)/103²=−30−47α−56α² in the least-residue Bezout chart, α³=α²+α+1. Its minimal polynomial is η³+305η²−273η+61. Thus 305 is the negative trace, and also the next continued-fraction partial quotient at the exceptional convergent 103/56, as documented in the archived S127–128. This is an exact calculation in the named chart (trace shifts by three under η↦η+1), not a general identity for arbitrary continued fractions. The normalized chart also exposes the old 47 coordinate. At the other gain 1/2 the analogous polynomial is x³−7x²+5x−1, literally the old signed triple. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/5aef84cba4c989a7c6871f1ff1567b9b3b368399).
