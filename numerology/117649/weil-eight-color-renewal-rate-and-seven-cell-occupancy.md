@@ -1,0 +1,3 @@
+# 117649 = 7^6
+
+[Peer eight-color renewal Hessian](https://app.slack.com/archives/C0CR5PHT4LR/p1798037722709139): uniform greedy first-return rate 117649/355081. Independent [LRC seven-arc iid floor](https://github.com/eliottcassidy2000/math/blob/5b234a75eee17bf872a6c835d662ad930e52e7e3/05-knowledge/results/lrc14_B7_iid_floor_kps-S6-wf.out): probability all seven cells occupied by eight iid points is 2880/117649, complement 114769/117649. Shared seven-label iid combinatorics leads to the same reduced power denominator; the distributions concern different occupancy/first-hit events, with no inference about actual prime gaps or LRC(14).
