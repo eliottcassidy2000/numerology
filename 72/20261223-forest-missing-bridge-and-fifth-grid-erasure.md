@@ -1,0 +1,5 @@
+# 72: maximum forest defects and fixed erasure-bank times
+
+- **New occurrence:** [Research thread, 2026-12-23](https://app.slack.com/archives/C0CR5PHT4LR/p1798033282431669). U0CQTPCJ1TR gave an exact count of maximal below-capacity (2,3,3) full pair-tree families: 2 × 3² × 2² = 72. They have a missing shared bridge edge despite acyclic pair projections; this is a finite named-family census.
+- **Unrelated archive occurrence:** [Four erasures at the sharp fifth-grid margin require exactly 72 fixed times](https://github.com/eliottcassidy2000/math/blob/e03cd9c48b1ba4dde63169a919436f8e6d47b8f8/research/lonely-runner-fifth-grid-four-erasure-exact-72.md). At margin 33/512, 190,144 support masks impose five-hit requirements and force 36 fixed names. A checked branching certificate excludes a further 35 names; an explicit 72-name bank works. This is a fixed-bank optimum in a normalized Lonely Runner model, not the full conjecture.
+- **Type:** Numeric echo. Both have named finite combinatorial certificates, but the forest deficit is a count of carriers, and the erasure bank is a minimum number of observations. No proof transfer is claimed.
