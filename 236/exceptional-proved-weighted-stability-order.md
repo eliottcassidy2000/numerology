@@ -1,0 +1,2 @@
+# 236: an additional exact stability order
+A 512-bin ordered-light-group certificate proves the sharp coefficient κ_n at n236 and every n≥238 (the preceding archive reached276). The tightest checked scalar margin is positive at n236, R118,Z35. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/chan-pak/s138-stability-n238-ordered-group-budget.md). Different from the degree57 Moore and tournament counts; this number specifies an order resolved by a finite analytic parameter comparison, not a graph census.
