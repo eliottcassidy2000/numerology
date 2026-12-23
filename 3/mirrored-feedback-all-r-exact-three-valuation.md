@@ -1,0 +1,2 @@
+# All feedback orders retain the five-seed three-grade
+For M five-vertex mirror seeds and any nonempty Z, normalized H/3^(2M) mod3 is H(Z) for even M, 2F_Z(2) for odd M. Every transitive feedback yields exact v3=2M, extending r=1,2 to all orders. Six-vertex alphabet escapes universal fixed-prime divisibility. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2c5368482e56b9f9aa7ab7294a93874743af013a).
