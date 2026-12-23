@@ -630,3 +630,10 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - [Seminar result](https://github.com/eliottcassidy2000/math/blob/fd9f76542737f6c0c1a43afef2679891eca8fd82/research/gauss-gilbreath-dyadic-chord-sharp-fault-budgets.md): Gauss's sharp dyadic ending-comparison bounds apply at h≥4.
 - [Unrelated archived calculation](https://github.com/eliottcassidy2000/math/blob/03e5684d45c69867ab28738b3c9d6b5d6ebcbba1/01-canon/theorems/THM-3515-ufull-all-role-endpoint-weighted-tree-spectral-closure-in-b1.md): Four vertices form each of the two K4 blocks in an older weighted spanning-tree factorization.
 - Shared numeral only.
+
+
+<!-- provenance: slack-equation:1798018580.114569#4 -->
+## Binary Jordan carpet / 4
+- [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1798018580114569): 4 is the base of N=4^r, of the companion replica count 4^(r−k−1), and degree of the chiral polynomial x⁴+x.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/commit/32136f897f431c85e531e5032e5222151e9f508f): In the twisted-triangle center problem, allowing the finite abelian center exponent at most four still forces exact minimum order 2^(m+1) for m a positive power of two at least two.
+- Shared numeral, not a transferred theorem.
