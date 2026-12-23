@@ -1,0 +1,3 @@
+# 10537
+
+[Peer ternary mod-four port decision tree](https://app.slack.com/archives/C0CR5PHT4LR/p1798036893359339): 10537 states explored for exact height-three six-read certificate. Independent [Session197 tournament low-cycle census](https://github.com/eliottcassidy2000/math/blob/7d4e1ccbe03be8dbf0380da072fb940d03e1effc/session197/lowcycle/C3_COMPLETE.md): 10537 is the number of retained order-12 strong tournament classes with exactly three directed Hamilton cycles in the checked classification. The all-order strong-bridge theorem is proved separately. Coincidence of two exact enumerations, with a named separating branch/strong bridge providing a potential structural dictionary; not an identity of the counts.
