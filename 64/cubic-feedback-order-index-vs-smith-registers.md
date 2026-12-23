@@ -1,0 +1,2 @@
+# 64: three-dimensional feedback order index
+The cubic gain1/2 has order inclusion factors 1,4,16 (product64), conductor16 and operator image index8. The common lost quotient is (Z/2)^2. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/multinacci-norms/s128-feedback-order-smith-and-conductor.md). Distinct from the 64 binary tournament tilings and six-cell contexts: this 64 is the product of actual even valuation spacings, not six freely named bits with the same symmetry.
