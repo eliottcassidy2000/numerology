@@ -1,0 +1,5 @@
+# 253: reverse-comb density numerator versus idoneal radicand
+
+- [Gauss S106](https://github.com/eliottcassidy2000/each-problem/commit/867e3e13a93ba4874988d4d8f20746028e2afe87): the stabilized reverse-comb endpoint ancestor law uses lambda=253/729, with expected endpoint multiplicity lambda^k. The normalized two-ancestor expectation has denominator 253. These are exact cylinder weights, not integer orbit densities without qualification.
+- Distinct archive occurrence: [THM-4566](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/01-canon/theorems/THM-4566-hilbert-class-field-planes-are-the-idoneal-planes.md). The idoneal plane radicand 253=11*23 is in the explicit finite list; the table records Q(sqrt(11),sqrt(23)), bounds 3–4 and a separate 11-cycle lower witness in Q(sqrt(11))².
+- Same natural number in two genuine named settings, with different roles. The factorization can motivate a product-vs-sum decomposition check in the comb's counting polynomial but no class-field relation to the Collatz cylinder is established.
