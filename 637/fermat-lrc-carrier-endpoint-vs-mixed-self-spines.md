@@ -1,0 +1,6 @@
+# 637 — two independent named boundaries
+
+* Euler's [mixed blue/black self-spines](https://github.com/eliottcassidy2000/each-problem/commit/da74238649afc6328612e77aee6ba39ae983888e): at order8 the H=637 tournament class has two blue and eight black self-flip spines, the only mixed class at that order.
+* Historical [THM-4287 endpoint637](https://github.com/eliottcassidy2000/math/blob/fa8dca2f961613ffec05f4b28769006e5f6cb951/01-canon/theorems/THM-4287-repaired-carrier-endpoint-637-descent.md): 8,996-mask LRC14 carrier closes all three rows (100,637),(294,637),(520,637); the repaired 9,006 carrier has 101 failures at 636. Typed union with a separate two-mask surgery removes35 rows. This is a finite sufficient-certificate boundary, not physical LRC14.
+
+The number 637=7²·13 labels a Hamilton count in the first and a speed-pair endpoint in the second. Both demonstrate that a scalar label misses marked response branches; there is no arithmetic or graph equivalence from the numerical equality. Prior numerology code search returned no occurrence of 637.
