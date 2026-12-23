@@ -1,0 +1,7 @@
+# 720: even gate receiver and period-720 covering wheel
+
+New occurrence: [S210 exact gate Smith factors](https://github.com/eliottcassidy2000/each-problem/commit/a679d5accb7b149a02b825040c97db20a588aa7f). Even parity e=2, index j=2 yields D_2=2!·3·5!=720, a real invariant factor of every gate observation lattice of dimension at least three. It is the first-live response at that coordinate; further depth cannot remove its modular divisibility.
+
+Independent historical occurrence: [math archive, period-720 third-target weighted exclusions](https://github.com/eliottcassidy2000/math/blob/874250d2c78e19b9f752033be66121b2b200cf5f/research/hadamard-obstinate-third-target-period720-both-weighted-exclusions.md). The period-240 old hole has three lifts in the period-720 wheel. The archived fixture proves at least 3 and 14 uncovered phases for its N−2 and N+4 targets even allowing every new listed period-720 prime. It is a specific weighted cover, not a general obstinate-triple exclusion.
+
+The overlap is the same integer 720, but the causes differ: factorial marked-shift content versus finite CRT clock lcm. The prior 720 README entries concern different sources (sixth differences, singular tournament count, continuous notch, heptagon owner count).
