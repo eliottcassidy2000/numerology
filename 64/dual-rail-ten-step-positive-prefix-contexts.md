@@ -1,0 +1,3 @@
+# 64: ten-step dual-rail Collatz contexts
+
+Exactly 64 binary words of length 10 have 3^a>2^j on every nonempty prefix. Two forced initial odds, then zero budgets 1,2,3 on nested blocks of sizes 3,6,8. Counts by odd weight 7,8,9,10 are 30,25,8,1. This is a mathematical occurrence independent of the size-five tournament's 64 tilings and Rule30's 64 contexts. Unlike raw six-bit addresses, these 64 states require seven fixed linear probes but six adaptive triple probes. [Proof](https://github.com/eliottcassidy2000/math/commit/a20d58060414f7fe446434721283eb7002af3835).
