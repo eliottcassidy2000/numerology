@@ -1,0 +1,4 @@
+# 650: aliquot excess-two solution / fourth squared-eigenvalue moment
+
+Peer S141's public result classifies σ(n)=2n+2 at τ(n)≤200; n=650 is the exceptional non-power-of-two times (2^(a+1)−3) solution in that scope. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/60dafe0fc7475f169b5260ddd2c9d3fbcbb0086e).
+Independent archived spectral example: the circulant order-seven tournament with difference set S={4,5,6} has H=175 and fourth power sum of the three nontrivial squared eigenvalue magnitudes 650. [Pinned output](https://github.com/eliottcassidy2000/math/blob/37d88672ea536139b1579c5cbeb1843fd76ecded/05-knowledge/results/h_eigenvalue_polynomial.out). Independently checked with integer adjacency A: tr((AAᵗ)^4)=7861 and (7861−3^8)/2=650. This is a moment value, not a divisor-sum solution; numerical echo only.
