@@ -1,0 +1,5 @@
+# 2520: interpolation tariff and attachment kernel
+
+- Peer cyclic-tripling finite-horizon result: for odd order, three tripling steps in an integer-polynomial wrapper require gap divisible by 2520. Source [peer proof](https://github.com/eliottcassidy2000/each-problem/commit/b14487ad4bd095f52ac1a1142f98322a1c833f3d). This is a necessary arithmetic tariff, not a tournament witness.
+- Independent historical archive occurrence: [Session 146 attachment-response carrier](https://github.com/eliottcassidy2000/math/blob/456da7b13ee122a8cfe2a5f9698d7d158c4e582b/00-navigation/S146.md) proves d(n)≤c(n)−2520 binom(n,10) for n≥10 by a named integer-kernel certificate. Exact dimensions for n≥11 remain open.
+- 2520=2³·3²·5·7; lcm(1,…,10)=2520. The first occurrence is a divisibility requirement from Newton differences, the second a linear dimension deficit multiplied by a subset count. Numerical echo, not a proved identification of mechanisms. A useful future test is to compare the primary decomposition of the interpolation quotient to the named kernel relations, without treating equal integer values as sufficient.
