@@ -33,3 +33,9 @@ Shared numeral only.
 - [Hadamard in the seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1797542840483709): 169 is the second start in the 7 mod 9 root, where it reads only the live sign of 19 at its right endpoint, matching the other endpoint role of start 133.
 - [Unrelated odometer group output](https://github.com/eliottcassidy2000/math/blob/795ad775e74b64bda13b8f2ffb7cdfef1b55d1ed/05-knowledge/results/lrc14_modular_odometer_heisenberg_bockstein_thm2788.out): at p=13 the carry-deformed group has 2,028 elements of order 169, unlike the Heisenberg group of the same cardinality.
 - Shared value only: a start index in a conditional sign model versus an element order in a finite group.
+
+## 169: signed pair-event tariff and Pell determinant
+<!-- provenance: slack-equation:1798051650.153159#169 -->
+- [Peer S284](https://app.slack.com/archives/C0CR5PHT4LR/p1798051650153159): 169 is the numerator of the sharp continuous-phase origin-fence bound 169δ/(392W).
+- [Unrelated historical Pell/cannonball bridge](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/07-reflections/lrc14-hurwitz-markov-pell-cannonball-codex-s243.md): P₇=169 in the exact determinant identity 29·169−70²=1, with 70² also the square-pyramidal sum through 24.
+- Shared numeral, not a claimed theorem connecting the sharp tariff to the Pell sequence.
