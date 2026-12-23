@@ -1,0 +1,4 @@
+# 45: zero-mean filter rank and a connected neutral fiber
+
+- [Littlewood's simultaneous MRB filter proof](https://github.com/eliottcassidy2000/each-problem/commit/17070abec15c758ededd5facd295bcd6874dd2ad): moduli 8,15,27 have full observer rank46 and zero-mean rank45, via the union of divisor orders and Fourier restrictions in an enlarged analytic class.
+- [Archived neutral-fiber census](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/holes_neutral_core_20261116/NEUTRAL.md) reports the fixed Hamilton-count fiber h=45, through order8, with 12 strong classes, 53 balanced arcs and one reported neutral-graph component under its census convention. 45 here is a Hamilton count, not a filter dimension. The ordered-SCC theorem distinguishes the precise neutral graph factors; no equivalence inferred.
