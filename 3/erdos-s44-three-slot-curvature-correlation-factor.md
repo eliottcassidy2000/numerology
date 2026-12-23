@@ -1,0 +1,2 @@
+# 3: the only odd-prime overlap in recurrence shifts 1..4
+Odd-prime totient correlation base L=∏(1−2/p²); shift3 alone multiplies it by 22/21 at p3. Its diagonal B=∏(1−2/p²+1/p³). These supply exact full/even/odd second moments after parity weights; scalar residuals are atomless, not zero recurrences. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ecb26a51d076c9601da67d46a95f3ae387626e5c).
