@@ -1,0 +1,3 @@
+# 26: first five-increment affine-depth collision
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/934ff879888eae5ee404152aea87f15e4297ef9a/abstract-dynamics/erdos-named-02325-s139-affine-word-response-and-sharp-depth-collision.md). With a=4, c=(0,3,1,0,1) and c'=(2,0,0,3,0), each b5, produce exactly (x+26)/16, past depth9 and future depth11. Distinct words yield the same entire affine map and same triangular area. Difference polynomial (z−1)^2(z−2)(z+1); b≤4 impossible at any a by split forests. Independent archive mechanism: [Prouhet binary-lane moment kernel](https://github.com/eliottcassidy2000/math/commit/9b93febcc2e903b8f0716c356c69be438cda078b), a different root-multiplicity constraint.
