@@ -1,0 +1,3 @@
+# 231=3·7·11: actual square-class families
+
+S119's original 8192 labelled square-invariant odd symbols reduce to exactly 1024 ordinary isomorphism classes by singleton gauge and squarefree cyclic CI. The character/nonlinear split is 512/512. The exact multiquadratic skew spectrum has 954 values as a class invariant: 884 isolated classes and 70 two-class fibers. A positive triple character versus its negative can be hidden when a named singleton coefficient vanishes. The counts are of this restricted family, not all 231-vertex tournaments. [Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/d60dff9954401b1a5f50a03efd38c0820d1f82ba).
