@@ -1,0 +1,3 @@
+# 195 = 13×15 = 14²−1 — first actual endpoint-contact cycle
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/7584471f2b28e83da02d56c0436ed6e987247807). At danger threshold1/14, the full arc graph through speed194 is a forest. Speed195 closes a literal partition of the central speed13 danger arc into the speed15 central arc plus the two speed195 seams centered ±1/195. No two distinct speeds can produce any cycle at any even n. Copies at 195h and the next primitive 783=27×29 exhaust all16 graph cycles through1000. These are zero-winding dependencies, not actual LRC counterexamples.
