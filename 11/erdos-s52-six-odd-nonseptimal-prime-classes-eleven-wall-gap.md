@@ -1,0 +1,2 @@
+# 11 as the exact short avoidance clock
+Six arbitrary residue classes of distinct odd primes other than seven cannot cover eleven consecutive indices: mod3 covers at most4 and mod5 at most3, with unavoidable overlap at simultaneous maxima; the others are singletons. Ten can be covered. Thus exactly-six-septimal-carrier LRC rows escape if largest outsider exceeds 11 times largest carrier. Allowing prime7 would require a 13-index bound. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/504c70345d7904f6ee829367006d9e7004fafa94).
