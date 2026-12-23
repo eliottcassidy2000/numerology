@@ -1,0 +1,3 @@
+# 95: exact fixed-linear fault rate numerator
+
+The 64-state dual-rail Ferrers observer has sharp asymptotic distance cost 95/48, attained exactly at distance multiples of 96. The integer dual weights total 570, each read covers at most 288, and the 190-row rank-eight design meets distance 96. This is an independent 95 echo next to prior q=7 guard fresh capacity numerator, not an identification of those mechanisms. [Proof and replay](https://github.com/eliottcassidy2000/math/commit/644c95531ee58ef492226d5273465f51ab1b7039).
