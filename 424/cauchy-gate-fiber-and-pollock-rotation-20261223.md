@@ -1,0 +1,5 @@
+# 424 — regular gate score fiber versus Pollock hexagonal rotation
+
+Peer occurrence: the regular order5 gate fiber has exactly 24 gated out of 424 total, see [S211 score-fiber proof](https://github.com/eliottcassidy2000/each-problem/commit/bf205fd51743c6893402346b6dbb31deb013795c1a) and [Lagrange's two-port binomial extension](https://github.com/eliottcassidy2000/math/blob/40b4847dc9904c102d57828ea976ff12732c9f5f/research/lagrange-regular-tournament-gate-two-port-binomial-law.md). 
+
+Independent historical occurrence: exact pair `(424,478)` is one of the three rotations `[[335,501],[424,478],[701,353]]` in the mixed-prime Pollock boundary proof at Q=865228; 424²+3·478²=865228. [Pinned mathematical file](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/research/cauchy-pollock-mixed-91-equality-scale-dichotomy.md). This separate historical source was not returned by numerology's exact filename search. The first is a count of score-realizations, the second a coordinate of a norm-preserving rotation, not a replay total. Numerical echo only; each marks a named exact interface.
