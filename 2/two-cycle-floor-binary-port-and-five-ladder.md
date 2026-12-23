@@ -1,0 +1,3 @@
+# 2: cycle return weight and two-cycle floor upper rungs
+
+A transitive interior with ports separated by one vertex contributes exactly2 to Hamiltonian-cycle multiplicity, while the marked transfer's R entry uses a3-power. TT3 with coincident ports multiplies common H=R by5 without changing cycle count. Thus f2 upper ladders are 23,41,69 times 5^j at n=6,7,8+3j, respectively. They reproduce all global known rungs through10; next explicit witnesses 345,575,1025,1725 (not global lower bounds). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b393f72c47a9bbc323a3a515d51ef699e01d34d8).
