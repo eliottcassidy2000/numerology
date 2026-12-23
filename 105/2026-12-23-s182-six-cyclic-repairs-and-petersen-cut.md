@@ -1,0 +1,5 @@
+# 105: an eight-module pair count and a separate cut tariff
+
+[New S182 extension](https://github.com/eliottcassidy2000/each-problem/commit/b8c11d38bda1a42bcc4453abdfb7abc353ad71cf): eight ordinal C3 modules require four reversals to destroy every order-three rotation. There are 7!!=105 perfect matching patterns, but exactly (4−1)!=6 give nonzero Hamilton count mod3: two yield residue1, four residue2. This refines the existing eight-mark pairing occurrences: the alternating gap cycle and Eulerian ascent sign distinguish the six.
+
+Independent archival occurrence: [Erdős23 pentagon/Petersen weighted-cut synthesis](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/erdos23_session_synthesis_20261130/PENTAGON.md) evaluates r/2−7r²/16 at r=7/8 to 105/1024 as an upper cut cost in its stated regime. Both distinguish a restricted cut/pair selection among broader possibilities, and the old cutoff uses eight in the denominator; no equality of the combinatorial distributions or implication follows from 105 alone.
