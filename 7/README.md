@@ -322,3 +322,10 @@ In the November tournament archive, seven is the number of vertices scanned: the
 - **Current occurrence:** In the Houghton marked-group construction, choose the cyclic wrap length m=T+7 after a machine halts at time T. The additive 7 starts the finite wrap in the range of complete symmetric groups. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/22d99bcd7bbc370b7a3c8728bd9cd0aec2d857be/research/riemann-houghton-halts-at-zero-sharp-marked-winding.md).
 - **Unrelated archive occurrence:** The n=3 member of the higher-exponent Belyi–Keller family has inverse-carrier degree n(n−1)+1=7, the first nonsolvable monodromy case in that family. The construction is not a Jacobian-conjecture counterexample. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/14ab1806f9a8ad62e9bddb70fab6b3e6b6d520e8/01-canon/theorems/THM-3576-higher-exponent-belyi-keller-collision-tower.md).
 - Shared numeral only; no proof transfers between the two results.
+
+## Eight-color renewal curvature / 7
+
+<!-- provenance: slack-equation:1798037722.709139#7 -->
+- **Current occurrence:** The biased F₂³ increment model has uniform probability 1/7 on the seven nonzero increments; the peer computes its exact first-return curvature. [Seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1798037722709139).
+- **Unrelated archive occurrence:** In the June even-graph metagraph census at order 7, the computation reports 196 induced chordless cycles of length 7. [Pinned computational output](https://github.com/eliottcassidy2000/math/blob/fd9a2256a3642ddeccea9bbd5edcad9509e5a6ea/05-knowledge/results/e7_odd_holes_apex7_kps.out) and [replay script](https://github.com/eliottcassidy2000/math/blob/fd9a2256a3642ddeccea9bbd5edcad9509e5a6ea/04-computation/e7_odd_holes_apex7_kps.py).
+- Shared numeral only; neither finite computation establishes prime independence.
