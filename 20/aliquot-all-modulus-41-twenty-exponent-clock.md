@@ -1,0 +1,3 @@
+# 20–41–42: a named dilation clock
+
+Earlier archive: σ(20)=42, 41=σ(20)-1, σ(820)=42²; 2 has order 20 modulo 41 (2^10≡-1, and no proper divisor of 20 has return 1). New exact theorem: 20 and 20·2^20 have identical residues s(nm) modulo 41 across all multipliers m, because the exponent clock of 2 has period 20 and all other local registers agree. Inserting 41, however, gives a changed capped valuation and distinguishes the observation immediately (22 versus 1 mod41). The equal divisor multiplier is not the same operation as the valuation-preserving exponent shift. [Complete quotient proof](https://github.com/eliottcassidy2000/each-problem/commit/fe206461528179cbb8b0513fa38a55c45f42b488).
