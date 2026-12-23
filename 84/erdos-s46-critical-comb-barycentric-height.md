@@ -1,0 +1,2 @@
+# 84 = 14*3*2
+The 14 boundary denominator, three simplex vertices and two-dimensional normal determinant bound give a joint radius 1/(84 sqrt(2) M^3). Covering radius of a primitive geodesic converts this into height 84 M^4. At M=7*57^42, the exponent 714 in the previous 57-height bound falls to 168. This is an arithmetic derivation, not a claim that all appearances of 84 are equivalent. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/0241deb736d83e0539a632b11f7512392b7a6f18).
