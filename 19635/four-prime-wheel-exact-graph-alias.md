@@ -1,0 +1,2 @@
+# 19635 = 11·35·51 = 15·17·77
+Exactly the directed-edge component count of two distinct four-prime unit wheels, smallest prime3. Their total vertices 44928 and singletons5658 agree. A marked step13 changes only the first graph's edge count to21420. Isomorphism of unlabeled graphs does not identify arithmetic bank. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c3db4a4b68c5ecc0421837d0d144ce4d2e011d1c).
