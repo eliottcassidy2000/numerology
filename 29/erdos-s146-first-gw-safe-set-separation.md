@@ -1,0 +1,3 @@
+# 29: first separating clock under the 14-runner tight wall
+
+The AP and Goddyn-Wong unshifted safe sets coincide above threshold 2/29; at 2/29 the additional GW closed points are 12/29 and 17/29. Below that level its first exclusive area opens with slope 29/60. The reverse AP-exclusive ceiling is 1/17, approached at 5/17 and 12/17, with area opening 17/84. The 48-order Farey fence includes all crossings and equality endpoint limits, which is essential. [Exact proof](https://github.com/eliottcassidy2000/each-problem/blob/abe84e209ec4343208257d9d306adf9247b08d94/lonely-runner/erdos-named-02332-s146-sharp-runner-safe-set-reconstruction.md).
