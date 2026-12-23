@@ -1,0 +1,3 @@
+# 78557: exactly one deficient dyadic product
+
+Every denominator q=78557*2^k+1 is composite by the seven-prime cover {3,5,7,13,19,37,73}. Multiplying by a=2^k makes every product abundant except k=3: q=628457=73*8609, aq=5027656, deficiency 498212. No perfect product occurs. For k>=6 even one known covering divisor p<=73 gives 2a>p+1 and hence strict abundance. This number-theoretic bridge adds a complete signed-deficit classification to the existing cover, not a proof of minimum Sierpinski multiplier. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/02c62b076956635acaacfced8ef8c6083748360d/number-theory/erdos-named-02329-s143-farey-abundancy-primality-and-sierpinski-cutoff.md).
