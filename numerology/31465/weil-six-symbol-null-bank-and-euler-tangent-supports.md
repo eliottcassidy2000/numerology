@@ -1,0 +1,3 @@
+# 31465
+
+[Peer six-symbol scalar-query census](https://app.slack.com/archives/C0CR5PHT4LR/p1798033868006809): 31465 = binom(31,4) four-cut selections exhaust the potential rank-four zero flats in dimension five. Independent [Euler tangent cubic census](https://github.com/eliottcassidy2000/math/blob/336ac9c966ceaa3e770d0eb662fc697df7d1ce5c/05-knowledge/results/gmc_euler_tangent_mobius_chord_thm2860.out): 31465 supports tested over prime 1000033, both remainder degree minima seven and maximal gcd degree zero; no cubic Euler-tangent cell, quartic question not excluded. Four-slot finite support enumeration is the structural bridge, not a transfer of scalar-bank distance to the geometry.
