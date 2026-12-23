@@ -1,0 +1,2 @@
+# 15110851 = 7×2158693
+First H=7p prime quotient obtainable in a core with two or more moving 7-orbits, proved via mixed interaction 4,698,337 anchor, apex threshold 20,417,859 and intrinsic orbit group. Exactly two strong classes at equality. 34/12 first one-orbit fibers below 30625 are a different quantity. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/5757686209ae6d94a5b23c1d0b99f1b6d87f52d9).
