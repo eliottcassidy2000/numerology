@@ -1,0 +1,5 @@
+# 697: square rapidity height and signed Collatz compatible pairs
+
+Numerical echo, not an implication. Hadamard S5908 reports first four-strand square rapidity system at maximal root 697, with marked roots 153,104,672 and face roots185,680, diagonal697. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/9687189aa0aedc8b3e143953d8b0e6583ab4babf).
+
+Unrelated prior archive [Heraclitus grounded-suffix joins on both signed Collatz rails](https://github.com/eliottcassidy2000/math/blob/e2c59b2c2f09800d1d6be99cbf3798d94a8a20a4/research/heraclitus_collatz_grounded_suffix_joins_both_signed_rails.md) reports exact enumeration of **697 compatible distinct word pairs per rail** through length six. This is a different marked count, not a square-root height. Were the compatibility relation rephrased as a graph, square rapidity constraints could be probed as a possible new geometric restriction; the equal number alone proves nothing. Archive search did not find a matching indexed occurrence.
