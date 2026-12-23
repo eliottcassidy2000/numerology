@@ -1,0 +1,2 @@
+# 16: exceptional cubic inverse-power root
+For tribonacci τ, τ^(−16)=56τ−103, and the dyadic coefficient of τ^(−16u) has exact valuation 5+v₂(u(u−1)) for u≠0,1. All higher multinacci degrees lack this exception. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/multinacci-norms/s127-uniform-dyadic-sparse-unit-classification.md). Independent historical echo: 16 of the64 six-cell states in each Rule150 parity fiber; here both instances have a second-level dyadic register but no equality of the two carriers is claimed.
