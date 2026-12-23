@@ -1,0 +1,2 @@
+# 11 exceptional, but vector transitivity survives
+The mixed-prefix Q,B group mod11 has order240 and determinant subgroup10 (kernel24), not SL2 or PSL2. Both parity layers have all120 nonzero vector states. B^8 three trace-zero conjugate tangents determinant2 lift every depth. Its distinct solvable group splits from the perfect local groups at all other primes>=7. Compare S93's PSL2(11) Lucas reflection, not an identity of actions. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1643080f8ae0e73f1952c0e2a9033e289ada30f4).
