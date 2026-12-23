@@ -1,0 +1,2 @@
+# 4: two endpoints × two possible neighboring owners
+For disjoint exactly-one-miss LRC arcs, each component contributes two boundary incidences; at a physical location at most two owners meet. Thus squared jump budget B≤4V. The factor four is incidence multiplicity, not the four-card Hamilton switch count. The other use of two in the Fourier proof is the ± harmonic pair, already included in C_q. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/690b5de6f26645079702c00dd3f7d14d351e5ce0).
