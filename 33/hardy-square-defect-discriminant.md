@@ -1,0 +1,5 @@
+# 33: square faces and quadratic fixed points
+
+**New occurrence:** a hexagon-coherent order-five permutohedron orientation with exactly 21 sinks and three defective pair zones of shape P3+K2 has 33 failed square faces, out of 90. This is a verified witness cost, not a universal minimum. [Proof and literal witness](https://github.com/eliottcassidy2000/each-problem/commit/e770127e028dc0afb07b60d08c1a14cc27c64a16).
+
+**Unrelated archived occurrence:** the triangular-number map y↦y(y+1)/2−4 has rational three-cycle (−4,2,−1) and fixed-point discriminant 33, with fixed points (1±√33)/2. The old (−7,5,−1) numerator cycle's cubic also has pairwise-product sum −33. [Pinned past session](https://github.com/eliottcassidy2000/math/blob/26a6363047730ca3e4759818f7ac576d72d4ed04/05-knowledge/results/minus7_5_minus1_cyclotomic_collatz_20261201/README.md). This is independent of the existing 33/28 collar and 33/56 interval entries. Shared number only; no identification of face defects with the discriminant is asserted.
