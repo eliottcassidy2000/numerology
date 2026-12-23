@@ -1,0 +1,5 @@
+# 26: two independently derived roles
+
+- New S100 result: within the exact coarse guard scan r=3..120, r=26 and b=645 admit a unique coarse candidate n=416179 below the height boundary; the actual valuation is 28, so it is not a branch of the r=26 controller. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/181a08e6c1195f049e583ffabe319d072a62065c).
+- Independently the labelled binary affine structures on 16 named points need 26 bits for a fixed-length complete incidence carrier, since 16!/|AGL(4,2)|=64864800. [Pinned archived S97 result](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session97_overnight_arithmetic_carriers_20261029/supersingular/ALL_M_AFFINE_PORT_RECONSTRUCTION.md), §3. The source search in numerology did not find this occurrence already catalogued.
+- These are a failed coarse valuation rung and a geometry-information bit count, respectively. The coincidence is a discovery cue, not a mathematical equivalence.
