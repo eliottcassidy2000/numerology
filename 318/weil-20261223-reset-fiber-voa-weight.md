@@ -1,0 +1,3 @@
+# 318: reset compiler maximum / weight-19 module dimension
+Peer S186–188 reports maximum phase fiber 318 for the four-letter Collatz reset compiler through length14. [Public proof](https://github.com/eliottcassidy2000/each-problem/commit/ccba284ad4635cd5351c6aa58145a3ca7c9c27fa).
+The unrelated archived W3(3,8), central charge −23, singular-support computation reports dimL=318 at weight19 (dimV=718, dimI=400, arcHS=318, ker=0). [Pinned output](https://github.com/eliottcassidy2000/math/blob/37d88672ea536139b1579c5cbeb1843fd76ecded/04-computation/voa_singular_support/out/w3_3_8_D20.txt). This is finite module calculation, not a phase fiber, and the numeral alone supplies no theorem.
