@@ -1,0 +1,2 @@
+# 3/41,4/53,5/65=1/13
+For the 13-speed core obtained by removing12 from 1..13, J=5. Add w=12k: M=max(1/14,k/(12k+5)); otherwise M=1/12. Thus w36,48,60 have actual margins 3/41,4/53,1/13 respectively, correcting historical S55 values. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/47ebed7ac501b52bc526d026dc36f6ba4164981f).
