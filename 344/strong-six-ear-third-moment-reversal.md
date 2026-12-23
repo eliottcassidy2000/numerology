@@ -1,0 +1,2 @@
+# 344 (lex upper-triangle tournament code)
+Strong tournament order6, H43, every second-moment complementary contrast zero, but cubic sums −240 and36 at ranks1,2. This code is labeling-specific and not a numerical sequence law; it witnesses a genuinely higher-order obstruction and rank sign reversal. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/64c282a0078ada9a2b6afa5e6352a3e11cf08837).
