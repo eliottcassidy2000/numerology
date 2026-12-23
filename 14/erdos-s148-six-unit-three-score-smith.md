@@ -1,0 +1,3 @@
+# 14: six unit sites, three integral pressure margins
+
+Three reflection pairs leave three signed comparison margins, with Smith diagonal 1,2,2 and image common-parity triples. Under fixed six named AP binders, 120 residual signed-shell profiles give 108 transitive, five intrinsic cyclic, seven tie-dependent cyclic pressure classes; every profile admits primitive distinct loose lifts with unchanged binders. AP (0,0,0), GW (−2,2,0), near (−2,0,2). [Complete counts and proof](https://github.com/eliottcassidy2000/each-problem/blob/073ea8ed727d562be9b5bb7d34b1dddd8a0ae850/lonely-runner/erdos-named-02334-s148-apex-pressure-smith-and-tie-classes.md).
