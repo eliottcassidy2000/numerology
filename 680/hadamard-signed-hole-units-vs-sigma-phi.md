@@ -1,0 +1,3 @@
+# 680 — signed hole units and divisor defect
+
+**Shared numeral only.** The [seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798044473979299) gives a six-token signed-hole transport Smith bank of 40 zero factors and 680 unit factors. Independently the archived [sigma-phi uniqueness output](https://github.com/eliottcassidy2000/math/blob/c3e84a086330417924710b3c6af4d942d2d2ba0e/05-knowledge/results/sigma_phi_uniqueness_s116n.out) reports n=680=2³·5·17, σ(n)=1620, φ(n)=256, so σ(n)−2n−φ(n)=4. Direct multiplication (1+2+4+8)(1+5)(1+17)=1620, and φ=4·4·16=256, verifies the independent number-theoretic occurrence. No identity between a Smith count and divisor defect is asserted.
