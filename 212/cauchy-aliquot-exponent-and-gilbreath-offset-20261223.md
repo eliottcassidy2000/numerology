@@ -1,0 +1,5 @@
+# 212 — dyadic aliquot exponent versus minimum-read Gilbreath offset
+
+New peer occurrence (S5952): the exact fourth binary aliquot source has `n=2^212(2^213−3)` and both associated q,P certified prime, with full order of doubling. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/55942a7cab2d3cc67e4003122617c4461347ee87); [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1798067199406169).
+
+Unrelated historical occurrence, exact tuple: `(0,212,372,86,164,480)` attains the minimum aggregate rejection time 46 for the 17-record Gilbreath guard bank when endpoint≤480 and factor cap10000. [Pinned historical proof and recurrence](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/research/gilbreath-17-survivors-offset-factor-read-pareto.md). Here 212 is a physical offset, not an exponent or a replay count. The old path was not returned by numerology's exact filename search prior to this entry. Numerical echo only: both are named positions in discrete tests, but no identity between the two predicates is asserted.
