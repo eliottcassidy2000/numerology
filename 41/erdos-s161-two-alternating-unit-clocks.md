@@ -1,0 +1,3 @@
+# 41 — two ten-cycles, two lost directions
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/b38edd41340b430c99f7677aeb321f3261e01da2). In signed units mod41, doubling has two length-ten cycles, so the primitive danger projection maps h to h(r)+h(2r) after recovering the constant. Each cycle needs one named phase count. At31 the three cycles have length5, so alternating inversion works without extra reads. At27 the separate mechanism is three reduction fibers of size3 over mod9, with two lost offset directions. Compare [S136's odd composite shell doubling recursion](https://github.com/eliottcassidy2000/each-problem/commit/6b8b589cf06c773b22cc10d38dfabc0dacc4364b); physical phase period here controls inversion, not convergence or primality.
