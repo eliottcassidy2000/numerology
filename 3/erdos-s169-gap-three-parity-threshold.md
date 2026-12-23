@@ -1,0 +1,3 @@
+# 3 — carry exclusion radius threshold for parity obstruction
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/ce8f988aa767d268bca12f9b1dc34113ea07028c). At gap2, signed spaced-word count is six-periodic 1,0,−1,−1,0,1. For every gap d≥3, x^d−x^(d−1)+1 is not reciprocal, so its maximum root modulus exceeds1 and parity imbalance grows exponentially along a subsequence (relative imbalance still vanishes). The physical one-arc tournament-star walk cannot traverse every legal word by unit flips in such dimensions. This is an exact 2→3 change in additive address geometry, not a proof of Pollock or a statement about Moore degree.
