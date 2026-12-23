@@ -1,0 +1,5 @@
+# 143: physical pivot-factor slope and staircase tableau odd part
+
+- Hadamard [S5913](https://github.com/eliottcassidy2000/each-problem/blob/9e08ddd7083c5cb77d9e6c2035ff9b0a5699b729/chan-pak/hadamard-archive-5913-complete-pivot-factor-fork.md) reports the two-run one-pivot slope family, including the nonrepunit slope 143=11*13, with change of the constant from 1 to3 under the scoped factor fork.
+- New unrelated occurrence: [March 22 S164 staircase Young diagram output](https://github.com/eliottcassidy2000/math/blob/07e4006762f50ca625e7426fdb13d5f12dd97fc7/05-knowledge/results/staircase_deep_s164b.out), where k=5 staircase standard Young tableau count f^delta=292864=2^11*143. Thus its odd part is exactly 11*13. This is exact combinatorial counting, not a tournament Hamilton path count.
+- Both expose the same factor pair through different operations (marked factor rectangle versus staircase hooks). It may be worth testing how prime factors change under staircase extension and pivot shift, but this equality alone proves no transfer. Neither occurrence is in the existing 143 projector/Burnside, homology, Steiner, Pell, hub or Gilbreath cards.
