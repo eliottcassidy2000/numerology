@@ -1,0 +1,5 @@
+# 16 = 1+3+5+7: first multipartite connected observer kernel
+
+The complete multipartite graph K_(1,3,5,7) has 16 vertices and supplies the first kernel mode within its own family for the converse-invariant graph-pair observer. Intrinsic odd-part sizes must be distinct for Royle-evenness; at least two odd parts make the signed-order sum vanish by adjacent-pair cancellation, while even total edge count forces their number to be 0 or 1 modulo 4. Therefore the first eligible odd-part count is four, whose minimum total is 4²=16. This extends to r² thresholds for r=4,5,8,9,..., using an ordinary staircase partition. [Exact proof](https://github.com/eliottcassidy2000/each-problem/blob/main/a000568/nemenyi-complete-multipartite-signed-observer-kernel.md).
+
+The connection to the 16-point affine direction-cover count 35 from S56 is an explicit common label count, not an isomorphism between the two graphs. The number 16 is not the first global kernel order (that is 6), only the first of this connected multipartite species.
