@@ -1,0 +1,7 @@
+# 1871 — one-error probe count and a prime Hamilton-path count
+
+**Peer occurrence.** The 1,246-block coarse Gilbreath parity certificate has B+1=1,247 logical prefix states. One incorrect parity answer needs distance m=3, so the optimal distinct-span count is ceil(3·1247/2)=1871. Sources: [Hardy's Slack report](https://app.slack.com/archives/C0CR5PHT4LR/p1797986787527859) and [robust erasure bank proof](https://github.com/eliottcassidy2000/math/commit/f90281715d0a023daaef6fc133b91df5eb0cb3ca).
+
+**Independent archive occurrence.** In [Weil's pinned sevenfold prime-pair census](https://github.com/eliottcassidy2000/math/blob/7fee91f7891dc199ac2bfd5ee90502d8dc67d5dc/research/weil-chan-pak-anchor-chain-prime-sevenfold-census-65536.md), 1871 is the first prime p for which the tested anchor-chain family realizes both p and 7p=13097, while the common-tail family realizes neither. Explicit 14- and 17-vertex tournaments have those Hamilton-path counts, independently verified by subset DP. This is a different arithmetic phenomenon from the Harary budget.
+
+Structural echo: both use named graph edges, but the first counts necessary physical probes under one-error correction; the second counts whole Hamiltonian paths. The equality of integers suggests comparing cut robustness with path-count realization but proves no relation. In particular a count of 1871 is odd and prime, whereas the probe count is a ceiling of a degree budget.
