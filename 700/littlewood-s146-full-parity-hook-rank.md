@@ -1,0 +1,3 @@
+# 700 — full-parity four-pair observer rank
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/8bb646e33ca165d8f4f9fe15d34358a825c34b49) gives 700 = C(8,4) C(6,3)/2 =70×20/2: balanced endpoint Fourier characters times hook-matrix-coefficient rank, restricted to one parity class. The 840-column full-parity block loses140 directions. This is distinct from [the existing 700 signed gcd cases and certificate denominator](slack-1797179163062769.md). The common integer is a numerical echo; signed determinant/minor content is a possible structural comparison but no identity between the two enumerations is established.
