@@ -1,0 +1,5 @@
+# 96: two unrelated asymptotic coefficients
+
+In S309 the odd-order even-graph Smith dual has R_E−2/m~12/(n m³)~96/n⁷, because two singleton stars contribute leading inverse capacity 6/n each and m~n²/2. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/tournament-metagraph/euclid-s309-even-graph-smith-next-order.md).
+
+In the earlier Klein S313 figurate archive, the Fibonacci quartic truncation grows as d⁴/96, where 96=2²·4! comes from the two dimer-run denominator factors and pole of order5. [Archived proof](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/03-artifacts/drafts/vandermonde-tail-polygonal-polyhedral-2026-07-15-S313.md), [all-skew extension](https://github.com/eliottcassidy2000/each-problem/blob/main/figurate-numbers/euclid-klein-s313-vandermonde-run-cap-transition.md). 96 is a numerical echo, not a mathematical identity connecting the networks. One coefficient is inverse presentation capacity; the other is a lattice-volume count.
