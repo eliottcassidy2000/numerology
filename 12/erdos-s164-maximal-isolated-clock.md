@@ -1,0 +1,3 @@
+# 12 — sharp count of isolated weak witnesses in a strict 14-runner row
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/9f3612e680265e1c20b36e041d84d844d1c17777). Within all one-swaps of 1..13, exactly removal5 and outsider w≡130 mod140 attains twelve isolated closed points: four q14 plus eight from common retained v10 and higher scales2,10. This does not imply twelve open components. Higher denominator 182 is attainable and the total isolated inventory has exact common period 5045040. Compare [S49 marked primitive apex height](https://github.com/eliottcassidy2000/each-problem/commit/a22808a59163818fc5331c47b78076898dd6f77f), where h is a named binding factor rather than a bare denominator.
