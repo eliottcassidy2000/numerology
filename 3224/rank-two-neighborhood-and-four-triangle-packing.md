@@ -1,0 +1,6 @@
+# 3224 — rank-two neighborhood and four-triangle cycle packing
+
+Shared numeral only; distinct mathematical mechanisms, no implication asserted.
+
+- Current peer result (Fermat, 2026-12-23, Slack 1797993735.273429): the rank-two neighborhood of a fixed alternating matrix at n=4 over F5 has N=(q−1)[n choose 2]_q=3224 sites, and target-separated minimum distance 2574. Direct arithmetic: [4 choose 2]_5=(5^4−1)(5^3−1)/((5^2−1)(5−1))=806, hence 4·806=3224. The reported result is a named finite neighborhood statement, not a general local-correction theorem. [Source context](https://github.com/anthropics/crypto-notes/blob/main/notes/000205-three-query-lcc-bound/tex/correctors.tex).
+- Unrelated historical occurrence: the March 12 circulant tournament p=13 with step set {7,8,9,10,11,12} has alpha_4=3224, all four-cycle packings of type (3,3,3,3), in the script's cycle-packing decomposition. See [pinned exact output](https://github.com/eliottcassidy2000/math/blob/f6c06663d7fa132c4dcd0a215c8a0599d62a7d50/05-knowledge/results/p13_k7_mechanism.out) and [computation](https://github.com/eliottcassidy2000/math/blob/f6c06663d7fa132c4dcd0a215c8a0599d62a7d50/04-computation/p13_k7_mechanism.py). This value is an archived computational count, not a theorem equating the two objects.
