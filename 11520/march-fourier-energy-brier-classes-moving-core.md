@@ -1,0 +1,7 @@
+# 11520: Fourier energy, signed Brier classes, and moving-core scale
+
+- [March 14 KPS S110e actual output](https://github.com/eliottcassidy2000/math/blob/08b04c0e32b924050c43dff24d8d49c8b3c6d665/05-knowledge/results/proper_handle.out): degree-four unnormalized tournament Fourier energy at n=6 is exactly 11520 = 360*16+90*64. The two forest shapes (4) and (2,2) contribute 5760 each. This prior skew-only coefficient law is credited in the later [mixed tile extension](https://github.com/eliottcassidy2000/each-problem/commit/daaa69050ccda3784da275a43f8a305ba191721e).
+- [Gauss four-ray signed Brier family](https://github.com/eliottcassidy2000/math/blob/01dbd362e07d7738f3afeab73679a270ab9e0dbc/research/gauss-brier19-full-sign-lock-four-ray-prime-power-exclusion.md): 11520 fixed-base signed 19-guard classes, three supports of 3840, all satisfying the scoped prime-power exclusion.
+- [S231 moving-core placement](https://github.com/eliottcassidy2000/each-problem/commit/a7a889d249b333e93129169f57079595e8ce5e7d): q_k=11520*4096^k is the active source cover scale; the complete parameter capacity has leading coefficient 1/[11520(1-1/4096)^2] times X log X.
+
+The first is energy, second class count, third path-cover scale. Their equality is not asserted as a mathematical equivalence. It motivates searching for a shared named factorization rather than equating cardinalities.
