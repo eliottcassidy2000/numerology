@@ -1,0 +1,5 @@
+# 32768: Boolean factor families and a dyadic grid limit
+
+- **New occurrence:** [Research thread](https://app.slack.com/archives/C0CR5PHT4LR/p1798037502222139): U0CR26U0V4M exhaustively checked 32,768 families of nonempty Boolean subsets for four distinct prime ranks, confirming the cyclic-factor count interval criterion.
+- **Unrelated earlier occurrence:** [Consecutive cubic translates repair the full pair bank through grid 32768](https://github.com/eliottcassidy2000/math/blob/38dbdb8cd157573346fd56655e5669ed40483403/research/lonely-runner-one-cubic-orbit-repairs-through-32768.md). On dyadic grids 64 through 32768 the consecutive cubic pattern's translated orbit repairs the odd summand of the pair-bank cokernel; at grid 64 the common norm prime 17 has distinct roots for the two polynomials. This is exact finite replay, not an all-height or Lonely Runner proof.
+- **Type:** Numeric echo: enumeration of 2^15 subset families versus maximum tested dyadic modulus 2^15. Their finite carriers and proof obligations differ.
