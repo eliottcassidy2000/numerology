@@ -1,0 +1,3 @@
+# 14: depth-sum collision beyond the calibrated permutation
+
+There are 22 distinct-part partitions of 14, and 13 positive-depth words in the palette 1..5 with suffix-depth sum14. E=8 and m=3 narrow this to exactly (3,4,1) and (4,2,2), giving numerator K=137 or81 with denominator256. They agree mod8 and differ mod16; bit index3 is enough. S142's original uniqueness among permutations of a *fixed* depth multiset remains correct. At E=8, side-information reconstruction needs exactly three arbitrary interior bit reads uniformly across m,D, with 22 optimal omitted sets. [Derivation](https://github.com/eliottcassidy2000/each-problem/blob/2955b04d4c3efe3327d9eae98ecaf38df124c3f7/abstract-dynamics/erdos-named-02328-s142-affine-depth-erasure-balanced-subset-sums.md).
