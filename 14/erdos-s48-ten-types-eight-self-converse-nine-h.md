@@ -1,0 +1,2 @@
+# 14 = 2*7: 128 resolutions → 10 types → 9 converse pairs/classes
+Seven independent diameter bits, rotation classes = (2^7+6*2)/14=10; eight self-converse, one converse pair. All ten have 112 directed triangles and identical transitive-subset polynomial 1+7x(2+x)(1+x)^6. Nine distinct Hamilton path counts. The 7-point strict selected atlas is exactly the winner-shore type read. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c6009182970aa23cf2058e3b13b390ba5bea67aa).
