@@ -1,0 +1,2 @@
+# 32: dyadic capacity seam
+Every row A=17,…,32 of the C5-substitution capacity has least period 32, all starting at B=1; row32 has sharp value F(32,32)=3125=5^5 and a finite upper cutoff 99. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/ramsey-c5-capacity/s122-exact-rows-9-to-32.md). Independent square-sum archive echo: 32 is the first size admitting a Hamiltonian square-sum cycle, while S69's weak one-old-edge repair first occurs 72→73. These are different graph constraints; the shared number is an index, not a claimed equality of mechanisms.
