@@ -1,0 +1,5 @@
+# 103: cubic feedback and finite-place precision
+
+- Historical exact identity: β^(-16)=56β−103, with β the root of X³−X²−X−1. Positive norm-unit pair (103,56); next continued-fraction coefficient 305. [S127 source](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session127_gsma_norm_collapse_20261031/README.md).
+- At rational feedback gain56/103, the multiplier is −103β^17. Its image lattice after t steps is exactly 103^t Z³, and in the 103-adic coefficient sup norm its contraction is precisely 103^(−t). Real principal mode expands, both complex conjugate modes contract. [New clock theorem](https://github.com/eliottcassidy2000/each-problem/commit/fdd0e091d65d34b8456ea35e29f220df998c7959).
+- The Lucas difference 103−56=47 is distinct from the local precision clock. The integral generated order index 103^6 is not the one-step image index 103^3. These are proved identities in a common marked field, not numerical equivalence to the unrelated prime-sandwich sequence {101,103,107,109}.
