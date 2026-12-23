@@ -1,0 +1,2 @@
+# 999
+All odd counts 3..999 except7 and21 occur via adaptive C3-root insertions; exact 497 positive witnesses, 38349 surviving intrinsic tree nodes, 399805 child tests. Minimum root-block number at 999 is4, witness [0,3,3,5,5,5,5,3,3]. This is not the decimal 998001 construction or global infinite coverage. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/936b65ee466bbe627c27e052a3978351c725f635).
