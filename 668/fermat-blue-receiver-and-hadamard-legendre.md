@@ -1,0 +1,7 @@
+# 668: three independent markers
+
+1. Hadamard S5956 reports 668 anti-reflective tournament boards checked for its [blue-loop odd-cycle receiver](https://github.com/eliottcassidy2000/each-problem/commit/4b80606e6232accfb6a5b197a4e4602f833789bb). This is a finite audit population, not a dimension or extremum.
+2. Historical [THM-3393](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/01-canon/theorems/THM-3393-hadamard-order-668-explicit-certificate.md) gives a normalized 668×668 Hadamard matrix with HH^T=668I, exact pair-distance 334 on 222,778 row pairs. It uses a bordered four-block difference-family construction of block length166. Here 668=4(166+1).
+3. Historical [length-333 Legendre-pair scan](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/.scratch/openprob_raid_20260728/psd_scan.py) has nonzero-frequency PSD cap 2·333+2=668, from the pair autocorrelation identity and nonnegative partner spectrum. The Hadamard certificate bypassed rather than solved this Legendre-pair route.
+
+**Distinction.** The two design numbers are related by alternative construction targets, but the blue-receiver audit population is unrelated. A count of tested boards cannot supply a sign matrix or spectral bound. No inference of universal Hadamard, Chan–Pak or design existence from equality of numbers.
