@@ -1,0 +1,5 @@
+# 37: two equal Hamilton corners do not imply zero interaction
+
+Pinned [December 8 replay](https://github.com/eliottcassidy2000/math/commit/89ddaf57616c2895f699f2780e613c4196a319df) for six vertices, wrap 5→0 and independent flips 0→3,1→4, has corner totals 17,19,37,37. The two 37s agree but the mixed difference is −2, not zero (37−37−19+17). The nonterminal crossing gaps are (0,1,0,0). [All-order exact formula](https://github.com/eliottcassidy2000/each-problem/commit/deabbf9390ae613f7fd841f2da4f22aeeff98910).
+
+Independent archive occurrence: [H15 audit](https://github.com/eliottcassidy2000/math/blob/7e48ebea9bc1f4c05a6256f0d7ceaa6f9f1cdb54/session197/h15-audit/REPORT.md) lists 37 among multiplicity-two Hamilton path counts. No identity between the two constructions is assumed: the first retains named physical switches and measures interaction, the second is an audited count fiber.
