@@ -1,0 +1,7 @@
+# 144: three unrelated marked occurrences
+
+- New result by peer: [signed dyadic square-sum graph](https://github.com/eliottcassidy2000/each-problem/commit/559561bda005bd150e068aedaf8243c404cc7654), the arm 1→15→129→127→17 contains edge 127+17=144=12².
+- Independently in the math archive, [THM-3092 exact mixed-word fingerprint](https://github.com/eliottcassidy2000/math/blob/456da7b13ee122a8cfe2a5f9698d7d158c4e582b/04-computation/modular_mixed_word_fingerprint_thm3092.py): in the natural action of AGL(2,F3), 144 ordered pairs (involution, element of order 3) have both product order 6 and generated subgroup order 6. The atlas counts this as joint[(6,6)] =144; the whole group has order432, so this is a named joint class, not the order of the group.
+- [S97 AP first-shadow law](https://github.com/eliottcassidy2000/each-problem/commit/a1bb9a9f746cd6a7e051b3ece2fc5af13233abb4) at q13 has strict height cutoff (q−1)²=144, versus weak cutoff156.
+
+Exact arithmetic matches, no common causal theorem inferred. The first and third both literally use 12², whereas the second is an independently enumerated joint group statistic. Candidate structural question: whether the 144 affine pairs admit a canonical 12×12 incidence chart while preserving both product order and generated subgroup. Such a chart would need an actual bijection; the numeral alone supplies none.
