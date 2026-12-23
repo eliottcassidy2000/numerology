@@ -1,0 +1,2 @@
+# Six-site boundary: three ears meet pairwise, not globally
+Of the 14 hexagon triangulations, 8 have pairwise intersecting triangular faces: six fans and two alternating central triangles with three ears. Only the latter have empty global vertex intersection. Pentagons have five complete-conflict fills, all fans. The sixth site permits both disjoint triangles and the non-Helly central case. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c98499ca0984f4af51520f4c7e94d8051f78dfb5).
