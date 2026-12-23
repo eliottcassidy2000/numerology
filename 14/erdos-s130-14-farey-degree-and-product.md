@@ -1,0 +1,3 @@
+# 14, 13, 12, 5: exact Farey mutation rail
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/8eaa8f7dedf8a5ad83ac7e0bc7023a0d5fba2334/lonely-runner/erdos-named-02316-s130-homogeneous-farey-mutation-classification.md). On 13-runner single-replacement family 12→12k, k≥6, J=5, M=k/(12k+5)>1/13, but raw excess/product is <1/13, with the power proxies also wrong. The exact homogeneous degree-two score is e²/(pq). Discriminant 25 in 12k²−125k+325 gives roots5,65/12. The number 5 here is an exact least unit threshold, not a claim about Fermat primes; repeated-prime factorization and Farey residue classes give the structural reason.
