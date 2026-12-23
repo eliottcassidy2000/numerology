@@ -1,0 +1,2 @@
+# 42: connectivity exceptions to the scalar seam floor
+Exactly42 of288 unordered endpoint residue/cycle-size-residue cases need four extra even seams beyond the archived scalar relaxation. Of668 actual optimal cycle-edge cuts, 78 meet a corrected case (all at N84). [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/square-sum-paths/s131-connected-endpoint-seam-budget.md). Separate aliquot echo: σ(20)=42; the shared integer is not a claimed mechanism equality. The genuinely comparable feature is that a scalar invariant omits an actual named connection.
