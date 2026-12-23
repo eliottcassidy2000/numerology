@@ -1,0 +1,2 @@
+# 14: seven actual maximal denominator obligations
+Every q≤14 divides some number in8..14, so there are seven fundamental divisibility constraints, not thirteen independent ones. Their canonical lcm-cover minimax ladder begins360360,910,143. With 13 runners at least six can be redundant arithmetically, even though their geometric danger teeth are not redundant. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b9b338b4a6981c451e6ce4097156af868cb1d63d).
