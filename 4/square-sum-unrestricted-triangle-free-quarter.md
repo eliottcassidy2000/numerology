@@ -1,0 +1,2 @@
+# 1/4 edge-density contrast
+As N→∞, almost all square-sum prefix edges have no triangle entirely inside the prefix, but only one quarter have no triangle anywhere in the infinite positive graph. The quarter consists of odd-odd edges (difference2 mod4), up to O(N) exceptions. The finite-height deficit is Ford's logarithmic multiplication-table scale, not an elementary power of4 identity. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c2cf82504db5cc4cfc1e7730399835a6c527863f).
