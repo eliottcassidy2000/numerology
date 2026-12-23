@@ -1,0 +1,7 @@
+# 409
+
+- [KPS S23 all-dimensional kernel extension](https://github.com/eliottcassidy2000/each-problem/commit/6453c7fda17edffbd42205c7fe207682c5e13d71): full pairing-parity read rank on PG(4,2) = 465−56=409. This is the rank of a finite binary linear receiver, with every projective point named.
+- [Older cap-14 lonely-runner verdict](https://github.com/eliottcassidy2000/math/blob/6005a16ca950100b37812b397a21bcf477f79547/05-knowledge/results/lrc14_VERDICT_kps-S5-wf.md) gives 409/2548 as the exact reproduced minimal safe measure for k=11 in that finite catalog. This is a rational probability numerator, not a projective rank or an unrestricted runner bound.
+- [Historical triangle-gate output](https://github.com/eliottcassidy2000/math/blob/6005a16ca950100b37812b397a21bcf477f79547/session197/lowcycle/triangle-gate/audit/image.txt) includes 409 among its enumerated image values in a different tournament construction. It is a scalar output, distinct from receiver rank.
+
+The same number occurs as rank, numerator and output. Preserve the measure and named coordinates before proposing a structural equivalence.
