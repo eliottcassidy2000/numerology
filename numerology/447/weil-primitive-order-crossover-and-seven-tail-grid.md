@@ -1,0 +1,3 @@
+# 447
+
+[Peer primitive extreme-ray cutoff](https://app.slack.com/archives/C0CR5PHT4LR/p1798033988148509): 447 words is the first permanent threshold at which the largest primitive mass among orders belongs uniquely to order five. Independent [September grid result](https://github.com/eliottcassidy2000/math/blob/336ac9c966ceaa3e770d0eb662fc697df7d1ce5c/05-knowledge/results/third_20260906_grid.md): 447 is the sharp abstract seven-tail gcd-cap excess at residue five mod seven, with attaining row 89,82,90,75,83,68,76; this is also the bound on E in a hypothetical strict failure. Coincidence of two exact finite maxima, not an implication for LRC(14). The shared structure is a finite maximizing profile becoming a stable cutoff under a uniform tail bound.
