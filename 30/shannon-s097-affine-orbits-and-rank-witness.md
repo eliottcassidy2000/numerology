@@ -1,0 +1,4 @@
+# 30: two different S97 registers
+
+* New exact occurrence: at cyclic branch length 127, the 512 reciprocal choices have exactly 30 affine-normalizer orbits (28+1+1). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/cb73fa313f880ccb23dc32073006a122cfeedf35).
+* Independent archive occurrence: the selected elliptic curve snapshot 273 has 30 rational points certified independent by local character rows. [Pinned source](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session97_overnight_arithmetic_carriers_20261029/ranks/README.md). A rank lower bound is not an orbit count. Both are named-register certificates but no equality of mechanisms or arithmetic inference is claimed.
