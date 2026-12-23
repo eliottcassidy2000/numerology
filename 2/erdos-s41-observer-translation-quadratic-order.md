@@ -1,0 +1,2 @@
+# Quadratic observer correction
+Moving all speeds by c yields leading correction of order c^-2 instead of the naive inverse first power because signed jumps sum to zero at every shared boundary event. The second Bernoulli polynomial and actual slope labels specify the coefficient. For AP13 metric-average safety 8599/67914 versus anchored zero. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6d43cbedf59d916d070527401c3296abcb79cc83).
