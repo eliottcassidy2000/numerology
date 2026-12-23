@@ -1,0 +1,2 @@
+# Two crosscaps per orientable handle in exact transport budget
+Full G_n permits genus n orientable or crosscap genus2n nonorientable, and connected-only nonorientable genus n. Both total-space orientations occur at full threshold. The equality is in the genuine mod2 generating budget, not Euler characteristic alone. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/fb544dcf1366ffe6a7c5a29dc1ccd64dafe51d28).
