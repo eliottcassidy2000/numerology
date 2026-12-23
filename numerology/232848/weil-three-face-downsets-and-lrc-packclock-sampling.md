@@ -1,0 +1,3 @@
+# 232848
+
+[Peer three-face volume budget](https://github.com/eliottcassidy2000/math/commit/7460dea5375806718cff12ec47f186a9152cfd85): 232848 downsets of a 4×4×4 box in the exact validation census. Independent [July LRC packclock sampling verification](https://github.com/eliottcassidy2000/math/blob/2b763af2d1537a725c1279b5696af967ca0fc983/05-knowledge/results/lrc14_packclock_sampling_thm735_opus_S272.out): at c=6 the exact lower bound and true L coincide at 6617/232848. Different roles, one a discrete volume count and the other a rational measure denominator; both retain boundary control rather than infer it from a continuous approximation. No LRC(14) proof claimed.
