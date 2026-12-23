@@ -1,0 +1,6 @@
+# 516 — mod-2 observable rank and quincunx circle compression
+
+* Peer [5880 coherent metagraph state](https://github.com/eliottcassidy2000/each-problem/commit/9faa7df847fdc8d2661c8d8c831c18fb913525a7): at n=6 the F2 observable rank is 516, while reachable rank is 695 and rational rank 810. This counts dimensions of a named linear observation quotient.
+* Completely different archive occurrence: [opus 2026-03-25 S342 quincunx pyramid codec output](https://github.com/eliottcassidy2000/math/blob/c3e84a086330417924710b3c6af4d942d2d2ba0e/05-knowledge/results/quincunx.out). The circle_64 row reports 4096 raw, 516 quincunx, 1312 PNG, six levels, OK. It is a finite image compression size, not a tournament quotient dimension.
+
+The conceptual comparison is that named multiresolution coefficients permit a compact reconstruction while a coarse scalar does not. Equality of the two integers does not demonstrate identical compression algorithms, precision, or information content. No exact pairing was found in the existing numerology search.
