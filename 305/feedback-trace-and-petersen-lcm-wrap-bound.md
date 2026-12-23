@@ -1,0 +1,7 @@
+# 305: marked feedback trace and independent Petersen wrap budget
+
+Shannon [S128](https://github.com/eliottcassidy2000/each-problem/commit/5aef84cba4c989a7c6871f1ff1567b9b3b368399) computes primitive polynomial x³+305x²−273x+61 for the named 56/103 feedback chart; 305 is the negative trace and exceptional partial quotient in that chart. The trace is chart-dependent; the existing numerical echo is credited.
+
+New independent archive occurrence: [LCM balanced Petersen square](https://github.com/eliottcassidy2000/math/blob/a8e4b400c4284cd3a87c3b4e60d12d5e1e195d68/research/collatz-petersen-lcm-balanced-square-304-305.md). A calibrated literal edge-support construction has a 305-wrap minus-rail upper bound, using endpoint coefficients with minimum 298 and factor placement bounds 300,303: 300*303/298=305+10/298 <306. The plus rail needs at most 304. These are construction upper bounds, not sharp minima. LCM support selection precedes balanced factor placement.
+
+A useful joint lens is the distinction between choosing a discrete marked support and minimizing its numerical height within the chart. No equation asserting equality of the trace and the wrap construction is claimed. The wrap occurrence is distinct from the prior 305 Bernoulli/derivative, cubic-modulus, Paley-boundary and phase-spectral entries.
