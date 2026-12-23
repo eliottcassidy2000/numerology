@@ -1,0 +1,6 @@
+# 294: binary context rank count and elliptic square-sum cusp estimate
+
+- In a balanced six-exterior-vertex minimal module context, the cross-shore matrix is 3×3 binary. Exactly 294 of its 512 matrices have rank two, so each needs exactly one cross-arc reversal to detect the first binary digit. Count = (7·6)^2/(3·2)=294. [New each-problem proof](https://github.com/eliottcassidy2000/each-problem/blob/bd9b8b99c18cd413fd3b8632a38dcdda449d690a/chan-pak/2026-12-23-s136-random-minimal-context-rank-and-repair.md).
+- Independently, the square-sum prescribed elliptic contact cusp proof bounds its period-shift integral by alpha(K)>3500/3009>341/294>C_0 for delta<=1/1000. Here 294 is a denominator in a rational lower-bound comparison, not a matrix count. [Pinned archive source, equation (11)](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/square_sum_contact_cusp_lower_bound_20261019.md).
+
+No structural equivalence follows from the shared integer. The first source does not bound elliptic periods; the second does not count binary ranks.
