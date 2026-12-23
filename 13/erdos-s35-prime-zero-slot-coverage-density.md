@@ -1,0 +1,2 @@
+# 13: automatic zero-slot density
+With 13 independent speed residues sampled over F_p, at least one zero occurs with probability 1−(1−1/p)^13~13/p and covers all reduced numerators. At p=101 this is already .121337; conditional nonzero covering has a separate O(1/p) bound. The 13 here is the number of runner slots, not a claim about 13-dimensional geometry. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b6b68b41e1a422daafab8266245f7037f108839c).
