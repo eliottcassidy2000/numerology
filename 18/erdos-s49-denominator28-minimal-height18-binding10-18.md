@@ -1,0 +1,2 @@
+# 14,28,18,10 and 5+9
+The first nontrivial local 1/14 shell has clock 28, min height18, binders10 and18. Four reduced phases, 1365 rows each, 2366 distinct rows after reflection/intersection; every global M>=1/12. At scale h>=2 height9h, binders5h,9h: the closest antipodal units to seven. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a22808a59163818fc5331c47b78076898dd6f77f).
