@@ -1,0 +1,6 @@
+# 4100: naive Artin overlap and random grayscale compression
+
+- [Hadamard S5942](https://github.com/eliottcassidy2000/each-problem/commit/4b3026bad9ab3283767bc86575f9abfbe707c883): the naive paired fixed-line index at real quadratic discriminant41 is 4100, but reducing the positive integral form gives the minimal overlap41. Exact scoped arithmetic-lattice assertion.
+- [Kind-Pasteur March25 S6 compression experiment](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/tic_experiments.out): the random grayscale sample yields compressed size4100 under each of raster, transpose, antidiagonal, diagonal and ring scans, with raw zlib also4100. This is an experimental byte-count record, not a universal entropy theorem.
+
+A common abstract contrast is reduction of a redundant observer versus a data source that supplies no exploitable ordering: the arithmetic case has a twentyfold-plus structural saving, while the random sample has none. Numerical equality does not transfer either theorem or the unit action.
