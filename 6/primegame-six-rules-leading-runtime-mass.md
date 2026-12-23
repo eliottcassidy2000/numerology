@@ -1,0 +1,3 @@
+# Six high-mass PRIMEGAME rules
+
+The first eleven shared fractions are not equiprobable. Exact trial accounting proves A,B,D,E,F,G each have limiting step frequency 1/6, all remaining fractions have zero limiting mass. This is unrelated to the six state-register count of the same machine: the six fractions do not coincide with those state registers. Nor is it a proof of an adjacency bijection to the six arc slots in a size-four tournament. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/abe79729629093afd14e7d2146e7a20a3e32f2de). The named clock, not equal sixes, is the mathematical result.
