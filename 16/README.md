@@ -259,3 +259,12 @@ The March five-vertex tournament path formula has constant summand 120/16 before
 - In [Riemann’s escape proof](https://app.slack.com/archives/C0CR5PHT4LR/p1797812573831829), 16 is the start of the interval (16,17) where a constant dyadic escape coefficient would force an impossible negative CDF slope.
 - In the [unrelated FCC tournament-sheet census](https://github.com/eliottcassidy2000/math/blob/a95c1d52c5c09698a646d68eb0a8dc1f0b4098ba/research/littlewood-fcc-parity-tournament-translation-budget.md), exactly 16 of the 64 labeled four-vertex tournaments give discrepancy triple (4,4,4) under the three translations. They are a directed triangle plus a universal source or sink.
 - Shared numeral only: an interval endpoint and a count of perfectly balanced orientations.
+
+
+## Fourth normalized tournament bit / independent Erdős–Straus residue
+
+<!-- provenance: slack-equation:1798044033.286209#16 -->
+
+- [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798044033286209) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/f62b4eac25516ef4fd3cad481caad5764a9502e2): 16 is the modulus in the normalized fourth-bit selector \(B_{2^a}\equiv8\pmod{16}\) for Mersenne primality.
+- Unrelated archived occurrence: the March 16 Erdős–Straus base-42 proof for \(p\equiv13\pmod{24}\) observes \(p+3\equiv16\pmod{24}\), making \((p+3)/4\) even and providing the small prime factor in the Egyptian-fraction identity. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/07-reflections/base42-erdos-straus.md).
+- Shared numeral only; the two modular calculations do not prove one another.
