@@ -1,0 +1,2 @@
+# 5: equal-clock unit predecessor supply
+The archived five ordinary steps admit two increasing unit children. The extension uses this physical macro clock to give a typical-route 2^(r/2) exponent in any polynomial-growth planar lattice; the five micro-edges need not be mutually disjoint. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/main/collatz/s140-typical-exponential-stretch-and-crowding.md). Distinct from the five Platonic solids and five Fermat primes: 5 here is a certified inverse-time block length.
