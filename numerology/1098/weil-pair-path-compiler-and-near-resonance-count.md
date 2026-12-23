@@ -1,0 +1,3 @@
+# 1098
+
+[Peer pair-path parity compiler](https://github.com/eliottcassidy2000/math/commit/15f3b689f5a6e4ce2617502e72b3dae2978a39ba): 1098 labeled host graphs through five sites in verification. Independent [LRC14 additive-energy/near-resonance experiment](https://github.com/eliottcassidy2000/math/blob/5c18484a0cba03b2e7b470ea4f70ab937d364fc3/05-knowledge/results/lrc14_R_kissing_kps_S97.out): 1098 is the near-resonance kissing count for the seven-structured family under support at most three and coefficient magnitude at most four. Marked local collision counts play different roles, no inferred relation between the two counts or general LRC claim.
