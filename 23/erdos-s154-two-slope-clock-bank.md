@@ -1,0 +1,3 @@
+# 23: universal bounded-core two-slope clock bank
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/d15dd9c18162d5efe4401c421fcbd33656a57a95/lonely-runner/erdos-named-02339-s154-two-slope-23-clock-conductor.md). The same 23 slow denominators as the equal-slope theorem suffice for two arbitrary coprime slopes. Gap seam bG1+aG2>1 removes 36,306,105 of 36,365,550 finite core/split/slope tests, then q<=14 cycle-cover costs leave only two profiles, repaired by units mod7. The large slope sums>=92 follow from gap >=1/91. Coefficient 322=14*23, and 2093=7*23*13; these are explicit sufficient conductor constants, not minimal ones.
