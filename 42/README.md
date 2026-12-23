@@ -84,3 +84,8 @@
 <!-- provenance: slack-equation:1797834270.475859#42 -->
 - Shannon's width-21, weight-10 overlap graph has two 21-cycles, accounting for **42** states. [Seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797834270475859) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/49eb839968cb523a0a9aea76f10e49cfb79531bc/research/shannon-gilbreath-sparse-overlap-uniform-width-and-two-21-cycles.md).
 - Independently, the complete graph on seven vertices offers **42** ordered arcs before one chooses a direction for each of its 21 edges. These are labeled ordered vertex pairs, not 42 tournaments or 42 time states. [Archived arc count](https://github.com/eliottcassidy2000/math/blob/7323e45efe03c69589f6aee797c1fe19bd01fbce/04-computation/seven_21_42_70_s90ck.py).
+
+## Complete affine group and Moore radius-two shell (2026-12-23)
+
+- The flat (2,3,6) Eisenstein quotient at either prime ideal above 7 is the centerless complete group AGL₁(F₇), of order **42**: 7 translations × 6 rotations. [Hadamard S5920 proof](https://github.com/eliottcassidy2000/each-problem/commit/8e53b031ee23980beebf3c7cb3ef76ed8ee2dd2d). The two marked conjugate ideals are different charts of abstractly isomorphic groups; inversion switches charts, not an internal automorphism.
+- Independently the Hoffman–Singleton graph degree-seven root has second shell **42**=2(1+5)+5(2+4). [Pinned Moore transport archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/moore_50_two_dimensional_transport_20261208/README.md). This is a count of rooted two-step endpoints with a different structural meaning. Neither numerical equality constructs a Moore graph nor identifies divisor sum 42 with an affine group.
