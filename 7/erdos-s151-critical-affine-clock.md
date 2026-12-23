@@ -1,0 +1,3 @@
+# Seven as exact critical affine cover
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/04f9960f3eb166c737807f2dc97d5cd259bc0eb7/lonely-runner/erdos-named-02337-s151-critical-affine-cover-endpoint-register.md). At threshold1/14, seven fast bad families each length1/7 can cover only at a finite list of rational slow phases, with exact gcd endpoint contacts. Equal slopes and complete normalized offset residues give 6d exceptional clocks (d common difference gcd). Unequal slopes (1,1,2,2,2,2,2) with offsets (0,7,11,9,7,5,3) tile exactly at1/14. Eight shifts already cover a whole neighborhood near1/8. This is a local sharp threshold, not an unrestricted LRC proof.
