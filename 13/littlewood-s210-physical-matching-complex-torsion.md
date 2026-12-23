@@ -1,0 +1,3 @@
+# 13 = 2·7−1: a physical projective carrier with 3-torsion
+
+[Exact construction and integer boundary certificate](https://github.com/eliottcassidy2000/each-problem/commit/d235c64e8b1f738b7bf38ac27bb4d7504a6f7dfb). Seven shared names and six private star names yield a 13-vertex tournament whose cycle-packing complex retracts onto the matching complex of K7. H1 of that complex is Z/3, certified by boundary ranks 85 over F2 and 84 over F3 and an exact determinant3 minor. Absolute-coordinate retraction carries the direct summand integrally to the projective cycle carrier. Compare the older S209 order14 H15/H27 layer: 13 here is a literal topology realization size, not a Fermat-primality cutoff or proof of a relationship with the order14 strata.
