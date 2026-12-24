@@ -1,0 +1,2 @@
+# 13 — symmetric Legendre phase
+Degree-six small-arc clock gains ±j^6/13; unlike Paley(11), negation preserves the character. In the historical [dense-core transversal lemma](https://github.com/eliottcassidy2000/math/commit/ffdba01e2f7d5ef246ad00c9e171d6a09650c0a3), {1,...,6} is a full ±transversal mod13, while large covering speeds kill band primes including 13. Here prime13 instead admits a symmetric sign phase. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/24a93dada86242f2ef68c56ba825f9e8e2f328f3).
