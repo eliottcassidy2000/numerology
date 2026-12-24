@@ -1,0 +1,3 @@
+## 63
+Exact occurrence: 63 triples (q,r,B) for q=3..8, 1<=r<=min(B,floor(q/2)), B<=q-1 exhaustively check the sharp work and cycle maximum. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4ff9be8c150173954c89f6289851c18d649100e5).
+Shared numeral only: 63=2^6−1=3²·7, the sixth Mersenne-form value and a previously studied modular Chan–Pak clock. The enumeration count is not a proof linking these constructions.
