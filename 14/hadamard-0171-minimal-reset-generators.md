@@ -1,0 +1,2 @@
+# 14
+Two minimal rank-one O/Z/J reset words of length14 outside the earlier simple reset family yield strong order16 counts8275=25·331 and8299=193·43. Primitive image ratios25/7 and193/55 rule out all old word rewrites. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/fa5a3823e70eaf8ce1f4b77f3f1fd8c8dd11a7f9)
