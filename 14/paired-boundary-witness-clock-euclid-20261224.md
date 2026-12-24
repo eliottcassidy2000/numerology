@@ -1,0 +1,5 @@
+# 14: paired threshold boundary witnesses and a numerical echo
+
+[Transfer 282](https://github.com/eliottcassidy2000/each-problem/commit/82306ed2acd08b83f18c64deea6e45d942f5b3ba), [Transfer 283](https://github.com/eliottcassidy2000/each-problem/commit/a85993c99e0e42c1be0b52ca52bd0ea46a9e6061), [Transfer 284](https://github.com/eliottcassidy2000/each-problem/commit/cf6d8c49002c6673b70be366f81652b8da0c9f4d).
+
+At threshold 1/14 every isolated runner witness has reduced denominator 14d with d dividing the actual two oppositely tight speeds. In the canonical 1..13 packet the safe set consists exactly of the six reduced fractions p/14, and grid count is 6 iff 14 divides the modulus. This is literal arithmetic, not a positive measure assertion. Independently the Heawood graph has 14 vertices (incidence graph of the seven points and seven lines of the Fano plane); that is a numerical echo, not an identification with the runner phase carrier. The pair criterion extends to any 1/h and isolates the h-primary agreement of the two speeds. The separate total-variation census threshold is not a witness denominator constraint.
