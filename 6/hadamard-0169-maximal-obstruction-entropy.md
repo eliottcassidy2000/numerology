@@ -1,0 +1,2 @@
+# 6
+At k=2 the maximal minimal min-outdegree core has 6 vertices; 2160 labelled cores, five isomorphism types. General n=(k+1)(k+2)/2 reads the tight ownership structure and asymptotic log2 count (k³/2)(log2 k−1)+O(k² log k). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f9a227129e3fa2e3848f6bb56a81d5f496a94f87)
