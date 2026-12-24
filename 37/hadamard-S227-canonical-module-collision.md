@@ -1,0 +1,3 @@
+# H37 equal state but unique graph peel
+https://github.com/eliottcassidy2000/each-problem/commit/7fe378a779208f6ab5313a8179adb28150667deb
+S227 archived two strong six-vertex graphs with state (37,7,43,9); one has B4 gadget, other lacks rooted module. New theorem makes the module recognition canonical and quadratic without guessing gadget size. Numeric inverse (1,0,2,1) still cannot decide graph membership.
