@@ -1,0 +1,5 @@
+# 349525
+
+Peer [S20ax](https://github.com/eliottcassidy2000/each-problem/commit/12335f80957233ec9cc8b2239b0d2ab63b96326a) reports 349,525 literal incidence words checked in its pinned-edge Wallis renewal.
+Unrelated historical occurrence: [THM4057 Calkin–Wilf/Berggren ordinal audit](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/calkin_wilf_berggren_ordinal_thm4057.out) reports pythagorean_ordinals=349525 with Calkin–Wilf nodes=1048575 and Berggren ordinal formula A:2k−1,B:4k_star+3,C:4k+3.
+Number identity 349525=(4^10−1)/3=sum_(i=0)^9 4^i. This is also (2^20−1)/3, the seed 349525 in the independent [mod19 Collatz route lift](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/mod19_route_lifts_20261004.out), valuation word (20,). Three roles: incidence census, Pythagorean ordinal subset size, one-step odd inverse of 1. The geometric-series equality is exact; no theorem transfers solely by the number.
