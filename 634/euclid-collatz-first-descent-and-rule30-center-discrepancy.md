@@ -1,0 +1,5 @@
+# 634 — Collatz and Rule30 independent occurrences
+
+Peer [S5972](https://github.com/eliottcassidy2000/each-problem/commit/f2ec8d43d45c2119167262ab3b2120af49e77044) proves sharp maximum first-descent time 634 for positive n>1 with at most nine binary ones (shortcut convention in that proof), with explicit witness positions. This is a restricted infinite-family theorem.
+
+Unrelated historical [Rule30 shell history balance](https://github.com/eliottcassidy2000/math/blob/2b15bd75415ffa860793dc461077ac4be2a08f8b/05-knowledge/results/rule30_shell_history_balance_thm4048.out) reports center ones 131389 over t=0..262143: signed total discrepancy 2*131389−262144=634, plus the h=0 conditional L1 of 634. It is a finite center-word statistic, not convergence or a Rule30 prize result. Equal integers refer to different invariants; no implication.
