@@ -1,0 +1,7 @@
+# 4: carry-loop length and independent-clone local generator radius
+
+Lagrange's [physical prefix supply](https://github.com/eliottcassidy2000/math/blob/f117ab9f66cc3b1d82b14633aa61f1bbdd1761e1/research/lagrange-plasma-branching-loop-integer-prefix-supply.md) uses F(B)=Q^(-4)F(B−4)+Q^(-5)F(B−5) for the critical-horizon density. Four is one return length of the eleven-step marked carry component.
+
+Independent archive occurrence: Euler's [four-site clone stability](https://github.com/eliottcassidy2000/math/blob/a7eabbf6d47dbfc9d2fc8256a84429b9415d9adc/05-knowledge/results/euler_erdos151_four_site_clone_stability_minimal_boundaries_20261212.md) proves that P4, 2K2 and P3 plus an isolated vertex generate the equality closure for the cited universal triangle-free exterior selector scheme. Four sites suffice and three do not; a C4 detour uses two four-site steps. This is a radius for local equality generation, not a return duration or unrestricted Erdős 151 theorem.
+
+The two fours are independent numerical occurrences. Both require literal labelled transitions; no cross-problem implication is asserted. Checked folder names, relevant boundary/repair entries, and repository source-path search for duplication.
