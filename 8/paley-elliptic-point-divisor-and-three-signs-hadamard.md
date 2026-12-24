@@ -1,0 +1,2 @@
+# 8 — three signed arc tests
+Three independent-looking quadratic conditions give an exact product indicator /8, with cubic character sum recovering Legendre points. Historical [event-side probability floor](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-1266-from-kind-pasteur-2026-06-21-kps-2026-06-22-s31-witness-ev.md) is a distinct intersection-bound lens. Here the count is exact, not independence. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ff6cf9c73d59867d4f6d0be4c27db7b9d116bbd8).
