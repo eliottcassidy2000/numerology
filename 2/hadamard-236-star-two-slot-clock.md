@@ -1,0 +1,2 @@
+# 2: matching-one feedback gives genuine two-slot clock
+One crossing edge has no residual seam E, so full clone count is H(I)H(O)+2^m AB. A multi-edge star still has only two slots, but introduces exact even pair-gap correction. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a1e7a0150c110973523256c0f2eb93b4e8bfb6fe).
