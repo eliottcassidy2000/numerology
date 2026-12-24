@@ -1,0 +1,4 @@
+# 324: finite cut replay and first drift
+New occurrence: 324 exact cut-sum vs weighted interval DP comparisons, for L,R=0..8 and four maximum odd lengths (9²×4), [proof](https://github.com/eliottcassidy2000/each-problem/commit/df193139b49a6b296fdf181d6d86664da45d3a87).
+Unrelated pinned archive: first drift z1=324 selects 45 projected bodies in the LRC14 k=3 ray/status frontier; 2,346 states, one surviving residual before the next named direction is restored. [Archived replay](https://github.com/eliottcassidy2000/math/blob/7c376d5226d0b6eb859ac0cf5be3cb4376848e9d/04-computation/lrc14_j7_k3_z324_ray_status_frontier_thm2941.py).
+The numeral is not an invariant equality. The transferable mechanism is that a cut projection retains an exact rank when its triangular transforms are recoverable, but a projected denominator quotient can erase a unit direction. Test an interior mark before treating the scalar cut rank as identifying the physical structure.
