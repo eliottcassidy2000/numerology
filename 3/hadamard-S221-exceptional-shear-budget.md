@@ -1,0 +1,3 @@
+# The 3-primary shear defect
+https://github.com/eliottcassidy2000/each-problem/commit/09dced5a5a7f23a453cf9be7d2b5b380dee6abc5
+The matrix commutator yields U(-3/4), conjugation yields L(3), so 3 is the sole odd obstruction to arbitrary elementary motion. Powers4 repair all unit lifts of1 mod3, and the eight nonzero pairs mod3 form one orbit. This is a precise 3↔4 gluing in the crossing-matching tournament model, unrelated to claiming Collatz descent.
