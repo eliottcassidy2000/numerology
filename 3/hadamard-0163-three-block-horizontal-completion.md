@@ -1,0 +1,3 @@
+# 3: equal vertex weight cures the commutator-only failure
+Three weight-three blocks A³,CA,AC give horizontal moves numerators 3r+4 and −3 over denominator8. Their gcd is a unit modulo every odd m, including 3, where the original commutator alone vanishes. This is a literal paired modular compiler, not the missing integer gap closure.
+https://github.com/eliottcassidy2000/each-problem/commit/63229b9b5f5159ee08e1448f4ad8b49a08ae569c
