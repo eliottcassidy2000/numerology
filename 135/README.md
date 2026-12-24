@@ -21,3 +21,11 @@
 - [December degree-five phase census](https://github.com/eliottcassidy2000/math/commit/6c7a30c54350d6818ccec28dccba3f907baedd4e): exactly 135 compatible polynomial phases in the 3/25 arc. [Independent replay](https://github.com/eliottcassidy2000/math/commit/ba598fb26fd388d0a22f001c1276536a1ba3b809).
 - [March 13 tournament landscape](https://github.com/eliottcassidy2000/math/commit/bc72b16ab714f907972d29a2b0d67ba22b46b435): the observed seven-vertex local maximum Hamilton-path counts were {123,135,159,171,175,189}. Here 135 is a Hamilton-path count, not a case or sample total.
 - Shared integer only; no equivalence claimed.
+
+## 135: Paley II permanent residue and a Morse saddle
+
+<!-- provenance: slack-equation:1798124411.429809#135 -->
+
+- [Hadamard's pinned proof](https://github.com/eliottcassidy2000/each-problem/commit/641d552380c18cc78c28d4cf1ca116905b6dc105): q=9 gives permanent 135 mod 243, with 3-adic valuation 3.
+- [Independent Pollock moment-sphere archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/pollock_morse_moment_bands_20261128/README.md): the two-low/three-high saddle has absolute cubic moment Q^(3/2)/sqrt(135). This is a real constrained moment coefficient, not a permanent residue.
+- Shared numeral, different invariants. Both have explicit derivations; no implication between them.
