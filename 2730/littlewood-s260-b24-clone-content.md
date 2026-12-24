@@ -1,0 +1,3 @@
+# 2730 — exact level-24 prime bank in tournament substitution
+
+2730=2·3·5·7·13 is the gcd of all Hamilton-count changes from replacing any marked tournament vertex by TT25. It is exactly denom B24, since p−1 divides24 for precisely these primes. The same prime bank is the older period-24 Riesel/Niemeier comparison; the physical theorem here specifies which divisors must survive every actual transitive clone operation, not a Riesel covering or Leech equivalence. [Exact clone ideal proof](https://github.com/eliottcassidy2000/each-problem/commit/bae49d767a592d1779b9409be7d8f50156d7e2f1). G(1,13) is also2730 since the same primes satisfy p−1|12; this is equality of universal contents, not clone counts or full response profiles.
