@@ -1,0 +1,7 @@
+# 432
+
+- Weil's [integral rotation law](https://github.com/eliottcassidy2000/each-problem/commit/19ced3d5b230ba544950c1b987b4185e4ce7be), in the 3×3 periodic deleted-path bank, gives critical group C16 × C144 × C432. The 432 is an invariant-factor order, 3²·3·16, not a count of witnesses.
+- Hardy [S290](https://github.com/eliottcassidy2000/each-problem/commit/23297cd4cbf904bdf4a394c5040d86d869e93784) independently included q=−432 in exact modular binomial/Catalan inverse controls; this is a signed numerical test parameter, not a Smith factor.
+- Historical [S66 scale-sixteen exact CRT referee output](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/.scratch/codex-S66-c16/c16_py.out#L12-L16) reports feasible-owner/context histogram 0:2006, 1:432, 2:102. Here 432 counts contexts with exactly one feasible owner in a finite algebraic CRT census, distinct from either group order or parameter.
+
+The existing 432 README already records a walk audit count and an unrelated VOA dimension; these entries add different source-pinned occurrences. Equal arithmetic labels are not a proof transfer; the critical group requires its named graph incidence lattice, and the CRT histogram requires its literal context grammar.
