@@ -1,0 +1,2 @@
+# 14: 21 double-hole inventories, 210 unordered squares
+H={7,…,13} has one strict chain 8→12. Across the 210 distinct unordered pairs of size-two hole inventories, 200 squares open both direct-cross gates, 10 exactly one, none neither, irrespective of global M. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/62715d7046ae90194cdfb7dc514ebd2d892c1806/lonely-runner/erdos-named-02387-s201-two-level-divisor-haar-square.md)
