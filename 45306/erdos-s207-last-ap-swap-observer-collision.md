@@ -1,0 +1,2 @@
+# 45306: last exact topology/stalk collision in AP13 swaps
+Drops4 and10, same tail45306, 549 folded strict components, identical longest length 6/(7·45306). Only drop10 gives direct q10. The analytic potential height ceiling 2018016/31 shrinks to 45306 by exact census. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/e1db47f41e03325e8857f2dddbea447958415c21/lonely-runner/erdos-named-02393-s207-exact-stalk-collision-ceiling.md)
