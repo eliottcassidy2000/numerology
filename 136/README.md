@@ -22,3 +22,10 @@
 - **Unrelated archive occurrence:** 136 bounded signed Collatz parameter proposals are authenticated by a separate guard. [Pinned source](https://github.com/eliottcassidy2000/math/blob/853c2e16af08ea18fada1beda302bab9ec4eabcc/05-knowledge/results/collatz_guard_cover_defects_20261007e.md).
 
 Shared numeral only; no theorem connecting the occurrences is claimed.
+
+## Mixed transport cycle rank and independent Smith matroids
+
+- [Gauss's marked Cayley–Dickson tower](https://github.com/eliottcassidy2000/each-problem/commit/ffed9c2127e75128a9db06085e2af59e42ca3e0f) specifies cycle-rank budget 136: it accommodates the full left or two-sided group through n=68, but the marked newest-direction mixed group through n=134. [Slack equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798078476767389).
+- [THM-4080 independent confluent two-jet Smith partition audit](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/01-canon/theorems/THM-4080-confluent-two-jet-single-scale-smith-partition.md) checks exactly 136 residual matroids alongside 1,896 witness minors and 948 quadratic-range rows. This is a count of audit objects, not a cycle rank. Shared numeral only; no implication between the group budget and audit census.
+
+<!-- provenance: slack-equation:1798078476.767389#136 -->
