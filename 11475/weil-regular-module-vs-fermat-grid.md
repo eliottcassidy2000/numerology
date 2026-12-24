@@ -1,0 +1,5 @@
+# 11475 in two independent geometric mechanisms
+
+Peer Kaczynski [KPS S17](https://github.com/eliottcassidy2000/each-problem/commit/cf6ce74ab97eb2845fff7a6b94be0bcd45054bbd) derives H=(h+q)²+2h² for C3[R5,R5,1], h=15,q=90. Therefore H=105²+450=11475 at order11, arc connectivity3. This is an exact physical Hamilton count.
+
+Independent historical [Fermat Thue–Morse grid](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/thue_morse_fermat_lonely_grid_20261127/README.md) reports maximum least circular distance for 16 consecutive dyadic speeds on grid modulo65537 equal to 11475/65537, with one winning orbit of32 labels. Its numerator is (4−1)(16−1)(256−1)=3·15·255=11475 (read signed Thue–Morse polynomial at2), with full integer scan in replay.out. This is a different object from the Hamilton path count. Numerology echo: both use 15, but the distinct factorizations 105²+450 and 3·15·255 do not establish a bijection; seek a physical transport if useful.
