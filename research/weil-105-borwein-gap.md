@@ -1,0 +1,2 @@
+# 105 in the Bernoulli prime knot bank
+At vSC(12) with primes 2,3,5,7,13, denominator 2730, the minimum physical gap is 2/105 and occurs four times. [Exact calculation](https://github.com/eliottcassidy2000/each-problem/commit/82b596441015be5ec4e12b32d6cb97373bbcfb7f).
