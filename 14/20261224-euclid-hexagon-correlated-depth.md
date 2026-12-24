@@ -1,0 +1,5 @@
+# 14 — one threshold, two correlated outlier marks
+
+[Mediant hexagon](https://github.com/eliottcassidy2000/each-problem/commit/fcfaa1e8d62f9b30dc4c407335c5ed0092d0d653), [one outlier](https://github.com/eliottcassidy2000/each-problem/commit/9b00eccdb6898bcc18cc0269cdc092c8f8c0cb24), [two outliers](https://github.com/eliottcassidy2000/each-problem/commit/1ba2f184946062ce1abd561c6b26b44794d050fa).
+
+At threshold 1/14, two outliers in ratio 1:2 have exact counts 0,1,2 with mass (11,2,1)/14 in the fast common-factor limit, not independent Bernoulli(1/7) marks. The 14 is the actual phase denominator here. Separately 14 is the number of vertices in the point-line incidence graph of the Fano plane (7 points and 7 lines), and is twice the order-seven regular tournament size; these numerical echoes do not imply equivalence of the geometric or dynamical constructions.
