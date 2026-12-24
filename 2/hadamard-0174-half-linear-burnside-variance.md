@@ -1,0 +1,2 @@
+# 1/2
+In the q=1 odd-cycle Burnside ensemble normalized pair-gcd squared variance tends to1/2 times n, while mean drift is log³ n/(6π²). The coprime odd double sum 1/(uv(u+v)) is exactly1. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/bb174913bdbfb4267c1e9af1debab533f3be31bd)
