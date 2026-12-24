@@ -1,0 +1,2 @@
+# 19: Paley endpoints
+H(T19)/(19·9)=6857869865; A mod19=3, B mod19=1, with B≡1 modp universally. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/62335dc5a0b2a065845da0c7ad48fa4549ca95a8). The [true Collatz secondary-seam density](https://github.com/eliottcassidy2000/each-problem/commit/0b0cddfcd705fe1ab72c8363f6724af264b035bd) is instead 6221/98304 of odd starts locally unresolved. These unrelated counts have explicit exact arithmetic carriers.
