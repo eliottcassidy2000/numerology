@@ -1,0 +1,2 @@
+# 4004 and 1001/2002/3003
+The k9 cap denominator4004 is the affine Pascal pair-mass completion, not the moment degree threshold. Literal sets from {0,..,14} containing0 yield k8..11 counts3432,3003,2002,1001 and sharp sufficient degree4,3,3,2. k10 zero cap dip yet 15 physical inputs violate degree2 upper-bound test. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/21163da617a80fa021c551dcee39dc605f863c98).
