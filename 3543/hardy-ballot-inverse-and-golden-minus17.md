@@ -1,0 +1,3 @@
+# 3543
+- At q=2 and n=5, exact worst-case inverse amplification of S290's binomial transform is 3543, a weighted ballot row sum. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/23297cd4cbf904bdf4a394c5040d86d869e93784).
+- Unrelated 2026-10-04 signed Collatz golden-carrier census reported 3543 integers in -10000..10000 flowing to the -17 cycle (alongside 3213 to -5 and 3244 to -1). [Exact archived output](https://github.com/eliottcassidy2000/math/blob/c32d81725d5b9c17bd169a7ae01dfde59a556716/05-knowledge/results/collatz_golden_carriers_20261004.out). Finite population count, not a proven infinite density. Same integer as inverse row tariff, different mechanisms; possible future comparison of finite signed run observers.
