@@ -1,0 +1,3 @@
+# 82 = 58 + 2·12
+
+[Source S186](https://github.com/eliottcassidy2000/math/commit/e0231951079d85e3283f890323b2ae92b8fa20ba), [proof](https://github.com/eliottcassidy2000/each-problem/commit/54510d6ab98229d8f5462b12313ce3780f4f7244). Eleven defective Farey denominator pairs are impossible for a 13-speed no-strict LRC14 row, so any non-AP/GW closed cover must require ≥82 physical arcs (58 compulsory, at least 24 extra reflected repairs). This is a rigorously necessary fence, not demonstrated attainable. 861092 exact recursive nodes. Companion singleton rescue census: 241 of 2258 named unique-closed blocker times admit a same-component repair.
