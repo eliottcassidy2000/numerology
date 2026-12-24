@@ -1,0 +1,2 @@
+# 352
+Exactly352 distinct labelled five-vertex switching Hamilton functions:192 double fibres plus160 quadruple fibres. 384 regular-gauge and640 heavy/light-gauge labelled tournaments. Equality of full functions iff equality of A²; no nonconverse ordinary-class collision. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/5cc93bc9c1cb1ad01045b4dc31fbddb8df8d4d8a)
