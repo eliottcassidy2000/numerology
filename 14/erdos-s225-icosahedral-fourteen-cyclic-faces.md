@@ -1,0 +1,2 @@
+# Sharp 14 of 20 actual icosahedral faces
+Degree5 implies at least six noncyclic faces by parity-connectedness, not four by naive coverage. Exactly 3,240 optimal six-face deletion sets and 16,000 optimal primal-edge orientations. Degree4 octahedron permits all eight; degree3 tetrahedron exactly two of four. This is a geometric face count, not an all-triangle tournament maximum. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8e38e398221bdee9d46a0eb4abee555368ef4c02).
