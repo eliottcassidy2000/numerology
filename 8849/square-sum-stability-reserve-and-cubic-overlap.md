@@ -1,0 +1,5 @@
+# 8849 — an unrelated exact reserve
+
+Nemenyi's unique cubic overlap collision is [8849 at (4,3) and (7,1)](https://github.com/eliottcassidy2000/each-problem/commit/5d583af005d9571278c791d8b7b3337929e08820), already indexed in this folder. Independently, the November 2 square-sum stability audit records an exact order-ten maximum 9583/18432 and reserve **8849/18432**. The reserve is exactly 1 minus that maximum; the two graph-counting consumers checked 12,005,168 unlabelled graphs. [Pinned audit](https://github.com/eliottcassidy2000/math/blob/e839205abb8c66209b7273725ffae78f151e08e7/05-knowledge/results/square_sum_archive_stability_20261102/AUDIT.md).
+
+The first 8849 is a noninjective Hamilton-height count, the second a reduced numerator of an independent rational stability margin (gcd(8849,18432)=1). Both arise by exact subtraction of a contribution from a finite budget, but neither formula implies the other. This is an equation-level numerical echo, not a proof of a universal invariant.
