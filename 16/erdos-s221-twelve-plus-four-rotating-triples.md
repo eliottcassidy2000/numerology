@@ -1,0 +1,2 @@
+# 16=12+4 is a typed rotation split
+At n6 there are 928 unordered and 5504 ordered triple flags. (6×928−5504)/4=16 flags admit a triple rotation. Of these twelve cyclic modules contract to rooted size-four boards; four retain a nonuniform intercycle seam. This is distinct from the 12 self-converse size-six classes. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/24370e79efb308c0444663cf41db328591f9deaa).
