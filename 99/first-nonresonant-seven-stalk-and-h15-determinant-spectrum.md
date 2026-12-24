@@ -1,0 +1,5 @@
+# 99 — exact resonance cutoff and an independent determinant occurrence
+
+[Codex S67 and all-modulus aligned count](https://github.com/eliottcassidy2000/each-problem/commit/4f3e901df3f32f29e7b7c4c004714826209e4865): with seven distinct reduced magnitudes, q=99=14·7+1 is the first possible nonresonant zero-stalk modulus. For speeds 98,196,…,686, exactly two aligned multipliers occur at q=99, namely 1 and 98.
+
+Independent numerical occurrence: [archived knot/tournament bridge v2 spectrum](https://github.com/eliottcassidy2000/math/blob/513ed4bbdf3b2ba157f56816ec76daa4ca5a0e32/05-knowledge/results/knot_tournament_bridge_v2.out), n=5, H=15, second recorded q→det spectrum gives values {-2:-93,-1:0,0:3,1:6,2:99,3:732}. Thus at q=2 the recorded determinant is 99. This is an archived experimental observation in its own matrix convention, not a proof of any isomorphism or LRC relation; the label q in that spectrum is not the runner modulus.
