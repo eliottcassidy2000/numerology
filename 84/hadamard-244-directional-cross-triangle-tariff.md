@@ -1,0 +1,2 @@
+# 84: one forward cross arc contributes 42 odd C→A→B→C cycles
+Three run lengths 1..3 with odd sum have14 choices, C has3 starts; each cycle weighs2. Exact when forward support is star, larger matching supplies positive extra terms. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/12f59ead407d026f79076696668842509ec52f11).
