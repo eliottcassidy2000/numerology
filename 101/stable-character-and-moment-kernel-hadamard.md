@@ -1,0 +1,2 @@
+# 101 — stable decimal character orbit
+At p101, μ4 gives x^25 stable phases; second orbit is 9μ4. Degree17 frequencies possible but order≥4-equivariant phases below25 excluded. In the historical [triple-view atlas](https://github.com/eliottcassidy2000/math/commit/696dcf3deade04ee54b9f9c4947040ce6f1545e6) separate blue/black/combined views prevent a scalar from confusing distinct mechanisms; here three exclusive primary channels form the exact count plateau. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/af980ff54d1fd87895dee8c1f702e6e64f2ba8c9).
