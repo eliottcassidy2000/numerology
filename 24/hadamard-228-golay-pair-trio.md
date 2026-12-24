@@ -1,0 +1,2 @@
+# 24: twelve-pair bank, three four-pair blocks, two bits
+A genuine extended Golay code has 12 coordinate pairs for any pairing. At most two independent swaps preserve it; in the attaining bank the 3 nonzero masks of eight pairs omit three disjoint four-pair blocks. Explicit pairing and exhaustive masks verified. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1ade78fd9cb50c0d886eaf99d5521a8e03644e5f).
