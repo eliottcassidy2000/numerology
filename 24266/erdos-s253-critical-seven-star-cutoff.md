@@ -1,0 +1,2 @@
+# 24266
+The largest of eight exact finite first-outsider bounds: 11317,11717,12772,14967,20747,19279,24266,13203. It comes from the sixth star witness budget, an exact rational q=1 e=7 overlap minimum for the 91-core, not a primality coincidence. 120 is the chosen Dirichlet order, 16 the inner-danger denominator, 58 coprime pair addresses, 92800 integrals. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/785e87ce28f26bef333697b54bacd47f3384a78d).
