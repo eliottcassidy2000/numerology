@@ -1,0 +1,2 @@
+# 36: first raw strict bar beyond reachability
+Take composite squarefree a=6, m=1: exact raw interval [36,72) has degree2. The reachability filtration keeps only prime-square rescalings, so misses this class. It is not a claim about an ordinary graph cycle count. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/48c892d0eb3ba6f3666b572d82da7e1b22c2bb00).
