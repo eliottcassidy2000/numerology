@@ -1,0 +1,3 @@
+# Three named Q contrasts on one length edge
+Source S239 6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:SESSION-LOG.md#L44933; [proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/b21450aeb322f70fc823a96a0475c51068a88e41/lonely-runner/erdos-named-02425-s239-actual-length-dirichlet-forest.md).
+Literal three Q packets 13→115,31,59 share length1/168; cover13→143 has length5/1001. Three unit parallel edges merge to conductance3; two hidden A2 zero-sum directions. Integer total t gives minimum energy t²/3+0 or2/3 based on t mod3; exact minimizer multiplicity 1 or3. Distinct from route count.
