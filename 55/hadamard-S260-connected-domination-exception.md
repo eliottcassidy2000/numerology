@@ -1,0 +1,2 @@
+# 55: connected bipartite domination gap
+Below1125 all odd counts except7,13,21,43,55 occur connected; 55 occurs disconnected as5·11. The arbitrary-order connected exclusion uses known sharp order bound and 30,848 accepted canonical graphs. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a2e0ca1a8ff8106557806a0e2692aad366050ef4).
