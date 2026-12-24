@@ -1,0 +1,3 @@
+# The 2→3 spectral transition from matching
+https://github.com/eliottcassidy2000/each-problem/commit/9110b2979d2579fb02accc6452692893e460abaa
+One reversed edge, or arbitrarily many sharing an endpoint, gives dominant base2 after stretching. A pair of disjoint upward edges gives base3. The count of actual arcs is insufficient; matching capacity selects base. More generally nu+1 replaces 2 or3 universally in the separated regime.
