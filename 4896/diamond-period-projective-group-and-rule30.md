@@ -1,0 +1,5 @@
+# 4896: period, projective order, and Rule 30 census
+
+* [S332 diamond recurrence](https://github.com/eliottcassidy2000/each-problem/commit/d996af039a69431b0182b3fe3871fcc1f94bb05a): at p=17 the exact period modulo 17² is (17²−1)·17=4896. This one-dimensional time lift visits 1/17 of all primitive pairs.
+* [Independent four-slot GMC projective resolvent](https://github.com/eliottcassidy2000/math/blob/8ef60a02dfeec9207222f56cec208359a65a1585/05-knowledge/results/gmc_four_slot_projective_resolvent_thm2843.out): PGL₂(F₁₇) has order 4896 and the logged sextic stabilizer is trivial. The equality follows from the common polynomial p(p²−1), but the time orbit is cyclic whereas PGL₂(F₁₇) is not; no group-isomorphism claim.
+* [Independent Rule 30 six-pivot replay](https://github.com/eliottcassidy2000/math/blob/8ef60a02dfeec9207222f56cec208359a65a1585/05-knowledge/results/shannon_rule30_six_pivot_and_all_horizon_reduction_20261211.md): 4,896 normalized winning masks in an exact finite search. This is a shared numeral, not evidence of a projective or cyclic action.
