@@ -1,0 +1,3 @@
+## 63
+Exact occurrence: 63=9·7 is the smallest odd modulus with the exceptional remotely coupled height obstruction for a fixed marked tournament prefix. Physical packet (259,105,647) leaves only 21 height residues at fixed K. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/eb3b290163eb13836983abec7b9dfb1d7c9dc124).
+Shared numeral only: 63=binom(7,1)+binom(7,2)+binom(7,3)=7+21+35, the number of nonempty subsets of a seven-set of size at most three. This identity does not establish an implication between the two occurrence families.
