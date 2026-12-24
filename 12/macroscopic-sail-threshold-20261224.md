@@ -1,0 +1,3 @@
+## 12
+Exact occurrence: the archived macroscopic shallow-wrap classification through depth q/12 uses three exceptional linear cycle-count forms. Independent integration of that chart gives a distinct work moment. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d0e6acf6da9e1b3cfb92304e83af2e8a25bd36a2).
+Shared numeral only: 12 is the number of isomorphism classes of tournaments on five vertices, and the denominator in zeta(-1)=-1/12. No implication between these counts or the depth threshold is asserted.
