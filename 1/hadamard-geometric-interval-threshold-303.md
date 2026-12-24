@@ -1,0 +1,2 @@
+# One as exact geometric ratio boundary
+q=1 gives n^-2 real zero scale; every q>1 gives a real nearest zero of exponential size and nonreal zeros at scale 1/n. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1347ac927b53604ee05bf4ffad749bb0c2d6a820).
