@@ -1,0 +1,2 @@
+# Seven-site Type-II discrepancy
+The historical n=7 near-zero sample mean is exactly zero unconditionally, but the [conditional mean and variance](https://github.com/eliottcassidy2000/each-problem/commit/b8e9c676fc92a7318181a7ff611d817f2d5a48fe) retain the actual directed two-path cover coefficients. No exact pointwise cancellation follows.
