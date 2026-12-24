@@ -1,0 +1,3 @@
+# Five as a radius, not a cutoff in other conjectures
+
+The exact five-replacement theorem: all 792 seven-speed subsets of [12] with five new speeds ≥13 have M>2/25: https://github.com/eliottcassidy2000/each-problem/commit/c68fca46cd2f6f5f4d5ca76a11ba0c0b5918a342. Its neighboring six-tail result: https://github.com/eliottcassidy2000/each-problem/commit/053fd0d726910f61888a07a927bd3a8d5ed86a2b. The compact covering radius-two read: https://github.com/eliottcassidy2000/each-problem/commit/e83b6fa520cd0d596995c0746603b6c73907dced. Numerical echo: five Platonic solids and five known Fermat primes; this equality of counts is only a mnemonic, not any implication about prime exhaustion or solid symmetry.
