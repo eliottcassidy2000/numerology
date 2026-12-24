@@ -1,0 +1,5 @@
+# 8128: seven-bit collision and perfect aliquot carrier
+
+New: S318 end-response bank at m=13 has a single signed relation up to sign, involving seven changed coordinates. Six arbitrary common coordinates give 64 two-element fibers. Distinct responses = 8192−64=8128=2^6(2^7−1). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/924f3d30c3781186fd66a03cf89541196f6a818d).
+
+Unrelated archive: [S644 Vieta perfect aliquot carriers](https://github.com/eliottcassidy2000/math/blob/ce1e9c0dd7478ab275d7afb8f291e7ea63146217/07-reflections/vieta-perfect-aliquot-carriers-s644.md) records 8128=binomial(128,2), perfect numbers as fixed points of aliquot sum. The identity is exact here: a binary bank of m coordinates with exactly one signed collision pattern of support k has 2^m−2^(m−k) distinct outputs; if m=2k−1 and 2^k−1 prime, this is the even perfect number 2^(k−1)(2^k−1). For m13,k7 this matches precisely. No general existence of these single-pattern physical banks at each Mersenne exponent follows.
