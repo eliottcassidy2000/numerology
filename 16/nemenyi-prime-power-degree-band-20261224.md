@@ -1,0 +1,2 @@
+# 16: the separated dyadic degree band
+Modulo 16 and period 16, the final births occur at degrees 32 through 39 with sizes 128,256,...,16384; these are exact for every unique mod-2 section, not a fit. [All-prime-power proof](https://github.com/eliottcassidy2000/each-problem/commit/428dedac143830c1d28c33d80c3e77cfcbcd7025).
