@@ -1,0 +1,3 @@
+## 1536
+Exact occurrence: four balanced layers on four sites have minimum Pearson divergence 1/1536 under uniform aggregate XOR and independence on every proper subset. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2765129cfa3068cabbc25a5c09235f247026d503).
+Shared numeral only: 1536=3·2^9=6·256; it is the order of the wreath product C2 wr S4 times 4 (384·4). This does not identify the optimizer or its physical realization.
