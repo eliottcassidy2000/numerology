@@ -1,0 +1,5 @@
+# 392 — conditional Moore spectral floor and a profinite source-pair bank
+
+- New source: [Moore57 full-optimal interior balance](https://github.com/eliottcassidy2000/each-problem/commit/441fede9617eb9d1a1d6764641c05570a27484ca), the square norm of the skew score vector is at least 392 under the stated conditional balance assumptions. Not an existence proof.
+- Distinct older source: [S199 profinite source escape independent audit](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/session199/profinite-source-escape/audit/REVIEW.md), 392 ordered source-pair/form tests from 14 source graphs, yielding the eleven-value C2 support through 67. Factorization 392=2*14² describes the size of a two-form ordered pair bank.
+- Additional old echo: [exact Burnside layer replay](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/layer_formulas.out), D(8)/2=392, versus central binomial 252, excess 140. The coincidence is numerical; the conditional polar energy, finite source-pair census, and Burnside layer sum are three different mathematical operations.
