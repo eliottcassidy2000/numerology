@@ -1,0 +1,5 @@
+# 196 — exact leverage and independent numerical echo
+
+[Two-tail leverage hull](https://github.com/eliottcassidy2000/each-problem/commit/d03540b6147191a6caed200c60b62af95dd0cf28), [Exact packet replacement margin](https://github.com/eliottcassidy2000/each-problem/commit/9957a1444109d146a7ffede6f97f063262ad24bc), [Aligned punctured line](https://github.com/eliottcassidy2000/each-problem/commit/0d36fc4e9b2e9762aec9a5191f68597896e82501).
+
+The canonical thirteen-speed grid at q=196=14² has B5=-1583, depth-six tail count seven and sixth moment 3437. The sharp two-read debt chord nevertheless recovers exactly six live points, as all its deep atoms sit at the two extreme levels. 196 is also 4·49, the square of 14, and independently the order of the Cartesian product C14 × C14. This numerical echo of the two-clock setting does not imply anything about the runner grid or group automorphism conjectures.
