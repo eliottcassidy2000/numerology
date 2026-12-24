@@ -1,0 +1,2 @@
+# 153 — parent Hamilton count and unrelated compression read
+The sharp deletion witness has parent H=153 unchanged, while five of seven deleted counts tie. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e9e3e985ebfa2c8177d99620b332d5955305de32). Historical [TIC7 grayscale benchmark](https://github.com/eliottcassidy2000/math/blob/513ed4bbdf3b2ba157f56816ec76daa4ca5a0e32/05-knowledge/results/tic7_grand.out) reports PNG size 153 for v_gradient_128 (TIC 57 in its output). An independent data-compression occurrence, not a mathematical equivalence.
