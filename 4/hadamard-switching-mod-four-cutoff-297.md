@@ -1,0 +1,2 @@
+# Modulo four cutoff
+Every zero-constant squarefree element squares to an even polynomial. The rank-two switching update becomes a product of two such elements mod2; its square vanishes modulo four, proving the archival quadratic law. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/761ac3bc7ba1ea52a802897c80ab8448ed11aa2d).
