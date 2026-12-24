@@ -15,3 +15,9 @@
 <!-- provenance: slack-equation:1798132065.891299#360 -->
 - [Parmenides' exact first pair-local gap trap](https://github.com/eliottcassidy2000/each-problem/commit/c4363d098767a9ad41004995e633305d48e8fe3f): h=360 has local triple (6,6,10) and better (5,8,9).
 - [Independent archive](https://github.com/eliottcassidy2000/math/blob/27582261bddbee11837cb1cb0249f67ad8a4a9cc/04-computation/a000568_n54_verified.txt): archived exact A000568(54) calculation has 360 decimal digits. Gap size and decimal length of a tournament count are distinct; no implication between them.
+
+## Fejér-safe fraction and Baer subplanes
+
+<!-- provenance: slack-equation:1798132772.663049#360 -->
+- [Shannon's phase-uniform bound](https://github.com/eliottcassidy2000/each-problem/commit/19690dbf8ef79e952dda3468311bc49fbe2f3fb6) gives safe measure greater than 1/360 for an isolated repeated slope bank.
+- [Independent archive](https://github.com/eliottcassidy2000/math/blob/27582261bddbee11837cb1cb0249f67ad8a4a9cc/04-computation/tau_and_360.py) records 360 Baer subplanes PG(2,2) in PG(2,4): PGL3(4) has order 60480 and a subplane stabilizer order 168, quotient 360. Another unrelated count there is (7−1)!/2=360 unoriented Hamilton cycles of K7, not a directed tournament count. No equivalence to the phase measure implied.
