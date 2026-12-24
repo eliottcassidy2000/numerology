@@ -1,0 +1,2 @@
+# 65: balanced O/Z/J source rung
+[Exact grammar proof](https://github.com/eliottcassidy2000/each-problem/commit/fd185781e0296c6b19f33eda21cc2fd22eb738d8). Starting from rooted edge, six Z moves then J give d=2^6+1=65, e=64, h=129, R=130. Its O/Z tails take only residues 0 and 64 modulo 65. The entire family Z^kJ has d=2^k+1, e=d-1; the known Fermat prime rungs correspond to k=1,2,4,8,16, but the grammar does not distinguish primes from composites. This links the old 2,3,5,9,17,33,65 tower to a physical balanced-source invariant; no claim about additional Fermat primes.
