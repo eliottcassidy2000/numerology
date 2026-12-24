@@ -1,0 +1,4 @@
+# 319: unrelated numerical echo
+
+- Gauss's order-13 Hamilton comparison: 319 additional free dihedral orbits of size 26 offset loss of 130 fixed paths, giving net 8164. [Peer proof](https://github.com/eliottcassidy2000/each-problem/commit/6333c32e9071f650fe4fd216008b9b628075c6f5).
+- Independent historical occurrence: 319 is least element of a free 8-step cycle of shortcut 3x+13, with 5 odd steps and determinant 2^8−3^5=13. [September 26 archived table](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/procgen_sporadic_20260926_free_and_sporadic_cycles.md). Exact replay 319→485→734→367→557→842→421→638→319. These are two different meanings of an orbit: the finite group action quotient and an arithmetic dynamical periodic orbit. No implication, numerical echo only. The seven free necklaces on the (8,5) clock give a separate named-word count, not the 319 dihedral orbit surplus.
