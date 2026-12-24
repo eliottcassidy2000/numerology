@@ -1,0 +1,3 @@
+# 496: triangular converse sign bank
+
+The [converse path chain proof](https://github.com/eliottcassidy2000/each-problem/commit/5e55b7810e3c0829f05f726945d562e8eaa3b5c6) checked each deletion index i=0..p at degrees p=0..30: 1+...+31=496=binom(32,2). Independently, [S644 Vieta-perfect aliquot carriers](https://github.com/eliottcassidy2000/math/blob/2d0e3384419d0bd0b5cc9ea14fcdac7411b2cd2c/05-knowledge/results/vieta_perfect_aliquot_carriers_s644.out#L24-L33) records the Euclid–Euler row p=5, M=31, n=32, A=496, shell 63, aliquot s(A)=496. This is exactly the same triangular count, not a relation between chain homology and aliquot fixed points.
