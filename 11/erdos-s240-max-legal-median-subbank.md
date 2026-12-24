@@ -1,0 +1,3 @@
+# Eleven maximal-size legal median seeds
+Source S240 6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:SESSION-LOG.md#L45050; [proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/3c8dd1d82af5e6fdc12b1e6511ca421c15bb71fe/lonely-runner/erdos-named-02426-s240-actual-median-legal-subbank.md).
+14 individually legal seeds, at least3 must be removed to enforce closure. One phantom debt conflict plus two separate observer repair lanes account for the three removals. Exactly three maximum eleven-state subbanks. 11 is a sharp scaffold selection number, not the number of original closure rules (also11 by a distinct count).
