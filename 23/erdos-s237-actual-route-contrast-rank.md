@@ -1,0 +1,3 @@
+# 23 opposite-route contrasts, rank21
+Source S237 6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:SESSION-LOG.md#L45098; [proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/30c78197964905e251acfea126af2bb47a8042bc/lonely-runner/erdos-named-02423-s237-LRC-actual-residual-contrast-lattice.md).
+15 covering packets paired with23 Q packets in their literal coarse fibers. Two blind directions arise only from three same-observation Q rows 13->115,31,59. Rank21 integral saturation, no hidden Smith torsion. Correct route determination needs only mid owner or component length, unlike full contrast recovery.
