@@ -1,0 +1,2 @@
+# 7 and 3 / 5
+A marked (0,2,6) prime triple stencil is {0,1,3} after rescaling. Over F2 the irreducible X³+X+1 has primitive seventh roots; its binary augmentation nullity is three ONLY at prime7. At wheel 210, twin/sexy/triple ranks 210/140/72. At prime23 companion Smith is 1,47,47. These are proven local arithmetic occurrences, not numerological proof of the Moore graph or Fermat conjectures. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/81f24d4b02d4220c64e08d0d2577d773b672bbce).
