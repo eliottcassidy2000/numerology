@@ -1,0 +1,5 @@
+# 133 — direct zero-owner cap versus strong backchain order
+
+- Current [Riemann S231](https://github.com/eliottcassidy2000/each-problem/commit/6e67c90ffa84d2d3ae49206af24f42c6e86db00d) ([Slack equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798074220386689)): 133 is the sharp direct-divisibility zero-owner ceiling at the specified 3^12 speed cap, not the general Lonely Runner threshold.
+- Independent [November 22 mathematical archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/chanpak_decimal_kernel_20261122/BACKCHAIN-LOWER.md): the literal strong backchain of height E_61−1 has exactly 1+6+6+20+22+16+62=133 vertices. Its two cited neighboring upper-phase contacts have gaps larger than two.
+- Both quantities price a finite physical witness, but 133 is a modulus coverage ceiling in the former and a graph order in the latter. No mathematical identity between the constructions claimed. These are distinct from the existing 133/README.md occurrences (four-sheet degree, H133 census, weight ratio and inverse tree root).
