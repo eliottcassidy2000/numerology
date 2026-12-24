@@ -56,3 +56,8 @@ Same number, different roles: a forced vertex count versus a Gaussian norm. No t
 - [S6053](https://github.com/eliottcassidy2000/each-problem/commit/664b538abba27d37782ea799b7222148c079c6ba): the N=65 square-root Gram has named pair weights 48321,38961,40625 with multiplicities proportional to 48,12,4, entropy deficit approximately .0036914723 nats, with exact uniformity iff prime.
 - [Older coefficient-2 cycle-disjointness audit](https://github.com/eliottcassidy2000/math/blob/c9dfbc212cf77f01c4f68421f28bd0a1e0f76324/01-canon/theorems/THM-165-coefficient-2-theorem.md): a seven-vertex regular tournament with H=171 has 65 individual directed odd cycles, split 14+36+15 among lengths3,5,7; archived exhaustive data, not merely support count.
 - Shared numeral only: the square-root residue carrier size and a directed odd-cycle inventory have distinct meaning. The user's later marked cycle entropy motivates comparing their named distributions, not identifying these two counts.
+
+
+<!-- provenance: slack-equation:1798140402.500969#65 -->
+- [Euclid's seven-speed Hunter certificate](https://github.com/eliottcassidy2000/each-problem/commit/21c3f7f6183eaa8008124e33a322aed4eaa7b5ec): 65 is the numerator of the universal lower bound 65/693, subsequently strengthened to 3/28 by the full named cut bank.
+- [Unrelated archived Moore instruction sheet](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/moore_three_tournament_orders_20261130/README.md): a 50-address quotient has 65 sites per address, with one selected seed and 50 private vertices plus 14 remote per address. Conditional geometry rather than a speed-period fraction.
