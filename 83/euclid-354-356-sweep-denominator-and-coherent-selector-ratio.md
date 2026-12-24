@@ -1,0 +1,3 @@
+# 83 — exact sweep denominator versus binary selector cost
+
+[Pass355](https://github.com/eliottcassidy2000/each-problem/commit/0fde3d1df5b9c2046da48c300cedc1eac9d091cb) certifies the phase-blind clearance 6/83 after adding the runner 24 to its named kept core at t0=1/24. [Gauss's five-level selector archive](https://github.com/eliottcassidy2000/math/commit/fe06b586df72359cb1858b187f559de76e88efe3) gives the unrelated sharp common/separate cost ratio 100/83 (costs 200 and 166). The shared denominator represents two distinct exact optimizations, not a proof of a general relationship among selector costs, LRC, or shtukas. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1798153964979359).
