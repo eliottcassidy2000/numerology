@@ -1,0 +1,3 @@
+# 15309 — distinct numerical occurrences
+KPS S267: Paley(7)[C3] requires six inner code registers, yielding order15309 instead of45927; [proof](https://github.com/eliottcassidy2000/each-problem/commit/e3ad0c8720db194300ee97e34c610ed3f4d3f804).
+Unrelated historical archive: [JC2 degree18 branch scout](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/jc2_degree18_bc_rational_branch_scout.out) gives rational ratio −2000/15309, multiplicity-one degree10 and multiplicity-two linear factor coefficients200,189. Different typed quantities (group order vs ratio denominator); numeric echo only. Factorization 15309=7·3^7. No Jacobian proof is inferred.
