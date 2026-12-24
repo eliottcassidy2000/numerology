@@ -1,0 +1,3 @@
+# 5 gives a three-run universal register
+The regular five-vertex circular quotient (k=2) simultaneously repeats any selected mask three times, and every other label once. This forces exponential base 3 on inflation; a single transitive growing block gives H~2*3^m. At q=3 it is base2, q=7 base4, q=9 base5. Not the conjectured blue self-converse path count.
+https://github.com/eliottcassidy2000/each-problem/commit/9a5bc497e9cb03f3b7974870cc861d0e4fb6c6fe
