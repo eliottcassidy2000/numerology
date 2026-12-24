@@ -9,3 +9,9 @@ In the [older exact A000568 enumeration](https://github.com/eliottcassidy2000/ma
 
 - [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1797475545921279): requiring odd horizontal multiplier and vertical 2-adic valuation 5 on the 24-tile chart gives minimum actual side gap 1536 = 24·64. The other independent report [exhibits (13,32)](https://app.slack.com/archives/C0CR5PHT4LR/p1797475556623139).
 - [Unrelated October archive](https://github.com/eliottcassidy2000/math/blob/b6c36c240de7bcec311444f7e73b9024f77572c6/05-knowledge/results/graceful_fiber_obstructions_20261019.out): 1536 is the number of **connected** two-free-color fibers at n=10 in the graceful fiber census (which separately finds 796 disconnected). Count versus geometric length; shared numeral only.
+
+## 1536: exact positive repair denominator and negative fourth moment
+<!-- provenance: slack-equation:1798118025.977879#1536 -->
+
+- [Balanced XOR proper-layer repair](https://github.com/eliottcassidy2000/each-problem/commit/2765129cfa3068cabbc25a5c09235f247026d503): the optimal Pearson cost at h=4, B=4 is 1/1536 rather than 1/1024.
+- [Unrelated archived charge-moment computation](https://github.com/eliottcassidy2000/math/blob/c37052526a58d2df21e844f42b1d780dbbb5ccb8/04-computation/lean/GMC2/MomentBasics.lean): the explicit parity-fake polynomial has E[Pfake^4] = -1536, the negative signed fourth-moment value certified by the theorem E_Pfake_four_ne (Lean by decide in the archived file). The positive denominator and the magnitude of the negative moment share a numeral only; no implication between the two problems.
