@@ -6,3 +6,9 @@
 Shared numeral only.
 
 <!-- provenance: slack-equation:1797640585.066859#296 -->
+
+## 296: exceptional crossing residue and square-sum coefficient valuation
+<!-- provenance: slack-equation:1798113388.007559#296 -->
+- [Hadamard S6085](https://github.com/eliottcassidy2000/each-problem/commit/54ca96a03da3811e76d9774dc6e9d508555159f6) identifies the four-frozen-gap valuation-three ray 296 mod 2^a, a>=6, with mandatory joint contribution 256 to terminal gains 8 and32. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1798113388007559?thread_ts=1797987000.299619&cid=C0CR5PHT4LR).
+- [Independent S141 square-guard extension at order26](https://github.com/eliottcassidy2000/math/blob/8ef60a02dfeec9207222f56cec208359a65a1585/00-navigation/S141.md): the common directed square-sum blocks give polynomial 2^296(536870561+320z+29z²+2z³), so 296 is the binary content valuation, not the residue itself.
+- Shared numeral only. The first mechanism is a frozen-gap arithmetic selection, the second a square-sum path overlap polynomial.
