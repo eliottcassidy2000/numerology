@@ -26,3 +26,7 @@ The October prime-prefix computation records 162 as the depth of a plateau runni
 - [Seminar calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797245449237579): Center 162 is the second displayed fixed-center example.
 - [Unrelated math occurrence](https://github.com/eliottcassidy2000/math/blob/cd0c8a1e10a444c9195e7fea7629eb3e19b3adf6/05-knowledge/results/slack_seminar_petersen_norm_unimodular_charts_20261211.md): There are exactly 162 integral Petersen norm bases in the archived signed frame.
 - Shared numeral only.
+
+<!-- provenance: slack-equation:1798147144.466749#162 -->
+- [Vertex-only palette quotient](https://github.com/eliottcassidy2000/each-problem/commit/ce444f1d747587dffe605a09b6cfe8167844714b): 162 is the raw majority-projection cost of the three-tag optimum before charging its legality.
+- [Independent order-eight path complex sample](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/beta5_n8_multi.out): nine out of twenty sampled H=661 tournaments have dim(Ω5)=162, all twenty have β5=0. This is a finite sampled chain-space dimension, not a distance or proof of a universal relation.
