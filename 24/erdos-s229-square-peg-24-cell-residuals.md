@@ -1,0 +1,3 @@
+# 24 minimal square-peg defect classes
+Source S229 fccea120f69b53b73a09312bef3b03ca25f3cddb; [proof](https://github.com/eliottcassidy2000/each-problem/blob/c085ae9da0de6e79d6d7b3a104796396f4b029ef/geometry/erdos-named-02415-s229-square-peg-D4-residual-lattice.md).
+The D4 image of integer quadruples has exactly 24 norm-two roots: choose two of four coordinates, independently sign them. Each is realized by a nonsquare quad and squared distance 1/2 in the physical R^8 metric. This links the square-peg residual to the actual 24-cell, rather than merely the 24 orderings of four points. Their mathematical origin is different.
