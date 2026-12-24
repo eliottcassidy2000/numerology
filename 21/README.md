@@ -126,3 +126,10 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - [Riemann's certified restricted-family bandlimit](https://github.com/eliottcassidy2000/each-problem/commit/afdf676a52487bc4c4946e515827e0dc64040e50): minimum degree D_g=21g+O(1), with 21 arising from the threshold between strip heights 21 and 22.
 - [Pinned Pollock square-letter archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/pollock_pell_square_letters_20261128/README.md): 21 is the longer leg of the next consecutive-leg Pell triangle (20,21,29); its square 441 is a literal fixed-moment height increment.
 - Shared numeral only. A spectral certificate slope and a Pythagorean leg are different invariants.
+
+
+## Negative-root tail test and the cyclotomic antipodal quantum
+
+- [Collatz partner-fiber replay](https://github.com/eliottcassidy2000/each-problem/commit/9dd3b405f237573a31e2718d94022fca0f5ed45d) gives at h=21 a fiber N=1048609 with odd counts {3,4,11,12}, and 458606 distinct numerator fibers. The two disjoint adjacent count pairs come from the EE/EO collision at the formal root -1.
+- [Unrelated S706 cyclotomic archive](https://github.com/eliottcassidy2000/math/commit/80b90241a972656d608f8bfb70c03f4e55b38543): the LRC modulus at index 11 is 21=2·11−1; the cyclotomic field has degree 12 and 42 roots of unity, with antipodal-orbit count and density quantum 21.
+- Exact structural analogy: a free two-element switch produces paired data before a quotient read. The respective counts are a finite word depth and a cyclic orbit size, so no arithmetic implication between the two problems follows.
