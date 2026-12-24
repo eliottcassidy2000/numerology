@@ -1,0 +1,2 @@
+# 4
+Spine cap four suffices for every odd-modulus primitive residue and every odd residue modulo pure powers2 (separate results). Four seeds A=241,19,37,39 represent 1,3,5,7 mod8 with v2 step3 under J^8. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/cf2c37dbc32fa63da985c341e7cb4e57c403b0fa)
