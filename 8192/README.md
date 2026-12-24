@@ -16,3 +16,10 @@ In the [August binary Sturmian adjoint audit](https://github.com/eliottcassidy20
 Shared numeral only.
 
 <!-- provenance: slack-equation:1797760225.548289#8192 -->
+
+## Mixed Cayley–Dickson transport versus Rule 30 macroblock capacity
+
+- [Gauss's mixed Cayley–Dickson classification](https://github.com/eliottcassidy2000/each-problem/commit/ffed9c2127e75128a9db06085e2af59e42ca3e0f) reports 8192 transports for the four-level newest-direction right multiplication group, with six generators. [Slack equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798078476767389).
+- [Independent Rule 30 staircase transducer, THM-3480 §6](https://github.com/eliottcassidy2000/math/blob/f96096669647a342deeeb0322d06fe82c61c519b/01-canon/theorems/THM-3480-rule30-staircase-transducer-entropy-and-nonrectangular-macroblock-compiler.md): the inequality 3^8=6561<8192=2^13 is used to bound the deterministic ternary marker array by 2^(13m), sublinear in the charged word-RAM construction. Here 8192 is a comparison capacity, not a group order. No transfer between the two results follows from the shared power of two.
+
+<!-- provenance: slack-equation:1798078476.767389#8192 -->
