@@ -29,3 +29,10 @@
 - New occurrence: 1024 is the width of the two-bank four-clock certificate. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797371051237109?thread_ts=1797200239.324729&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/7b91db1d873c19e6c5bbdbe8ad2d8fda3ddb64ff/research/gilbreath-four-clock-two-trailing-blocks-exact-certificate.md).
 - Unrelated archive occurrence: The archived Collatz precision residual table records D(7)=113/1024. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/3649167a5808803a39d7bdef0c399379861f0b3a/05-knowledge/results/collatz_precision_residual_20260926.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Order-21 Cayley selections and six-site matching signs
+
+<!-- provenance: slack-equation:1798131600.172989#1024 -->
+- [Hardy's exact census](https://github.com/eliottcassidy2000/each-problem/commit/cc870b29a58217a8ac83106f770cc53b86db373a) has 1024 Cayley selections, distributed over 27 classes.
+- [Archived six-site signed matching decoder](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/pfaffian_pentagon_boundary_20261129/DECODING.md) has 2^binom(5,2)=1024 attainable matching-sign lists, each with 32 sources.
+- Shared cardinality only: two distinct quotient maps and no asserted bijection.
