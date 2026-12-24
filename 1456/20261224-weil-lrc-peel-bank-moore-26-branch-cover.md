@@ -1,0 +1,5 @@
+# 1456 — folded LRC physical peels and a conditional Moore branch layer
+
+- Peer Klein's [integer two-moment peel certificate](https://github.com/eliottcassidy2000/each-problem/commit/82f0e4d2bbb3d8bcdd7f5c69023d43825b70fb9c) considers all 1456 physical peels of the covering thirteen-sets in [1,16]; CS certifies 1276, integer moments 1301, complete histogram 1320. The result is a finite certificate bank, not LRC14.
+- Unrelated historic occurrence: [26-branch moment pins at a conditional Moore57 endpoint](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/research/euclid-moore-26-branch-moment-pins-2355.md). Its 26 selected breadth-first branches each have 56 leaves, for exactly 1456 sites, inducing a 56-sheet cover of K26. The fourth-moment argument bounds local ambiguity rank by 281; no degree-57 Moore graph is constructed.
+- 1456=26·56=2^4·7·13. The multiplication in the Moore carrier is actual branch-by-sheet geometry. Equality with the LRC peel count is a numerical echo, not a relation between feasibility of the problems.
