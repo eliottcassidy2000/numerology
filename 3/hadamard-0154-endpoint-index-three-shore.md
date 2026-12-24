@@ -1,0 +1,3 @@
+# 3: the only odd-prime relation in the middle endpoint receiver
+Every three consecutive free middle digits generate both residue coordinates over any odd modulus except the index-three relation when 3 divides it. The higher 3-power coordinates have no additional obstruction; the coset depends on the first and last binary marks. Exact 52,700 determinant checks.
+https://github.com/eliottcassidy2000/each-problem/commit/d8ab44b5a53bb483f6175537bc0da81a8c8029d4
