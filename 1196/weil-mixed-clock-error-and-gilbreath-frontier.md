@@ -1,0 +1,3 @@
+# 1196 — independent finite occurrences
+Lagrange's mixed clock inverse: for periods (2,3,sqrt2) and support width5, conservative interval-error constant 1196 epsilon, not claimed sharp. [Source](https://github.com/eliottcassidy2000/math/commit/71fadf5a5f4e68bcc287a1fa8d3ea93e89017af5).
+Unrelated archive occurrence: [cap-six Gilbreath ternary cooling](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/research/cauchy-gilbreath-cap-six-ternary-cooling.md) asserts exact frontier sequences with 1196 at index8 (zero-based), identical for five-, six-, and seven-prime banks; five-prime bank returns to 1196 at a later index. This is a finite state census distinct from an inverse norm. Numerical echo only.
