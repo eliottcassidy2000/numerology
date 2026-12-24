@@ -1,0 +1,5 @@
+# 98 — seventh multiple and an independent numerical echo
+
+[Three-center rigidity](https://github.com/eliottcassidy2000/each-problem/commit/e97347e299768d9d5fd6c5332b08c5015d39fff6), [B5 sign cutoff](https://github.com/eliottcassidy2000/each-problem/commit/a4d272cc3fb8af4905bc37a12bdae5310d35cd3f), [first-extra-speed port](https://github.com/eliottcassidy2000/each-problem/commit/ff459ea7ee6802eb3e0cc08ad822ec6a4ed0bbfa).
+
+At thirteen canonical speeds the B5 certificate is positive exactly on seven multiples of 14, ending at 98=7·14. The exact equality witness itself persists at every multiple of 14; the cutoff belongs to the surrogate, not the witness. Independently, 98=2·7²; 7² is the order of an affine plane over F7 (49 affine points), so 98 labels two copies of that point set. It is also 100−2, an arithmetic echo of the signed 100 families, not a mathematical implication or a runner proof.
