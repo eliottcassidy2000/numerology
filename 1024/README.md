@@ -36,3 +36,8 @@
 - [Hardy's exact census](https://github.com/eliottcassidy2000/each-problem/commit/cc870b29a58217a8ac83106f770cc53b86db373a) has 1024 Cayley selections, distributed over 27 classes.
 - [Archived six-site signed matching decoder](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/pfaffian_pentagon_boundary_20261129/DECODING.md) has 2^binom(5,2)=1024 attainable matching-sign lists, each with 32 sources.
 - Shared cardinality only: two distinct quotient maps and no asserted bijection.
+
+
+<!-- provenance: slack-equation:1798138964.525439#1024 -->
+- [Lagrange's cycle covariance](https://app.slack.com/archives/C0CR5PHT4LR/p1798138964525439): 1,024 five-site boards verify the claimed first covariance and two variances.
+- [Archived Hopf socket rule census](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/hopf_pullback_socket_metagraph_20261130/README.md): 1,024 partner rules survive the specified five-site endpoint and path reversal tests; they give 256 colored multigraphs. Counts labeled boards versus rules, not a proof of correspondence.
