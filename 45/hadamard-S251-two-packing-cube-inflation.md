@@ -1,0 +1,2 @@
+# 45 versus 29 in C3[TT2,TT2,TT2]
+Capacity two produces 16 additional H from disjoint triangles; the formula 2+Π(2^m−1)+Π(3^m−2·2^m+1)+Π(2^m−2) reads 45 exactly at all m=2. The old unsafe single-cycle expression reads 29. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ed515d6c852a30eb0fe3190bb188589137f65467).
