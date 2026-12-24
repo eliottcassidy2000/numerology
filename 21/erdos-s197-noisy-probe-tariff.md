@@ -1,0 +1,2 @@
+# 21, 11, 32, 98, 6734
+https://github.com/eliottcassidy2000/each-problem/commit/18e730117b2faf83bf089a55ea636f69ea7dc6a7. Exact distance-d tariff ceil(21d/2). Base 21 probes cover all duties twice; 11 additional probes give 32 all-distinct folds with distance3, explicit max denominator6734 (not optimal height claim). The 98 phase masks each have an open cell, so repetition need not reread physical phases. Finite named bank only.
