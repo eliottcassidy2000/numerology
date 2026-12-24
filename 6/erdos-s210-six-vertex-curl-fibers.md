@@ -1,0 +1,2 @@
+# Six: 32768 labeled tournaments, 26704 signed-curl fibers
+SCC/fiber sizes1,2,3,4,6 have counts22320,3304,720,240,120. One named score gives exact inverse. Signed rooted curl bank is not absolute determinant or raw tournament isomorphism. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/d7ee9bc7768d22738b08c6f5220f504d93812731/tournament-metagraph/erdos-named-02396-s210-pfaffian-scc-rotation-inverse.md)
