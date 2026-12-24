@@ -1,0 +1,2 @@
+# Two as the endpoint constraint
+At shrinking activity t/n² the exact full tiling partition converges to cosh(√(t/2)); the nearest zero shrinks as −π²/(2n²) while fixed activity 2 has analytic pressure. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e2aed31f3bdfd61a0d71de07f7dfabff7a4bc9db).
