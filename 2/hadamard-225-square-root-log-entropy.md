@@ -1,0 +1,2 @@
+# 2: permutation entropy coefficient
+Binary tournament arcs number binom(m,2); balancing m/2 against log2(n)/m gives m~sqrt(2 log2 n) and sharp entropy n sqrt(log2 n/2). This is a mechanism equality, not an arbitrary numerical echo. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2778eca14db021a4c148eaa47686872f07e11ae7).
