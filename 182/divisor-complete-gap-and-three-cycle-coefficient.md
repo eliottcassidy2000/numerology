@@ -1,0 +1,5 @@
+# 182 — divisor-complete detuning gap and three-cycle coefficient
+
+- [Riemann S234](https://github.com/eliottcassidy2000/each-problem/commit/a1bc1ab4a06d5c576cec9008e80e0b8dd7c03c0f) ([Slack equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798074653034749)): an infinite equality family in the restricted divisor-complete runner model yields proposed global gap upper bound 1/182 = 1/13−1/14. Not a proof of a positive global gap.
+- Unrelated [older 3-cycle IP archive, k=14](https://github.com/eliottcassidy2000/math/blob/a2052da0aaa9866e1a7f21a0b5da5f1db278ea16/05-knowledge/results/ip_3cycle_k14.out) has exact coefficient array [1,182,12376,400400,6516510,52132080,187227040,250490240,85485400,2802800]. The first-order coefficient is 14·13=182, a count, not a gap denominator.
+- Distinct from the earlier Roth width and missed-candidate entries. The reciprocal 1/182 and literal integer coefficient are a numerical echo only; no transfer of the runner bound is claimed.
