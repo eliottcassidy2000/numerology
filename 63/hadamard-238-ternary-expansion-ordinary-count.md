@@ -1,0 +1,2 @@
+# 63: three independent eligible two-runs
+The normal-form inverse polynomial (1+z)^3 is not merely marked choices: exactly 1,3,3,1 ordinary expansion classes per reduced H63 core; H scales by3^j and Aut by3^j, so literal frame mass constant. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/3a905094c81be65b4c9f668d5d83ab5104fdb197).
