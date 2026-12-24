@@ -1,0 +1,2 @@
+# 41, 11, 38, 23, 61, 21
+https://github.com/eliottcassidy2000/each-problem/commit/f508842b5d7cd13e39da28a8d2bcbe0174042479. Minimum combined actual phase bank11 to cover 38 positive witness and 23 pair distinction demands. Dual21/2 certifies optimality; max denominator41 required (12→96 and12→180 first strict at17/41). Full finite phase masks 98. A genuine count/capacity mechanism, not a coincident numeral.
