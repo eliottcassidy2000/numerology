@@ -1,0 +1,3 @@
+# 2046: cut-chain bank and Mersenne-minus-one
+
+The [minimal triangle strong chain proof](https://github.com/eliottcassidy2000/each-problem/commit/eea3f14ca075d640ed93c4db3d7a135b8e5beecc) enumerates 2^(n−2) ordered chain choices per size n=3..12. Their sum is 2^1+...+2^10=2046=2^11−2. Independently [Mersenne lattice child guards](https://github.com/eliottcassidy2000/math/blob/2d0e3384419d0bd0b5cc9ea14fcdac7411b2cd2c/05-knowledge/results/mersenne_lattice_child_guards_20261014g.md) finds E=11 passes a necessary divisibility test but M_11=2047=23·89 fails Korselt since 88 does not divide 2046. The dyadic expression is exact in both domains; the chain bank count is not a primality test.
