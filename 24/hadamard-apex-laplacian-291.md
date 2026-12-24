@@ -1,0 +1,2 @@
+# 24 in the four-vertex deletion ledger
+Among the 64 labeled r=4 bases, 24 have Laplacian +8, 24 −8, 16 zero. This is a multiplicity echo of 4!, not an identity with Bott periodicity. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/da16fb66871d08588c1b8cd7120238f69ddece3c).
