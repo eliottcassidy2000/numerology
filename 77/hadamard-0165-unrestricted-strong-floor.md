@@ -1,0 +1,2 @@
+# 77=7·11
+Actual order77 symmetry forces at least 3,049,061,631 directed Hamilton paths in any strong tournament. The least order19 carrier is the only equality order. The two-7-orbit repair costs 625*(92411+1571526) in addition to the product. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/5f23972ec25e27774451889fcb085b5b3061f849)
