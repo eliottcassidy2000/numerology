@@ -31,3 +31,8 @@
 
 - [Frobenius-slot construction](https://github.com/eliottcassidy2000/math/blob/badcb1fe4268f720478bcc8d5a8c0f080c2dd0f4/research/nemenyi-frobenius-slots-equal-order-every-tower-depth.md): field degree **84 = 21 × 4** allows five finite groups of the same order whose first complete rungs are 0, 1, 2, 3, and 4. The degree-two and degree-three components compensate for changes in the growing slot.
 - [Older Moore matching-trade bound](https://github.com/eliottcassidy2000/math/blob/5ea16397ff3eaa656e5f4a223bef657d2bac1946/05-knowledge/results/lagrange_moore225_saturated_matching_trade_84_20261212.md): in a hypothetical degree-57 Moore graph, two distinct induced 225-edge matchings must differ by at least **84** edges on each shore of the trade, since at most 141 edges can be common. Equality is not known to occur. Here 84 is forced by an integer contact layer, not a field degree.
+
+
+<!-- provenance: slack-equation:1798139465.956269#84 -->
+- [Shannon's rigid guard](https://github.com/eliottcassidy2000/each-problem/commit/7ff28977da98f27c926012af81bb89fce09ab750): (H,M)=(9,84), with M the two-color cover count for the guarded residue construction.
+- [Unrelated lattice crossover](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/01-canon/theorems/THM-496-lattice-perfection-gate-resonant-crossover.md): 84 is 3n at n=28; the resonant 4×7 construction achieves 85 contacts against the generic product cap 83. This is a restricted geometric construction, not a relation to the guard or an unrestricted optimum.
