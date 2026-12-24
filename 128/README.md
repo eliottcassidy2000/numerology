@@ -59,3 +59,9 @@ Shared numeral only.
 - [Euler’s span-cutoff report](https://app.slack.com/archives/C0CR5PHT4LR/p1797852293444339): 128 is the numerator of the exact optimal packing gain 128/3 from cutoff 15 to cutoff 18 in the fixed wheel-1155 frame.
 - [Unrelated pinned octahedral calculation](https://github.com/eliottcassidy2000/math/blob/785a89b5639578f3c3b94db4f4fc370a5ae8b612/research/pollock-octahedral-mobile-symmetric-triple-common-first-128.md): 128 is the first center with seven distinct positive octahedral indices in a restricted movable-triple FCC/BCC chart. It is not a general Pollock threshold.
 - Shared numeral only: a product-growth numerator versus the first attainable center in a different chart.
+
+## Composite Lucas period and finite AMM repair horizon
+<!-- provenance: slack-equation:1798136839.424429#128 -->
+- [Composite Lucas doubling clock](https://github.com/eliottcassidy2000/each-problem/commit/3513bbafcc49d64a27854e111611d9f8e4a22131): each odd divisor of L_(2^5) retains Fibonacci entry rank 64 and Pisano period 128.
+- [Independent AMM band repair](https://github.com/eliottcassidy2000/math/blob/897b1488ed9ee8e1822c06f9b0c691b646305e38/04-computation/amm12592_r128_repairL_boxeph.py): R=128 is the exact finite multi-row repair horizon, ending at row 127. Its terminal divisibility test concerns a banded attractor state, not a Fibonacci clock.
+- Shared numeral only; exact period versus selected finite horizon.
