@@ -1,0 +1,4 @@
+# 1560
+New occurrence: the maximal-visit coefficient for a transitive fiber replacing one Paley11 vertex is 5!×13=1560. [Exact proof and DP](https://github.com/eliottcassidy2000/each-problem/commit/bb3e011af1dc613b01bfe7c6e54c47c4ea53bad3). This counts ordered perfect matchings in a 5-by-5 contact matrix.
+Unrelated archive: 1560 normalized power-sum controls passed in the Bernoulli boundary/Agoh–Giuga arithmetic run. [Pinned output](https://github.com/eliottcassidy2000/math/blob/7c376d5226d0b6eb859ac0cf5be3cb4376848e9d/05-knowledge/results/bernoulli_boundary_20260925.out).
+Shared numeral only: multiplicity of maximal run words versus number of checks in a separate boundary audit. A reusable question is whether the finite-difference expansion of the run count has a similarly sparse boundary register, not whether these numbers must coincide.
