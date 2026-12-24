@@ -1,0 +1,2 @@
+# 12−4=8, a literal branch
+Exactly four of twelve self-converse size-six classes are twin-free, leaving eight twin-reducible classes. The rooted clone map at size six instead has 48 inputs, 30 distinct sinks, 26 omitted and 18 surplus: same deficit eight, different populations. At five the 12→7 map has five omitted and five surplus, so equality of counts is not a bijection. [Exact enumeration and all-order proof](https://github.com/eliottcassidy2000/each-problem/commit/4af6d8b276fb904c115beb9ea26adc133b64d722).
