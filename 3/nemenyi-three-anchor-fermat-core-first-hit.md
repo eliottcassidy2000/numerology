@@ -1,0 +1,3 @@
+# Three named anchors in the Fermat core
+
+In the almost-transitive block with final two marked, three named sites control all surviving path counts after any deletion. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/aaef07c90145d4082d50f61c246ed8794ad467fd): all three survive gives Fermat-shaped 1+2^b; first loss ordinarily gives 1; exceptional two-name reversed arc gives zero. Compare the [single moved triple Burnside correction](https://github.com/eliottcassidy2000/numerology/blob/main/3/nemenyi-moved-triple-burnside-first-correction.md), a different three-site carrier. No claim that the Fermat core proves primality.
