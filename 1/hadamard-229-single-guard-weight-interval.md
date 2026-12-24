@@ -1,0 +1,2 @@
+# 1: one engineered physical port and its precise weight range
+Single port success polynomial factors into alternating path run polynomials and prime block ((1+z)^m−1−z^m). Minimum ones sum floor(r/2)+number terminal primes, all weights through n−min attained. e+1 physical copies optimal against e deletions. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/3d2b620ea028692acba35743e524310fddcc4513).
