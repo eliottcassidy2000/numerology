@@ -1,0 +1,2 @@
+# 441 — unit-difference fence and an unrelated census
+M=441, exact ε_unit=41/2205000, with 12 live signed-tree nodes. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/9043ce28a9d23f0f08c40619745b7295375f5064). In the archived [tournament chi sample](https://github.com/eliottcassidy2000/math/blob/513ed4bbdf3b2ba157f56816ec76daa4ca5a0e32/05-knowledge/results/chi_tournament.out), 441 of 500 sampled order-seven boards gave χ=1, 59 gave χ=0. Independent occurrence, an empirical sample count, not an exact theorem or equivalence.
