@@ -1,0 +1,2 @@
+# 58, 91, 103, 18572/35035, 17921/35035
+https://github.com/eliottcassidy2000/each-problem/commit/9ccd67604c3c9d21e7aef7d6e80288ec270a0927. AP13 and GW each exactly58 indispensable physical arcs, out of91 and103. Other arcs collectively dispensable, cover families2^33,2^45. Private phase masses as listed; AP all-N private mass limit 2−15/pi² while indispensable fraction tends6/pi². The same 58 length from source S198 GF2 cycle is an actual unique required bank.
