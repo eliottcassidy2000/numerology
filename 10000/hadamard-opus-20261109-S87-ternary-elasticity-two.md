@@ -1,0 +1,3 @@
+# 10000 = 40·250 = 4²·25²
+https://github.com/eliottcassidy2000/each-problem/commit/daaaf13aa647be5ed40f92979e536b42ff50ef9f
+The ternary admissible monoid's exact extreme elasticity2, both short and long decompositions use already realized irreducibles. Compare binary 3969 elasticity5/2, not the same atom model. A family 2^(4r)5^(4r)7^(4s) has lengths4s,4s+2,...,4s+4r for s≥r, realizes every rational elasticity1+r/s.
