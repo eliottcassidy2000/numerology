@@ -1,0 +1,2 @@
+# 13
+Twelve of64 labelled thirteen-circulants have H=3,669,497 divisible169. First primitive second cover amplifies mask1 to C3[R,1,1], H=87,654,177 with H/13≡10. Actual start/end at chosen v=6,178,091≡10. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e02dc126a6f9ad44d1b9ef7599c3037b25efc76c)
