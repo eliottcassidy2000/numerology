@@ -1,0 +1,3 @@
+# 72 = 58 + 2·7
+
+[Source S182](https://github.com/eliottcassidy2000/math/commit/15c8e893849d93e7fcd50a535ec0375e8bf4ec66); [exact proof](https://github.com/eliottcassidy2000/each-problem/commit/8c2b7ebfa031612f7da118615e7a51217c81d0a6). At LRC14 there are 58 mandatory Farey centers: sum φ(b), b=1..13. Each bad unordered neighbor pair requires at least two extra physical arcs by reflection. Five and six bad pairs are now impossible for 13 distinct velocities (without an input cap), so any non-AP/GW closed cover needs at least 72 actual arcs. This is a necessary fence, not demonstrated attainability. Related archive motivation: [primitive height shell S49](https://github.com/eliottcassidy2000/math/commit/ebd48cd7af16136e6d40e9af4ac7bade404d3aab).
