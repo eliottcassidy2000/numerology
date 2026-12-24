@@ -1,0 +1,2 @@
+# 10: shared terminal-pair median centers
+Actual S245 route scheduler: 21 terminal-pair seams generate exactly 10 distinct obligation centers, and these are the exact minimal terminal repair. 10+7=17 certificate halfspace, 14 other nonterminals. This is a precise median interval count, not an arithmetic coincidence. https://github.com/eliottcassidy2000/each-problem/commit/215980076bf5cd91981764e5e44bf9ea9139e5b8
