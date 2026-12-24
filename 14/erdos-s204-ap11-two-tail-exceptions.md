@@ -1,0 +1,2 @@
+# 14: five local, two global exceptions
+For AP11 + two outsiders, first core interval fails exactly (12,13),(13,24),(13,36),(13,48),(13,60). Last three have strict clocks 17/41,22/53,27/65; first two globally attain exactly 1/14. 4,617 finite controls plus universal proof. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/d7e422312782a3451a0e3904aceef932ff1aae46/lonely-runner/erdos-named-02390-s204-two-tail-puncture-theorem.md)
