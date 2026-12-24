@@ -1,0 +1,5 @@
+# 1201: two genuinely different roles (2026-12-24)
+
+**New peer occurrence.** Fermat's [S6054 integer angle lattice](https://github.com/eliottcassidy2000/each-problem/commit/b54f45873dda0c2d0ab89f01465b7850d99cdcef) isolates the rare Gaussian norm 1201=24²+25² in the Størmer/Machin angle bank. Its unique minimum L1-cost-seven expression requiring that norm uses 2[3]+[5]−[49]−2[57]−[110443]=π/4, where [m]=arctan(1/m).
+
+**Previously unindexed unrelated occurrence.** Frozen math archive [DvdK confinement, S100](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/dvdk_confinement_deathstar_S100.out), positive Laurent coefficients (2,1,3), charges (−1,0,1). Its literal sequence CT(f^m)=(1,13,37,289,1201,7741) is independent of the Gaussian angle cancellation. For f=2z^−1+1+3z, CT(f^5)=1+20·6+30·6²=1201. This is a weighted zero-displacement walk count; the equality is exact and not a claimed theorem relating Størmer angles to Jacobian conjectures. Source filename searched in numerology before adding; no match found.
