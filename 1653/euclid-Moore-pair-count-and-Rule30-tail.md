@@ -1,0 +1,3 @@
+# 1653 — unrelated numerical echo
+
+Fermat's conditional Moore weight58 word has 1653 two-contact sites, named by the edges of K58, since binom(58,2)=1653. [Conditional proof](https://github.com/eliottcassidy2000/each-problem/commit/58c9b8e03a3921d1f30a17ac84d29c6a4521456e); no Moore existence claim. Unrelated archived Rule30 occurrence: elapsed-share budget8, first-mark skeleton count at m=66 (m0=64,c=2,j=0) is 1653, one of four linear-tail intercepts. [Exact historical table](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/research/rule30-near-extremal-exact-counts-first-remainder-budgets.md). Combinatorial pair incidence versus cellular-automaton near-extremal path count; numerical echo only, not an implication.
