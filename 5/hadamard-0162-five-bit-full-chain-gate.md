@@ -1,0 +1,3 @@
+# 5-bit block: transfer restricted modular gate to full binary chain
+Five fair digits contain 8 out of 32 words of the selected form initial1 + one of four 3-bit gates + arbitrary final digit. The probability1/4 suffices to contract every unrestricted modular mean-zero direction. This yields polynomial modulus dependence and a quantitative height-conditioned Euler factor law.
+https://github.com/eliottcassidy2000/each-problem/commit/c6d0b9230be85388294e021f0a7381927eeb0a13
