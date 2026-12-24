@@ -1,0 +1,3 @@
+# 367 — conditional drift numerator and polynomial evaluation
+**Coincidence, not an implication.** Neményi's exact six-step formal rounded-lap bound is 367/2187 per step ([proof](https://github.com/eliottcassidy2000/each-problem/commit/95be2d82524091f6b127297306468edbe1f33cc3)).
+Independent older occurrence: for the seven-vertex tournament cycle-packing polynomial with a1=37 and a2=4, I(6)=1+6·37+36·4=367. The archive compares I(6) to I(2)I(3), not parity drift. [Pinned output](https://github.com/eliottcassidy2000/math/blob/06baf344cbc2de14e9af24fc895bc69c86621211/05-knowledge/results/five_six_duality.out), part 4. One is a normalized drift bound and the other an evaluation of a named packing polynomial. No transfer is established.
