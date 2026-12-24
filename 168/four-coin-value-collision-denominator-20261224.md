@@ -1,0 +1,3 @@
+## 168
+Exact occurrence: on N=2^h addresses the number of four-coin distinct-heap positions where the Welter value equals raw XOR is N(N−1)(N−2)(N+3)/168. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a602aacaee1f5f190582f4a3e8a49e6416dda4e4).
+Shared numeral only: 168 is the order of PSL(2,7)=GL(3,2), acting on the seven-point Fano plane. This number does not identify the four-coin correction or imply a group action on these positions.
