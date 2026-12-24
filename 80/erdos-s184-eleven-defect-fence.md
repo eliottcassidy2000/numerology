@@ -1,0 +1,3 @@
+# 80 = 58 + 2·11
+
+[Original S184](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/07-reflections/lrc14-discrepancy-height-carrier-codex-s184.md), [proof](https://github.com/eliottcassidy2000/each-problem/commit/ad01b1fc92274ed631616014f530e3d44e1b0c7f). Minimal physical winding cover at LRC14 for a non-AP/GW no-strict 13-speed row must have ≥80 arcs after excluding ten bad Farey denominator pairs. 58 compulsory centers; each defect costs two reflected extra arcs. Not asserted attainable. Exact incremental and full-sort replays both gave 815720 nodes, zero unresolved. The separate unit-grid capacity at q28,32 doubles for gcd2 versus units, illustrating the named divisor side-channel.
