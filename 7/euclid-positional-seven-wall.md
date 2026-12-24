@@ -1,0 +1,3 @@
+# Seven as a local saturation count
+
+Seven consecutive runner combs at clearance 1/14 tile the phase circle in the zero-offset model. The exact side collapse is six versus one safe gaps. https://github.com/eliottcassidy2000/each-problem/commit/19dbfcf044a1e17999831b61ae395165a5682328. Global seven-runner Hunter mass survives: https://github.com/eliottcassidy2000/each-problem/commit/7fdb538dd8373588ff44043a0cd101d8195ed350. Numerical echo: seven-site Paley singularity exception and its connectivity behavior is a different tournament structure, see https://github.com/eliottcassidy2000/math/commit/22f936885a4c1f7275d79326be363e3efbc558c9. Coincidence only, no proof implication.
