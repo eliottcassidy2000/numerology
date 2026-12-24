@@ -1,0 +1,2 @@
+# 4: upper depth in induced one-apex ternary chart
+(4/3)^5>4; no sequence of five ternary digits inside preserved transitive spine, regardless of insertion lengths. Three attained by 3→9→27→81. Maximum 3 or4 remains. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/21f5413130a76ee9707aec3787766508ac1b6040).
