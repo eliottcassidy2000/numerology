@@ -1,0 +1,2 @@
+# 4: positive Hurwitz tree degree
+The four named Vieta letters give four root children and three onward children; sorted depth n≥2=(3^(n−2)+1)/2. Each letter flips exactly one mod8 bit. This makes the parent-plus-three-child tetrahedral analogy exact in the mutation graph, not the degree57 Moore case. https://github.com/eliottcassidy2000/each-problem/commit/e9c0b49aa3a6eea77ac4026c3b34654de781ff91
