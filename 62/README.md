@@ -53,3 +53,10 @@ Shared numeral only.
 - [Current exact proof](https://github.com/eliottcassidy2000/math/commit/5eff6365d2dc5db44eb937866b61486401e9992d): First triple critical first-drop fiber occurs at h=62 odds.
 - [Independent historical occurrence](https://github.com/eliottcassidy2000/math/commit/e5f35b424047fb1ff272eab8ff1e40676eb2682f): July 27 THM-2477 gives the rigid strong tournament classification through size 62: only C3 satisfies its rigidity criterion within that scope. This is a size cutoff, not a claim of equality with first-drop fibers.
 - Both identify the first/last size at which a named register behaves differently. No mathematical equivalence follows from the shared numeral.
+
+## 62: Paley H₃ sufficient field bound and the 27-cylinder exit
+
+<!-- provenance: slack-equation:1798125592.411319#62 -->
+- [Euclid's integral generator and cone theorem](https://github.com/eliottcassidy2000/each-problem/commit/49f70f6b544cb484732893b71147d4e024dba5d3): 62²·4⁶⁰ is a sufficient field-size bound for Paley H₃ vanishing in the stated regular-chain convention.
+- [Independent 27-cylinder archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/collatz27_moore27_thresholds_20261129/README.md): q=1,7 mod16 in n=27+2⁵⁸q gives exact first shortcut descent time 62. This is an infinite progression exit time, not a field size.
+- Shared numeral only; homology contraction does not prove Collatz descent.
