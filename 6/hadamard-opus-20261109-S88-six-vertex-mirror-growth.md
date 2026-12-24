@@ -1,0 +1,3 @@
+# Six vertices give exact +2,+2 packing increase
+https://github.com/eliottcassidy2000/each-problem/commit/708e64b80be0719d120591ab4c953b0582bd642f
+Take blue tiling with complement maximum packing leaving extremes unused. Add one cyclic triple on each side with forward cross arcs. Own packing +2; complement uses two new seam triangles through free old endpoints, leaves new endpoints free. This is a recursive all-order 6-step dictionary, with near-top bases n=9..14.
