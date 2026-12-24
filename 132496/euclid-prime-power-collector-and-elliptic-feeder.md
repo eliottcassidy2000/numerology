@@ -1,0 +1,5 @@
+# 132496 — two unrelated historical objects
+
+Peer [S32 prime-power collector](https://github.com/eliottcassidy2000/each-problem/commit/4686491f03eca9a72407f45c949c06570fd1c547) obtains 132496 possible residues in the Wieferich prime1093 square layer.
+
+Historical [Goldfeld marked bar](https://github.com/eliottcassidy2000/math/blob/e9e86d1d974d07eeac93efbc3370073c61bc2a5a/05-knowledge/results/goldfeld_clutching_marked_bar_20261205/README.md) has actual curve d=910 point (3276,132496), part of a five-vector Kummer independence calculation. This is a point coordinate, not a residue count. Independent third occurrence: [KPS S128 exact disc audit](https://github.com/eliottcassidy2000/math/blob/e9e86d1d974d07eeac93efbc3370073c61bc2a5a/05-knowledge/results/lrc14_disc_bernoulli_dedekind_kps_S128.out) reports disc_v=1/132496 for variant {1,3,...,13,182}, v=182. Different invariants, no inference on BSD, LRC, or Wieferich prime occurrence.
