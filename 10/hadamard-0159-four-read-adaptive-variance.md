@@ -1,0 +1,3 @@
+# 10 wedge units from four reads
+Optimal explained normalized H variance with four adaptive named reads at n≥5 equals 10(2/(n)_2)^2, versus 6 units for a fixed four-edge bank when n≥5. Three reads give 5 versus 3. A universal eight-vertex decision tree and convexity over the full fourth-degree Fourier term certify the bound.
+https://github.com/eliottcassidy2000/each-problem/commit/b0739aba75841482897ba90f13e955c48523b97d
