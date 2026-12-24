@@ -1,0 +1,5 @@
+# 9840 — Heawood integral repair banks and Farey exponent period
+
+- [Klein recovered S15](https://github.com/eliottcassidy2000/each-problem/commit/560ba0dd150021bdaba9abb6c17d7ba2ea7db31b) ([Slack equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798078042874739)): exactly 9,840 of 20,349 five-edge observer banks saturate the Heawood cut-cycle lattice with omitted line 356. This counts physical coordinate selections.
+- Unrelated [Nov 22 TWO-CLOCKS archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/chanpak_farey_two_three_clocks_20261122/TWO-CLOCKS.md): the joint 2/3 clock defect at prime19681 occurs precisely at n=8200 modulo 9840, where 9840 is the joint exponent period. The individual p² lifts conflict.
+- A counting cardinality versus a modular clock period. Both results preserve a named integral register, but no equality of the constructions is asserted. The period is also used in [S6071](https://github.com/eliottcassidy2000/each-problem/commit/bda5eec268c3ac56605f0820b955dbac94930406).
