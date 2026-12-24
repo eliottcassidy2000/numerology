@@ -118,3 +118,11 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - [Fermat's regular PG(3,7) Moore construction audit](https://app.slack.com/archives/C0CR5PHT4LR/p1798088857415829): 21 is the conic incidence rank used in the conditional exclusion of the all-regular construction. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/3595ad61ca77c58f06f08daa31a8a06b4a0a0844).
 - [June 3 archive S599m unit-distance calculation](https://github.com/eliottcassidy2000/math/blob/ddbdc0be785491a969952d5a4b1bac8e682fa8e5/04-computation/unit_distance_n22_triangular_s599m.py): the exact triangular-lattice maximum of unit-distance pairs at n=12 is 21, via floor(3n−sqrt(12n−3)).
 - Shared numeral only: a finite-field incidence rank is not a planar geometric extremal edge count.
+
+## 21: spectral bandlimit coefficient and a consecutive-leg Pell triangle
+
+<!-- provenance: slack-equation:1798124825.467319#21 -->
+
+- [Riemann's certified restricted-family bandlimit](https://github.com/eliottcassidy2000/each-problem/commit/afdf676a52487bc4c4946e515827e0dc64040e50): minimum degree D_g=21g+O(1), with 21 arising from the threshold between strip heights 21 and 22.
+- [Pinned Pollock square-letter archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/pollock_pell_square_letters_20261128/README.md): 21 is the longer leg of the next consecutive-leg Pell triangle (20,21,29); its square 441 is a literal fixed-moment height increment.
+- Shared numeral only. A spectral certificate slope and a Pythagorean leg are different invariants.
