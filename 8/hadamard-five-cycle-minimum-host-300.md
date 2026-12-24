@@ -1,0 +1,2 @@
+# Eight as the exact odd-hole host threshold
+Induced C5 in odd-cycle conflict graph needs exactly 8 tournament vertices by the triangle-free minimum host formula. A claw needs 9. Full independence polynomial still real-rooted through order8. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f779a8dd5a1e62002603cdd80de9f2984503442e).
