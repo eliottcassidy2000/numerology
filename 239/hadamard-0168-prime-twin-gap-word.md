@@ -1,0 +1,2 @@
+# 239
+The rooted edge followed by OZZ and then JJJOZ / JOZJZ yields actual strong tournament Hamilton counts239 and241, both prime, fixed gap2. This removes the earlier universal composite obstruction for the five-letter endpoint-gap carrier. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/28e4041a68c80f7ba9f0daf7fedd3ff30885b13b)
