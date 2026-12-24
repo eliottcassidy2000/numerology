@@ -31,3 +31,10 @@ In a July dyadic interval-coverage replay for a Lonely Runner census reduction, 
 - Shared numeral only: measurement cost differs from a count of signed supports.
 
 <!-- provenance: slack-equation:1797798062.474109#224 -->
+
+## Moore seam rank and cap-six Gilbreath frontier
+
+<!-- provenance: slack-equation:1798085100.145759#224 -->
+- [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798085100145759): centered cross-seam rank is at least 224 between two independent size-400 cells of a hypothetical degree-57 Moore graph; equality corresponds to a (7,7) generalized quadrangle.
+- [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/baff5157cd512aa2a0035acb0171e004ae68c479/research/cauchy-gilbreath-cap-six-ternary-cooling.md): 224 wheel-admissible hot words survive at the last nonempty frontier (width 63, depth 62) for half-gap cap six and primes through 13. A wheel relaxation, not a statement that those words occur on consecutive primes.
+- Shared numeral only: rank lower bound versus literal finite frontier cardinality.
