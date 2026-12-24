@@ -1,0 +1,4 @@
+# 142 — two-prime rank collision and curling length
+
+- New exact occurrence: order 142 tridiagonal ±1 matrix A with determinant F143, and rank 141 over both F89 and F233, rank 142 over Q. Proof: https://github.com/eliottcassidy2000/each-problem/commit/638b98fe5bc76c8bab6b36de1abc1e198e3c0c63.
+- Independent archival occurrence: for starting binary word length n=22 the recorded maximum curling continuation c=121 gives n+c−1=142 (A094004). This exact equation appears in the historical replay https://github.com/eliottcassidy2000/math/blob/b7f7cb4fa1de5080f0f5950b0057500330fdf520/04-computation/experiments/s37_audit_20261015/a8_curling_check.out. The next two lengths give 143 and 144 with the same c. This is a sequence-length maximum, not a rank or Fibonacci determinant, and no identity between the two processes is asserted.
