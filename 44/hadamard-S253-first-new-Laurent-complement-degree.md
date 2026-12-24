@@ -1,0 +1,2 @@
+# 44: primitive resultant residual degree
+The first previously open S253 complement strip ell=4 has resultant degree64; the known linear factors total degree20, leaving 44 with every coefficient positive. Five new strips have degrees residual 44,70,102,140,184. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d76f5c11053ffc26229d7f6544797fe58c612628).
