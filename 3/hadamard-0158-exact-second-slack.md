@@ -1,0 +1,3 @@
+# 3: entire second endpoint slack
+At slack3 the only outdegree-one possibilities are H(I)=1,W=2 or H(I)=3,W=0. The former gives binary pair-energy2, the latter the cyclic triangle's marked response3. Two-neighbor root appears only at order4,N=1; all larger outdegrees excluded by 92 pinned cross-matrix tests and monotone insertion.
+https://github.com/eliottcassidy2000/each-problem/commit/6995d3406d6c8e0a5c9bf8fae1d72bb987163b12
