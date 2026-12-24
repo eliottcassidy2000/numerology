@@ -54,3 +54,9 @@
 - Unrelated [archival lattice calculation](https://github.com/eliottcassidy2000/math/blob/d6c3e077145f8f31cc540d59bd4bda6d1fb54dd1/05-knowledge/results/session27_repunits_lattices_20261022/session27-modular/report.md): ordinary binary Construction A applied to extended Golay has 48 norm-two roots, unlike the rootless Leech lattice. This arises from the 24 coordinate pairs, not checksum classes.
 - Shared numeral only.
 <!-- provenance: slack-equation:1797899695.862619#48 -->
+
+## Complement-isomorphic words and Pollock prime-gap height
+
+<!-- provenance: slack-equation:1798131837.298939#48 -->
+- [Heraclitus's census](https://github.com/eliottcassidy2000/each-problem/commit/3cebb6f38863396fd952633d2bd0c5414cc507de): 48 actual complement-isomorphic order-ten words, 24 pairs.
+- [Independent archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/pollock_gauss_circle_gap_spectrum_20261129/README.md): prime gap p has least lower height (17/48)p³+O(p²) in the locked two-guard family. The count and leading coefficient denominator are separate occurrences, not a combinatorial equivalence.
