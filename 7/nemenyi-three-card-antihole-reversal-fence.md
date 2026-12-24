@@ -1,0 +1,3 @@
+# Seven-site local reversal fence
+
+[Exact census](https://github.com/eliottcassidy2000/each-problem/commit/8484a8ff02622448af131fbc7a378ec8be1518c2): normalize the flipped directed triangle, 2^18 possible remaining arc bits. 23,952 pairs change perfection, 3,024 also preserve H, but all change at least one of the three internal deleted-path counts. Minimum two changed cards for H-neutral moves, 288 pairs attain it. Four external cards may all tie. Independent smaller [port triple proof](https://github.com/eliottcassidy2000/each-problem/commit/7a1482bce1949e6b82c99ccc78ba06b7e46bb02e). Distinguish seven named cards from a scalar count.
