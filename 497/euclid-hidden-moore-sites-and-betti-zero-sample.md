@@ -1,0 +1,3 @@
+# 497 — numerical echo only
+
+Fermat's conditional Moore-57 observer construction hides 497 sites, namely 8×56 radius-two vertices plus 49 unused first-shell parents. [Conditional proof](https://github.com/eliottcassidy2000/each-problem/commit/4ffe7294f8667918a88f71b631ae11545f0e4405). No graph existence inference. Independent archive occurrence: in an n8 random tournament Betti sample, 497 of 500 have Betti tuple(1,0,0), remaining three (1,1,0), with no positive beta2 in that finite sample. [Historical output](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/beta2_n7_verify.out). One is a conditional site count; the other a finite experimental frequency, not a universally proved topological statement.
