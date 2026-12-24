@@ -1,0 +1,3 @@
+# 21 gives the first excess pole correction
+Two 3-cores, three 7-cores, and 32 strong 21-cores give the fixed count polynomial 6n²−34n+36 at n≥7. The asymptotic probability of a single composite 21-core instead of the prime split 3×7 is 16/(3n). This is one explicit prime-core mixture, not a Chan–Pak count.
+https://github.com/eliottcassidy2000/each-problem/commit/3b48251a830aa6fe8f00bc1ccfa909b2ec1b0268
