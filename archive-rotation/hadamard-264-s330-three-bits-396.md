@@ -1,0 +1,3 @@
+# Three bits, 396 and 108
+
+At m=2^t, the uniform directed-triangle inflation first polynomial coefficient defect has valuation t+1, but scalar v2(H−1)=t+4; 108(3^m−1) is the leading scalar term. Separately 396=the exact count difference of three-site binary-joint patterns in order33; multiplying by r^6 preserves the weighted trace defect. https://github.com/eliottcassidy2000/each-problem/commit/9b5fe5b2e21e3371b9b94eb4f4f59786a2f87705 and https://github.com/eliottcassidy2000/each-problem/commit/259fa65f15f08992d30a27360fff4ffeb4d75977.
