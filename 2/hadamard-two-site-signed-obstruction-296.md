@@ -1,0 +1,2 @@
+# Two exterior sites suffice
+For binary partial ports, unequal defect vectors fail on one site, equal nonzero defects and unequal directions fail on two. The only universal position root is −1. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/05b46f80fc6eac458c8e3c825cdbd29763c6b2a4).
