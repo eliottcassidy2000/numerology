@@ -1,0 +1,2 @@
+# 7-clock
+49 carries cost8 and 343 cost11. Cheap mixed 7-prime suppliers fill before these clocks. Exact exceptional remainder1 determines the sharp recurrence threshold; 4-cost slot helps only phase1 beyond the cheap frontier. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c439e6d29087d570cbe576d613e36f196b55c801)
