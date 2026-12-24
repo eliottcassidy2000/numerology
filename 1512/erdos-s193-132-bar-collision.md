@@ -1,0 +1,2 @@
+# 1512, 132, 1764, 1513, 111
+https://github.com/eliottcassidy2000/each-problem/commit/584a0045a05c1e8922f35cb088f880f31ecb2e59. Common tail 1512 gives 132 strict bars, exact first largest width1/1764 and peak109/1513. Different slow cores have global peaks1/11 and10/111; shared local coordinates do not carry the remote height. Eight multiples of14 under all-height fixed-core promises: 1512,1596,1680,1932,2100,2436,3192,4788. Actual component geometry, not shared-numeral speculation.
