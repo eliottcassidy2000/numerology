@@ -1,0 +1,2 @@
+# 64: size-five layer-sheet seam quotient
+E40,V15, locally rank-one sheet dim20, global gradient dim14, seam dim6. Thus64 labeled seam classes. Independent layer permutations yield12 orbits at n5 and36 at n6; not ordinary U6=56. Early2,4,12 numerals recur in this different quotient. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/19cba5b0fe75fbbeca7741d6ea48eaa49adc1c08/tournament-metagraph/erdos-named-02401-s215-layer-seam-tournament-cube.md)
