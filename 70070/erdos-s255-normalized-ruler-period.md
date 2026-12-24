@@ -1,0 +1,2 @@
+# 70070
+Exact common endpoint denominator 2·5·7²·11·13 of two safe core intervals. The loaded apex N_B becomes divisible by 70070 at B=13, yielding exactly N_B·213/35035 full half-circle components and fixed measure1278/245245. Raw component collapses like 6/(7N_B). Uniform full-width transition N=443, or N=420 on multiples of14. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/adeeb15fa11ee98d990f7f96cdd1ddeee5ee837f).
