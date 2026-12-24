@@ -1,0 +1,3 @@
+# 15: first seven-free-slot Farey defect pattern
+
+[Source S187](https://github.com/eliottcassidy2000/math/commit/c1ccd37c102467dc53fd57481d3b19b884bde0b3), [proof](https://github.com/eliottcassidy2000/each-problem/commit/58363d5604ff63ef6ca8eda86d9f8dfc2afec250). At N14 the exact min incident edge counts for r=0..13 vertices are (0,1,2,4,6,8,12,15,19,23,26,28,29,29). Because good minima are necessarily distinct, the all-bad vertex set size equals free-speed slot count. Thus 12 defects first allows six, 15 first allows seven, both realized by actual integer rows (not claimed covers). Seven is precisely where the periodic mean entrance bound at 1/14 loses force. Full census 222144 finite partial inventories. Not a general proof.
