@@ -1,0 +1,3 @@
+# 1,3,5,9 native matching atoms
+
+At binary cycle rank r>=4 the four largest exact matching counts are 2^r,3*2^(r−2),5*2^(r−3),9*2^(r−4). Seven matchings cannot fit rank3; the 3/4 top proper state is a rank-two alternating theta. These are exact forbidden intervals and graph realizations, not coincidental equalities. https://github.com/eliottcassidy2000/each-problem/commit/6da253a959741784f2fa309c8f7f8a378277fdf3
