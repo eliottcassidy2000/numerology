@@ -1,0 +1,2 @@
+# 3: ternary amplification cannot preserve three run responses under induced growth
+Two-slot upgrade TT2→C3 sharp F3 excess6; arbitrary one-birth ternary upgrade pays ≥2·3^(n−1). General threshold t>r^b. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f79043ca85dd7f20326c261fd26736c7e0d95b2d).
