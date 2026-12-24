@@ -1,0 +1,2 @@
+# 14: 504 ideals, 10 physical reads, 9 encoding bits
+First-hole fibers 48,72,96,96,64,64,32,16,8,4,2,1,1. Conditional sidecar needs seven fixed-width bits. The full physical deck requires ten adaptive reads, first hole seven. Distinct folded q2,q3 each supply one bit, forbidding even distance two for full deck. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/63958912218d88da0364da0961636783a1c56367/lonely-runner/erdos-named-02388-s202-hidden-coordinate-budget.md)
