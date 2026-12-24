@@ -1,0 +1,4 @@
+# 467 — two independent occurrences
+
+- [S218 high-base Smith fibers](https://github.com/eliottcassidy2000/each-problem/commit/045fbb0aa2dd655507a07a5037944287eb23539c): prime 467 gives 934=2·467, D=467−2=465. Exactly four Smith bases above sqrt(934): 466,156,94,32, indexed by divisors 1,3,5,15. The final base 32 is still above sqrt(934). This is a digit-sum and prime-factor-multiplicity identity.
+- Unrelated archive occurrence: [THM-292 fixed-path total-H distribution](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/01-canon/theorems/THM-292-sum-H-formula.md) gives N(7,2)=467 succession-free permutations of seven labels having two descents by exactly one. It counts named words in a fixed Hamilton-path tiling cube. This is a combinatorial count, not evidence of Smith structure or prime behavior.
