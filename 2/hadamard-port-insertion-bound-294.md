@@ -1,0 +1,2 @@
+# Two in the paired insertion law
+Summing both block orders across a directed base path yields ≥2 by telescoping; hence every half-port cost β_x≥2 H(B−x). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/0f82de110c6967542f5136ac139cb8baf3c43466).
