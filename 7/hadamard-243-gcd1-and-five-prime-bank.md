@@ -1,0 +1,2 @@
+# 7: every depth of t=0 cylinder has cofactor gcd1, yet composite subbanks abound
+H_(6t)=15360·1611^(6t)+19^(6t+1). On t≡0 mod7^k, gcd(H/7)=1; explicit t≡4115566 mod5850670 forces 11,13,107,167,191 and retains valuation7=1. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d611c2613e390cc63abf9004801af784b3566c27).
