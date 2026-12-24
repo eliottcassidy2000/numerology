@@ -12,3 +12,10 @@ The same number occurs as rank, numerator and output. Preserve the measure and n
 - [Seminar adaptive feedback census](https://app.slack.com/archives/C0CR5PHT4LR/p1798085465121149): 409/256 is the exact uniform mean number of reads in the designated transitive-block, nonuniform order-nine family under its stated optimal first query.
 - [Unrelated pinned December Farey seam](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/fermat_moving_farey_seam_20261209/README.md): h=409 is the arithmetic carry of Euler's proper F5 split, giving sign energy 1+2^13·409=3350529.
 - Shared numeral only: adaptive mean numerator versus physical factor carry.
+
+## Carry height and finite seed endpoint
+
+<!-- provenance: slack-equation:1798088084.565339#409 -->
+- [Hadamard S5993](https://github.com/eliottcassidy2000/each-problem/commit/e9382da9fa5bc4c680eb312131f3f149629edfef): the designated million-carry exclusion forces h=409; this is the carry value already occurring in the Farey seam above, not a second independent occurrence.
+- [Historical staggered profile compiler](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/session203/staggered-profile-criterion/README.md): 409 is the inclusive upper endpoint of the 194 literal odd Hamilton-count seeds from 23 through 409. The extension to all odd counts is conditional on F(8,137).
+- Cross-index: a forced carry parameter versus an independently certified seed-bank endpoint; no transfer of completeness follows.
