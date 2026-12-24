@@ -1,0 +1,4 @@
+# 579
+- [S304 mixed-sign arbitrary finite-hole bypass](https://github.com/eliottcassidy2000/each-problem/commit/f64ea159062e79989f76dc8527d7c2a470e4fc65): 579 actual blocked landing checks on B odd 3–101 and the first 400 integers above the threshold, all passed; proof separately covers unbounded n.
+- [July 6 seven-spread torus residual](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/07-reflections/the-7-spread-torus-residual-macmini-S6.md): 579 structured rank-two lattices in the finite census, all reported safe-above the target window with sample minimum 1/6. The general three-class residual remains open in that source.
+- Both are exact finite test counts for distinct problems (integer signed descent versus coupled torus combs). 579=3·193; no claimed bijection or common cutoff.
