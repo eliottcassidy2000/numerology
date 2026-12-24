@@ -1,0 +1,3 @@
+# Triangle Q(k)=k³+2k and sharp run loss
+https://github.com/eliottcassidy2000/each-problem/commit/a6a77d76b93b5236177f41fcd288094a9b3c3ed4
+Always divisible by3; gcd over k≥1 exactly3. For t triangle deletion SCCs, c actual root runs lose at most2c factors of3, no matter how many marked vertices r occur inside the runs. Equality constructed at each r≥c with ordered root groups, using the archived H41 seed.
