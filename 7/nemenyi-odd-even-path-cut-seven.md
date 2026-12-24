@@ -1,0 +1,3 @@
+# Seven as 2+5 or 4+3
+
+A parity-separated path code at lengths 2,5 yields exact edgewise cost 1/7 at every branch order. Lengths 4,3 also achieve 1/7 through four branch sites, but rise toward 1/6 at unlimited branch order. Same odd sum, different endpoint capacity. The corresponding Erdős23 absolute bound in the 1/7 case is 3N²/98. [Exact parity subdivision proof](https://github.com/eliottcassidy2000/each-problem/commit/f2fab530d1a7012ade865750f4a921e56d5d793a)
