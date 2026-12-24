@@ -1,0 +1,2 @@
+# 56 versus 48: first perspective break
+At n=5 the old odd-cycle partitions contribute 128/45+16/9+8/5=56/9 of the deficit; rootless 3+3 contributes 16/9, total8. Thus the fixed-point-free obstruction is 2/9 of the first deficit. Equality never returns. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/d2ce9a76bba09e5bd2cfacd0fc48790755584db8/tournament-metagraph/erdos-named-02397-s211-permanent-perspective-break.md)
