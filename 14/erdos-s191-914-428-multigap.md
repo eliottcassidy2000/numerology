@@ -1,0 +1,2 @@
+# 14, 27, 914, 428, 77, 24
+https://github.com/eliottcassidy2000/each-problem/commit/45da1dcd14d8528ffa920255d137b3bb25b5a41a. Twelve-defect first six-free bracket: 27 roots, 23 improve using grouped normalized gap demands. Smallest per-root candidate lists sum 914→428; maximum 77→24. The periodic primitive at N14 ranges 6/49. Root [7,8,9,10,11,12,78] independently discharged in 13,820 nodes using exact dynamic pair menus. Not a global LRC proof.
