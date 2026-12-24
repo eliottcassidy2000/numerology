@@ -1,0 +1,2 @@
+# 5 — Pascal stratum and tournament order unlock
+Historical [H-unlock table](https://github.com/eliottcassidy2000/math/commit/7265ce85662aa4a764da83f1d92fd964c872e193) tracks the first exact order realizing a count, rather than threshold. In the decimal period-five repunit denominator 11111, exact multiplicity 5 occurs on two phase points, 4/9 and 7/9, whereas threshold 5 has dimension δ/5 because binom(4,2)=6. Distinct mechanisms, first exact occurrence analogy. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b4627a762dbc637ba37defb380db8b54626c3ef8).
