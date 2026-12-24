@@ -1,0 +1,3 @@
+# Nine-period birth charges
+
+For p=3,T=9, the prime-square pointwise first fresh degree 9 requires changing six of nine entries versus any period-three word. In the binary section first primitive degree is 12, with 27 anchored fresh words; subsequent births 54 and 171 give 252 new words. The physical top-digit fiber is a three-site column. Binary nearest-old distance counts mixed columns, not total word weight. [Pointwise fresh-period distance](https://github.com/eliottcassidy2000/each-problem/commit/2982c1487e9e4bbcad4308627615dd035686d279); [binary population enumerator](https://github.com/eliottcassidy2000/each-problem/commit/29ab89ed6e2e127cfd61f89d360d574c7ecaa16e).
