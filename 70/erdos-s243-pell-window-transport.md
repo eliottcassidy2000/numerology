@@ -1,0 +1,2 @@
+# 70: cannonball radius becomes a literal endpoint
+S243 Pell P6=70; 29/70 is the actual left K33 gap endpoint from S250. Together (29,70,169) defines unimodular G. G≡I mod14 preserves named danger boundaries; local peak tends1/14 while global maximin tends1/2. This is a mechanism, not numerical analogy. https://github.com/eliottcassidy2000/each-problem/commit/e2c87bd7a897de5a3b06e27b4fd9ba0ddd1a4a28
