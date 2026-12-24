@@ -75,3 +75,10 @@ Shared numeral only.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797907024.460589#28 -->
+
+
+## Cheap translated AP denominators and chamber genus
+
+- [Euclid S334](https://app.slack.com/archives/C0CR5PHT4LR/p1798098822446849): for the shifted AP13 phase model the exact small-denominator clock tests q=16 through 28; only a small CRT proportion needs q>28.
+- [Unrelated math archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/prime_cells_petersen_fermat_chambers_20261209/README.md): the first deformation digit at p=3 makes the spherical signed-order chamber cover genus 28, by the exact face count.
+- Shared numeral only: a bound on inexpensive witness denominators versus the genus of a ramified cover.
