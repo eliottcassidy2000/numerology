@@ -1,0 +1,2 @@
+# 1314 — exact order-three multiplier cycles
+Punctured Paley19 has 1314 Hamilton cycles fixed by exactly the order-three subgroup (438 multiplier orbits), excluding 16 fixed by full QR. Distinct from raw phase total 1330. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/5a56f2e05080fa4c54895520043f9d9599e46d02). Historical [radial detection-depth law](https://github.com/eliottcassidy2000/math/commit/9571e215c710284f31a63e6b9270fccf76b8da3b) provides a separate fixed-bank versus full-observer lens; no numerical equivalence asserted.
