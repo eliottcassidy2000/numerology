@@ -1,0 +1,3 @@
+# 7 in the coarse R5 quotient explained uniformly
+For a cyclic p-vertex tournament, every nonidentity rotation fixes p colored packings (not p Hamilton paths). The coarse packing count is H/p+p−1. At p=5, H=15 gives 7, and joining C3 gives 21 as in S232. General prime-action excess with two moving p-cycles is p(p−1)H(fixed).
+https://github.com/eliottcassidy2000/each-problem/commit/d15a7736fa3d9228ebcb07c519d739730bcd3da7
