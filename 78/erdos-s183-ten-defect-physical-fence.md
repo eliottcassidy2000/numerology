@@ -1,0 +1,3 @@
+# 78 = 58 + 2·10
+
+[S183 source](https://github.com/eliottcassidy2000/math/commit/47ba12f8d88cf889bbbcee7b9421b55528398b85), [exact proof](https://github.com/eliottcassidy2000/each-problem/commit/042cd5cd9dd6ce5e453b1b11df58f71e4bd61858). 78 physical arcs is a necessary minimum for any non-AP/GW 13-speed closed LRC14 cover: 58 mandatory Farey centers, and now at least ten defective denominator pairs each requiring two reflected repairs. 226598 exact completion nodes at nine defects, zero hits or unresolved. Not demonstrated attainable and not a general proof. [S57 timed observer inverse](https://github.com/eliottcassidy2000/math/commit/2abdc12efadcd7641c802bb176c608ae13e54de0) supplies the named endpoint reading principle.
