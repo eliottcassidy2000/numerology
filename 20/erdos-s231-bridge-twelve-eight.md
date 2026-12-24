@@ -1,0 +1,3 @@
+# At 20 cells: joint rank 12 and residue 8
+Source S231 963e067f7b8da4ebb8c4c056c4a4f7ff13c5f67d; [proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/51acde30c34797759f9463f7646a88c699d413ab/tournament-metagraph/erdos-named-02417-s231-simplex-bridge-joint-rank-four-clock.md).
+For k=4, the directed simplex and K4,5 share 20 addressed cells under the diagonal rewrite. Bridge alone rank8, independent simplex adds4, joint rank12 and residual8. This is an actual rank law; the earlier 56−48=8 is a distinct value origin. The new residual is the cycle space of K4,5 minus four matching edges.
