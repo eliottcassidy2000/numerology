@@ -1,0 +1,3 @@
+# 1597, 16377 and 568620
+
+At 16 path-interlaced switches, minimum Hamilton choices 1597 (Fibonacci), maximum 16377 (tribonacci), with four exact maximizing diagonal words. Residual triangle pair bin tie at order45 hides 37908 fine triple lifts, giving fifth-triangle trace magnitude 568620. These are exact combinatorial mechanisms, not numerical coincidences. https://github.com/eliottcassidy2000/each-problem/commit/c1e4d711cbf7fdb26e2b1d7f2ed0db90eda3713b and https://github.com/eliottcassidy2000/each-problem/commit/0a4b40525953818a9c12f77218bb809fc8454780.
