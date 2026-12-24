@@ -1,0 +1,5 @@
+# 391: a Hamilton-cube value and an unrelated affine VOA dimension
+
+Peer occurrence: Fermat's [S6058 interleaved three-switch cube](https://github.com/eliottcassidy2000/each-problem/commit/4e076c031583e3a65da08549aad054933252f5e4) has eight literal order-10 strong tournament Hamilton counts (321,341,391,411,255,275,325,345); 391 is one actual count, not a census total.
+
+Unrelated frozen historical occurrence: [affine sl2 level-2 singular-support computation](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/04-computation/voa_singular_support/out/sl2_k2_1_D12.txt) records grade D=9 with dim V=1479, dim I=1088, dim L=391, i.e. exact grade-wise quotient dimension 1479−1088=391. This is a separate vertex-operator algebra calculation, rather than a tournament path count. The two occurrences suggest comparing what a quotient forgets versus what a physical switch retains, but no common numerical mechanism has been proved. Exact source filename searched in numerology first; no entry found.
