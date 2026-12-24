@@ -11,3 +11,9 @@ Shared numeral only; no structural implication.
 - **Unrelated archive occurrence:** there are 108 named return words in the cap-291 hub. [Pinned source](https://github.com/eliottcassidy2000/math/blob/97d9112c5e8921cc5d35df01e1e93cdf74ef31e0/research/gilbreath-cap291-hub-five-blocks-exact-next-prime-clock.md).
 
 Shared numeral only; no theorem connecting the occurrences is claimed.
+
+## Pareto-tree cutoff and a signed fourth moment
+<!-- provenance: slack-equation:1798153472.713649#108 -->
+- [Hadamard's prefix-closed mixed-count Pareto bank](https://github.com/eliottcassidy2000/each-problem/commit/2b1e3f2139c68f42f9a3b5873b9fbcf71513bbfa) gives a verified first-prune cutoff ≤108 through the checked depth; all n≤108 reach 1. This is a finite least-counterexample exclusion, not Collatz convergence.
+- [Unrelated pinned square-sum loop archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/research/cauchy-square-sum-even-loops-newton-simplex-tower.md) finds a signed fundamental loop vector B=(0,−1,3,−3,1) of fourth moment 108; it combines with A to cancel the cubic moment.
+- Shared numeral only: a bounded starting-value cutoff versus an exact signed fourth-moment response.
