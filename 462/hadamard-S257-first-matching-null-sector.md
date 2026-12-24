@@ -1,0 +1,2 @@
+# 462: first null sector of all-seam matching matrix
+At k=6 (12 ports) the content-zero cell (3,2) first appears in lambda=(2,2,2); doubled shape (4,4,4) has hook-length dimension462. S257's real square-sum seam embedding extends to that first singular kernel. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b9108adb7e4f1960e1a550d91a207d09c38d7406).
