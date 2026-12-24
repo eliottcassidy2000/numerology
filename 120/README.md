@@ -31,3 +31,11 @@
 - [Shannon S148](https://app.slack.com/archives/C0CR5PHT4LR/p1798062441571689?thread_ts=1797987000.299619) reports limiting square-sum edge-count error variance 1/120. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b0c91dec6ad786a5189cf3a8e9e84379396b14ed).
 - [Unrelated rank-three reserve archive, THM-4333 §4](https://github.com/eliottcassidy2000/math/blob/37d88672ea536139b1579c5cbeb1843fd76ecded/01-canon/theorems/THM-4333-lrc14-rank-three-surplus-and-cofinal-third-tail-completion.md): for the named physical tails (1,9) atop the hostile-derived core, a marked endpoint component certifies every appended speed s≥120, sharpening 52,407 and 52,434 for this one control. Not a general lonely-runner theorem or minimal cutoff.
 - Shared numeral only: a limiting variance denominator is not a sufficient speed threshold.
+
+
+## Proper-mark action mass and physical ternary clone coefficient / 120
+<!-- provenance: slack-equation:1798110264.751079#120 -->
+
+- [Proper-subgroup mark collision theorem](https://github.com/eliottcassidy2000/each-problem/commit/f1e363347ed3e1d7dbdbe1f85127ebbe5922b57b): in rank three over F3, the smallest two distinct actions with every proper-subgroup mark equal have 3(1+3)(1+9)=120 sites each. [Slack discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1798110264751079?thread_ts=1797987000.299619&cid=C0CR5PHT4LR).
+- [Independent October reverse-sign root-clone archive](https://github.com/eliottcassidy2000/math/blob/8ef60a02dfeec9207222f56cec208359a65a1585/session197/reverse-sign/PROOF.md): the middle core P has exactly 120 three-root skeletons; after Stirling expansion its m-clone Hamilton count is 120·3^m+1 for every m≥1. The two directed sign bridges retain a fixed marked root but do not iterate as a universal grammar.
+- Shared numeral only; an extremal finite-group action cardinality is not a rooted path-cover coefficient. Both proofs retain named incidence rather than merely the count.
