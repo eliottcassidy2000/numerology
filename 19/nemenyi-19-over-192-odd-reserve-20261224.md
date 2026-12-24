@@ -1,0 +1,2 @@
+# 19/192
+The literal odd bad-reserve seam plus earlier gates leaves at most 19/192 odd starts locally unresolved for a minimal-counterexample test. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c7dbd01bf9d28e6189b3b143cf9648fe74375e62). This is not a density of nonterminating orbits.
