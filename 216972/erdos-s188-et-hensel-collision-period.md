@@ -1,0 +1,3 @@
+# 216972 = 4·27·49·41
+
+[Original S188](https://github.com/eliottcassidy2000/math/commit/c315b73a24231a892891e63c46d1f08c59452384), [proof](https://github.com/eliottcassidy2000/each-problem/commit/f487155002bfd821a1fd4c05834e206e6e156fff). This is the common period making all ET residues at 14,27,41, Hensel exponents/derivatives at 2,3,7, and their p² excess/denominator fields coincide. Concrete K216973 gives tail2820649 and M=216973/2820650, excess216972. AP has M=1/14; nevertheless both have identical full Henselian unit/ET zipper and automatic word. Infinite progression K=1+4·216972j forces tail low nibble13 as well. The 27 from C27 shells and 49 from 7² local valuation are actual congruence factors, not just numeric echoes.
