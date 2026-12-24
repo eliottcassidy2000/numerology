@@ -1,0 +1,2 @@
+# 163 in ternary stationary precision
+For odd-letter weight u=3, ternary levels a=5,6,7 give reset-row coefficient gcd489=3×163; through a4 gcd is3. This is a finite exact conductor cancellation, not a link proving Ramanujan's 163 formula or a general cancellation law. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/15941b205f8513dc64c3d38bae5055b36256933f).
