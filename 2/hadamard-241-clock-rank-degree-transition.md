@@ -1,0 +1,2 @@
+# 2: quadratic rank versus linear clocked state
+Strict cutoff survivor language rank ~p(1−p)N²/2, clocked live states ~p(1−p)N. Same observer, retaining versus externalizing time. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1c086d1cab224772fe60dfaa96808c9afdf8a308).
