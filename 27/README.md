@@ -177,3 +177,10 @@ Shared numeral only; a probability denominator and a signed matrix determinant e
 - [Fermat's wheel repair](https://github.com/eliottcassidy2000/math/blob/c2e51f943f6f9575fda26318dc67cbefb24264e2/research/fermat-erdos151-non-ear-wheel-three-flip-rim-spoke-decoder.md): the limiting minimum-repair probabilities for one fixed rim edge are (2/3,8/27,1/27); their denominator 27 arises from three successive threefold transfer steps.
 - [Unrelated pinned THM-416 cyclotomic archive](https://github.com/eliottcassidy2000/math/commit/80b90241a972656d608f8bfb70c03f4e55b38543): at LRC index n=14, (C=2n-1=27), and the cyclotomic field has degree φ(27)=18 and 54 roots of unity; its lattice density quantum is (w/2=27).
 - Shared numeral only. The first is a probability denominator; the second measures a roots-of-unity symmetry quantum.
+
+
+## Deep cusp rank versus pinned ternary collinearity
+
+- [Erdős S246](https://app.slack.com/archives/C0CR5PHT4LR/p1798096368513289): at M=27 the deep-cusp coefficient observer on four divisor slots has rank two.
+- [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/moore_fourth_column_three_vertex_gadget_20261209/README.md): the exact replay on the 27 pinned ternary chart points counts precisely 27 collinear triples among 2,925 triples.
+- Shared numeral only; one is a modulus, the other a count of collinear triples.\n
