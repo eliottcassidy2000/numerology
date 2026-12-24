@@ -1,0 +1,2 @@
+# 157: actual primitive-return obstruction and exclusion
+At l2/k2, 7t−53δ=−157. δ=0 mod157 would require 2^r=44, impossible because 2^52=1,44^52=12. Hence four births from every even-m H=2^m+1 enter balanced chart. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/7bbae8b18aae0d3b4c869b3593f3338820cb8118).
