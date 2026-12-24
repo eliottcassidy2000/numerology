@@ -1,0 +1,2 @@
+# Two as a marked shear
+The ±2 boundary-line shear distinguishes both tournament arc directions, but a separate critical-group component has full order n and cannot be discarded. In the unrelated weighted OCF identity two is the weight per odd cycle. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b26075c86280b99bba671c541db0088263022d23).
