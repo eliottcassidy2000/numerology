@@ -1,0 +1,5 @@
+# 30: prime-coordinate capacity and icosahedral edges
+
+At window length 1/30 and speeds 5,3,2, the retained shift moduli are 6,10,15. They form a triangle under shared-prime adjacency, but each prime of 30=2*3*5 occurs twice, so each α=1/2 is feasible in the sharp sufficient prime-capacity moment bank. See [315](https://github.com/eliottcassidy2000/each-problem/commit/57428848a28fa1885c86ae5c2fb32fa4ed8a0df5), [316](https://github.com/eliottcassidy2000/each-problem/commit/14c87eb59bfadb18514d1096287df3c3572dc402), [317](https://github.com/eliottcassidy2000/each-problem/commit/ea7f751edb68ce830796b0d1aef915e3ca9636ae). This improves a normalized concentration exponent by 3/2 rather than establishing independence.
+
+An unrelated occurrence: an icosahedron has 30 edges, as follows from 20 triangular faces, three edges per face, two faces per edge; its dual dodecahedron also has 30 edges. This is an explicitly labeled arithmetic coincidence. Neither the concentration theorem nor the Platonic count implies a result about Moore-57 or Fermat primes.
