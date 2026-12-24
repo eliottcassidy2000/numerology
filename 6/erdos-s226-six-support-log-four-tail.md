@@ -1,0 +1,2 @@
+# Six support gives exactly four logarithms
+The uniform absolute reciprocal tail on integer relation hyperplanes in six nonzero coordinates has order at most log⁴H/H; exponent four is sharp even restricting nonzero residues mod7. Explicit coefficient 51840 times the dyadic polynomial is coarse but finite. No signed-cap or Roth claim. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/66c5694e777a387243f21660e4237832808bb2a1).
