@@ -1,0 +1,2 @@
+# Four as an exact crossover
+The first-level energy divided by k² is 4su+(r−4)(sT²+uA²); at r=4 it is exactly 4su for every choice of signs. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/3545797a295eb22dbb3027a22134ebb7886f63e3).
