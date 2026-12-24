@@ -1,0 +1,2 @@
+# Three in the full-tiling recurrence
+The two-option singleton exclusion generates denominator 1−z−y z²−y² z³; equivalently two colored odd interval tiles of minimum length 3 give the unmarked recurrence. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1f75368aeb3dba2dc6e02ba89fae4798ac1bbf10).
