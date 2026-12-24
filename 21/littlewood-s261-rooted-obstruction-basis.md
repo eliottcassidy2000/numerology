@@ -1,0 +1,5 @@
+# 21 — quantitative rooted domination obstruction basis
+
+Exactly 21 rooted induced tournament types make up the complete minimal forbidden family for H(T)−H(T−z)=d(G_z)−1: 19 at order5, 2 at order6. This is an exact all-order classification checked by finite integer automaton equivalence, not a bounded census. [Proof and canonical masks](https://github.com/eliottcassidy2000/each-problem/commit/631b94fdabd4d07c7de6f809477f4b08ffe2832b).
+
+Two distinct archived occurrences: the forbidden Hamilton count21 in the Chan–Pak theorem (THM-1370), and the determinant21 of the Q23/Q25 two-seam endpoint Gram block [[3,3],[3,10]] in [S257 square-path ports](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session257_permutohedron_squares_20261111/gram/PROOF.md). Both compare actual path-count interfaces, while the new result counts minimal rooted induced obstructions, not Hamilton paths. Numerical echo only until an invariant-preserving map is supplied; it does not prove the H21 obstruction.
