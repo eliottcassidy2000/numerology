@@ -1,0 +1,2 @@
+# 2: the selective-context last possible extra bit
+At most two coherent orientations of the isolated symmetric chain; exactly2 if r≥1, giving upper divisor2B. Endpoint marker k−r removes the bit when odd. All odd-prime powers have exact cutoff. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f130c39ab74db65f6d7f3284a0bfd107b3f9a94e).
