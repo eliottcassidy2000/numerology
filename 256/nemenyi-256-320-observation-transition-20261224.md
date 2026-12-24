@@ -1,0 +1,2 @@
+# 256, 320 and 64
+The 256-coset bank has 32 majority symbols, 64 total, worst noisy list 256: [proof](https://github.com/eliottcassidy2000/each-problem/commit/12db0e2f845e25183ed02a626c292533c9c3277e). At 320 cosets g^60=256 forces the unique antipodal four-change move in fixed three-moment fibers: [proof](https://github.com/eliottcassidy2000/each-problem/commit/63df51b20a598e8ce9adbaaa6d7b10b621413b8f). These are specific finite-field facts, not a Fermat-prime cutoff.
