@@ -1,0 +1,3 @@
+# 33,866: identical Boolean mask bank from orders 2 through 6
+
+2^1+2^3+2^6+2^10+2^15=33,866. The [off-diagonal transfer proof](https://github.com/eliottcassidy2000/each-problem/commit/9f0eeffaf4b79c6c3d140a10bc98201d194ef4b4) tested every Walsh edge mask at n=2..6. The [snark boundary AP shell archive](https://github.com/eliottcassidy2000/math/blob/2d0e3384419d0bd0b5cc9ea14fcdac7411b2cd2c/05-knowledge/results/snark_boundary_ap_shell_thm4116.out) records q=2..6 graph_cases=33866 for its AP component law. This is not just numerical coincidence: both enumerate the same Boolean subset domain of complete-graph edge names, although their functions on it are different (transfer Walsh coefficient versus AP component gate). No identity of the two outputs is asserted.
