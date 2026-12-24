@@ -1,0 +1,2 @@
+# 64 words, 36 types, two fivefold fibers
+Six-board directed-edge singleton sector chart:18 groups1,12 groups2,4 groups3,2 groups5. Maximum5 comes from balanced 3-high/3-low cross matrix with mixed TT3/C3. Exactly converse masks344/345. Both cyclic case can have6 edges but only2 marked orbits. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/31f228da962f8d218ea21eb2a7d150a9f02599ee/tournament-metagraph/erdos-named-02399-s213-four-sector-64-chart.md)
