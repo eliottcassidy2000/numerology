@@ -1,0 +1,3 @@
+# 0,1 ↔ 0,D+1
+https://github.com/eliottcassidy2000/each-problem/commit/381b065f3e8f8fd73472b8c5c3bc0eff80018572
+A pair of ones at adjacent sites versus separation D+1 changes q by1−2^(D−1). With D multiple of the odd clock and sufficiently large dyadic spacing, this is1 modulo dyadic power and1/2 modulo odd part, always a unit. Address n unchanged mod2M. This gives a literal two-bit switch behind a height window.
