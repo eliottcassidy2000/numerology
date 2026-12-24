@@ -1,0 +1,3 @@
+# 8: first high binary bit with a unique branching hub
+r=3 begins the robust spider family (arms 1,4,2; order8, excess8). Extension parity gives adjacent excesses 6,7,8,9 at optimal forest orders 6,7,8,9. The low three bits are an actual arm-length register, not an equality to the Rule30 context count.
+https://github.com/eliottcassidy2000/each-problem/commit/75dc49e572d7698c5e74e7552d7c90da227b0163
