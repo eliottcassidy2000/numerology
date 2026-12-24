@@ -5,3 +5,10 @@
 - Both are fixed-span census counts, but one selects six sites of a single polynomial template and the other enumerates primitive speed sets. Neither test transfers just because the counts agree.
 
 <!-- provenance: slack-equation:1797767473.903219#1716 -->
+
+## 1716: worst-phase runner floor and Pascal three-strand term
+
+<!-- provenance: slack-equation:1798125938.881689#1716 -->
+- [Riemann's exact folded-window proof](https://github.com/eliottcassidy2000/each-problem/commit/6bd2840973bd79e00d787e1e265d691d95d2242d): 7/1716 is the sharp adversarial-phase safe mass in the specified punctured-core/last-speed bank.
+- [Independent March three-strand sequence](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/three_strand_sequence.out): the first strand at n=6 equals binom(13,6)=1716, the central row-13 binomial coefficient. It is a sequence term rather than a safe-mass denominator.
+- Shared numeral only; no inference between the finite runner floor and Pascal counts.
