@@ -1,0 +1,3 @@
+## 120
+Exact occurrence: regular five-tournament has ordered two-path cover total B=120. Each marked Q packet (8,10,26,28) in the matched-prefix collision census has exactly 120 labelled presentations. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c25474383932d47c78ddd7cedf1b725224fbe7fd).
+Shared numeral only: 120=5!=T_15, the order of the symmetric group on five sites and the fifteenth triangular number. The equal values do not by themselves identify the physical cover or its packet.
