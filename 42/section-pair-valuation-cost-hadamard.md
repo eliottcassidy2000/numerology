@@ -1,0 +1,2 @@
+# 42 — boundary registers and unique optimal branch
+The archived [42 ordered hit-empty section pairs](https://github.com/eliottcassidy2000/math/commit/c7a74b3238b9a026923afb72b90627ec046ddb40) count labeled intersections before aggregation; the new all-prime-power filtration gives a separate 42 at p=7,P=49,a=2 the *increment* P−P/p=42. Exactly one valuation-one branch attains this stride. This is a numerical echo with different mechanisms. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/49b50d143be5373ee0e0de6cfe396c4cd04c2201).
