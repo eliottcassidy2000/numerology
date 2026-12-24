@@ -1,0 +1,2 @@
+# 384 — local gate denominator
+The two ascending-rung families m≤2 already shrink the residual pool from 23/192 to 29/384 of odd starts. The number is a dyadic/ternary CRT density, not a count of divergent numbers. The [historical modular-apex bridge](https://github.com/eliottcassidy2000/math/commit/6206b64a17f6555660528e6dc26a11f3f4c54229) supplies a different example of a residue constraint needing an actual lift. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6f70bd9d0b1bb412ba92d5e7bde121d0846e054c).
