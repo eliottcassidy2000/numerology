@@ -1,0 +1,3 @@
+# 4, 8, 16 and 7
+
+4 is the native digit radix and the fixed odd-order one-apex Q residue mod16; 8 is the even-order divisibility threshold. These are proved congruences, not coincidental equalities. 7 splits only 3+4 among nonsimple tournament walks and its primality gives full rotation size7. Proofs https://github.com/eliottcassidy2000/each-problem/commit/5d96eed917ac3ca9782c962e81cfce525a25b14c and https://github.com/eliottcassidy2000/each-problem/commit/636f94f194aa790b8b113cbf02329a48f5b6670b.
