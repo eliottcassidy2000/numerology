@@ -1,0 +1,2 @@
+# 30: minimum mixed stay-block defect at eight positions
+F_8=2^5−2=30, achieved by the eight rotations of four consecutive marked positions on an eight-cycle. This numerical occurrence is a sharp integral cut defect, independent of seed. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/48a9f36886817c13ab08ed7d150744216ae9f2dc).
