@@ -1,0 +1,2 @@
+# 2: two hyperbolic lanes and even/odd subsets
+The transitive skew principal minors are 1 or 0 by parity, and the rank-one all-ones mark is visible precisely on odd subsets. Two polynomial lanes d±g are the exact ordinal-join transform. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a56530b09a82169d01bc8ce86f7b8e3e701d09df).
