@@ -1,0 +1,2 @@
+# Four at the crossover binding threshold
+For β=2γ, β=4 gives zero t=−2; all roots remain simple negative in the scaling limit. Large γ produces nearest t~−2γ²e^−γ, matching the supercritical exponential edge. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a42343fb6b33381e572ab93d9458f27c3a1841d9).
