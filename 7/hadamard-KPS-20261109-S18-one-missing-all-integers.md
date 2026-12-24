@@ -1,0 +1,3 @@
+# 7 and 21 within a full binary fault compiler
+https://github.com/eliottcassidy2000/each-problem/commit/20821ca79d0932c19183736f7d7744914b2425bd
+Exactly one 00 pair suffices not merely for7,21 but every nonnegative integer Hamilton count. Read H−1 in little endian from a three-vertex path. For a tournament d is odd and obstructs the same digit accumulator. Ordinary omissions7,21 remain valid; exact number of necessary missing pairs is0 or1.
