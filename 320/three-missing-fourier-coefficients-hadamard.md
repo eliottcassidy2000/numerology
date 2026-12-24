@@ -1,0 +1,2 @@
+# 320 — three-coefficient entrance
+The index320 witness now erases three Fourier coefficients rather than two; 64 zero labels = 1+5+29·2. The archived [Farey entrance](https://github.com/eliottcassidy2000/math/commit/2355567dd6a7d908fc01fb2b59a863615c119d00) is a separate discrete-index style obstruction; unlike an aggregate bound, this witness names actual labels. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/48867267b562f85543153292cd8592e043736c88).
