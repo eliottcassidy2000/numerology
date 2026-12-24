@@ -60,3 +60,9 @@
 - Current: 38 is the exact minimum local algebra dimension for two independent hidden socle positions in the (a,b)=(2,3) determinant model, via t^4=u^6. [Proof](https://github.com/eliottcassidy2000/math/commit/8b3aba79764f5117ee7b1843ad1001dc872dc1a1). It is also the number of filtered binary two-border signatures at q=8, a separate invariant.
 - Unrelated archived occurrence: 38 is the upper bound for the atomic Ferrers matching-component diameter in the marked long-clock model with at least 43 progressions fixed, from the gap profile bound. [Archived derivation](https://github.com/eliottcassidy2000/math/blob/main/research/tournament-31-fixed-gap-atomic-transport-ferrers-lattice.md).
 - Shared numeral only, different resource models.
+
+## Paley multiplier sector and aliquot backward fiber
+
+<!-- provenance: slack-equation:1798133215.155249#38 -->
+- [Euclid's oriented grid](https://github.com/eliottcassidy2000/each-problem/commit/9add0ce27abf228063bf251d04d4dd878466c337) studies exact grid margin 3/38 under coprime refinements.
+- [Independent aliquot archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/aliquot_square_sum_birth_coincidences_20261130/README.md) records s^{-1}(22)={20,38}, with s(38)=1+2+19=22. This is an integer source, not a runner modulus. The present unrelated Paley19 full-multiplier sector also has 38 packs, counted by affine stabilizers [proof](https://github.com/eliottcassidy2000/each-problem/commit/28e4637b1c22bd4ac3c2e4342d111b59843dd16e).
