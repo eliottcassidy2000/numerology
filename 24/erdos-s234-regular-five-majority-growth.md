@@ -1,0 +1,3 @@
+# 24 regular five-tournament orientations
+Source S234 6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:SESSION-LOG.md#L45454; [proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/fa3b44694642abe1a7ab43f60d1b1f303facaa92/tournament-metagraph/erdos-named-02420-s234-majority-orbit-sidecar-impossibility.md).
+The regular n5 orbit has24 labeled orientations, then304 after one majority round and1024 after two. The 24 is an actual automorphism-orbit count; the 1000 additional masks are phantom states if regularity is required. It is neither D4 root count nor mixed-lane residual dimension.
