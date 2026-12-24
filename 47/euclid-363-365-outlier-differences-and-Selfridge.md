@@ -1,0 +1,2 @@
+# 47 — coincidence only
+[Pass 363](https://github.com/eliottcassidy2000/each-problem/commit/d1a86666b012853a358d6906393bb77efdc534a9) proves the residue board v{1,...,12} plus 12v+1 has 47 distinct signed differences: 1+2(11+12). An unrelated occurrence is the prime-47 triangle cone in the archived [Selfridge overlap nerve](https://github.com/eliottcassidy2000/math/commit/e3f4a5087be4987d24caa4f59e28ef84a3907d1a). One is a cardinality fixed by an AP and its outlier, the other names an actual prime coordinate. No mathematical implication is claimed.
