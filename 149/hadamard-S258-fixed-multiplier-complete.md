@@ -1,0 +1,2 @@
+# 149: exact unit-offset multiplier frontier
+Complete classifier for every q≤149: 61 positive exact multipliers including149; all other q in range excluded from this selected-set mechanism. Strong core order≤8 by H≤q/2 and Busch floor75 at9. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/abab86a4d0d448ac8ab218a3d58945e2ea697db6).
