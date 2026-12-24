@@ -1,0 +1,5 @@
+# 104 — Farey rigidity outlier and unit-ascent permutation fiber
+
+- New equation-set occurrence: [Gauss S249, all-height three-hole Farey rigidity](https://github.com/eliottcassidy2000/each-problem/commit/7b87b8cf48c526373efc87d7cbed6b19b8a00ee9), unique new strict exceptional set {1,2,3,5,7,8,9,10,11,12,17,19,104} at 8/105, [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1798081481877439).
+- Unrelated archival occurrence: [opus March 15 S89c no-unit-descent triangle](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/nnj_triangle_89c.txt). Exactly N(10,7)=104 permutations of [10] have no adjacent unit descent and exactly 7 adjacent unit ascents. It is the eighth (zero-index seven) term of the explicit n=10 row, not a replay count.
+- The same integer marks a geometric exceptional speed and a permutation-statistic fiber. No mathematical implication is established; using ordered consecutive-run contraction might be worth comparing to the named Farey owner decomposition.
