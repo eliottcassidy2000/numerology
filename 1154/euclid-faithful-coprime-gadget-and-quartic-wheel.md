@@ -1,0 +1,5 @@
+# 1154 — independent occurrences
+
+Peer [S241 faithful coprime bank](https://github.com/eliottcassidy2000/each-problem/commit/769bfc28058e871e941491bb046b5706ad450cef) attains total order 1154 for 30 gadgets, replacing an exponential all-Fermat budget.
+
+Unrelated historical archive: [quartic prime-rich row wheel](https://github.com/eliottcassidy2000/math/blob/2632cd1e6f181c1851a2b52632dce6efa65edf46/research/gilbreath-quartic-core-prime-run-survivor-thresholds.md) obtains upper bound 1154 for consecutive quartic-address rows with at least one eligible prime among offsets (0,2,6,8,30,32,36,38), sharp for the wheel at b=13, first j=2308. Not an actual prime-run witness at this maximum. The first integer is gadget order, the second wheel duration; same number, different constraints, no implication.
