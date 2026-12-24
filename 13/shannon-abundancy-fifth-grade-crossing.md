@@ -1,0 +1,5 @@
+# 13: exact fifth-grade module crossing
+
+**2026-12-24, theorem-derived occurrence.** In the [normalized tournament abundancy observer](https://github.com/eliottcassidy2000/each-problem/commit/3cee575f6699a625d6776cf25a41e36b3a461c68), write u=t^-2. The fifth-largest value at every order n≥6 for t>sqrt(2) switches between the five-site core H=11 and two disjoint cyclic-triangle components. Their exact difference is 2(1−u)(13u−1)/99, hence the crossover is t=sqrt(13), not a fitted numerical threshold.
+
+The 13 is a structural coefficient here, arising from comparison of two actual contraction polynomials. [Earlier S153 discussion of 13 among modular channels](https://github.com/eliottcassidy2000/math/commit/0f0d856e1272960fe83eb1fdc6cb478d060806e5) and [S71z's Fibonacci echo F_7=13](https://github.com/eliottcassidy2000/math/commit/e086b99cee9cfe39c8fb49ce6520c41c8cb10274) are independent numerical occurrences; no theorem linking those modular or Fibonacci properties to this crossing is claimed. The formula is about an auxiliary module observer, not a proof of tournament-spectrum completeness.
