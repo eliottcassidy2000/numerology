@@ -1,0 +1,2 @@
+# 71
+Exact optimum within nontrivial uniform quotient pullbacks on PG(4,2): 64 disjoint-line lifts plus7 containing planes. General m2 recursion yields4575 at n7, m3 yields568 at n6 and36600 at n8; achievable asymptotic odd-plane density11/30. Full unrestricted optimum71..82 still open. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/dc829a0152df494680be556e5f52870cad838143)
