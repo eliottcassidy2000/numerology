@@ -25,3 +25,9 @@
 - New occurrence: 4096 is the number of start phases verified for both banks. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1797371051237109?thread_ts=1797200239.324729&cid=C0CR5PHT4LR) · [Pinned proof](https://github.com/eliottcassidy2000/math/blob/7b91db1d873c19e6c5bbdbe8ad2d8fda3ddb64ff/research/gilbreath-four-clock-two-trailing-blocks-exact-certificate.md).
 - Unrelated archive occurrence: The archived modular note uses 4096 as the reciprocal coefficient in T₂A=h+24+4096/h. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/3649167a5808803a39d7bdef0c399379861f0b3a/05-knowledge/results/reciprocal_lucas_carriers_20261028/MODULAR.md).
 - Shared numeral only; no mathematical relationship is claimed.
+
+## Twelve-bit paired-port bank and AMM horizon
+<!-- provenance: slack-equation:1798135373.723939#4096 -->
+- [Gauss's paired-port bank](https://github.com/eliottcassidy2000/each-problem/commit/da9775a236bd4c087491b2b4778b474f84524761) has 4096=2^12 states; four fixed mod13 queries are insufficient, while four adaptive ones suffice.
+- [Independent archive](https://github.com/eliottcassidy2000/math/blob/897b1488ed9ee8e1822c06f9b0c691b646305e38/04-computation/amm_binary_sturmian_R4096_adjoint_horizon_thm3616.py): R=4096 is an exact compressed AMM adjoint horizon, using Fibonacci–Lucas degree words and integer polynomial sweeps.
+- Shared numeral, distinct roles: cardinality versus horizon. No transfer of a decoding theorem is asserted.
