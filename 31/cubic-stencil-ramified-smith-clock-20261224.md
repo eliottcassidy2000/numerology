@@ -1,0 +1,3 @@
+## 31
+Exact occurrence: the cubic X³+X+1 has discriminant −31, and its ramified 31-adic Smith clock in the cyclic stencil {0,1,3} gives exponents a,a+1 on the quadratic branch. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/70dc128eea62b3479ac2ab84b9844be721113904).
+Shared numeral only: 31=2⁵−1 is a Mersenne prime; 31 and 32 are also consecutive values in the archived 3/4,10/11,31/32 motif. Neither occurrence identifies the ramified cubic branch.
