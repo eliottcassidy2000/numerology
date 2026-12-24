@@ -1,0 +1,2 @@
+# 3: three disjoint returns, nine-term product cycles, persistent H3
+A→B cyclic-five shores, returns 5→0,6→1,7→2. Every deletion card admits two triangle cycles yielding 9 allowed terms, primitive residual +1. All H3=Z, ten isomorphisms. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/bf9026c3360abb26e489b0c846f1d7e56a38d426).
