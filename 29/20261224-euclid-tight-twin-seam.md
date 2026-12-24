@@ -1,0 +1,5 @@
+# 29 — sharp twin-separation denominator and numerical echo
+
+[Rank-jump slack](https://github.com/eliottcassidy2000/each-problem/commit/57ce3304da8756720a58854f6486a688fef85268), [full Farey spectrum](https://github.com/eliottcassidy2000/each-problem/commit/45fd0043d0fadeeca0c795ff084eea0cdebd0782), [AP/GW separating seam](https://github.com/eliottcassidy2000/each-problem/commit/7343091f425da245b3d14c527ad19950246079bf).
+
+The two thirteen-speed tight families first separate in their high-threshold physical good sets at 2/29; the extra isolated phases have numerators 12 and 17 (which sum to 29), with active speeds 5 and 24 (also sum 29). Those are necessary arithmetic relations of the exact seam, not merely coincidences. Independent: 29 is the tenth prime and the fifth Sophie Germain prime (2·29+1=59); 29 also equals 5²+2², locating it among primes splitting in the Gaussian integers. These independent occurrences do not imply the runner seam or any prime conjecture.
