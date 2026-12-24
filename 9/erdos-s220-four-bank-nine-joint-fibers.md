@@ -1,0 +1,2 @@
+# 9 concealed orbits in a tetrahedral observer bank
+At p=3 a 15-vertex uncolored tournament has automorphism group C3×C3 of order nine. Four affine-line roles have 81 possible placements, all six pair projections single-orbit, but nine full joint orbits. Two independent three-symbol triple checks recover each one. The construction extends to all odd primes, with p^{p−1} joint fibers. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a0bc9f08564fde3763a7d40d4d0f14b0066c6698).
