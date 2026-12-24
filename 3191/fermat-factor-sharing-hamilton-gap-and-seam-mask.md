@@ -1,0 +1,7 @@
+# 3191
+
+- Cauchy's [S292 shared-factor distance](https://github.com/eliottcassidy2000/each-problem/commit/bd6399d293c54ddfc37f3ce41e21f49995b74f38) gives F(k)=99·2^k+23 at two 25-prime-wheel survivors k=830,885 sharing exactly 3191, first possible difference55. This is an arithmetic common divisor on a physical count ray, not a dimension.
+- Historical [nine-vertex exhaustive Hamilton spectrum](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/h_spectrum_n9_gaps_monad_s6.txt) lists 3191 among unattained odd values for n=9. This is a finite-order gap only, not a global exclusion.
+- Historical [Gilbreath ten-state edge-local refactor](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/research/gilbreath-seam-ten-state-edge-local-refactor.md) lists closed rectangle (prefix mask3191,suffix mask8). Here 3191 is a bitmask naming a subset of prefix states, not a number of states or a prime-factor property.
+
+The three occurrences are independent numerical roles. The first gives a gcd, the second a finite spectrum miss, and the third a physical Boolean relation address. Neither implies another. No prime or Gilbreath conjecture follows.
