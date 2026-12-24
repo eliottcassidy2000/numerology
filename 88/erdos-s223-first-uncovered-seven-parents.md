@@ -1,0 +1,2 @@
+# Two disjoint 88-populations
+At order7 there are 456 classes, 368 with a self-converse one-vertex child, and 88 without. The omitted 88 are disjoint from the 88 self-converse seven-classes; they need exactly two new vertices. At order8 four classes first need three new vertices. All parents through order6 have one-child coverage. [Proof and census](https://github.com/eliottcassidy2000/each-problem/commit/2f7aa18de0dc4d0a0eef4206a9a4bf257fc6d2eb).
