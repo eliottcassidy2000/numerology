@@ -1,0 +1,3 @@
+# 8422
+- 8,422 blue-line support/mask comparisons in the exact robust deletion-card distance census at orders4..7. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/df30e5ecea86393dbcd5a9ccf0ee12dd5fc95d34).
+- Independently Shannon's three-face A4 pooled parity likelihood optimization has 8,422 memo states, optimal worst depth4 and weighted mean4584/1728. [Prior session](https://github.com/eliottcassidy2000/math/blob/c32d81725d5b9c17bd169a7ae01dfde59a556716/research/shannon-a4-joint-likelihood-pooled-parity-budget.md). Different input alphabets and cost models; the same number counts brute-force comparison rows in one and residual decision-tree states in the other. Adaptive parity and fixed physical card queries should not be confused.
