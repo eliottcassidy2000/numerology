@@ -1,0 +1,4 @@
+# 31: Farey exit slope numerator and square-sum path/cycle threshold
+
+* [S64](https://github.com/eliottcassidy2000/each-problem/commit/996e7cf284e8f37efce9c17eb20061f1823cefe9): exact family {1,…,6,7M} has S(M)=6⌊M/6⌋+⌊5M/6⌋−⌊4M/5⌋, linear slope 31/30. At M=30 and31 the count is 31.
+* [Historical square-sum census](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/square_sum_paths_20261014.out): n=31 has a Hamilton path on 1,…,31 but no Hamilton cycle; n=32 begins the uninterrupted cycle interval through40 in this census. Exact count numerator versus finite graph order; unrelated occurrence, no implication. 
