@@ -1,0 +1,3 @@
+# 664: score-constrained boards and cellular rank bin
+
+The [ten-odd-cycle proof](https://github.com/eliottcassidy2000/each-problem/commit/c721f745d351dcc0da4c83dd4ebeee9b0fcfc1e3) enumerates 2+4+46+412+200=664 sorted-score tournament boards. Independently, [Rule30 random rank CLT](https://github.com/eliottcassidy2000/math/blob/2d0e3384419d0bd0b5cc9ea14fcdac7411b2cd2c/research/euclid-crypto110-rule30-random-rank-clt.md) records the rank histogram at t=4,p=1/2: 8497,22076,20900,10202,3060,664,120,16,1. The sixth bin equals 664. The common number is a count of Boolean constrained objects under two distinct observers; no bijection or connection to Rule30 unpredictability is established.
