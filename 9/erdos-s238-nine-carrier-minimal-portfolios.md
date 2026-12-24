@@ -1,0 +1,3 @@
+# Nine-carrier portfolio threshold
+Source S238 6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:SESSION-LOG.md#L44962; [proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/321031513d9af6f17a76e97b7eec71e68e6d6d53/lonely-runner/erdos-named-02424-s238-parallel-serial-carrier-obstruction.md).
+22 archived carriers, 23 target axes. Five forced unique providers; four remaining disjoint demands. Exactly eight size-nine cost23 covers, of which four pay every lost-axis debt in union. Unprotected serial has no successful last operation; one protected bit restores possibility. Nine refers to actual cover size, not arbitrary threshold.
