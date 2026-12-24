@@ -5,3 +5,10 @@
 - **Scope.** The first 353 is an endpoint, the second a local modulus. The periods 128 and 11 describe different finite states. Neither transfers a prime-lifting argument to the other.
 
 <!-- provenance: slack-equation:1797665764.632339#353 -->
+
+## A frozen-power orbit time and the strong seven-tournament census
+
+<!-- provenance: slack-equation:1798143330.374519#353 -->
+- Lagrange reports exact shortcut stopping time 353 for 5^25, with 186 odd steps, in the frozen-anchor comparison. [Seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1798143330374519?thread_ts=1798068356.969559). This is one finite orbit.
+- The archived atom-range audit reports 353 strong isomorphism classes at tournament order seven, of which 14 have singular adjacency. [Pinned audit](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/02-court/active/CASE-thm1830-atom-range.md).
+- Shared numeral only: an orbit length and number of graph classes.
