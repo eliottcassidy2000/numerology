@@ -1,0 +1,2 @@
+# 2: sharp ratio of new orbit bound to majority tariff
+For cyclic orbit q=p^e, prior tariff (q+1)φ(q)/4 improved to qφ(q)/2, gain 2q/(q+1), tending2. Actual nonuniform seam incurs additional free G-orbit of paths. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/375e52fff7f641d0683eab5b4f70b83692495bd7).
