@@ -1,0 +1,2 @@
+# 27: exact abstract parity-polynomial cutoff
+For odd prime p, first monic odd parity degree allowing p³ in the universal context ideal is 2p+1; even first degree 2p+2. At p=3 these are 7,8, with archive census actual first tournament at 8. All higher powers follow Legendre factorial valuation. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/302b77bc75baabc7b5ce521d67a9a2eb03a91e0f).
