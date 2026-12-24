@@ -1,0 +1,3 @@
+# 41 as maximal minimal strict denominator on 38 actual residual rows
+Source S241 6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:SESSION-LOG.md#L45007; [proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/39d2c0fd72553759769c041b23a3d46c990511b3/lonely-runner/erdos-named-02427-s241-actual-rational-witness-bank.md).
+12->96 and12->180 first strictly safe primitive time denominator41. The six shared rational phases with denominators ≤41 cover all38, sharp maximum denominator and sharp number of real phases. Closed phase bank 1/14,3/23,9/25,4/39 uses four. No universal LRC bound asserted.
