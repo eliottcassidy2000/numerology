@@ -1,0 +1,2 @@
+# 3 — named carry states and rate refinement
+The central residue first-excess anti-trace needs exactly three possible carry values −1,0,1 and the noncentral start-wrap bank has size at most 3. The historical [resonant neighborhood rate refinement](https://github.com/eliottcassidy2000/math/commit/99a9e024c0413b38ac40fbe30b72f7ba555310f1) supplies an independent per-step budget lens. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/47b23005f66374b73bf332258aa7590a09402d75).
