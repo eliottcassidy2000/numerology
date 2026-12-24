@@ -1,0 +1,3 @@
+# 101 and cyclotomic-unit corrections
+
+The stable nine-value alphabet is {0,±1}+{0,±10}. Its nontrivial Fourier product is 1; the inverse trace is 460. Exact top degree relations N98=(N99+4100)/101 and N97=(N98−967824415259238300)/101. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f77d59755e9aa08fe049deddb0d51d6f8214a8e3). These are arithmetic corrections, not assertions about the digits of pi.
