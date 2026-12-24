@@ -13,3 +13,10 @@
 - Independently, **317** is the first speed in the runner quadruple (317,318,319,320). The dimensionless spacing test over every gap gives 7·320·W ≈ 0.76980, below the sufficient threshold 1. [Pinned exact-rational obstruction](https://github.com/eliottcassidy2000/math/blob/ba24124deeaf2003b5f882c5ef52b248efd29595/01-canon/theorems/THM-1167-gap-local-route-refuted.md). This refutes a proposed certificate, not the runner problem. The two occurrences are an endpoint and a speed; no common dynamics is asserted.
 
 <!-- provenance: slack-equation:1797666226.933589#317 -->
+
+## Missing Fourier phase coefficient and quincunx codec
+
+<!-- provenance: slack-equation:1798142534.253639#317 -->
+- Gauss's F6 base-16 construction reports phase degree 317L after three missing subgroup coefficients at index 320. [Explicit certificate](https://github.com/eliottcassidy2000/each-problem/commit/a2cc20723250fbbdfc59eae005860baae2186608).
+- Independently the March 25 quincunx-pyramid replay records 317 compressed units for its 128×128 checkerboard (raw 16,384, seven levels, roundtrip OK). [Pinned result](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/quincunx.out). This is a recorded codec test, not a compression theorem.
+- Shared numeral only: a degree multiplier and a physical compressed length.
