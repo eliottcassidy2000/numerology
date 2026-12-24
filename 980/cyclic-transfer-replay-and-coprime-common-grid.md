@@ -1,0 +1,5 @@
+# 980: finite symmetry bank and common denominator grid
+
+[Transfer S25](https://github.com/eliottcassidy2000/each-problem/commit/7a6e6df0a193a44a96889c5647532690e2a5c5ed) checks all root-row off-diagonal entries for every cyclic connection set at n=3,5,7,9 with five integer r values. Total 5 sum_{m=1..4} 2^m (2m)=980. The zero result is independently proved by the marked anti-map.
+
+[THM-4233 exact tail replay](https://github.com/eliottcassidy2000/math/blob/06b7dbf1f1b54dc81692b59f843e31d52da62bb8/05-knowledge/results/lrc14_resonance_zero_exact_tail_thm4233.out) has common grid 980 at k=1 for outsider pair (5k+2,7k+3)=(7,10): 14·7·10=980, exactly the common-denominator grid of the two 1/14 phase gates. The [theorem](https://github.com/eliottcassidy2000/math/blob/06b7dbf1f1b54dc81692b59f843e31d52da62bb8/01-canon/theorems/THM-4233-pair-specific-primitive-observable-oscillation-haar-charts.md) proves a sufficient pair-specific primitive oscillation gate, not unrestricted LRC. Numerical echo: equal bank sizes, different counting mechanisms. In transfer, 980 is a chosen finite replay count; in the phase chart it is a denominator.
