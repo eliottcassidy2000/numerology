@@ -1,0 +1,3 @@
+# 477 — unrelated numerical echo
+
+Fermat's Gaussian square torus census: F12 divisor 114689=260²+217² has systole 260+217=477, second shortest among the cited all-index sys≤10,000 bank. [Peer proof](https://github.com/eliottcassidy2000/each-problem/commit/1213ee56b35211f8fcd4f428bf5df4b4a3965238). Independent historical occurrence: in the n8 fixed Hamilton path tiling census, H=477 occurs for 11,607 tilings, corresponding to 981,120 labelled tournaments. [Archived census](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/h_dist_n8.out). Systole counts a shortest torus period; H counts Hamilton paths, so this number match asserts no implication.
