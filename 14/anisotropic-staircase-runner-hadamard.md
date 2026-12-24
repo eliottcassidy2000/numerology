@@ -1,0 +1,2 @@
+# 14 — marked parity layer and LRC(14)
+The archived [LRC(14) local monotonicity failure](https://github.com/eliottcassidy2000/math/commit/7e7c48cc4e0661e07592356ea70b60e4d1f8000c) distinguishes non-monotone routes. In the repair ladder with n=14 and b=13, one suffix pair changes, gain R^13(R−182). A different exact occurrence of 14 as the top layer, with distinct mechanism. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/340b79176fc490b6d0054528a4ed5e7e6d2eb606).
