@@ -1,0 +1,2 @@
+# 3: exact symmetry exponent fluctuations from a ternary parent
+Mean density≈.095835431070, variance density≈.056588342095 per leaf, Gaussian at sqrt N with log N/sqrt N rate. Mixed term six times equality-weight covariance. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a10b993b35348df13aa1d2467489cf85711cec67).
