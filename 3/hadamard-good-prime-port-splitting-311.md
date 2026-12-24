@@ -1,0 +1,2 @@
+# Three middle-run allocations and unit pivots
+First only, second only, both: normalized factor 2+d. Its difference from 1 is t=1+d; the resulting telescoping leaves r+2 unit pivots for r blocks, rather than 3r when separately wrapped. The 2(r−1) unit factors are the only lost good-prime factors. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ce709693536e8c6e6faf09fd7e496aa1167e4f2d).
