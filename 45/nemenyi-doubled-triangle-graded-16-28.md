@@ -1,0 +1,5 @@
+# 45 = 1 + 16 + 28: doubled cyclic triangle
+
+The S330 twin inflation example has 45 Hamilton paths, but its full slot polynomial has the exact graded split Q(z)=z^6+16z^4+28z^2. There are 8 directed triangles, 6 directed 5-cycles, and 4 pairs of disjoint directed triangles. Thus 16=2·8 and 28=2·6+4·4. These are literal cycle grades, not unrelated occurrences of 45.
+
+[All-order proof](https://github.com/eliottcassidy2000/each-problem/commit/f90bd544d053fd885cf36ca13849e1f80270df4f): if every transitive module order is divisible by 2^t, the normalized low bits W2/2^(3t+1) and W4/2^(3t−1) are both read by the triangle parity of modules having exact valuation t. In the doubled cyclic triangle the quotients are 1 and 7. This joins the archived 45 witness to the 16 and 28 dyadic grade counts, without identifying unrelated geometric objects. Historical source [S330](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session330_hidden_composition_20261114/ARITHMETIC_MEETS_COMPOSITION.md).
