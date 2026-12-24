@@ -77,3 +77,9 @@ Shared numeral only.
 - Shared numeral only: an arithmetic filter cutoff is not a genus condition.
 
 <!-- provenance: slack-equation:1797798124.308999#47 -->
+
+
+## Cubic rail census and an unrelated Lucas-power junction
+- [S6056](https://github.com/eliottcassidy2000/each-problem/commit/b0a016bf299d97d2fea8e1678d2413a9007a3030): 47 primitive root-orientation rail graphs appear in the exact scan of odd N≤301, each with the predicted odd girth and intrinsic spoke behavior; this is a finite census size, not a cutoff.
+- [Archived multinacci/Lucas session127](https://github.com/eliottcassidy2000/math/blob/e839205abb8c66209b7273725ffae78f151e08e7/00-navigation/S127.md): the candidate arithmetic junction L8=47=2^7−3^4=103−56 sits in a different integer recurrence context; the session records its cited cubic classification separately.
+- Shared numeral only; no mathematical identification of the finite graph count and Lucas number is asserted.
