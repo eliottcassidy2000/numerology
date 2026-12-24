@@ -1,0 +1,2 @@
+# 3 then 5: supported vertices of even-path forests
+3 is one wedge; 4 cannot occur, 5 is one four-edge path, 6 is two wedges. The r=4 deletion register alone can lose its fourth harmonic; r>=5 has full rank. For rooted triangles at order six the distinct conditional mu weights have zero covariance. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2d9b75516aa75cf0b825c8ff1f784bef581789aa).
