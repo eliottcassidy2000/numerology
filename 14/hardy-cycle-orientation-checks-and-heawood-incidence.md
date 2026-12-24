@@ -1,0 +1,3 @@
+# 14: full-cycle orientation replay and Heawood incidence
+
+The [cycle Walsh proof](https://github.com/eliottcassidy2000/each-problem/commit/ae72780214c48d6bddfe2510b411c70db9a7fbdb) checked the full-cycle orientation sum over lengths 3..n for n=4,5,6,7, or 2+3+4+5=14 cases. The independent [Fano flag/Radon carrier](https://github.com/eliottcassidy2000/math/blob/2d0e3384419d0bd0b5cc9ea14fcdac7411b2cd2c/04-computation/lrc14_fano_flag_heawood_radon_repair_codex_S15.py) has 7 nonzero binary points and 7 Fano lines, hence 14 incidence graph vertices. Its 21 edges carry curl probes. The shared count is not an isomorphism: the former is a size/length check bank, the latter an actual bipartite incidence object.
