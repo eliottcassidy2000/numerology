@@ -1,0 +1,2 @@
+# 5413 archive circle
+For 18 hypothetical independent starts, first collective full coverage at depth≥301, median 1000, mean 1051.0568; all individual full laps still require 5413 records. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6b9aa9f5e781b0f8592900feb0ddd1f4f4716be9).
