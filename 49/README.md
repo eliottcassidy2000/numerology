@@ -68,3 +68,11 @@ An exact July dyadic danger cover at level 7 has 49 intervals. [Pinned evaluator
 - [Heraclitus's three-site CRT critical moment](https://github.com/eliottcassidy2000/math/blob/deab7253089429f9c629d4569b3b25c2365cce6d/research/heraclitus-erdos-three-site-critical-powerful-attraction-sqrt22.md): 49 literal residue-class fixtures in Q(sqrt(p)) verify the exact local valuation-triangle formula.
 - [Unrelated A000568 archive](https://github.com/eliottcassidy2000/math/blob/76236d00129facae0513723c9c020802aa69c62d/04-computation/a000568_n49_verified.txt): the number a(49) of unlabeled tournaments on 49 vertices is computed exactly as a 292-digit integer by the archived DP. The integer 49 here indexes a tournament size, not proof fixtures.
 - Shared numeral only.
+
+
+## Reduced radical-clock phase versus mixed digit-power selectors
+
+<!-- provenance: slack-equation:1798084345.961529#49 -->
+- [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798084345961529): q=49 is the modulus at which the reduced-phase interval sweep drops the stated approximation-bound exponent from 9 to 3.
+- [Unrelated pinned 998001 archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/decimal_998001_synchronized_basin_cones_20261209/README.md): 49 is the cardinality of the ordered exponent pairs in {2,...,8}², all independently certified for common repetition-count basin selection.
+- Shared numeral only: modulus versus number of exponent pairs.
