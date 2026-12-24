@@ -38,3 +38,9 @@
 - **Current:** 39 is exponent in the finite height cutoff 6.1489 × 10³⁹. [Finite replay](https://github.com/eliottcassidy2000/math/blob/4b0b41ef24a81384da2effa4faf4d3052face05c/research/hardy-gilbreath-cap-eleven-signed-height-exclusion.md).
 - **Unrelated archive:** 39 is a Hamilton-path count missing at tournament order six and attained at order seven. [Pinned source](https://github.com/eliottcassidy2000/math/commit/ce0e170358a2ea911550ad1415c51d29c3fee958).
 - Shared numeral only.
+
+## Free-tail denominator and prime-flow margin
+<!-- provenance: slack-equation:1798150158.176519#39 -->
+- [Isolated tight-core free-tail law](https://github.com/eliottcassidy2000/each-problem/commit/350e448a23eaaf3c0a12e5518d6f9993bbc06894): for the named sporadic 13-speed core augmented by 78j, j≥2, the value is 3j/(39j+2).
+- [Unrelated pinned prime-flow archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/prime_flow_tetrahedron_magic_fruit_20261209/README.md): splitting ending 9 into its two mod-20 lifts yielded a tie-free five-board with Hamilton path count 11 and smallest nonzero current magnitude 39 in the finite census.
+- Shared numeral only, not an equality of the runner envelope with a prime transition current.
