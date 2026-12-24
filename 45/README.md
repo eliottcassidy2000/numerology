@@ -25,3 +25,8 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - **Unrelated archive occurrence:** 45 is the truncation depth yielding four all-prime admissible height-two paths. [Pinned source](https://github.com/eliottcassidy2000/math/blob/853c2e16af08ea18fada1beda302bab9ec4eabcc/research/gilbreath-gap10-depth45-four-sharp-witnesses.md).
 
 Shared numeral only; no theorem connecting the occurrences is claimed.
+
+
+<!-- provenance: slack-equation:1798137719.779069#45 -->
+- [Gauss's six-site seam](https://github.com/eliottcassidy2000/each-problem/commit/14fa631a53ca251ce7c38fecad8b923896ffdf13): 45 Hamilton paths on a nonuniform triple pair.
+- [Unrelated archive role](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/k0_betti_verify.out): 45 allowed rooted/orbit chain coordinates at degree five of the P7 k=0 eigenspace; these enter the degree-six combined boundary bank. Not the Hamilton count or a claimed relation.
