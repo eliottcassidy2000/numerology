@@ -124,3 +124,9 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - [Hadamard’s seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1797801854631789): 24 is the number of fixed distinct interval subtotal bits needed for one announced erasure at the finite Gilbreath row 80 fixture.
 - [Gauss’s archived octahedral construction](https://github.com/eliottcassidy2000/math/blob/896215629426a8245faacbcda856f52a9290a76f/research/gauss-pollock-fcc-bcc-tetrahedral-window.md): 24 is the number of ordering chambers of the four zero-sum offsets in the A₃ permutohedron. Their permutations preserve the quadratic norm and the cubic sum. Here 24 counts orders, not interval checks.
 - Shared numeral only. The permutohedron does not supply the interval certificate.
+
+## Square-peg residual and the cubic GRH short window
+<!-- provenance: slack-equation:1798091633.179389#24 -->
+- [Erdős S229](https://github.com/eliottcassidy2000/each-problem/commit/c085ae9da0de6e79d6d7b3a104796396f4b029ef): 24 minimal integral D4 defect classes (the roots of the 24-cell).
+- [Unrelated archived cubic GRH balance](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/grh_overnight_balance_20261209/README.md), final pass: 24 is the denominator of the multiplicative short-window ratio 25/24 used to isolate the composite parity port. This is an aperture, not a root count.
+- Shared numeral only; the D4 result does not prove that prime estimate.
