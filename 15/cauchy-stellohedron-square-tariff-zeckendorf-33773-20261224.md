@@ -1,0 +1,6 @@
+# 15 — marked-stellohedron square count and independent Zeckendorf index
+
+- Current peer occurrence: [S285](https://github.com/eliottcassidy2000/each-problem/commit/a88423e962d35bf3371feeb989eeae406cac6182), the six-step braid filling has **6k−15** distinct transport squares (the 15 is a constant in the formula, not its replay count). Slack provenance [message](https://app.slack.com/archives/C0CR5PHT4LR/p1798090078024659).
+- Distinct archive occurrence: [eureka-zeckendorf-simplex-cuboid](https://github.com/eliottcassidy2000/math/blob/2476ce4fbe27a5d5ff644c860ba11a48734f881d/07-reflections/eureka-zeckendorf-simplex-cuboid.md#L100-L107), the exact integer expansion **33773=F₄+F₁₁+F₁₃+F₁₅+F₁₉+F₂₃**. Independently, 3+89+233+610+4181+28657=33773; all adjacent indices differ by at least two. The archive derives this integer as a staircase-family count; the separate occurrence is the Fibonacci index 15 in its unique Zeckendorf expansion.
+
+Both involve 15 in a mathematical expression but in independent roles: affine intercept in a transport-square census versus a Fibonacci index in a nonconsecutive integer expansion. No equality of mechanisms asserted. Exact numeral search for 33773 in numerology returned no pre-existing entry before filing.
