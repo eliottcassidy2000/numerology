@@ -1,0 +1,3 @@
+# Two endpoint cards reconstruct double padding
+
+For a tournament with singleton first and last SCC, its primitive endpoint-weighted merged deck has only two cards. Within this class those cards determine the tournament up to converse. If the core is self-converse, padding difference squared is the average of the two card differences squared minus 1; otherwise oriented card averages recover each pad. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6f058bb8d0e9de48b6be9157db8fe06583855190). This exact two-read observation is separate from global weighted-deck reconstruction and the two-port Gram criteria.
