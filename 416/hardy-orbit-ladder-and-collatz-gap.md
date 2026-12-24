@@ -1,0 +1,4 @@
+# 416: orbit-ladder replay and a dyadic/ternary threshold denominator
+- [S307 prime-power cover fold](https://github.com/eliottcassidy2000/each-problem/commit/66d98cf175dde400e4bc7588fe2b05ad00b90a86): 416 exact coefficient checks over circulant tournaments of orders 3,5,7,9 and their proper subgroup folds.
+- [September 27 exact Collatz precision audit](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/entry_20260927_incoming.md): the maximal ratio (3^j−2^j)/((2^A−3^j)2^j) in the finite j≤5000 scan is 211/416 at (j,A)=(5,8). Explicitly 211=(243−32), 416=(256−243)*32. This certifies a finite cylinder-threshold result and does not prove ordinary Collatz.
+- Distinct from the already indexed 416 ternary Gram floor and singular tournament-tiling pairs. The new occurrences share an integer, not a bijection.
