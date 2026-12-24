@@ -31,3 +31,9 @@ The October level-seven modular diagnostic lists a numerical CM match at discrim
 - [Euclid S290](https://github.com/eliottcassidy2000/each-problem/commit/446b44b64e9ec690ad46536d36184d566ea8154e) replays the 91 bottom cores in the marked covering-tail census.
 - [March super-orthogonality archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/07-reflections/super-orthogonality.md) records 91 nonzero Walsh coefficients for Hamilton count on five-vertex tournaments. This is the independent exact support census, not endorsement of the other speculative analogies in that historical note.
 - Shared numeral only: covering-core inventory and Fourier-support count. The new physical 91-path bank is another separate occurrence, [S5909](https://github.com/eliottcassidy2000/each-problem/commit/71bbacd13a66a4ddfc4445b2e3f8ced94d03519f).
+
+## December 24: coarse spill and tournament enumeration index
+
+- [Lagrange's coarse-spill calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1798081992716859): at sigma=1 the detected-energy ratio is 91/68 in the E+coarse restricted outgoing register; this does not reach the physical range.
+- Independent archive occurrence: [A000568 index 91](https://github.com/eliottcassidy2000/math/blob/85e9e2579586b514ff9ce6c155334e3a4ec877e8/04-computation/a000568_n91_verified.txt) is a recorded 1,093-digit tournament enumeration value. Here 91 is the input order, not a count of Hamilton paths or an energy ratio.
+- Shared numeral only. No implication between the ratio and enumeration index.
