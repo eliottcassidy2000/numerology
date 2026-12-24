@@ -43,3 +43,10 @@ Same number, different roles: a forced vertex count versus a Gaussian norm. No t
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797798084.445929#65 -->
+
+
+## First three complementary square pairs and primitive hypotenuse sheets
+
+- [Hadamard S6037](https://github.com/eliottcassidy2000/each-problem/commit/295365b44f8d73acdb479db94fcbcf5130bf3233): 65 is the least positive integer C admitting three distinct nondegenerate pairs a²+b²=2C². Three pairs (13,91),(35,85),(23,89) simultaneously lift to rational Euclidean Q⁴; Q³ is obstructed by the odd 2-adic valuation of the Gram determinant.
+- [Pinned earlier archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/prime_hexagon_petersen_flag_atlas_20261209/README.md): 65=5·13 has primitive Gaussian spinors (1,8),(4,7); repeating 5 at 325 adds no primitive orientation.
+- Exact arithmetic relationship: the primitive hypotenuse sheet count uses the two distinct split primes once, while the complementary square center count uses their whole exponents in 2C²: (3·3−1)/2=4 pairs. These are two different representation conventions, not an identification of the Petersen atlas with a magic square. The fourth pair at 65 does not satisfy the magic linear equations.
