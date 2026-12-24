@@ -1,0 +1,2 @@
+# 1176, 196, 264110, 12677280
+https://github.com/eliottcassidy2000/each-problem/commit/3911c000267e52242652205e02451ff42dd62c23. Endpoint period1176=lcm(14*14,14*28,14,42) aligns each small switch. Core means10931/194040 and base corner means36/49 give each actual row mass10931/264110. Each signed mixed support has equal positive mass10931/12677280, hence exact zero scalar despite nonzero local response. Actual literal phases4537/14112,505/14112 witness signs.
