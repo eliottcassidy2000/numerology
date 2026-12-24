@@ -1,0 +1,2 @@
+# 24 and 256: exact perspective counts
+At n5 transitive/cyclic triple perspectives64/24, unordered edge/triple total88 by complement. Marked triangle pair conflicts shared one vertex8, shared edge16 (total24). At n6 these counts256/256; disjoint pairs32 or64 ordered. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/0081a9293505de0fcd7042014f8ff6afe4c620cf/tournament-metagraph/erdos-named-02400-s214-triple-conflict-perspective-burnside.md)
