@@ -1,0 +1,2 @@
+# 2 — two-site contact keeps Eulerian parity
+Each original min-bisection edge maps to K2,2 zero contact between pair-marked cliques, adding an even degree at both marked sites. The independent [augmentation relation](https://github.com/eliottcassidy2000/math/commit/af92d8da76af6b1787f8d8f6ec50f43d8ebbb4e3) notes 2a=b+c is translation-invariant unlike a+b=c. Different role of balancedness, here zero score does not remove hardness. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/eb304d9d97e88a1827cb122ed20f052ee9b11d6c).
