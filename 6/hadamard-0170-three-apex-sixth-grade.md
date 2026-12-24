@@ -1,0 +1,2 @@
+# 6
+Three apexes force degree at most six in mixed orientation bits, with exact 72 top terms on four chain vertices and 540 on five. This is distinct from the prior six-bit Rule30 probe bank; a literal polynomial support rule gives a transferable finite-difference budget. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/176b45fbc3419260ef0d1cabeee39306fd530fae)
