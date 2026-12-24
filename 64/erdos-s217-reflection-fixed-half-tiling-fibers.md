@@ -1,0 +1,2 @@
+# 64 half-tiling fixed words at six
+Reflection path words count16 at5,64 at6. At n6 12 self-converse classes with f_T sizes1,3,5,7,9 on 2,2,2,4,2 classes respectively. This 64 is distinct from S215 seam quotient, while its fiber relation to SC is exact. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/b70e974b46079291a0c3d658b2a015acb31005e7/tournament-metagraph/erdos-named-02403-s217-reflection-fixed-path-fibers.md)
