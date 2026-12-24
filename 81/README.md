@@ -70,3 +70,9 @@
 - [Weil's equal-shore cover law](https://github.com/eliottcassidy2000/math/blob/b25d6bba86b43da3a1eac661bcbc65c4eea144f3/research/weil-cartesian-shore-multicover-online-offline-all-erasure-budgets.md) gives exactly 81 attempts with eight shores of 20 names, two choices per register, one lie and six erasures.
 - [Unrelated archived eight-vertex tiling census](https://github.com/eliottcassidy2000/math/blob/d2b1770a459270cfd078e8b7d319cff03e8cf935/05-knowledge/results/h_dist_n8.out) finds 2,376 of all 2^21 tilings have Hamilton-path count 81 (1,182,720 labeled tournaments by its accounting). Here 81 counts paths, not physical tuple attempts.
 - Shared numeral only; no theorem of equivalence.
+
+## Cubic basin covariance and 2×2 multigraph detour replay
+<!-- provenance: slack-equation:1798149777.575699#81 -->
+- [Hadamard's limiting Pfaffian basin calculation](https://github.com/eliottcassidy2000/each-problem/commit/0e409747a5dcaebc07ca234b35e86f1b1936c255) reports Var(S₃)/L→81a^(5/2)/(20√π). This is a limiting-model variance coefficient, not a physical-window theorem.
+- [Unrelated pinned metagraph detour audit](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session29_framed_profiles_20261022/session29-detour-audit/AUDIT.md) independently tested 81 two-by-two bipartite multigraphs with each of four endpoint multiplicities 0, 1, or 2, including the empty one. The count is 3⁴.
+- Shared numeral only: integral covariance versus finite multigraph census.
