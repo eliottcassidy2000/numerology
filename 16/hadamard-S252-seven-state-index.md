@@ -1,0 +1,2 @@
+# 16: exact seven-state lattice index
+Four independent parity constraints on the S252 carrier each cost a factor2; an explicit normalized transitive basis determinant −1 proves no further additive defect. The old determinant48 had a removable factor3. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4d2b6fb4e0e6671cd43adf6d21c8b9bffd744f56).
