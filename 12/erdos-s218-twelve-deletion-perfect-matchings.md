@@ -1,0 +1,2 @@
+# The 12 has exact deletion relation
+Five-vertex ordinary types12 and six-vertex self-converse types12. The actual deletion graph has exactly8 perfect matchings; weighted permanents331776 literal marks and12288 mark orbits. Seven forced pairs, residual2×2 and 3×3 block. No converse-equivariant bijection. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/8240c983b8e1bc3047f8fb4a3dd4c99cecb81568/tournament-metagraph/erdos-named-02404-s218-converse-deletion-matching-twelve.md)
