@@ -1,0 +1,2 @@
+# 3125 = 5^5
+Last odd prime-power denominator with a nonstandard bad residue N=±36 for the fixed 12-core. The unique grid numerator1295 in (29/70,209/504) is divisible by5. Full-grid cutoff2520, dyadic last extra1024. At q≥2048 dyadic exact-denominator bad residues 0,±12,±24,q/2±6,q/2±18,q/2±30. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/7b1a44d0bdc16d6bc6a124d1c30ec5ae306cb01f).
