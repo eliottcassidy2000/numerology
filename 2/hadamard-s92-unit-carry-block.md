@@ -1,0 +1,2 @@
+# Two binary blocks: local unit difference
+A pair of programs differing in their upper 1-bit, with gaps 1 and 1+P, merges mod 2B but changes q by 1−2^(P−1). This separates all nontrivial phase characters and supplies the missing mixed-modulus law; distinct from ordinary XOR cancellation. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d03b960119f9f35e39a01834095eaaa9e92b84be).
