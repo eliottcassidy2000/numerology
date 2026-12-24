@@ -1,0 +1,2 @@
+# 2
+W=x²(x−1)y has Stein quotient dimension2 and [1] nonzero. P=(1−x²)(−x+x²(x−1)y) has all powers null, but multiplication by x gives local residue −m! forever. Extends historical one-root obstruction to arbitrary repeated-root G. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ae5a5c410e21946caacdd453dbb2a3bf5588ea6b)
