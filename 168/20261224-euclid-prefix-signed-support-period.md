@@ -1,0 +1,5 @@
+# 168 — exact signed support period and independent arithmetic echo
+
+[Fixed-core signed sawtooth](https://github.com/eliottcassidy2000/each-problem/commit/a236278c2124b0cbdc5a411780bad5e9e2b90da7), [Nearest-pole outer tail](https://github.com/eliottcassidy2000/each-problem/commit/a6b05cbe8ad0b55e46678c6cce23b0db83367429), [Largest-coordinate absolute envelope](https://github.com/eliottcassidy2000/each-problem/commit/2f64ca19ac849553b5b6c1167101ecc824e2b893).
+
+The four-speed core {1,2,3,4} has a last-speed signature vM of minimal period168=14·lcm(1,2,3,4), only zeros at 0 and84, and two first-half sign changes. The number is the actual denominator clock, not an incidental fit. Independently 168 is the order of PSL(2,7), the automorphism group of the Fano plane, and 168=7·24. These are numerical echoes, not a proof of a symmetry equivalence between the runner signature and the group action.
