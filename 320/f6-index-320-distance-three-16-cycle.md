@@ -1,0 +1,3 @@
+# 320, 256 and 16
+
+For the F6 large prime q, 256 and 320 divide q−1. The index-256 palette code has coset distance 2; index 320 adds a moment and has distance 3, with exact C16 nearest-neighbor components. The count 16 is the order of −1/256 on the 320th roots, not an unexplained numerical echo. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/5e21aaa0ba7274e0f6e0f97de0966662e405dd6a), [prior layer](https://github.com/eliottcassidy2000/each-problem/commit/1011be209017d55aae574c7ab313ae0b90e32bf7).
