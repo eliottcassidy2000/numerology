@@ -1,0 +1,5 @@
+# 1280 — numerical echo, not implication
+
+Abel's conditional q8 Moore matching equality has an outside opposition algebra whose alternating idempotent B+O mod2 has rank1280. [Proof under its hypotheses](https://github.com/eliottcassidy2000/each-problem/commit/8311962591e9dc46f73da276f2e2636a0d7f4625). This does not establish a Moore graph.
+
+Unrelated historical occurrence: in S294 tournament 5-vertex tiling bank (6 binary slots, 64 tilings), distance-three directed mutation count is 64·binom(6,3)=1280; 92 are self-loop mutations in the merged class quotient. [Archived exact output](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/waggly_lines_s294.out). Distinct phenomena: a conditional matrix rank versus a Hamming distance shell cardinality. Neither proves the other.
