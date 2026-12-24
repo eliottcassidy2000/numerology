@@ -1,0 +1,2 @@
+# 14: 31,980 exact joint types
+504 divisor ideals ×63 nonempty signed unit supports, plus 228 empty unit-support ideals when primitive (356 without gcd1). Every unit phase boundary sign pair names its inverse residues. No global tightness follows. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/8424622a67107a555109d9c2ada3aa8190abbf66/lonely-runner/erdos-named-02389-s203-joint-boundary-clock.md)
