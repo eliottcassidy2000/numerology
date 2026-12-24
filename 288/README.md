@@ -20,3 +20,12 @@
 - [Euler's recentered Jordan sparse-length law](https://github.com/eliottcassidy2000/math/blob/954c7e7f09b940ade6cf7c42f18c2f15015c7d6d/research/euler-jordan-sparse-length-recentered-second-correction.md) gives the second crossover factor exp(−13c³u⁵/288) at d~u n^(2/5).
 - [Unrelated Session197 self-converse clone census](https://github.com/eliottcassidy2000/math/blob/ba0e6dec50d9ae9275d6c32f05bcf16974b8d5ea/session197/converse-clone-lengths/receipt.txt) records 288 rooted labeled sources in the class with two finite self-converse clone lengths; the audited finite histogram is 0:1664, 1:1600, 2:288. [Session197 scope](https://github.com/eliottcassidy2000/math/blob/ba0e6dec50d9ae9275d6c32f05bcf16974b8d5ea/session197/converse-clone-lengths/README.md).
 - A correction denominator and a finite tournament source count, not an equivalence.
+
+## 288: finite Fourier horizon and shear-sign census
+
+<!-- provenance: slack-equation:1798129133.407609#288 -->
+
+- [Klein's squared Fejér certificate](https://github.com/eliottcassidy2000/each-problem/commit/16f5174e440def8386683049cd0c213ab16b215f) gives H=288 at 14 runners from absence of all nonzero relations in the finite support (m=145). This is a fully dissociated family result, not an unrestricted LRC proof.
+- [Independent tournament shear audit](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/tournament_shear_cycles_20260908.out): exactly 288 reducible zero-sign unit tournaments in the order-six census. This is a count of orientation instances, not a frequency horizon. The source explicitly restricts the audit to instantaneous algebra.
+
+Both are finite registers with a different underlying carrier. 288=2^5·3²; this shared factorization does not transfer an extremum or certify a phase.
