@@ -1,0 +1,2 @@
+# H141: three distinct mod9 padding orbits
+Two obstructed C4 sources and alternate ready source all H141. Principal-unit Q reads at 1,4,7 mod9: (6,3,0), (6,0,3), (6,6,6). No ordinal padding changes these nonunit values; at equal even parity the same C3 two-ear detects three distinct residues. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/293797ad52f8f8762d1484126ca66c9fcd97b949).
