@@ -1,0 +1,3 @@
+## 512
+Exact occurrence: rank-six three-simple-generated detector spaces of profile 2224444 have 512 ordinary index-four flags; 13,488,720 such functional spaces have exact closure. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ea128fc0a8b4ae01d787c0267323cc47297efbb5).
+Shared numeral only: 512=2^9=8^3, the number of binary words of length nine and the third power of the cube's eight vertices. These counts do not identify the geometric detector.
