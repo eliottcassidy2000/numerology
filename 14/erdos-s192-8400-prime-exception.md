@@ -1,0 +1,2 @@
+# 14, 13, 169, 8400, 8419
+https://github.com/eliottcassidy2000/each-problem/commit/c7cb0fdda094bc6588e97a9f11b814c5b3ec27be. For AP12 plus one arbitrary high speed w, prime p>8400 fails to witness strict loneliness iff p divides w(w²−169). First prime above bound 8419, 143 admissible folded numerators and signed bad residues 0,13. Archived 13→143 has exact strict witness 11/144; 31,59,115 use 1/13. Numeral identities follow from actual probe geometry.
