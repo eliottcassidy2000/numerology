@@ -1,0 +1,2 @@
+# 13 speeds: eight spherical corners or seven with mixed parity
+Thirteen distinct speeds support at most eight normalized pair-clock spherical triples. Equality forces all speeds odd after normalization, hence lonely-runner margin 1/2. Primitive mixed parity has sharp cap seven by splitting multiplicative exponent sheets. The first odd hyperbolic signature is (2,4,5), margin 1/20; the actual mixed signature (3,4,5) has debt 13/60. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2bccbf73e10d33889858145d63775dd659597b8c).
