@@ -58,3 +58,9 @@ Shared numeral only.
 
 - In [Parmenides’s off-center seam](https://app.slack.com/archives/C0CR5PHT4LR/p1797838875259829), the example with diameter 29 and hole 10 has Boolean width 24 rather than 25 from central merges alone. [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/050349e4d19f9de0599a7a500784e742502802c4/abstract-concepts/gilbreath-single-hole-exact-seam-past-first-third.md).
 - In the unrelated [square-sum Hamilton-path palette census](https://github.com/eliottcassidy2000/math/blob/a06a1ef1d71f6e65adb282537e0871d59c3475c5/research/gauss_square_sum_palette_exact_through_36_20261213.md), 29 is the maximum number of distinct edge differences on one Hamilton path on 35 labels and on 36 labels. Shared numeral only: it is a palette size there, not a diameter.
+
+## Pell boundary and a sporadic-order multiplicative clock
+<!-- provenance: slack-equation:1798095862.855769#29 -->
+- [Abel S243](https://github.com/eliottcassidy2000/each-problem/commit/e2c87bd7a897de5a3b06e27b4fd9ba0ddd1a4a28): 29 is the numerator of the exact K33 Farey boundary 29/70, transported by the Pell matrix.
+- [Unrelated archive Mathieu/Monster binary-period comparison](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/mathieu_duad_mod19_period20_20261209/README.md): 29 is an additional prime divisor of the Monster order, at which doubling has order28; the proposed binary period28 is blocked by the absent prime127. Not a Farey boundary.
+- Shared numeral only.
