@@ -1,0 +1,2 @@
+# 14, 6, 132, 131
+https://github.com/eliottcassidy2000/each-problem/commit/33c463b8fdda99ba3e8cb1b3c2dd934bbaf3cea0. AP/GW exact contact ledger K0,p6: paired unit residues (1,13),(5,9),(3,11) and reflected times. At S193 collision K132,p0 both give quotient defect131 and compact signature (132,0,132,0,132,131), not route. Pair gcd-weighted 2g candidate count whenever reduced sum divisible by14. 13,260 exact pairs and 1950 joint checks.
