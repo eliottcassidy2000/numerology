@@ -1,0 +1,3 @@
+# Three as the first nontrivial moved support
+
+Tournament automorphisms use odd cycles; no moved support 1,2,4 exists. A single moved triple has defect 2n-4 and exactly (n)_3/3 permutations. Omitting the named triple gives normalized correction asymptotic (n)_3/3 * 2^(-2n+4). [Exact certificate](https://github.com/eliottcassidy2000/each-problem/commit/d2d12050670567b787ff1bd9fc7918d917b7986e). Distinct context: directed-triangle deletion support [uniform matroid U_(3,n)](https://github.com/eliottcassidy2000/each-problem/commit/30d85299eb395a3b45a43aa646f36749db541808); both single-triple witnesses, not an asserted equality of their counts.
