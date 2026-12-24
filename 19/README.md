@@ -93,3 +93,10 @@ Shared numeral only.
 - [Erdős S166](https://app.slack.com/archives/C0CR5PHT4LR/p1798066209430409?thread_ts=1797987000.299619): at half of the critical Boolean rectangle modulus NM, exactly 19 physical difference patterns survive. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/73fb1b4c5a9412def7b2f00340ac19b17f44ab01).
 - [December marked ray height](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/absolute_shtuka_ray_mark_height_20261209/README.md): the totally positive fundamental unit of Q(√10) is 19+6√10, and its exact inert prime 19 clock order is 4·19^(k−1). This is a norm-one unit valuation clock, not a count of Boolean contrasts.
 - Shared numeral only; no mathematical transfer follows from matching 19.
+
+
+## Reflection rail omission and Pisano divisor balance
+
+- [Nonconsecutive doubled-center note](https://app.slack.com/archives/C0CR5PHT4LR/p1798097738622629): 19 is the denominator in the certified lower charge ceil((8W−21c)/19) on disjoint stride rails. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/20974a220b2311a6cbb41c9f9dff50bbffd325b0).
+- [Unrelated math archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/pisano_wheel_phase_gap_and_balance_20261209/README.md): 19 is the third prime in 342=3²·2·19, a balanced F=U+S divisor inventory with full Pisano period 72 unchanged by radical reduction but defective named tag times of density 3/8.
+- Shared numeral only: a denominator in an omission bound versus a prime divisor in a return-time comparison.
