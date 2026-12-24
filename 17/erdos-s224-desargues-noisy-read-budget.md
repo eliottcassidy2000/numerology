@@ -1,0 +1,2 @@
+# 17 checks, an exact noisy Desargues budget
+20 hexagon reads form binary [20,11,4] code, even parity on rows/columns of a zero-diagonal 5×5 matrix. Thirty weight-four supports. Eleven reads noiseless; exactly seventeen fixed reads are necessary/sufficient for one unknown error, omit a directed triangle of coordinates (20 possible). All twenty needed for one error and one erasure. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ba2e5895c99bf73de4988d9b76e0636b575d6e9f).
