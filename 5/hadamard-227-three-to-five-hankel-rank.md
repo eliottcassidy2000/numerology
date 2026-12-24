@@ -1,0 +1,2 @@
+# 5: rank-three / fixed atom reciprocal transition
+Three source atoms, precisely one at zero, give five target atoms: one fixed at q and two reciprocal pairs. With no fixed atom the rank is six instead. This is a literal Hankel rank identity for the S290 transform, not a Fermat or Platonic claim. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8ed50f110b7b91cc3d79350ab6c156d0e002887d).
