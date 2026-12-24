@@ -1,0 +1,3 @@
+# 42 as balanced cyclic orientation tariff at order 11
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/02bf8592036224dd09e7e5bf0f3221874fb59660). For odd tournament order n=2m+1, the middle cyclic orientation coefficient of the deck-invisible Hamilton-cycle coordinate is ±Catalan_m. Thus n=11 gives m=5 and Catalan_5=42. The coefficient is exact for this reconstruction polynomial; v2(42)=1. Other echoes in the user's archive include sigma(20)=42, the 20→41→42 multiplier identity, and the 42-piece Mondrian example. These last echoes are numerical unless an explicit further structure is shown.
