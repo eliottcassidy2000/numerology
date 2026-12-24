@@ -1,0 +1,2 @@
+# 61: largest independently complete prime in this certificate
+30 half-grid evaluations, 34 unit generators and 30 exactly-one-zero witnesses, all on ≤8 vertices each; unit log ranks (31,30,30) at 2,3,5. Complete positive ordinal-product half-grid at p61; no all-prime claim. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/01d8d0f0955c18d8d8cc4696f44900154ddbf8b6).
