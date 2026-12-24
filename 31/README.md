@@ -114,3 +114,9 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 
 - [Labeled Petersen triangle register](https://github.com/eliottcassidy2000/math/blob/980d26bb18e8a399b020564ce33fa757066eff8e/research/hardy-five-cube-two-graph-gauge-and-reading-distance.md): a full triangle read uniquely decodes with e errors and s erasures when `2e+s≤31`.
 - Independent [Fermat-index octahedral calculation](https://github.com/eliottcassidy2000/math/blob/294cae2b892fbeb03a79d74e39b8284e7dfc0cf2/research/cauchy-moore-27-125-fermat-pollock-cube-comparison.md): the octahedral residue modulo 125 is 31 at every even Fermat rung starting at rung two. This is a residue, not a decoding threshold. Shared number only.
+
+## Paley layer bank and cubic critical signed unit
+
+<!-- provenance: slack-equation:1798132387.921449#31 -->
+- [Hardy's Paley31 proof](https://github.com/eliottcassidy2000/each-problem/commit/adb2517374eefd67fb92e6e47412ffe6cef43bd7): translation-invariant Steiner layer maximum is five rather than eight.
+- [Independent signed-unit archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/signed_unit23_shifted_squares_20261129/README.md): p=31 is the unique characteristic p>3 where the cubic u²(1−u) has adjacent equal −1 values, because 4/27=−1 there. Common field characteristic, but neither layer count nor triple structure follows from the cubic contact.
