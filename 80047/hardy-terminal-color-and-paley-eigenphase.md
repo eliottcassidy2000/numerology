@@ -1,0 +1,3 @@
+# 80047
+- Exact count of literal color assignments in S292's seven-tree q=2,3,4 control suite for the terminal-prime random rigidity law. [Proof and scope](https://github.com/eliottcassidy2000/each-problem/commit/0612e1b7b97d2d85df8ac9b7910b5c6d6fc1fe55).
+- Unrelated cyclic eigenspace Betti study on P11: 80047 is the primitive 11th root of unity modulo 100057 used for the k=1 sector; its cube is 40826 modulo 100057, its 11th power 1. [Archived output](https://github.com/eliottcassidy2000/math/blob/c32d81725d5b9c17bd169a7ae01dfde59a556716/05-knowledge/results/eigenspace_betti_p11.out). The integer is a phase address, not a sample count. Distinguish q-color constraints from cyclic homology eigenphase; no causal numerical identity.
