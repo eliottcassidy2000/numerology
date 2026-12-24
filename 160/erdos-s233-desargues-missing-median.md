@@ -1,0 +1,3 @@
+# 160 absent median centers in the Desargues graph
+Source S233 6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:SESSION-LOG.md#L45565; [proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/c755482eba05c7bb10feda491a9f513807a9e506/tournament-metagraph/erdos-named-02419-s233-middle-level-median-completion.md).
+Each of five singleton support masks is the majority of16 unordered triple inputs from middle levels of Q5: 4+6+6 configurations. Complements give five four-sets with same counts. Thus 160 missing triples, 10 distinct first-round centers, and full completion needs two more. This is a count of actual triple witnesses, not 160 missing vertices.
