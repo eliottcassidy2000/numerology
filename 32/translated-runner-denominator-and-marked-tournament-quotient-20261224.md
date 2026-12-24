@@ -1,0 +1,5 @@
+# 32: sharp translated runner denominator vs. marked tiling quotient
+
+Occurrence A: [translated LRC obstruction row](https://github.com/eliottcassidy2000/each-problem/commit/7c1769e9ee5acc1994e0af99536a55908c17fdd7). Over its infinite primitive orbit, the maximum first safe reduced denominator is 32, attained on 168/2697=56/899 of k. The denominator is not the particular p: one phase-bit chooses the realizing pair bank. 
+
+Independent occurrence B: [marked tournament tetrahedron determinant bank](https://github.com/eliottcassidy2000/math/blob/8ef60a02dfeec9207222f56cec208359a65a1585/research/euclid-weighted-tournament-dpp-optimal-tetrahedron-bank.md). Order-five fixed-spine normalized tilings number 64; converse quotient has 32, and three fixed tetrahedron queries in the stated weighted observer suffice. This is neither an unlabeled tournament count nor the previous CRT denominator. The exact shared number is a coincidence unless a physical map preserving the named p bank and tiling marks is established.
