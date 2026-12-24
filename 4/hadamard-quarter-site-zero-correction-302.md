@@ -1,0 +1,2 @@
+# Quarter-site phase delay
+The cubic partial fraction coefficient has phase −θ/4+O(θ³), forcing λ_(n,j)=−2π²(j+1/2)²/(n−1/4)²+O_j(n^-4). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/74d24c960ac9919f1dc84830e0c29b980d35fcde).
