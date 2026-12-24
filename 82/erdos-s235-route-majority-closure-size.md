@@ -1,0 +1,3 @@
+# 82 median closure states
+Source S235 6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:SESSION-LOG.md#L45039; [proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/8efc31c3e82cf34e978f9c9fa7dd543a31674f53/lonely-runner/erdos-named-02421-s235-sharp-median-sidecar-read-budget.md).
+The original 12 actual 19-field route words gain 58 first round and 12 next round, stabilizing at82. Independently all 2^19 patterns tested for 171 pair projections produce exactly82. Raw fibers 40 singles,17 doubles, one triple, one quintuple. Fixed sidecar budget shifts from3 to6 while adaptive worst shifts from2 to3. 70 new obligations, not proof certificates.
