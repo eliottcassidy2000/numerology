@@ -1,0 +1,3 @@
+# 5, 10, 21 and 7, 15, 31: one exact local ladder
+
+For exponent 2^s, s>=2, in the unramified dyadic Eisenstein ring, rational targets have sharp Waring number floor(2^(s+2)/3): 5,10,21,42,85,170. Unrestricted targets give 2^(s+1)-1: 7,15,31,63,127,255. The rational sequence alternates doubling and doubling-plus-one because the powers of two alternate modulo 3; the plane sequence doubles-plus-one at every rung. This is an actual local theorem [transfer 270](https://github.com/eliottcassidy2000/each-problem/commit/224da46a6e33f1c103573a0f2f2670b7980faa3b), not a proof of any Fermat-prime, Collatz, aliquot or global Waring conjecture. The 13/37 obstruction is the fourth-power rational t=5 residue modulo 8.
