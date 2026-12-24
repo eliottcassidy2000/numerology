@@ -1,0 +1,3 @@
+# 47 as unique exceptional bridge count
+https://github.com/eliottcassidy2000/each-problem/commit/1fca0812b0ea99de91d7810be907c33f492fdcb6
+Two cyclic triangles with a singleton bridge, all nine B→A arcs, have alpha1=47, alpha2=1, so H_b=1+47b+b². With two bridge vertices this nonstar becomes impossible. This is a structural cutoff; compare 47's old prime and tournament entries without conflating H_b with alpha1.
