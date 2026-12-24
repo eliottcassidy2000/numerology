@@ -1,0 +1,2 @@
+# 13 — aliquot pairs versus inverse saturation
+The historical [aliquot scan](https://github.com/eliottcassidy2000/math/commit/c310115144b41fb18824eafb1bf69e9925a516e2) reported 13 amicable pairs through 100,000. A distinct arithmetic occurrence is maximal Smith exponent 13 for P=27, d=21 or 22: 3+floor((d−1)/2)=13. Mechanisms differ, but both preserve prime-power local registers rather than totals. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b7ea3477bd83e6a713d5d6b3451fb29788973452).
