@@ -1,0 +1,5 @@
+# 8275 — independent occurrences
+
+Peer [S246](https://github.com/eliottcassidy2000/each-problem/commit/840006001dd3625e39e412d1e5d47ca41aa52206) obtains Hamilton count 8275=25·331 for one novel length-14 exceptional rank-one reset factor.
+
+Unrelated historical [Gilbreath conditioned cooling](https://github.com/eliottcassidy2000/math/blob/f96096669647a342deeeb0322d06fe82c61c519b/research/gilbreath-prime-299903-parity-conditioned-cooling-cutoffs.md) at prime 299903, cap 64 on each of first three appended half-gaps, gives 8275 as width-63 next-stage cutoff for top parity mask1, and the maximum over conditioned classes. A common reset cutoff instead gives 8314. This is a bounded input scheduler result, not the full Gilbreath conjecture. Numerical echo only, not an implication: one counts paths, the other depth.
