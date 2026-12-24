@@ -1,0 +1,3 @@
+# 9:6:1 over16 and information coefficient3/16
+https://github.com/eliottcassidy2000/each-problem/commit/f041c459076387983612943c2d43a994ce2610e8
+Shared latent three-branch law has weights9,6,1 divided by16. The most likely branch stays most likely after every possible odd modulus observation. Yet coefficients2,1,0 of the nonunit likelihood have variance3/8, giving first local information3/(16p³). This is an exact residue-information budget.
