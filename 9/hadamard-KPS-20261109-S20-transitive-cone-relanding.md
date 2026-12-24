@@ -1,0 +1,3 @@
+# 5 and 9 are the only transitive-start old-root re-landings
+https://github.com/eliottcassidy2000/each-problem/commit/74c69f546ad7d585947f9691b30cf3523c0e7069
+Old-root response p+j−1=2 gives H5 before old port; p=j=2 and exit last gives H9. Every later old or gadget port fails to be dyadic, even arbitrary singleton padding. The specific W4/W5 core tables provide exact parity/mod3/mod5/mod13 contradictions.
