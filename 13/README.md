@@ -217,3 +217,9 @@ Shared numeral only: a local unit norm residue versus a vertex label.
 - Unrelated occurrence: In the March Eulerian tournament average, the coefficient counting Hamilton paths with exactly one ascent is 26/16=13/8, uniformly over all labelled five-vertex tournaments. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/0a6e958bb50ecff1e6d4f9e2b66f4c62b43d308b/05-knowledge/results/eulerian_worpitzky_H.out).
 - Shared numeral only; neither result transfers primality or geometry to the other.
 <!-- provenance: slack-equation:1797899695.862619#13 -->
+
+## Sparse graft context and the level-108 eta coefficient
+<!-- provenance: slack-equation:1798092211.943459#13 -->
+- [Littlewood S291](https://github.com/eliottcassidy2000/each-problem/commit/895dbbaa26c4c226e8d3eee3fbbdea086ceff898): exactly thirteen reads for complete terminal-H equivalence in the sparse two-port graft grammar.
+- [Unrelated level-108 archived theta/Mellin comparison](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/grh_overnight_level108_theta_mellin_20261209/README.md): 13 is one of the two indices, 7 and 13, with coefficient -1 in the Sturm comparison through 18 for eta(6τ)eta(18τ). This prime index is not a read count.
+- Shared numeral only.
