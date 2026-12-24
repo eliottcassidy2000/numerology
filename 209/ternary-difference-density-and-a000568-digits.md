@@ -1,0 +1,5 @@
+# 209 — exponent difference density versus tournament count digit length
+
+- Current [Heraclitus inverse-duration lane result](https://github.com/eliottcassidy2000/each-problem/commit/8436845f89f3665785475e430425fcce9d499ce8) ([Slack equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798077067570589)): 209 is the numerator of the exact periodic difference-set density 209/(c·3^11), c=1 or2. Not an ordinary orbit convergence claim.
+- Unrelated [older verified A000568 order42 output](https://github.com/eliottcassidy2000/math/blob/2632cd1e6f181c1851a2b52632dce6efa65edf46/04-computation/a000568_n42_verified.txt): the exact number of tournament isomorphism classes at order 42 has **209 decimal digits**. This is a digit length, not a coefficient or a session identifier.
+- Distinct from the existing 209 README's quintic hit/miss exponent and comb cutoff. The connection is numerical only, while both calculations illustrate exactly retaining a discrete register rather than just an asymptotic slogan.
