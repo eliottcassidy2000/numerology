@@ -1,0 +1,2 @@
+# 6: first ordinary even-distance chord lane at even order
+At n6, distance2 lane exists and odd population forbids reflection-self-converse marked cycle. At n4 no ordinary lane; odd n every population profile compatible. Exact weighted reflection census proves it. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d9e0b912196e234ecf8f65e25040bdd535e66159).
