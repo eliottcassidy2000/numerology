@@ -89,3 +89,11 @@
 
 - The flat (2,3,6) Eisenstein quotient at either prime ideal above 7 is the centerless complete group AGL₁(F₇), of order **42**: 7 translations × 6 rotations. [Hadamard S5920 proof](https://github.com/eliottcassidy2000/each-problem/commit/8e53b031ee23980beebf3c7cb3ef76ed8ee2dd2d). The two marked conjugate ideals are different charts of abstractly isomorphic groups; inversion switches charts, not an internal automorphism.
 - Independently the Hoffman–Singleton graph degree-seven root has second shell **42**=2(1+5)+5(2+4). [Pinned Moore transport archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/moore_50_two_dimensional_transport_20261208/README.md). This is a count of rooted two-step endpoints with a different structural meaning. Neither numerical equality constructs a Moore graph nor identifies divisor sum 42 with an affine group.
+
+
+## Baer parity intersection, renewable six-phase threshold and twin center (2026-12-24)
+
+- [Baer plane determinant classes](https://github.com/eliottcassidy2000/each-problem/commit/c12ba2d38b1859d334cd015828a586efc189cdf9): each fixed plane sees 42 size-one intersections with other planes in its determinant class. This is a named intersection count, not the order of the whole action.
+- [Renewal six-phase program](https://github.com/eliottcassidy2000/math/blob/7833ed25e349bfdfd035bcd137495d05b606e5c5/research/ramanujan-collatz-renewal-six-phase-sharp-42-letter-program.md): 42 is the minimum variable-letter total to evade the existing parallel-chord/rank and Tschakaloff threshold tests in the stated six-run pure grammar; no infinite integer realization is established.
+- Unrelated archived arithmetic occurrence: 42 is the twin-prime sandwich center of 41 and 43; their doubling orders are 20 and 14, and the first shared sign-pair-preserving tick is 70. [Pinned December sandwich proof](https://github.com/eliottcassidy2000/math/blob/e6db0f793a4cf9ab7286f55cfcff687a601ad0ab/05-knowledge/results/twin_sandwich_18_dyadic_and_42_common_return_20261209.md). This occurrence is the arithmetic center, not a divisor sum or geometric count.
+- Shared numeral only; the three distinct mechanisms require separate proof.
