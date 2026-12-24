@@ -1,0 +1,2 @@
+# 64
+Six normalized binary bits of A000568: first contribution of five-part odd cycle type is exactly 32. A weighted coprime triple census plus one gcd3 defect counts all remaining terms modulo64. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/085d353e23ae396d2eb37fcabc0ae18d213595d0). Independent numerical echo: the old 64 context/tiling bank is a distinct six-bit encoding, not a claimed bijection.
