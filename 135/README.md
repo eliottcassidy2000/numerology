@@ -29,3 +29,9 @@
 - [Hadamard's pinned proof](https://github.com/eliottcassidy2000/each-problem/commit/641d552380c18cc78c28d4cf1ca116905b6dc105): q=9 gives permanent 135 mod 243, with 3-adic valuation 3.
 - [Independent Pollock moment-sphere archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/pollock_morse_moment_bands_20261128/README.md): the two-low/three-high saddle has absolute cubic moment Q^(3/2)/sqrt(135). This is a real constrained moment coefficient, not a permanent residue.
 - Shared numeral, different invariants. Both have explicit derivations; no implication between them.
+
+## Endpoint-bank rank and elliptic contact parameter
+<!-- provenance: slack-equation:1798150800.036929#135 -->
+- [Weil's tripartite forbidden-bank construction](https://github.com/eliottcassidy2000/each-problem/commit/3f730c16ccf9645c5909db4b1d67f560056dc386): the whole marked endpoint matrix on the 33-vertex witness has rank 135 over both F₂ and F₃, despite a subbank's rank discrepancy.
+- [Unrelated pinned elliptic geometry archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/hn_elliptic_bridge_20261016c.md): (r,y)=(91/135,10552/3645) lies on y²=−275r⁴+150r²−3, a retained exact rational contact parameter in a five-colour field construction.
+- Shared numeral only: finite field rank versus a rational quartic denominator, no geometric or arithmetic equivalence.
