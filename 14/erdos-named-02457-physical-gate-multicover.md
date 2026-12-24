@@ -1,0 +1,2 @@
+# 14 — twelve core runners, 91 hole pairs
+At modulus 14, 80/91 cores have all physical endpoint gates universal on the multiple-14 lane; eleven lose exactly one. At unrestricted heights the max active distance is five, attained by three hole pairs, which need nine fixed components to attain distance five. [Exact census](https://github.com/eliottcassidy2000/each-problem/commit/f3e712637d3294fc34be9567757e010f5bf35626).
