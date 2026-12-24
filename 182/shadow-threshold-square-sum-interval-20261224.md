@@ -1,0 +1,5 @@
+# 182: one-hole covering threshold vs square-sum interval port
+
+- Current public occurrence: for the one-hole covering stratum obtained from the 13-speed block, deletion j≤6 and appended speed w≥182 escape the specified first-shadow test. [Exact proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/06059093103d82a0121be705f7359d8fd2628d4a). This is a threshold for the observer, not a global lonely-runner threshold.
+- Distinct archived occurrence: in the square-sum Hamilton path on [15], the least-square interval embedding has one reversed interval [179,182]. Its gap is 3 and its endpoints sum to 361=19². [Verified source](https://github.com/eliottcassidy2000/math/blob/2d0e3384419d0bd0b5cc9ea14fcdac7411b2cd2c/05-knowledge/results/session162_mrb_square_20261103/square_transfer/NOTE.md#checked-examples).
+- Provenance key: square_transfer/NOTE.md#checked-examples/interval-179-182. The existing 182 README indexes a different archived lonely-runner count. Shared integer only; no implication between the two occurrences is asserted.
