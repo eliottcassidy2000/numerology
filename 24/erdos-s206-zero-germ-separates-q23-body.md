@@ -1,0 +1,2 @@
+# 24 versus 12 hidden in the 2/23 roof
+On the S205 q23 collision, equal high-threshold roof does not reveal which speed is present. At 1/24 one row has zero and the other ≥1/24; the 1/96 layer separates. At 1/12 cusp slopes 24 vs12. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/2ae4892a30f8d75bf9be4761bb8a5bb51ef761e6/lonely-runner/erdos-named-02392-s206-low-layer-stable-inverse.md)
