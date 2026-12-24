@@ -1,0 +1,2 @@
+# 30: 6,10,15 simultaneous primitive clocks
+Separate cycles cost 31, common period30 saves exactly one. Every two incomparable orders cost less separately; first prime-coatom triple savings at 2,3,5 because 1/2+1/3+1/5=31/30. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/704ada6bf4c60cb4517bd7045e0a876d27508953).
