@@ -1,0 +1,6 @@
+# 2187 = 3^7
+
+- Hardy's [S293 ordinal-power ideal law](https://github.com/eliottcassidy2000/each-problem/blob/a9e75d49ec0fda4708501df0486080c4a3539953/chan-pak/hardy-archive-S293-ordinal-power-context-ideal.md): the eight-vertex core C has g(C^r)=3^(2r+1), so its third ordinal power has context ideal generator 2187. This is a gcd of possible context responses, not a Hamilton path count.
+- Independent [Session57 affine-frame audit](https://github.com/eliottcassidy2000/math/blob/c32d81725d5b9c17bd169a7ae01dfde59a556716/05-knowledge/results/session57_square_sum_magic_paths_20261025/audit-affine-frames/AUDIT.md) uses the order-2187 finite field, whose [explicit all-nonzero magic-square witness](https://github.com/eliottcassidy2000/math/blob/c32d81725d5b9c17bd169a7ae01dfde59a556716/05-knowledge/results/session57_square_sum_magic_paths_20261025/audit-affine-frames/sources/witness-2187.json) carries nine distinct squares. The independent audit checks irreducibility and arithmetic-progression frame count 6(2187−9)=13068.
+
+Numeric coincidence between a module-context gcd and the cardinality of an independently verified finite field, not a theorem of equivalence. Distinct from the archive's existing Collatz seven-odd multiplier and Hamiltonian order-nine atom.
