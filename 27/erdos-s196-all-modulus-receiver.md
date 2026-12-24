@@ -1,0 +1,2 @@
+# 27, 25, 23, 88, 79, 85
+https://github.com/eliottcassidy2000/each-problem/commit/320db8a39edf28b3a56d2006d1404a2039254f4e. Four q27 fixtures split by two named distance sums (a=1,3): P10 (88,93), P13 (79,81), P10GW (79,93), P10K33 (85,84). All have mu²/phi=0; three have same safe unit deck. Primitive S energy36 for two opposite units at27, q25 Fibbinary energy120 for eight units. q23 residual pair has sums73/76. All 159 q2..160 folded matrices full rank mod1000003.
