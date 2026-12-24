@@ -1,0 +1,2 @@
+# 101
+The charge-free C/D module has H=101 and identical full path-cover profile. One-root affine code minimum spacing6·101^(k−1), all 2^k words distinct even unlabelled. Alternate pair templates have prime counts592507,594551,588241,590269. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/dc0ecf7198e6b32450fe44c0e0bf7a4f56db431f)
