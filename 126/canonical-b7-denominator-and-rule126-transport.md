@@ -1,0 +1,5 @@
+# 126 — canonical B7 modulus and cellular automaton rule 126
+
+[Canonical Bonferroni ladder](https://github.com/eliottcassidy2000/each-problem/commit/bc1a017822a55a3e897d7caad730eec372bb0f1a): on the thirteen-speed AP, the degree-seven certificate is positive exactly at multiples of 14 through 126=14·9. At 126 the boundary debt is two and the live count is six. It ceases to be positive at the next such modulus.
+
+Independent occurrence [Rule 126 column transport shortest-path frontier](https://github.com/eliottcassidy2000/math/blob/513ed4bbdf3b2ba157f56816ec76daa4ca5a0e32/research/rule126-column-transport-exact-shortest-path-pareto-frontier.md): Rule 126 has binary transition table 01111110 when indexed from 111 to 000. Its archived transport question is solved by cut-position difference constraints and shortest paths. Rule designation 126 is the base-2 numerical label, not the runner modulus. Their common value is a labelled coincidence; logical analogy is only that literal boundaries rather than scalar totals determine eligibility.
