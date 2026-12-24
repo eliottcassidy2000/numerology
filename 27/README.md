@@ -184,3 +184,10 @@ Shared numeral only; a probability denominator and a signed matrix determinant e
 - [Erdős S246](https://app.slack.com/archives/C0CR5PHT4LR/p1798096368513289): at M=27 the deep-cusp coefficient observer on four divisor slots has rank two.
 - [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/moore_fourth_column_three_vertex_gadget_20261209/README.md): the exact replay on the 27 pinned ternary chart points counts precisely 27 collinear triples among 2,925 triples.
 - Shared numeral only; one is a modulus, the other a count of collinear triples.
+
+
+## Canonical competitor cutoff and the constant trace coefficient
+
+- [Hadamard's lower-odd-count competitor sieve](https://github.com/eliottcassidy2000/each-problem/commit/de9cfa040f807b9583c20ec4bb0382be8bbe16bf): through dyadic depth 24 every finite strict physical height cutoff is at most 27, and the first 27 seeds reach 1.
+- [Unrelated March S26 tournament computation](https://github.com/eliottcassidy2000/math/commit/b9bcb0ba6c4cef41e424299b5a8253deb094c36c): among regular order-nine circulants the archived transfer-coefficient experiment reports tr(c_0) in {0,−9,27}, although the highest three even coefficients tie. This is a reported finite computation, not an all-order theorem.
+- Both readings isolate a low-level residual invisible to the leading asymptotic register: an affine cutoff versus a constant polynomial trace. Their common numeral does not transfer a proof.
