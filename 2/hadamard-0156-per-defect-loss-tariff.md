@@ -1,0 +1,3 @@
+# 2 per reciprocal pair
+Each marked reciprocal pair admits at least two Hamilton paths after resolving all other pairs, via the two threshold contractions. Summed weighted coverage gives loss≥2b even when lost paths traverse several defects. Sharp at b=1,2,3; disjoint reciprocal cliques yield the factorial refinement.
+https://github.com/eliottcassidy2000/each-problem/commit/e496ff2b80cce9bbf04ad6a4ac26a5eb20cf4df3
