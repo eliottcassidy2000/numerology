@@ -1,0 +1,3 @@
+# H9 two efficient strong atoms
+https://github.com/eliottcassidy2000/each-problem/commit/1267f60c7f5da0b8f4dafe214c48226a023e9998
+H3 has one order3 atom, H9 two order5 self-converse atoms. In this restricted bank exponent2k has 2^k births, exponent2k+1 has (k+1)2^k; cost slopes5/2 with charges0,1. The two original H9 classes are now an explicit positive-entropy bank, rather than an arbitrary two-valued symmetry bit.
