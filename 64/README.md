@@ -82,3 +82,9 @@ The Hamming tensor replay has 8×8=64 cell addresses. The local-versus-joint era
 - [S6041](https://github.com/eliottcassidy2000/each-problem/commit/e084dfbb0c22ff8bc4c86532be04057ebfd99590): 64=4^3 addresses give 64 diagonal bits invisible under arbitrary local reflexive gates involving at most two radix-four digits.
 - [Earlier depth-63/64 gap construction](https://github.com/eliottcassidy2000/math/blob/b7f049629a4d73ba3cf3e424ca966e81608c72b4/research/gauss-gilbreath-one-spike-admissible-depth-63-64.md): depth 64 cancels the marked giant-gap slope by XOR but retains apex 13, while depth 63 retains H−36. Wheel-admissible, not actual consecutive primes.
 - Structural analogy: an observable aggregate can lose a marked direction under recursive local operations. Shared numeral only for the exact 64; no theorem transports one construction to the other.
+
+## Cap-three decay and elliptic doubling seams
+<!-- provenance: slack-equation:1798137417.923689#64 -->
+- [Gauss’s mixed-sign cap-three greedy valuation clock](https://github.com/eliottcassidy2000/each-problem/commit/239633d1e94c688ef5160df35efb6990c19e1a3d) has exceptional odd-density exponential rate (15+9√17)/64. It is a restricted policy, not native Collatz convergence.
+- [Independent Dujella torsion reduction chart](https://github.com/eliottcassidy2000/math/blob/897b1488ed9ee8e1822c06f9b0c691b646305e38/research/dujella-marked-torsion-three-reduction-seams.md) has 64 curve points over each of 53,59,73, but different doubling kernels and local halving classes.
+- Shared numeral only: stochastic-rate normalization versus equal finite group orders.
