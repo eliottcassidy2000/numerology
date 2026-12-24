@@ -1,0 +1,3 @@
+# 30: position parity bank and icosahedral edges
+
+The [position-character proof](https://github.com/eliottcassidy2000/each-problem/commit/348ba397b44ff706ce7faaf7e0aa0a7016a6c0c2) checks each b=0..B at odd B=1,3,5,7,9: 2+4+6+8+10=30. The unrelated [level-five cusp/icosahedral archive](https://github.com/eliottcassidy2000/math/blob/2d0e3384419d0bd0b5cc9ea14fcdac7411b2cd2c/research/ramanujan_level_five_cusp_tournament_icosahedron_mrb.md) has 30 edges of the icosahedral graph, with 12 vertices, 20 faces and group order 60. Here 30 is a five-layer arithmetic sum in one construction and a physical edge count in another. No identification between those check objects and the edges is proved.
