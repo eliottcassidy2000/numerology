@@ -1,0 +1,2 @@
+# Two as the universal witness offset
+A corridor of directed length l to the first defective endpoint forces first signed Hamilton reciprocity failure on exactly l+2 vertices. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c949f163e99af662cf3c14fc2890b4c653952573).
