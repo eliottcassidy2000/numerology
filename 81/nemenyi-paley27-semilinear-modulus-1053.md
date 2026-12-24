@@ -1,0 +1,3 @@
+# 27→81 and 351→1053
+
+Paley(27) additive translations extend by order-three Frobenius. There are nine additional order-three lines and three mixed elementary planes; their exact fixed-packing correction is 9A−9B. The mod81 ascending coefficients are 1,63,63,30,18,72,3,36,9,55, CRT with order13 lifts to modulus1053. [Paley27 semilinear mod1053 proof](https://github.com/eliottcassidy2000/each-problem/commit/06fb849fbf2c0ce438a76ecd925a8edcebb43c09)
