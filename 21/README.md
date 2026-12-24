@@ -110,3 +110,11 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 
 - [Shannon's tall-tower calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797830269381179): 21 is the dimension of the central commutator bank from the two opposed cross-shears, a 3×7 tensor.
 - [Unrelated square-sum archive](https://github.com/eliottcassidy2000/math/blob/de1e3918392c02cdf5fa60f7a0c3f7f38a4c31d3/research/riemann-square-sum-two-ports-at23-first-pentagons.md): 21=23−2 is the imposed difference of squares for a common neighbor of 23 and 2. The factorization 21=1×21 gives 11²−10², and hence the first genuine third vertex 98. The other factorization 3×7 gives 5²−2², only a repeated vertex. In both examples factor shapes matter, but there is no equivalence of the dimension and the difference-of-squares problem.
+
+
+## Conic rank and triangular lattice optimum (21)
+
+<!-- provenance: slack-equation:1798088857.415829#21 -->
+- [Fermat's regular PG(3,7) Moore construction audit](https://app.slack.com/archives/C0CR5PHT4LR/p1798088857415829): 21 is the conic incidence rank used in the conditional exclusion of the all-regular construction. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/3595ad61ca77c58f06f08daa31a8a06b4a0a0844).
+- [June 3 archive S599m unit-distance calculation](https://github.com/eliottcassidy2000/math/blob/ddbdc0be785491a969952d5a4b1bac8e682fa8e5/04-computation/unit_distance_n22_triangular_s599m.py): the exact triangular-lattice maximum of unit-distance pairs at n=12 is 21, via floor(3n−sqrt(12n−3)).
+- Shared numeral only: a finite-field incidence rank is not a planar geometric extremal edge count.
