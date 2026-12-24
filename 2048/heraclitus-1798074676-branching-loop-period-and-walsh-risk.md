@@ -1,0 +1,7 @@
+# 2048: physical Collatz prefix radix and a hidden Walsh-block Bayes risk
+
+- Incoming equation: Lagrange's [finite 4/5 loop integer prefix supply](https://github.com/eliottcassidy2000/math/blob/f117ab9f66cc3b1d82b14633aa61f1bbdd1761e1/research/lagrange-plasma-branching-loop-integer-prefix-supply.md) uses Q=2048=2^11, with F(B)=Q^(-4)F(B-4)+Q^(-5)F(B-5) for the density of physical marked carry line parameters reaching B macro blocks. Each loop prefix fixes exactly one congruence class of the parameter.
+- Previously unindexed independent occurrence: Ramanujan's [two-layer prediction risk after hiding a Walsh block](https://github.com/eliottcassidy2000/math/blob/a7eabbf6d47dbfc9d2fc8256a84429b9415d9adc/05-knowledge/results/ramanujan_phase_partition_coarse_and_internal_bayes_risk_20261211.md) proves in a colored Poisson–Dirichlet(8) limit that six lower signed reads leave fraction 1185/2048 of the total prime-weight variance. Internal partition fraction 9/16, extra hidden mass 33/2048. The latter denominator is part of an exact conditional quadratic variance, not a modular clock.
+- Structural echo: both require conditioning on actual named lower coordinates before assessing the unresolved fiber. The numeral itself is an independent coincidence, no inference of Collatz behavior from the continuous variance model.
+
+Checked all existing 2048 files; this archived source and exact ratio were not among them.
