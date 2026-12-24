@@ -51,3 +51,8 @@
 - [Euler’s signed wheel](https://app.slack.com/archives/C0CR5PHT4LR/p1797707750107339): 105 is the first positive-exception repeated half-gap in the depth-seven local admissibility calculation. It need not occur among actual consecutive primes.
 - In the unrelated [Petersen graph chromatic audit](https://github.com/eliottcassidy2000/math/blob/393e3f4f4121556059e74e408ced9e92c11b9eb7/05-knowledge/results/petersen_moat.out#L168), 105 is the coefficient of the degree-eight term. For the triangle-free 15-edge graph it is the number of two-edge subsets, not a wheel size.
 - Shared numeral only.
+
+
+<!-- provenance: slack-equation:1798139792.238989#105 -->
+- [Cauchy's Baer partition](https://github.com/eliottcassidy2000/each-problem/commit/f889f277fdcb45ae7b2b9c03bd13bb2d9b79b966): 105 is the collinear triangle reference at PG(2,4), versus 84 with uniform inter-subplane contacts.
+- [Unrelated native metagraph archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/metagraph_gate_journey_exponential_shell_20261130/README.md): Z_9 has exactly 105 Hamilton paths, counted by compositions of 9 with no adjacent singleton parts. Paths and collinear triple counts are different carriers; no equivalence asserted.
