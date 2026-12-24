@@ -5,3 +5,10 @@
 - [Historical triangle-gate output](https://github.com/eliottcassidy2000/math/blob/6005a16ca950100b37812b397a21bcf477f79547/session197/lowcycle/triangle-gate/audit/image.txt) includes 409 among its enumerated image values in a different tournament construction. It is a scalar output, distinct from receiver rank.
 
 The same number occurs as rank, numerator and output. Preserve the measure and named coordinates before proposing a structural equivalence.
+
+## Adaptive polynomial read mean and Euler carry
+
+<!-- provenance: slack-equation:1798085465.121149#409 -->
+- [Seminar adaptive feedback census](https://app.slack.com/archives/C0CR5PHT4LR/p1798085465121149): 409/256 is the exact uniform mean number of reads in the designated transitive-block, nonuniform order-nine family under its stated optimal first query.
+- [Unrelated pinned December Farey seam](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/fermat_moving_farey_seam_20261209/README.md): h=409 is the arithmetic carry of Euler's proper F5 split, giving sign energy 1+2^13·409=3350529.
+- Shared numeral only: adaptive mean numerator versus physical factor carry.
