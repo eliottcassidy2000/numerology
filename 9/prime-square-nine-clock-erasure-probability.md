@@ -1,0 +1,3 @@
+# Nine-clock rank and erasure probability
+
+At p=3,T=9,k=4, observe each site independently with probability 1/2. Full rank needs all three stride-three lanes observed and at least one lane observed twice. Probability 79/128, or 187/256 if anchor zero known. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/fc7aba1d78092c77f132424fd13c7d59e0d51b66). First primitive entry has 18 balanced anchored three-symbol words [composition](https://github.com/eliottcassidy2000/each-problem/commit/30a00f652ca4bccaabacd04d84c6b1e446e915cd).
