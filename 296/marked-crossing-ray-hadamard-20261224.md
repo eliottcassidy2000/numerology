@@ -1,0 +1,3 @@
+## 296
+Verified occurrence: 296=8+32+8·32 is the unique valuation-three gain with unit 5 or 7 modulo 8 reachable using at most four frozen gaps in the crossing-chain model (mod 2^a, a≥6). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/54ca96a03da3811e76d9774dc6e9d508555159f6).
+Unrelated occurrence (shared numeral only): 296=8·37, with 37 the 12th prime. Also 296=10²+14², with two even legs. These are arithmetic identities, not a link establishing the crossing-chain theorem.
