@@ -1,0 +1,2 @@
+# 60 at three D/U connectors
+With r=3 the maximal four ordinary blocks have exactly 3! T4=60 named arrangements. The number is the top coefficient in the physical Hamilton count expansion by ordered set partitions; proof counts unique path matchings and doubled y separators. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/9bec3de686aaea44fa14b0429034e50d2ea65841).
