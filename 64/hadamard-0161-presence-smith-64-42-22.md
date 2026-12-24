@@ -1,0 +1,3 @@
+# 64 named Boolean directions, 42 units and 22 nonunits
+At six switches the formal suspension comparison has rank64, exactly42 unit Smith factors and22 divisible by3. Largest exponent5. On degree≥3 the rank is42 and nonunit count21, largest exponent3. Exact local lattice dimensions, not isomorphism counts or a claimed link by coincidence.
+https://github.com/eliottcassidy2000/each-problem/commit/dc83f9a31dd5f532c5337f13b60b283193df3856
