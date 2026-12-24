@@ -1,0 +1,2 @@
+# 1079, 1107, 44, 4, 158858219520
+https://github.com/eliottcassidy2000/each-problem/commit/0a4cbbb78aa147ebbbbc62d4219cc8c4b29ee192. r13 ray uses tails1079/1107 plus j*158858219520, j>=1. K starts44 and increments5417258496 in lockstep, p4; coarse ET and terminal/stalk agree. q0=14 vs13. Five other r8..12 rays have same mechanism. Same named coarse data != same direct rational witness route.
