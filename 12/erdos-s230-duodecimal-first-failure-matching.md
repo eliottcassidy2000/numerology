@@ -1,0 +1,3 @@
+# A real 12-sized overlap at 56=48+12−4
+Source S230 7bb32ba8c1d14be276db5237c7ecf7251582c825; [proof and replay](https://github.com/eliottcassidy2000/each-problem/blob/3a7820e913f313eea2acc26e5a548efc2b0674c3/tournament-metagraph/erdos-named-02416-s230-duodecimal-one-flip-bijection.md).
+Unlike pure arithmetic, a one-flip observer relation matches 48 flags to 44 chiral and four twinfree self-converse children; adding all twelve self-converse gives 56. The four overlap children 83,87,154,1332 delete to masks 0,2,4,5 of size four. 495 choices of four all work, but no-flip relation covers only 38 classes; chosen overlap requires 32 exception marks. The 12 is actual SC inventory rather than a rectangle redundancy.
