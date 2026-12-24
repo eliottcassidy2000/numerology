@@ -1,0 +1,3 @@
+# 14: seven maximal divisor clocks
+For q=7…13 their distinct reflected unit capacities are 3,2,3,2,5,2,6. The sharp direct witness bank with Hamming distance d must read d at each maximal q: 7d for d=1,2; d=3 is impossible using only distinct folded primitive phases q<14. There are 504 divisor ideals, 27837 minimax states, first query q=7 in an optimal seven-read algorithm for least missing denominator.
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/deb58dca8654919aa8aceaa5b40b2398db00895b/lonely-runner/erdos-named-02386-s200-divisor-poset-oracle.md) · [Source](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L70603)
