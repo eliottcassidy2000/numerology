@@ -75,3 +75,10 @@ The Hamming tensor replay has 8×8=64 cell addresses. The local-versus-joint era
 - [Self-dual obstinate–Riesel cover](https://github.com/eliottcassidy2000/math/blob/645e9310bf41a94995f04952908ad7dec3df69fa/research/hardy-self-dual-obstinate-riesel-fermat-tower.md): 64 is the exponent period of the exact divisibility partition.
 - [Five-vertex tiling archive](https://github.com/eliottcassidy2000/math/blob/9fa4e53a97c2ba71090e1215384f19adb7c8396b/05-knowledge/results/radix9_64_two_twenty_reports_aliquot_metagraph_20261209.md): 64 counts free settings of six named chords after fixing a Hamilton spine.
 - Exact only after marking and ordering all six bits: the first set bit gives the covering prime, with the all-zero state assigned the positive-sign prime. This does not descend through the unmarked converse quotient or preserve the cube walk.
+
+
+## 64 hidden addresses and the uncapped Gilbreath depth
+
+- [S6041](https://github.com/eliottcassidy2000/each-problem/commit/e084dfbb0c22ff8bc4c86532be04057ebfd99590): 64=4^3 addresses give 64 diagonal bits invisible under arbitrary local reflexive gates involving at most two radix-four digits.
+- [Earlier depth-63/64 gap construction](https://github.com/eliottcassidy2000/math/blob/b7f049629a4d73ba3cf3e424ca966e81608c72b4/research/gauss-gilbreath-one-spike-admissible-depth-63-64.md): depth 64 cancels the marked giant-gap slope by XOR but retains apex 13, while depth 63 retains H−36. Wheel-admissible, not actual consecutive primes.
+- Structural analogy: an observable aggregate can lose a marked direction under recursive local operations. Shared numeral only for the exact 64; no theorem transports one construction to the other.
