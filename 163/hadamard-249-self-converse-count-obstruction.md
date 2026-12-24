@@ -1,0 +1,2 @@
+# 163: exact symmetry-only Hamilton count hole
+163 occurs as an ordinary tournament Hamilton path count, but never in a self-converse tournament of any order; full paired-site census plus central-core bound below 225 proves it. This links the prime quartet 101/103/107/109 and the 163 archive to a new exact tournament symmetry filter. [Proof and ordinary witness](https://github.com/eliottcassidy2000/each-problem/commit/872b1e7a718e7d1769ca42e57528d152c4a5be24)
