@@ -1,0 +1,2 @@
+# 3 as the one shared shore
+For q primes>=5 every H=2^q+1 has exactly one factor3 and every two share exactly3. Hence gcd/lcm defect is a single integer charge. The exceptional 3 exponent gives H=9 and forces it to be the sole odd exponent of a private bank. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/608b6080d7c70d2c52e3f4ee3472c81cb1093207)
