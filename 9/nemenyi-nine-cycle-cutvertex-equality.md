@@ -1,0 +1,3 @@
+# Nine as a product of two three-path shore counts
+
+[Theorem](https://github.com/eliottcassidy2000/each-problem/commit/2490a062aff99110e4bfc5b14e59dce95a66218f): nine Hamilton cycles is the minimum for a 2-arc-strong tournament with a cut vertex. All equality boards have C3 or W4 shores, each with exactly three named paths, and an arbitrary transitive middle. At n=9 exactly nine equality boards, four with one forced arc; 9·2^(n−9) thereafter. Related but distinct: [three-anchor first-hit](https://github.com/eliottcassidy2000/numerology/blob/main/3/nemenyi-three-anchor-fermat-core-first-hit.md).
