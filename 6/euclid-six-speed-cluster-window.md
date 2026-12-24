@@ -1,0 +1,3 @@
+# Six as a cluster width and unrelated exception
+
+Six arbitrary initial speeds can be followed by a seven-speed ratio-two tail given junction ≥481/18, by rooted contact forest: https://github.com/eliottcassidy2000/each-problem/commit/5c9a52063ce13513a16001e0d874be7f43a51e77. A six-speed window example has guaranteed width59/451500: https://github.com/eliottcassidy2000/each-problem/commit/039c4a6e8cadf90ab4d64e5f6ce190225d58a6f6. Numerical echo: Zsigmondy's exceptional six in the one-backarc Hamilton count monoid, independently analyzed at https://github.com/eliottcassidy2000/each-problem/commit/18716d0ec7c4d05128a68b085b18efa65baa3429. These are coincident occurrences of six, not an implication.
