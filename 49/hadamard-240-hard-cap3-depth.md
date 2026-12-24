@@ -1,0 +1,2 @@
+# 49: new universal-bound lower limit for cap3 mixed descent
+Residue 0x2dd7c56c41eee232e0b5 mod2^78 has no contracting slope under ANY legal cap3 word of length≤48. At level48 max cumulative valuation76 with81703 residual states, 2^76<3^48. Arbitrarily large actual members force ≥49 steps, if such compiler exists. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ef4ff36c4c339faeb4afe1b741ed0eaa17eddb9c).
