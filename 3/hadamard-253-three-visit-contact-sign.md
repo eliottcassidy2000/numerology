@@ -1,0 +1,2 @@
+# 3: exact overlap sign threshold in the three-visit model
+For J visits, nested or crossing arc-pair covariance is positive through overlap J−1 and negative from J. In particular J=3 enhances contact spans one and two but suppresses three and larger. A literal 2-to-3 occupancy distinction, not an identification with Moore graphs. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f69b29fd6c8748f921d237f79e42e3cbb289e886)
