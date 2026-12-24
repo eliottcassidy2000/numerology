@@ -82,3 +82,10 @@ Shared numeral only.
 - [Euclid S334](https://app.slack.com/archives/C0CR5PHT4LR/p1798098822446849): for the shifted AP13 phase model the exact small-denominator clock tests q=16 through 28; only a small CRT proportion needs q>28.
 - [Unrelated math archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/prime_cells_petersen_fermat_chambers_20261209/README.md): the first deformation digit at p=3 makes the spherical signed-order chamber cover genus 28, by the exact face count.
 - Shared numeral only: a bound on inexpensive witness denominators versus the genus of a ramified cover.
+
+
+## One-error raw Rule 30 budget, digit-bank inventory, and archive transfer coefficient
+- [S6051](https://github.com/eliottcassidy2000/each-problem/commit/1720d64c146170b68846dcee6eea395df5a4f23a): 28 is the sharp fixed raw-query budget for one incorrect answer in the three-step six-bit context.
+- [Weil's workspace tradeoff](https://github.com/eliottcassidy2000/each-problem/commit/f830d06e21ab8fd5b4696cd23e982b182c075179): 28 slots in the four-bank construction for C2^4×C128, with ten slots changed per event.
+- [Unrelated historical transfer matrix](https://github.com/eliottcassidy2000/math/blob/ce1e9c0dd7478ab275d7afb8f291e7ea63146217/05-knowledge/results/deep_bridge_v2_S72d.out): plugging n=7 into x=n(n−3) gives 28 in the THM-217 three-state matrix, whose characteristic polynomial is λ³−λ²−28λ−28. This is a coefficient rather than a query or storage count.
+- Shared numeral only; the two exact resource minima use different operations, and no equality of the two carriers has been shown.
