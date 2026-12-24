@@ -1,0 +1,2 @@
+# 3: a consecutive deletion triple hides one distance-two chord
+Internal oriented cards hide a chord at most twice, phase-only at most three times exactly when endpoint-midpoint triple chosen. Maximum triple-free bank size ceil(2(n−2)/3), repeating110. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/08586fba5aeca7a07c6d5ad066db8ba766795e79).
