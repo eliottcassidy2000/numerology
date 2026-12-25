@@ -1,0 +1,3 @@
+# 173 — two distinct finite arithmetic carriers
+- [Exact greedy affine minimum](https://github.com/eliottcassidy2000/math/commit/7822dda220f81592dac7a040b88496cfedb0b82b): at most 173 literal physical indices need W_d evaluation for arbitrary band, depth and nonnegative rational price. This is an upper bound, not a minimality theorem.
+- [Archived order-eight FVS2 spectrum](https://github.com/eliottcassidy2000/math/blob/11ed882273006ccd053bec7d5491cbd89977ce54/05-knowledge/results/session155_spectrum_20261103/primes/fvs2.out) gives prime spectrum value 173 at mask49. This is an independent tournament count, not equal to the candidate-bank complexity.
