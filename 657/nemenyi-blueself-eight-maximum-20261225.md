@@ -1,0 +1,2 @@
+# 657
+Maximum H among all eight-site blueself tilings is 657, not 661. 4096 reflected charts; 1280 pass endpoint score equality; eight satisfy self-flip, paired at 621,637,653,657. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/141b0e74d90579f9a7a58f4650feebca3f64a377). The separate full Paley7 twin extension result obtains 657 through a different quotient; not an assertion all blue charts are twins.
