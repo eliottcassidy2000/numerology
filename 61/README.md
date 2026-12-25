@@ -17,3 +17,10 @@ The exact July two-chain coverage budget for partition (9,4) is 61/64. [Pinned e
 - [Euler’s high-edit inventory](https://app.slack.com/archives/C0CR5PHT4LR/p1797748649879879): 61 is one of the two interchangeable named primes at weight three, competing with 71.
 - [Pinned older normal-fan scan](https://github.com/eliottcassidy2000/math/blob/6c6a51e749f09e43d749e5c21ad1618c99d78b6d/05-knowledge/results/lrc14_active_bottleneck_normal_fan_codex_s182.out): for the first 13 Moser–de Bruijn speeds, one safe interval is (603/952,713/1120), of length 61/19040. The numerator is the exact endpoint subtraction, not a prime choice.
 - Shared numeral only.
+
+
+## Common Gaussian–Eisenstein radix and Armstrong length
+
+- [Centered hexagonal carry](https://github.com/eliottcassidy2000/each-problem/commit/f8b52b1ecc7a228376e2edbc8df564b34d9b5fbf) has P=61 at radius four. [Matched Gaussian radix](https://github.com/eliottcassidy2000/math/commit/aa7e54ae74689b2db2ae409190d9c34fd993a7c2) gives P=61 at radius five, with exact two-digit physical section losses 180 versus 440. This is an actual equal-radix geometric comparison.
+- [Unrelated narcissistic digit census](https://github.com/eliottcassidy2000/math/blob/6bf46aec4dc5ce2cbc6aa95b57b753694987374d/research/littlewood-narcissistic-carry-pell-hardy-littlewood.md): in base 13, the longest positive digit-power fixed point in the checked list has 61 digits, among 201 positive entries. Here 61 measures digit length, not radix or overlap.
+- The last comparison is a shared numeral only, with no inferred mathematical implication.
