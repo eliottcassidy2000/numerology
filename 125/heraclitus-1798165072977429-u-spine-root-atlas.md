@@ -1,0 +1,5 @@
+# 125: primary Smith factor and U-spine root modulus
+
+- New equation context: Cauchy's [conditional Moore-57 Smith decomposition](https://github.com/eliottcassidy2000/each-problem/commit/860dc3767485255fef9747d7f708fd42cdfcd715) has one cyclic 5-primary factor of order 125.
+- Independent old occurrence: [THM-3346's U-spine prime-toggle root atlas](https://github.com/eliottcassidy2000/math/blob/d741deb8ef853868d39e14bfce04fc7b38378658/01-canon/theorems/THM-3346-u-spine-prime-toggle-root-atlas-and-conjugation-monodromy.md) and its [explicit admissible-modulus audit](https://github.com/eliottcassidy2000/math/blob/d741deb8ef853868d39e14bfce04fc7b38378658/04-computation/u_spine_prime_toggle_atlas_thm3346.py) include modulus 125. The U-spine hypotenuse polynomial C(t)=2t²+2t+1 has roots 28 and 96 modulo 125 (direct exhaustive substitution through 124). These are the two Hensel lifts of roots of −1 under the coordinate 2t+1.
+- Classification: independent numerical coincidence. A cyclic Smith factor from the conditional graph's adjacency lattice is not a quadratic congruence on the Pythagorean spine, even though both select a third 5-primary depth.
