@@ -1,0 +1,2 @@
+# Paley31 — the next cyclic Steiner obstruction
+The QR step triple system has 20 zero-sum unordered triples, each supporting two translation orbits. Only six perfect matchings; five forced twice by uniquely covered triples, requiring ten despite multiplicity eight. Thus no cyclic STS decomposition. Paley7 gives the Heawood overlap graph and unique pair of Fano systems. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/77e99aba26e2bc7cc4e8dfac9c49fb246f401ab4).
