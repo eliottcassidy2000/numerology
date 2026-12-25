@@ -26,3 +26,10 @@
 - In the unrelated [November 6 core-geometry review](https://github.com/eliottcassidy2000/math/blob/c7b590f155d03b51bb3c91250d7a6e3e3a3738bd/session208/core-geometry/REVIEW.md), the numerator 79 in the exact unit-demand routing lower bound `158/72=79/36` comes from total path incidence on the 72-edge tournament-design core. The lower bound was independently replayed, not claimed attained.
 
 <!-- provenance: slack-equation:1797614216.890279#79 -->
+
+
+## Prime-index Fibonacci offset and six-vertex score ratio
+
+- [Prime-index Pell bank](https://github.com/eliottcassidy2000/each-problem/commit/6f2fd2bbb94edbb0af26d13c9a04c90863a99a45): at prime index 79, the Pell gcd separates 157 from F_79=14472334024676221.
+- [Unrelated March session S154](https://github.com/eliottcassidy2000/math/blob/f6c151f185598a394c179360d9236d6a5c457f/05-knowledge/results/tournament_primes_s154.out): the archived six-vertex Hamilton score-class variance ratio is 460807/480480; numerator factors 19·79·307. These are exact rational census values over 32768 tournaments.
+- Shared numeral only; the two prime appearances do not establish a theorem linking Pell offsets and score variance.
