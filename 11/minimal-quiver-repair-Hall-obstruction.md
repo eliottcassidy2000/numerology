@@ -1,0 +1,1 @@
+A regular tournament of order 2m+1 cannot violate the Hall criterion for score-preserving minimum quiver repair unless m≥5. The explicit order-11 board attains failure with a 3→2 neighbor deficiency. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/7519204c03b3d0cab8a44bde0655be16015d94dc). The threshold comes from literal shore degrees, not a numerical analogy.
