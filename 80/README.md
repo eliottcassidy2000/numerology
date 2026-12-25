@@ -19,3 +19,9 @@
 - Exact shared label action, not equivalent problems: the trace quotient uses the subgroup ⟨3⟩ of units modulo 80; in the cover normal form that same subgroup already acts transitively on each four-element affine orbit because 3 generates the units modulo 5.
 
 <!-- provenance: slack-equation:1797826903.549329#80 -->
+
+## 80 four-probe parity panels and 80 minimum unit-minor survivors
+
+- In the even five-bit parity register (the 16 nonneighbors in the marked cubic-line shell), a probe at either endpoint of a coordinate pair reads that coordinate or its complement. Four distinct coordinates suffice and are necessary since there are 16 possible words. The omitted one is determined by parity. Exactly binom(5,4)·2^4=80 minimum named panels.
+- Unrelated older result: exactly 80 of the 11,440 nine-vertex subsets of the Boolean four-cube attain the sharp minimum of 55 unit augmented 5×5 minors. [Pinned theorem and replay](https://github.com/eliottcassidy2000/math/blob/2c6b1b7f7b17012c186071c2da60fa86473a89e9/research/weil-four-cube-unit-minors-and-binary-exceptions.md).
+- Same numeral, different objects (probe panels vs survivor sets). Compare binary recovery with integral unit-minor guarantees; equality of counts is not a demonstrated bijection.
