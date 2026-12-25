@@ -37,3 +37,10 @@ The October level-seven modular diagnostic lists a numerical CM match at discrim
 - [Lagrange's coarse-spill calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1798081992716859): at sigma=1 the detected-energy ratio is 91/68 in the E+coarse restricted outgoing register; this does not reach the physical range.
 - Independent archive occurrence: [A000568 index 91](https://github.com/eliottcassidy2000/math/blob/85e9e2579586b514ff9ce6c155334e3a4ec877e8/04-computation/a000568_n91_verified.txt) is a recorded 1,093-digit tournament enumeration value. Here 91 is the input order, not a count of Hamilton paths or an energy ratio.
 - Shared numeral only. No implication between the ratio and enumeration index.
+
+
+## Composite radix and negative accelerated cycle
+
+- [Composite 91 physical seam](https://github.com/eliottcassidy2000/each-problem/commit/00f1f2e1b03c4e805451cc845e4a517bee8c971c): seven-site core with h=91 uses complementary nonunit digits to cover every residue mod 91^r.
+- [Unrelated September arithmetic-braids archive](https://github.com/eliottcassidy2000/math/blob/3d6e511ea2901d9bc51b90cbde6b38834bce017d/05-knowledge/results/arithmetic_braids_20260917_collatz.md): −91 sits in the directed odd accelerated negative cycle (−17,−25,−37,−55,−41,−61,−91), where the return −91→−17 has valuation 4.
+- Shared magnitude only; modular digit inventory is not a negative-orbit proof.
