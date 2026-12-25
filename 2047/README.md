@@ -10,3 +10,10 @@
 **Shared numeral only.** The fixed-bank separation ratio in the two-hidden-pair cut model is 512/2047 at both 23 and 24 names. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/058c228e68cccaa55574505b2438ba22b9e3dd1a/research/lagrange-hidden-two-pairs-23-24-puncturing-plateau.md).
 
 An unrelated November finite definability-lens experiment uses the cutoff X = 2047 for its mode-three enumeration; this is an experimental range, not an asymptotic claim. [Pinned census](https://github.com/eliottcassidy2000/math/blob/2db2ab3224c019cbdb5371d7621252ed086ed63b/04-computation/experiments/definability_lenses_audit_20261105/census_mode3_X2047_audit.txt).
+
+
+## Sparse dual-modulus rank certificate / 2047
+
+<!-- provenance: public-proof:74416ed001d35ab44c224a6b0826e8d1244f63f3#2047 -->
+
+Exactly 2047 is the determinant of a sparse 31×31 integer matrix whose rank drops modulo both 23 and 89. [Public proof](https://github.com/eliottcassidy2000/each-problem/commit/74416ed001d35ab44c224a6b0826e8d1244f63f3). In an unrelated real quadratic arithmetic family, the initial radicand is D=23(4·23−3)=2047, and two narrow ideal classes split via independent norm characters. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/d741deb8ef853868d39e14bfce04fc7b38378658/05-knowledge/results/hardy_pell_2047_family_split_class_factors_20261212.md). One is an integral presentation determinant, the other a field radicand; shared numeral only.
