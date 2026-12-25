@@ -1,0 +1,3 @@
+# 240: two independent occurrences
+
+At order six exactly 240 labeled tournaments give raw path Euler sum −15 (four disjoint triangle-pair supports), among 32,768 boards. [Exact census](https://github.com/eliottcassidy2000/each-problem/commit/ca461d57d6586a1bd549db04b39a2ad11b2f595f). The 240 roots of E8 have a concrete independent count: 4·binom(8,2)=112 integer vectors with two coordinates ±1, and 128 half-integral vectors with coordinates ±1/2 and an even number of minus signs. Sum 240. No identification of these objects follows from equal size; possible further test is whether the six-site tail has a natural orbit-level 112+128 partition (not asserted).
