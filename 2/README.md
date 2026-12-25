@@ -1629,3 +1629,10 @@ Euler's [Gram theorem](https://github.com/eliottcassidy2000/math/blob/9e786c3bbd
 - [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1798018580114569): 2 is the multiplier in the named Krylov count 2(r+1), distinct from the full similarity count r+2.
 - [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/commit/a4ec76493ac546aacaa2b1e50a09113f71ee7b22): The ternary Pollock surface Picard trace has term 2(r_B−1), with coefficient 2 multiplying the root count of B(U)=U³+aU−t.
 - Shared numeral, not a transferred theorem.
+
+
+<!-- provenance: slack-equation:1798185871.223719#2 -->
+## 2 — Delannoy half-degree and torus-knot branched-cover torsion
+- [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798185871223719): degree 2k with g spectators, so 2 is the even-path half-length multiplier.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/228fa8278e3997e7e8dfe2d1b2709e57a691b43c/05-knowledge/results/frozen_flow_torus_knots_prime_codes_20261130/README.md): H₁(Σ₃(T(2,3));Z)≅C₂², derived from the integral two-rotation coinvariant model; 2 gives the torsion order and multiplicity.
+- Shared numeral only; no structural equivalence is asserted.
