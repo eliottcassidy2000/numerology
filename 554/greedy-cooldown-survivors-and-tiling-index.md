@@ -1,0 +1,3 @@
+# 554
+- [Mixed-macro exact joined sieve](https://github.com/eliottcassidy2000/math/commit/b8925e962a561998bc3de924fa417901e975fa0a) gives 554 actual seed representatives surviving the depth-29 and W16 tests at signed cone s=26; none has more than 33 rising odd-endpoint triples.
+- Independent occurrence: [THM-554 tiling score partition function](https://github.com/eliottcassidy2000/math/blob/46e4d8540202294491ee096be6c4497412b480c6/01-canon/theorems/THM-554-tiling-score-partition-function.md), an archive theorem number (not a count): its tiling-model mean directed-triangle count is (binom(n,3)+n−2)/4.
