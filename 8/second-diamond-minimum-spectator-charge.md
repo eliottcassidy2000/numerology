@@ -1,0 +1,3 @@
+# 8: exact sharp neutral-pair charge
+
+A noncarousel regular seven-site founder has 8 diamonds and four cyclic triples in its switched child. Each aligned neutral spectator pair adds exactly 8 diamonds. All other cores cost at least 8 per pair, and the finite core inequality proves D≥4(n−5). [Sharp proof](https://github.com/eliottcassidy2000/each-problem/commit/e41326f3feedd0570b5ca376b67ff383f5584c1e). Another literal 8 appears as the excess of a diamond principal skew determinant over the transitive value: 9−1=8. Both arise from the same local obstruction, but one is growth of diamond count with two extra vertices, the other the contribution of each diamond to a coefficient. The user's 1/8 Collatz wedge is a separate geometry.
