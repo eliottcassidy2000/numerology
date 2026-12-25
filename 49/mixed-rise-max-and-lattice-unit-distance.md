@@ -1,0 +1,3 @@
+# 49
+[100-bit physical mixed-rise census](https://github.com/eliottcassidy2000/math/commit/a85942eddaa75d1471218f7354ea46189bf35a12): four odd starts in the interval 2^96..2^100 achieve 49 consecutive odd-endpoint rising triples, the exact maximum for that finite band.
+Unrelated archive occurrence: [corrected n=22 unit-distance frontier](https://github.com/eliottcassidy2000/math/blob/b8925e962a561998bc3de924fa417901e975fa0a/05-knowledge/hypotheses/HYP-2176-unit-distance-n22-coimage-frontier.md) records the triangular/Harborth lattice optimum 49 unit distances. The same note explicitly corrects the unrestricted planar claim (known lower bound 60); the 49 is a lattice-specific count. These are independent finite maxima, not a structural equality.
