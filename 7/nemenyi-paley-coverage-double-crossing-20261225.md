@@ -1,0 +1,2 @@
+# Seven
+Paley7 and carousel7 have H=189 and 175, but the deletion ratio at coverage activity one is 5/3 versus 41/25; order reverses around two positive activities. Their c5+2 disjoint triangle pair count is constant, and the H gap equals twice the seven-cycle count gap. [Coverage tilt](https://github.com/eliottcassidy2000/each-problem/commit/4acf07a572db4724b921acc2afdd8b359c77a573); [Variance proof](https://github.com/eliottcassidy2000/each-problem/commit/8804ee4b3fdb33ddbf96ae5608a47854cfadadf6).
