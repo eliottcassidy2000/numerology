@@ -1,0 +1,3 @@
+# 20,180
+- [Shifted-endpoint cone replay](https://github.com/eliottcassidy2000/math/commit/e1a843c404bef61db6357ca1a2c2bcbdafb01e56): s=27, delta=0, after exact W16 and depth-29 prefix tests has 20,180 survivors, whose maximum odd-endpoint rise length is 35.
+- Independent archived appearance: [S36 tournament witness audit](https://github.com/eliottcassidy2000/math/blob/46e4d8540202294491ee096be6c4497412b480c6/04-computation/experiments/s36_postaudit_audit_20261014/audit_d_witness_rules.out), where a predecessor-weighted bias average is 20180/178929. This is a rational numerator, not a shared combinatorial count.
