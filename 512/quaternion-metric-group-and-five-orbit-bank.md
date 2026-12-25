@@ -1,0 +1,5 @@
+# 512: metric group and finite orbit-mask bank
+
+Parmenides's [five-symmetry sharp threshold](https://github.com/eliottcassidy2000/each-problem/commit/dd14e2500d55bd1b8a1055b740c18e0c5a62af82) verifies 512 ten-site configurations (four internal skew choices per orbit, 32 relative masks).
+
+Separate archive geometry: the [Pisano quaternion regular orbit](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/pisano_quaternion_three_geometries_20261202/README.md) consists of two orthogonal octagons. Its full metric permutations have size 2*16²=512; [proof](https://github.com/eliottcassidy2000/each-problem/commit/8786b5d06c9933147b659c04b6eb7294d66340a2). Marked Q16 is much smaller. One 512 counts configurations for a finite certificate, the other a metric group. No numerical implication.
