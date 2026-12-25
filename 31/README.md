@@ -120,3 +120,10 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 <!-- provenance: slack-equation:1798132387.921449#31 -->
 - [Hardy's Paley31 proof](https://github.com/eliottcassidy2000/each-problem/commit/adb2517374eefd67fb92e6e47412ffe6cef43bd7): translation-invariant Steiner layer maximum is five rather than eight.
 - [Independent signed-unit archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/signed_unit23_shifted_squares_20261129/README.md): p=31 is the unique characteristic p>3 where the cubic u²(1−u) has adjacent equal −1 values, because 4/27=−1 there. Common field characteristic, but neither layer count nor triple structure follows from the cubic contact.
+
+
+## Sparse dual-modulus rank certificate / 31
+
+<!-- provenance: public-proof:74416ed001d35ab44c224a6b0826e8d1244f63f3#31 -->
+
+The sparse rank counterexample is 31×31 and nonsingular over the rationals, but singular at two named primes. [Public proof](https://github.com/eliottcassidy2000/each-problem/commit/74416ed001d35ab44c224a6b0826e8d1244f63f3). In an unrelated perfect-power coefficient defect family the ratio 128/125 reduces to 4 modulo 31 and has multiplicative order 5 there. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/d741deb8ef853868d39e14bfce04fc7b38378658/05-knowledge/results/littlewood_1024_primitive_base_rigidity_and_golay_defect_tower_20261212.md). Matrix dimension versus prime modulus, shared numeral only.
