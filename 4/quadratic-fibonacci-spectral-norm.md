@@ -1,0 +1,2 @@
+# 4
+The exact named QR-sector factorization of the carousel Fibonacci spectral product at p≡1 mod4 yields A²−pB²=4F_p. The factor 4 comes from the integral quadratic basis (A+B√p)/2. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/96a8ff39bdbe6cf0f3d0972805525b8cb124cd59). It also appears in the residue trace (5/4)^((p−1)/4); this is a norm identity, not a numerical proof of a conjecture.
