@@ -1,0 +1,3 @@
+# 26: delayed digit energy and port separation
+
+In [Ramanujan's delayed digit bank](https://github.com/eliottcassidy2000/math/commit/ed8a77a9af6b952d4b605f23de4058340f80825e), the zero-offset two-layer maximum is 26, the precise carry-weight sum; its growth is subsequently bounded by longer banks. The independent [conditional Moore port decoder](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/moore_tournament_port_decoder_20261203/README.md) uses 26 as the minimum third-row disagreement in a 56-point Paley restriction; this is a literal row-count lower bound. Same numeral, unrelated invariants. Neither solves Collatz or Moore-57.
