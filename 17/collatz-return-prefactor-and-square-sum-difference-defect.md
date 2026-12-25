@@ -1,0 +1,4 @@
+# 17 — difference of squares and a square-sum defect
+- In the mixed 110/101 Collatz rational-base cube, 9²−8²=17 controls the Gaussian return prefactor: sqrt(17/(πr(1−(8/9)^(2q)))) times (8/9)^q. [Uniform-depth theorem](https://github.com/eliottcassidy2000/math/commit/7ba90d7a4ede32fa52d0a73fcc8b8b1c7562c3d0).
+- Unrelated archived occurrence: in Q23 square-sum Hamilton paths, the best realizes 17 of 18 available differences; difference 14 (only edge 1–15) is excluded by forced-edge assembly. [Metagraph fibers and square-sum defect](https://github.com/eliottcassidy2000/math/blob/e23551b54af1408ebefdc654d23731284e2e267c/research/metagraph-tiling-fibers-and-square-sum-difference-defect.md). This is a combinatorial count, not a Gaussian variance.
+- The structural parallel is retaining the actual path/return carrier after a coarse projection, not a theorem equating the numbers.
