@@ -1,0 +1,2 @@
+# Nine
+First nonreal roots for directed triangle packing occur at nine vertices: (1,8,5,1) coefficient vector, discriminant −255. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/39eed05dbe80b07a47a4177862d798d8e602df1b). Nine is also the first possible claw in the triangle-conflict graph, but twelve is the first once-subdivided claw. [Exact host tariff](https://github.com/eliottcassidy2000/each-problem/commit/807144df9adcbe7eb0b04befab24d1ccd8cd5f01). These are structural thresholds, not general open-problem solutions.
