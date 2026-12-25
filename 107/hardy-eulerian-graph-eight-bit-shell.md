@@ -1,0 +1,3 @@
+# 107: Eulerian graph precision
+
+At order 107 the archived A002854 count is 1504 digits; its normalized low eight binary bits are certified by only 405 nonzero Burnside summands among partitions of at most seven parts. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/00f9a567adc8d3c3e3ae13a1c696f7d3c94922f2). The archive's [S107 inverse covering audit](https://github.com/eliottcassidy2000/each-problem/commit/5e43f48f49e7b5f12675bb5aa446008d8c798f40) is a separate session index occurrence; the shared number suggests checking exact bulk predicates rather than treating it as a mathematical equivalence.
