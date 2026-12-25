@@ -1,0 +1,2 @@
+# 51
+The five-site B stock R(x)=70+19x has R(−1)=51. In a strong wrap of k copies, the boundary derivative contains 51^(k−1)(51−19k), producing positive slope for k=1,2 and negative for k≥3 after the exact small correction. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a92d35dd1744b51ae77bc2e50b2201b19092f666). This is a physical marked derivative threshold, not a numerological conjecture proof.
