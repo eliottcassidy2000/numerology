@@ -9,3 +9,9 @@
 
 - In the biased parallel cap-two ring at P(1)=1/3 and P(2|even)=1/4, the first three pre-dyadic hot-run intensities are 27s/189, 30s/189 and 31s/189. The denominator is a common rational scale in a synthetic iid model, not a prime-gap statistic. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1797655159479689) · [Pinned proof](https://github.com/eliottcassidy2000/abstract-structures/blob/83c0c2d4536d9b8ea96df13d1eed6d9c267157ae/abstract-concepts/gilbreath-parallel-ring-all-fixed-pre-dyadic-phases.md).
 - Unrelated archive occurrence: 189 is the denominator of the condition U/V≥1001/189 that closes the scale-two case of a top-balance selector in the rank-eleven 11+2 Lonely Runner reduction. It does not close LRC(14). [Pinned session result](https://github.com/eliottcassidy2000/math/blob/e2e385889709fcf57d9ca7efcd881ec435ab2b64/SESSION_RESULT.md).
+
+## 189 full curvature-residue cells versus 189 minimum Gilbreath aliases
+
+- All 21×3×3=189 joint cells of (Hamilton path count mod42, directed-triangle count mod3, all odd-cycle count mod3) have strong eight-site witnesses. [Pinned proof](https://github.com/eliottcassidy2000/each-problem/commit/e5d5f91b96ac8b53a0f63e4c2f78e067afd22f7c). The full bank persists at every n≥8 congruent to 8 mod6. [Amplification](https://github.com/eliottcassidy2000/each-problem/commit/0900bf12d34e13f4fe5c0f159ec45003220ef1a7).
+- Unrelated previous archive: row-110 Gilbreath Boolean adjacent-pair erasure has exactly 189 minimum matched aliases per 128-period: 31·binom(4,2)+binom(3,2). Their pair-start differences are multiples of 32. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/4f0facce90e16335a645c99cf87f3ea575f95f42/research/nemenyi-gilbreath-sharp-mixed-adjacent-pair-parity-alias.md).
+- Same numeral, distinct units; the first exhausts residue cells and the second counts hidden input aliases. Both counsel named, not scalar, reconstruction; no bijection claimed.
