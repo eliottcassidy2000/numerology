@@ -1,0 +1,5 @@
+# 14: odd-event count and reflected gain coefficient
+
+Hadamard's [22-step physical adjacent highway](https://github.com/eliottcassidy2000/each-problem/commit/4366281ba60325507b407f090ae22e3d54f010cc) has exactly 14 odd shortcut steps per branch in each of the 66 classes, so multiplier 3^14/2^22. [Seven-block minimum](https://github.com/eliottcassidy2000/each-problem/commit/048ab3c89cca4a2aa9c378a3e4521617aa398f40) keeps the physical register.
+
+Independent [archived reflected rectangle](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/reflection_protected_gain_rectangle_20261202/README.md): calibrated gain is 14(X−Y), from difference of two mirrored binary weights. [Smith read](https://github.com/eliottcassidy2000/each-problem/commit/01a61b479c417d6bf84f2ac3340eaacaca63c69a). These are different mechanisms: count of actual odd steps versus an arithmetic gain multiplier. No proof follows from the shared 14.
