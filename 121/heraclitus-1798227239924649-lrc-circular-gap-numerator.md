@@ -1,6 +1,6 @@
 # 121: rank of neutral-core fundamental group and circular gap measure numerator
 
-**Current occurrence.** Ramanujan's [H=9 neutral five-core census](https://github.com/eliottcassidy2000/each-problem/commit/137be10d31b2562672a85067e6ac4c262ea60fa7) gives 240 vertices and 360 edges with no squares, connected, hence free fundamental group of rank 360−240+1=121. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1798227239924649).
+**Current occurrence.** Ramanujan's [H=9 neutral five-core census](https://github.com/eliottcassidy2000/each-problem/commit/137be10d31b2562672a85067e6ac4c262ea60fa7) gives 240 vertices and 360 edges with no squares, connected, hence free fundamental group of rank 360−240+1=121.
 
 **Different archive occurrence.** The exact lonely-runner circular-gap calculation in [lrc14_rho_kps-S5-wf.py](https://github.com/eliottcassidy2000/math/blob/95b9ce2f9445ceb7a057b7a82927b97c38a3340a/04-computation/lrc14_rho_kps-S5-wf.py) has measure 121/490 for the set of x where the circular maximum gap of {e x mod1 : e∈{0,1,2,3,4,5,6,7,8,10}} exceeds 2/7. Independently replayed by splitting into 17,640 equal cells (all ordering and gap-threshold breakpoints divide 7·lcm(1,...,10)), testing each midpoint by exact integer residues. Exactly 4,356 cells pass; 4,356/17,640=121/490. The additional G_{1,2,3} inequality ||p x||≥1/14 for all three p passes 12,180 cells (29/42) with zero joint cells. The latter breakpoints also divide the chosen grid.
 
