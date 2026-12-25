@@ -1,0 +1,3 @@
+# 3: triple-deletion observer
+
+In a doubly regular tournament the normalized three-deletion Pfaffian magnitude is 3 for directed cyclic triples and 1 for transitive triples, exactly. [Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/a07714ce05bde8d1cee99adf21634be08a62bb64). An unrelated archive echo is the [3-step boundary walk register](https://github.com/eliottcassidy2000/math/blob/e19c12415f1d902392224c9125b2396f275cf5f5/04-computation/lean/TournamentH7/TournamentH7/LRCPairWalk.lean): a three-step read keeps named interfaces; this is an analogy, not an equivalence.
