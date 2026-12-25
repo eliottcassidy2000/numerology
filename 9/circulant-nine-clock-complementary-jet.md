@@ -1,0 +1,3 @@
+# 9: the modular clock with complementary ranks
+
+On tournament C(Z/9,{1,5,6,7}) in distinct paths, Euler χ=−9. In characteristic3 the clock algebra is F3[ε]/ε⁹ and the reduced chain has alternating ε and ε⁸; one full nine-dimensional block plus one trivial block survives in H5. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a015a8c6116dfcdbc1fb835e13def61a2f63521e). Earlier nine-clock matching/Petersen symmetry uses a different partner register; here the integer 9 is the cyclic group order and nilpotency index, not the matching size. A literal one-digit observer loses the eighth-order transport component.
