@@ -1,0 +1,2 @@
+# Eleven
+462 five-subsets in Z/11, 22 difference sets, exactly two skew, one circulant DRT class. Non-skew translates preserve AAᵀ but not the tournament domain. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/96192da6a36dbe8c5a992f962748ec0fcb8bfc0d).
