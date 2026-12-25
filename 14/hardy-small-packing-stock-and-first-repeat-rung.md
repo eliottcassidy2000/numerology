@@ -1,0 +1,3 @@
+# 14: small budget and first-repeat rung
+
+α1=14 has exactly 120 odd-cycle packing polynomials over all tournament orders and sharp minimum α2=1. Separately, degree-four packing multiplicity first differs from support counting at 3·4+2=14 sites. Also 14=2·7 and C4=14 (fourth Catalan number), the number of triangulations of a convex hexagon. These are distinct mathematical roles, not equal structures. https://github.com/eliottcassidy2000/each-problem/commit/da6d4bba5298ef7833d85b535014d280874e7f9c and https://github.com/eliottcassidy2000/each-problem/commit/126d43736fd16192da5feccc39014c9f4f4707ff
