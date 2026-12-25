@@ -86,3 +86,10 @@ Shared numeral only.
 - [Littlewood's cut calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1797830536249289): six multiplicities all equal to 1 modulo 25 force the five-block prefix to be 5 modulo 25 in every ordering; its valuation is exactly one. A width-three determinant cut there can retain only one central digit.
 - [Unrelated square-sum archive](https://github.com/eliottcassidy2000/math/blob/de1e3918392c02cdf5fa60f7a0c3f7f38a4c31d3/research/hardy-square-sum-25-timed-closure-decoder.md): 25 is the vertex count and the unique switched vertex in the ten marked square-sum closures. All ten share the labelled diagonal resolvent despite their different paths, and the common determinant has its highest term −X^25. Directed first arrivals distinguish them.
 - Shared numeral only. The former fixed mark hides a digit in every ordering; the latter hides a path from a diagonal observer, not from directed arrivals.
+
+## Fresh-sink prime order and length-preserving address carrier
+
+<!-- provenance: slack-equation:1798164863.478599#25 -->
+
+- New occurrence: order 25 is the latest certified board in Hadamard's extension of the fresh-sink prime chain (H=6232326841723). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b842ec777ba78b7072afaf408c13de34f950b9f7).
+- Unrelated archive occurrence: the equal two-cell Moore57 equitable quotient has cross-degree 25 (internal32). [Source](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/moore_decimal_refinement_and_variance_20261202/README.md). Separate axes, no implication.
