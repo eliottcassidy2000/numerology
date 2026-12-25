@@ -1,0 +1,2 @@
+# 19
+At p=19 interval/P al ey odd simple-cycle ratios decrease between lengths seven and nine, but the Hamilton cycle count crosses by 482592552. [Exact census](https://github.com/eliottcassidy2000/each-problem/commit/07dff91bcf81008b2771e6b16095369f85c08e52). The same order has a distinct score-conserving Walsh response and a separate closure comparison; the count is not a proof of the global H maximum.
