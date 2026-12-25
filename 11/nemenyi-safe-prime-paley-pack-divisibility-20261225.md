@@ -1,0 +1,2 @@
+# Safe-prime Paley orbit residue
+For p=2q+1 with q odd prime, k=3..floor(p/3) packs have free affine-group action of order pq; alpha2 instead satisfies alpha2/p≡1/4 mod q. Explain 1155 divisible by55 but 10879 not at p11. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/90b7421aeb2ffd2ff2acab87f084a99cf767ca88).
