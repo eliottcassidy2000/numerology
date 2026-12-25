@@ -956,3 +956,10 @@ Euler's [Gram theorem](https://github.com/eliottcassidy2000/math/blob/9e786c3bbd
 - [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1798018580114569): In the nonchiral companion polynomial x^N+b, the alternative b is a parity bit; more directly, 1 occurs in the chiral replica exponent r−k−1 and in the count 2(r+1).
 - [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/commit/3e495bb6131d3659732ead8a0e26d8d379ef5b18): At the later Gilbreath anchor, moving from width 3976 to 3977 changes the normalized binary apex from 3976 literal parity queries to exactly one query on arbitrary synthetic input.
 - Shared numeral, not a transferred theorem.
+
+
+<!-- provenance: slack-equation:1798185871.223719#1 -->
+## 1 — Delannoy spectator-shell shift and reversible prime-gap memory
+- [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798185871223719): A_k(g)=D(k,g)−D(k−1,g). The 1 is the endpoint difference in the reciprocal component register.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/354e5c79154db0c4557b455956d306f61f95bec9/research/littlewood-gilbreath-actual-prime-short-gap-parity-run-bounds.md): For prescribed parity at fold t, take P to be the least power of two ≥t+1; then the recurrence is annihilated by (1+S)^(t+1), giving a finite periodic input fence. Here 1 advances a fold-memory order under a stated local cap.
+- Shared numeral only; no equivalence or proof of Gilbreath is claimed.
