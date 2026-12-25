@@ -23,3 +23,6 @@
 - Equal numeral, different combinatorial statistics: ordered words versus path-incidence sum. No transfer theorem assumed.
 
 <!-- provenance: slack-equation:1797923161.962059#168 -->
+
+<!-- archive-key: littlewood-beal-octal-nodes-prime-power-tables-and-aliquot#Z36 -->
+- [Mixed-line endpoint profiles](https://github.com/eliottcassidy2000/math/commit/f6c151f185598a39494c179360d9236d6a5c457f): eight six-site marked profiles have the same whole-block Hamilton count 9 and ordered two-path stock w=168. In the unrelated [Beal/octal-node table calculation](https://github.com/eliottcassidy2000/math/blob/009db69ac83e8e5f676ccfd36f460ed93d6f2f66/research/littlewood-beal-octal-nodes-prime-power-tables-and-aliquot.md), the number of zero products modulo 36 is Z(36)=sum_{d|36}dφ(36/d)=168, whereas its aliquot sum is 55. Direct check: 36=4*9, Z(4)=8 and Z(9)=21, so Z(36)=168. A two-path stock and a modular zero-product count are distinct quantities; numerical bridge only.
