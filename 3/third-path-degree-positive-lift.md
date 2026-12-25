@@ -1,0 +1,2 @@
+# 3
+For interval order 2m+1, the three-step regular path invariant rank per root is m(m−1)², whereas the distinct-vertex rank discards exactly the winding block's nullity m(m+1)/2−(2m−1). The number three arises because there are two forbidden internal faces, giving a literal two-shore incidence graph. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/9974f35b83deff37cb49a6bb7f96e54e8f006d29).
