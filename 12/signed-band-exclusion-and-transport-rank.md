@@ -1,0 +1,5 @@
+# 12: signed-band address fence and permutation rank
+
+Ramanujan's [signed moving-band complementary exclusion](https://app.slack.com/archives/C0CR5PHT4LR/p1798165346777339) says 2^h >=12X rules out common factor-three mechanical words on the two separate signed moving bands. The 12 is a factor-three (height) times four (sum of the two minima bounded by 4X).
+
+A distinct archived line starts from the [Moore primitive transport obstruction](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/moore_triple_obstructions_and_primitive_transport_20261202/README.md); nontrivial constituent dimensions divisible by five imply each off-diagonal subdegree divisible by five, so the permutation rank is at most 1+55/5=12. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ea342cb2115f06898cdf9861de8edb6b766e408a). Both are budget ceilings, but the equality of constants is not an implication. The Moore statement is conditional.
