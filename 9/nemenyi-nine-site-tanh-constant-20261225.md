@@ -1,0 +1,2 @@
+# Nine-site signed constant
+The ninth tanh coefficient contributes 31, completing W9(0)=2c9−c7−2d35−4d333+2c5+4d33−17c3/2+31. The exact fourth-level coefficient applies at every n≥5. [Proof and checks](https://github.com/eliottcassidy2000/each-problem/commit/99f489e13b283884ff6eda6ee2a83da7f8fe026b). This coefficient uses literal disjoint cycles rather than collision-based numerology.
