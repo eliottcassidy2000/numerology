@@ -1,0 +1,2 @@
+# Fibonacci integral transfer
+The transitive tournament signed endpoint transfer is gauge-equivalent to D+P, alternating diagonal and path adjacency. Its Smith factors are 1,...,1,F_{n+1}; real eigenvalues are ±sqrt(1+4cos²(kπ/(n+1))), plus 1 at odd n. Thus modular zero and real zero are sharply distinct. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/18b3d60af12dbdfc2efb3d6781121f5e024e8d03).
