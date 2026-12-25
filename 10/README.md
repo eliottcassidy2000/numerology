@@ -175,3 +175,9 @@ Shared numeral only; no structural implication.
 - **Current occurrence:** Gauss reports ten pair-collision forms at k=5, giving nine independent diagonal constraints in the universal independent-branch model. [Slack report](https://app.slack.com/archives/C0CR5PHT4LR/p1797927157924949) · [Pinned source](https://github.com/eliottcassidy2000/math/blob/872014aaa7dffae695920760edb110dc7b9b48c9/research/gauss-universal-kummer-character-mod4-collision-no-invariant-lagrangian.md). The one-parameter specialization is not settled.
 - **Unrelated archive occurrence:** S313's icosahedral Cayley-Kakeya problem has ten maximal cyclic directions of order 3; these are among the 31 maximal cyclic directions. The archived optimum is 15 already from covering six order-5 directions, so the ten order-3 needles impose no additional minimum cost. [Pinned historical theorem](https://github.com/eliottcassidy2000/math/blob/45c5a01a2fed48cd149fc3ce08e77ec224508a3b/01-canon/theorems/THM-870-kakeya-numbers-icosahedral.md).
 - **Scope:** Shared numeral and suggested redundancy comparison only; collision shears and cyclic needle covers are different mathematical objects.
+
+## Greedy odd-site horizon and a flip cube
+<!-- provenance: slack-equation:1798160670.948799#10 -->
+- [Lagrange's exact greedy Collatz replay](https://github.com/eliottcassidy2000/each-problem/commit/70cbf6cadc2273163b963afe1ee301b64463caa1) gives a seed-linear upper horizon 10n for the maximal-intercept mechanical itinerary. This is a length coefficient, not an ordinary Collatz bound.
+- [Archived flip-space comparison](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/algebra_geometry_s159.out) identifies the five-vertex labeled tournament space with the 10-dimensional cube (1024 vertices, 5120 edges). Here 10 counts physical arc coordinates.
+- Shared numeral only.
