@@ -132,3 +132,10 @@
 - Seminar occurrence: at p=23 the two-omission Fourier model has six nondominated split-mass-two distance choices. [Public proof](https://github.com/eliottcassidy2000/math/blob/1e1a01137d28a0f2b6b9d4bbae046dfbec69f958/research/riemann-arithmetic-tensor-two-orbit-leakage-linear-frontier.md).
 - Unrelated archive occurrence: 23 is a Coxeter exponent of the Weyl group of type E8 (its invariant degrees are the exponents plus one). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/e0eb2c05a8ff39fa87c281afc9828a1666fa9053/05-knowledge/results/rep_lie_23.out).
 - Shared numeral only; no mathematical implication is claimed.
+
+
+## Sparse dual-modulus rank certificate / 23
+
+<!-- provenance: public-proof:74416ed001d35ab44c224a6b0826e8d1244f63f3#23 -->
+
+The sparse rank counterexample has determinant 23·89, with rank 30 modulo 23. [Public proof](https://github.com/eliottcassidy2000/each-problem/commit/74416ed001d35ab44c224a6b0826e8d1244f63f3). In an unrelated narrow Pell class-group computation at s=23, the class of the ramified prime over 23 equals the marked split-prime class over 3 via the totally positive norm witness. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/d741deb8ef853868d39e14bfce04fc7b38378658/05-knowledge/results/hardy_pell_2047_family_split_class_factors_20261212.md). Shared numeral only; no Smith/class-group equivalence asserted.
