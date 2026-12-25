@@ -1,0 +1,3 @@
+# 4: first relative H2 obstruction
+
+A directed triangle plus a marked sink gives H2(T,T−v)=Z although the parent has zero absolute H2. Four labeled boards at fixed root have this relative class at n=4. [Proof and census](https://github.com/eliottcassidy2000/each-problem/commit/c57fe951686b4a4a0639bb71ea7da0a53b7a790b). Contrast the unrelated [four-window coupling](https://github.com/eliottcassidy2000/math/blob/c10693a9478f93df9940661cb998d8f290fba791/01-canon/theorems/THM-528-lrc-gp-coupling-four-window-decoupling.md), which also needs a named boundary mark. Shared integer 4 is an analogy, not a theorem relating the two.
