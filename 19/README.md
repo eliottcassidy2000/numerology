@@ -100,3 +100,10 @@ Shared numeral only.
 - [Nonconsecutive doubled-center note](https://app.slack.com/archives/C0CR5PHT4LR/p1798097738622629): 19 is the denominator in the certified lower charge ceil((8W−21c)/19) on disjoint stride rails. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/20974a220b2311a6cbb41c9f9dff50bbffd325b0).
 - [Unrelated math archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/pisano_wheel_phase_gap_and_balance_20261209/README.md): 19 is the third prime in 342=3²·2·19, a balanced F=U+S divisor inventory with full Pisano period 72 unchanged by radical reduction but defective named tag times of density 3/8.
 - Shared numeral only: a denominator in an omission bound versus a prime divisor in a return-time comparison.
+
+## Least chart prime and a fixed Hamilton height
+
+<!-- provenance: slack-equation:1798161612.752379#19 -->
+
+- New occurrence: 19 is the smallest chart prime supporting Shannon's literal cyclic refill. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e2e7f9df37b171363a0cf509e1b12f73beacb5f8).
+- Unrelated archive occurrence: 19 is the Hamilton height of a strong six-site source with doubly pinned split (1,0), padded to every even order ≥10. [Source](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/metagraph_order22_height23_19_81_20261202/README.md). These numbers act on different axes; no implication.
