@@ -1,0 +1,7 @@
+# 101 — S-unit rank, first-25 prime boundary, and modern theorem bridge
+
+An unrelated occurrence: Xia and Qin's 2005 primary paper [On the multiplicative independence of binomial coefficients](https://www.impan.pl/shop/en/publication/transaction/download/product/81941) reports that Browkin had checked his rank assertion for primes <=47 and for the isolated prime 101. Xia and Qin then proved the prime-conductor assertion without exceptions. This is a historical computation boundary, not an inherent exceptional prime.
+
+The new [invariant rapidity full-rank proof](https://github.com/eliottcassidy2000/math/commit/d5fcb1153df4d7b47d03fe1c36c95ce008f25315) adapts the arithmetic cycle to composite triangular conductors, with the two forbidden endpoint ratios. For p=101 the first tournament order is n=15 (M=105), at Walsh degree 4, a four-edge star, ratio 101/4.
+
+In the separate [first-25 prime bank](https://github.com/eliottcassidy2000/math/commit/9364db7063258573967556f9765a6a5cd5cf8351), 101 is the next prime after the first 25. The explicit spectral first-order formula is a theorem; the appearance of 101 in the historical S-unit sweep and other cutoffs is an occurrence, not a proven causal explanation.
