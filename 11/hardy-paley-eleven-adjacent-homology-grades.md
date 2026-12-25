@@ -1,0 +1,3 @@
+# 11: Paley grades
+
+The distinct-vertex Paley tournament of order 11 has rational H5 rank 5 and H6 rank 15, Euler characteristic 11. All forbidden rows eliminate with unit pivots. [Exact computation](https://github.com/eliottcassidy2000/each-problem/commit/ce3847476bd6e11a9cbdc4f33a663107e4873180). Compare the unrelated [11/7203 pair resonance](https://github.com/eliottcassidy2000/math/blob/a204b5da02f9918beb40424a559392ccd2b9c43b/07-reflections/the-fourier-pair-resonance-kernel-is-exact-11-over-7203-and-the-screening-is-the-rest-opus-S151.md): both involve a Fourier decomposition at a named scale, but the numerical 11 does not equate their mechanisms.
