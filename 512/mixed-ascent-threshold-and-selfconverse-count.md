@@ -1,0 +1,8 @@
+# 512 = 2^9
+
+- Explicit mixed-ascent descent threshold: m≥512 rising triples, with a repeated factor of length at least m/12 at any two distinct positions, forces strict descent after every legal 0/10 contraction. [Nonadjacent factor proof](https://github.com/eliottcassidy2000/math/commit/e23551b54af1408ebefdc654d23731284e2e267c). It gives all phases of any uniformly bounded p(ell)≤10ell language, including Thue–Morse. This is a sufficient finite threshold, not claimed minimal.
+- Unrelated exact tournament occurrence: an anti-involution of cycle type (2,2,2) at order 6 fixes 512 complemented orientations, as recorded in [self-converse partition formula](https://github.com/eliottcassidy2000/math/blob/f1f9857949aa473ff41cbebb84cf47501201f9f3/05-knowledge/results/sc_partition_formula.md). Compare the later canonical forced-sign quotient: order 6 has three pair bits, with each paired cross arc supplying two free binary choices, total 3+2·3=9.
+- Rule-A AMM 12592 epoch R=512 had an exact Fib/Lucas floor profile; the independent cut-offset experiment [archived here](https://github.com/eliottcassidy2000/math/blob/f1f9857949aa473ff41cbebb84cf47501201f9f3/04-computation/amm12592_r512_cutoffset_boxeph.py) separates cut-point junk from carrier size. This is a parameter occurrence, not a theorem about Collatz.
+- First 512 exponents in the good-class odd-power deck are also the full depth-ten survivor count in one period, 2^9; [exact replay](https://github.com/eliottcassidy2000/math/commit/5eeb26deae4091f8930d5abb3b8d4686b5da0ee6). These are modular survivors, not 512 counterexamples.
+
+The common power-of-two count arises in different binary structures; equality is a typed sighting rather than a proof of common causation.
