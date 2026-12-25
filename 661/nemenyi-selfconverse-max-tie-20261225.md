@@ -1,0 +1,2 @@
+# 661
+An explicit eight-vertex non-self-converse nearly regular tournament attains 661, tying the maximum over all 65536 fixed reversal charts. Exact 576 anti-isomorphism checks certify nonsymmetry. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/80d165e421dee839e707d4b47a972ab113f9f564). No claim of a new complete global census.
