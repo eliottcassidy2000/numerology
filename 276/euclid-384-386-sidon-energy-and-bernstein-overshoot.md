@@ -1,0 +1,3 @@
+# 276: two distinct occurrences
+For k=12, the minimum possible additive energy of a Sidon speed set is 2k²−k=276; [exact phase-clone construction](https://github.com/eliottcassidy2000/each-problem/commit/e0045a187b13c256e8aab8e852424f5c7ddcfb4f).
+Unrelated archival occurrence: the naive epoch-doubling Bernstein-coefficient row distribution has measured overshoot 276 at R=16 in [THM-3026](https://github.com/eliottcassidy2000/math/commit/1fe7723805a85a1a9f37cd33a066d188256fb9f2); multiplicative admissibility survives while the row distribution fails. Both occurrences are exact in their respective contexts, but the matching integer is a coincidence, not an implication.
