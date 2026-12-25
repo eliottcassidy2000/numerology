@@ -1,0 +1,2 @@
+# 162
+Exactly 162 strong self-converse tournament isomorphism classes of order eight, via reflected SCC series. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/439453254d72c83d4dbf99d5c355186fd6ce6356). Numerical echo: 162=2·3^4, and is the sum of all entries in the 3×3 table of products of centered odd labels {1,3,5} times two, since 2(1+3+5)^2=162. Equivalently it is the sum of 18+36+108, distinct multiples of 18. The arithmetic identity is not a class bijection.
