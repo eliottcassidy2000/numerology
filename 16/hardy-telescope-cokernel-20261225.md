@@ -1,0 +1,3 @@
+# Six-site telescope torsion 16
+
+At mask 16141 the six-site artificial Euler-plus-Hamilton telescope quotient is Z/16, with zero real quotient. [Exact Smith proof](https://github.com/eliottcassidy2000/each-problem/commit/0ba69beabdd206ff90000965fc36f147c52c0c2e). Compare the unrelated [reflective ordinary Collatz parity word modulus 16^m](https://github.com/eliottcassidy2000/each-problem/commit/177af2e0412d9dae71c625507fa9b55b9ee76826) for a block of four shortcut steps: 16 measures a physical congruence precision there, unlike an index here. An actual link would need an operator intertwining the quotient with the binary carry, not just 2^4.
