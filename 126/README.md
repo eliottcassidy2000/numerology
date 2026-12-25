@@ -12,3 +12,10 @@
 - [Euler’s census](https://app.slack.com/archives/C0CR5PHT4LR/p1797478418702009): 126 is higher-moment inventories at the first minimum.
 - [Separate math occurrence](https://github.com/eliottcassidy2000/math/commit/4e2d84472eb48d81f38635b274aa9b0393cbbe55): 126 is smallest state count of two different clocks that agree on every one-prime Smith test.
 - Shared numeral only.
+
+
+## Signed ladder coloring / isolated binomial identity
+
+- New occurrence: the seven-rung prism has exactly 126 named proper three-edge-colorings by the diagonal/off-diagonal transfer law. [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1798221610539779) · [Proof](https://github.com/eliottcassidy2000/each-problem/commit/afb7ab51e011a01a5dde34533ddc9f93b1f29aa5).
+- Unrelated archive occurrence: the prime-shell synthesis gives the repaired literal equation binom(9,4)=binom(9,5)=126=5³+1. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/1465c1b526a25333f47f9ae2825af3aad44bce77/05-knowledge/results/prime_shells_20260921_synthesis.md).
+- Shared numeral only: a cubic edge-coloring count is not a binomial identity or Collatz multiplier.
