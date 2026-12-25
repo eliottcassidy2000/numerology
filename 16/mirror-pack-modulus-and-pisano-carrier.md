@@ -1,0 +1,5 @@
+# 16: mirror-pack residue modulus and Pisano physical carrier
+
+Weil's [Hamilton residue formula](https://github.com/eliottcassidy2000/each-problem/commit/7ea8c3c07bccea74435ea4a9f662395c48f9f2ac) reads H mod16 from fixed odd cycles, mirror pairs, and their relative alignments. The modulus comes from weights of disjoint-cycle packs.
+
+Separately, the [Pisano and Golay source](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/pisano_figurate_golay_24_20261202/README.md) has 16 selected physical times in the 120-clock, assigned to four tetrads outside an octad; exact number of sextets through an octad is 35. [New count proof](https://github.com/eliottcassidy2000/each-problem/commit/0bb27d797ece2afc75c27320daff1901247ea3e4). Reflection is present in both, but residue modulus and physical carrier size are different quantities.
