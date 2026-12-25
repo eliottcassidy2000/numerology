@@ -20,3 +20,10 @@
 - Gauss's F6 base-16 construction reports phase degree 317L after three missing subgroup coefficients at index 320. [Explicit certificate](https://github.com/eliottcassidy2000/each-problem/commit/a2cc20723250fbbdfc59eae005860baae2186608).
 - Independently the March 25 quincunx-pyramid replay records 317 compressed units for its 128×128 checkerboard (raw 16,384, seven levels, roundtrip OK). [Pinned result](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/quincunx.out). This is a recorded codec test, not a compression theorem.
 - Shared numeral only: a degree multiplier and a physical compressed length.
+
+## Index-320 phase cancellation and four-by-four binary board classes
+
+<!-- provenance: math:b002724.txt#n=4 -->
+- New explicit phase construction: degree 317(q−1)/320 at index 320, with S₁=S₂=−256 and S₃=−16,777,216. [Public exact witness](https://github.com/eliottcassidy2000/each-problem/commit/b2899b66c5f786fb47cf6a851f3d7eb5cc94a4bf).
+- Unrelated archive occurrence: [pinned A002724 table](https://github.com/eliottcassidy2000/math/blob/6d39d533ac8c022c98596783a25b3aeb8a6065d1/b002724.txt#L5) has a(4)=317, the number of binary 4×4 matrices modulo independent row and column permutations, equivalently bipartite graphs with two distinguished classes of size four. [OEIS definition](https://oeis.org/A002724). Exact Burnside replay uses permutation cycle types (1⁴),(2,1,1),(2,2),(3,1),(4) of multiplicities 1,6,3,8,6. Summing mult(λ)mult(μ)2^{Σ gcd(λᵢ,μⱼ)} over all 25 pairs gives 182592; dividing by 24² yields 317.
+- Shared integer only: a polynomial degree multiplier versus a matrix orbit count. No theorem identifies the two.
