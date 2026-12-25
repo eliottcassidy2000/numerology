@@ -1,0 +1,3 @@
+# 156: phase load and two-erasure graph (coincidence)
+The worst core for the all-scale r=6 phase-resolved union certificate has its largest rounded single-killer load at speed 156. It is one of six highest charges summing to 974146/10^6. [Exact proof](https://github.com/eliottcassidy2000/each-problem/commit/d0ea735569697e66e5bb253660e5b4ffaaadbe99).
+Unrelated occurrence: a 156-vertex clique in a finite rejected-mask Cayley graph proves cut 15 requires at least twelve two-erasure reports, via the binary code bound A(11,3)=144, in [the archived proof](https://github.com/eliottcassidy2000/math/commit/dd85fcbdda1151d64f09aefc51d2c50c18707019). Matching integer, not implication.
