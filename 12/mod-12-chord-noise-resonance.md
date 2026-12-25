@@ -1,0 +1,2 @@
+# 12
+The two Paley-prime classes 7 and 11 mod12 have opposite triple-frequency signs. At 11 mod12 the finite additive-energy noise difference reverses sign precisely at rho²=4/[m(m−1)+4]; at 7 mod12 it is positive throughout nonzero bias. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/bee95f9e67bb3feff67d9e43f54e619cc453b2a5). This is an arithmetic instance of a joint mod3/mod4 clock, not a Collatz equivalence.
