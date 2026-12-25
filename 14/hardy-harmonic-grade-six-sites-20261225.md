@@ -1,0 +1,3 @@
+# Fourteen nonzero harmonic coordinates
+
+Every six-site three-bad-triple reversal in the 4320-case bank has 14 nonzero harmonic edge coordinates (out of 15), while the minimal integral support is 3. [Exact harmonic formula and counts](https://github.com/eliottcassidy2000/each-problem/commit/60e6fa559c82a6a97990b074f46dd3ba2c3282fd). A separate 14 arises in the prime-game 14 FRACTRAN instructions, with a literal finite grade dichotomy in [Weil's proof](https://github.com/eliottcassidy2000/each-problem/commit/58996dfb70fb504fb3302ff04de912104c9aab1f). Both counts need the physical labels; comparing their dependency graphs is a possible test, not an asserted correspondence.
