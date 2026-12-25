@@ -512,3 +512,10 @@ In the independently audited ordinal-tournament proof, five is the sharp tail le
 - **New occurrence:** 5 is the order of the halted dihedral rotation. The unrestricted finite-model minimum is 1,110 at the first distinguishing depth 11.
 - **Unrelated archive occurrence:** In the corrected [Lonely Runner extended-sieve example](https://github.com/eliottcassidy2000/math/blob/23ede89cee36f40d247bef029b79a26f4046fb3c/01-canon/theorems/THM-1110-extended-sieve-lemma-false.md), 5 is a speed in the primitive set `{1,5,25,35}`, which blocks all unit numerators modulo 90. This is a fixed-modulus obstruction, not a resolution of Lonely Runner.
 - Shared numeral only. [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1797892705642069).
+
+## Golden ramification and a blind-return clock
+
+<!-- provenance: slack-equation:1798161010.300589#5 -->
+
+- New occurrence: Cauchy's golden Walsh matrix has Smith factors 1 and sqrt(5) over Z[phi]; 5 is the ramified rational prime. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/87385d06bee3c16641e27845ec449c90b5ba1e3b).
+- Unrelated archive occurrence: modulus 5 has a shortest signed Collatz blind return of two shortcut steps; it is the first sharp modulus 3^ell-2^ell at ell=2. [Archived source](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/collatz_signed_modular_blind_probes_20261202/README.md); [extension](https://github.com/eliottcassidy2000/each-problem/commit/311edd67589dc72e1126b16728619ca19ac16b48). Shared numeral, not an equivalence.
