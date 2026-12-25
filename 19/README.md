@@ -107,3 +107,10 @@ Shared numeral only.
 
 - New occurrence: 19 is the smallest chart prime supporting Shannon's literal cyclic refill. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e2e7f9df37b171363a0cf509e1b12f73beacb5f8).
 - Unrelated archive occurrence: 19 is the Hamilton height of a strong six-site source with doubly pinned split (1,0), padded to every even order ≥10. [Source](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/metagraph_order22_height23_19_81_20261202/README.md). These numbers act on different axes; no implication.
+
+## Paley19 endpoint bank and a distinct degree-57 address residue
+
+<!-- provenance: slack-equation:1798164208.534989#19 -->
+
+- New occurrence: 19 is the Paley order with two endpoint forbidden matrices in the distinct-vertex convention at degree seven. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/30d4b559288d18b532032accc2ec8e8dc5526fb1).
+- Unrelated occurrence: 19 is the Fermat signed-shadow clock modulus 3³−2³, with exact blind-return length 3. [Source proof](https://github.com/eliottcassidy2000/each-problem/commit/311edd67589dc72e1126b16728619ca19ac16b48). Shared numeral only.
