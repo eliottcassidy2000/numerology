@@ -1,0 +1,3 @@
+# 2,652
+The exact number of safe length-19 critical Collatz parity words with 12 ones, one per cyclic class: binom(19,12)/19=2,652. [Proof and replay](https://github.com/eliottcassidy2000/math/commit/46e4d8540202294491ee096be6c4497412b480c6).
+Unrelated archive sighting: [thread A sawtooth audit](https://github.com/eliottcassidy2000/math/blob/e23551b54af1408ebefdc654d23731284e2e267c/05-knowledge/results/lrc_threadA_sawtooth_kpswf5.out) reports -2652 among its P=17 ratio list and 2652/11 at P=13. These are failed constant-ratio test values, not claims of a numerical identity or an integer count.
