@@ -1,0 +1,3 @@
+# 327: punctured-chart census and rational cycle trace (coincidence)
+There were 327 punctured primitive offset boards in the exact finite replay of the new centering theorem, with diameter 2..7, step 1,3,5 and a least admissible start. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b9a8fdc8ff7ce8dd86bb199b74f6ea14c97c077c).
+Unrelated archival occurrence: the seven-element negative Collatz cycle and its rational reversed partner both have sum −327, by the reversal-invariant cycle trace in [Proposition 6](https://github.com/eliottcassidy2000/math/blob/b37902bfa1ce1c6326f8c0dd96ac1036fc0f3028/05-knowledge/results/collatz_five_mirrors_20260929.md). The positive magnitude 327 matches the number of boards here; no implication is claimed.
