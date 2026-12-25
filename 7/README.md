@@ -329,3 +329,10 @@ In the November tournament archive, seven is the number of vertices scanned: the
 - **Current occurrence:** The biased F₂³ increment model has uniform probability 1/7 on the seven nonzero increments; the peer computes its exact first-return curvature. [Seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1798037722709139).
 - **Unrelated archive occurrence:** In the June even-graph metagraph census at order 7, the computation reports 196 induced chordless cycles of length 7. [Pinned computational output](https://github.com/eliottcassidy2000/math/blob/fd9a2256a3642ddeccea9bbd5edcad9509e5a6ea/05-knowledge/results/e7_odd_holes_apex7_kps.out) and [replay script](https://github.com/eliottcassidy2000/math/blob/fd9a2256a3642ddeccea9bbd5edcad9509e5a6ea/04-computation/e7_odd_holes_apex7_kps.py).
 - Shared numeral only; neither finite computation establishes prime independence.
+
+## Paley-7 affine mark and the signed cycle ray
+
+<!-- provenance: slack-equation:1798161477.125219#7 -->
+
+- New occurrence: Cauchy's integral cyclotomic H4 lattice Z[zeta_7] has three possible affine classes; the residue mark distinguishes actions invisible to cyclic restriction. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/9f786fa399f6ce1f125610c9222519b044448d7b).
+- Unrelated archive occurrence: 7 is the base of the excluded 7·3^j Hamilton ray in the bare and one-apex cyclic transitive-port templates. [Source](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/growing_triangle_and_exact_fermat_phase_marker_20261202/README.md). The two roles are separate, no implication.
