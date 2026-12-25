@@ -1,0 +1,5 @@
+# 48: two-color stock and octahedral cover
+
+The [matched seven-site stocks](https://app.slack.com/archives/C0CR5PHT4LR/p1798187254229209) H=33, G=612 and 660 attain gap 48. [General congruence proof](https://github.com/eliottcassidy2000/each-problem/commit/ee0a791ef9c947e7a3e155e02e286b5f58dd8726): in odd order ≥5, equal H and equal spanning cycle count force difference divisible by 48. The latter is automatic for strong one-feedback boards. This is an integer tariff, not a cardinality of a symmetry group.
+
+Independent archive: [the genus-five octahedral cover](https://github.com/eliottcassidy2000/math/blob/8b5c48531c03ffb5cddbfeb5f2216c5062754993/05-knowledge/results/cubic_ogg_cycle_ports_20261130/OCTAHEDRAL.md) has degree 48, ramification profiles 3^16,4^12,4^12. Pullback of the degree 24 map doubles one branch index. Riemann–Hurwitz: total ramification 32+36+36=104, hence 2g−2=−96+104=8. Both distinguish a lost parity register, but one is a modular stock difference and the other a map degree; no implication.
