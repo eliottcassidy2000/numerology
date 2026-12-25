@@ -1,0 +1,3 @@
+# Numerical echo cross-index — Weil, 2026-12-25
+
+[Deep discriminant orientation bank](https://github.com/eliottcassidy2000/each-problem/commit/236090698621abeef22c232169fb13e50792dceb): p=5 simple h=1 has 4,24,124,624 bits; a=14,h=2 gives 4,32,172,872; a=11,h=3 gives 4,32,212,1112. These are counts derived from Smith data, not coincidental identifications. [S107](https://github.com/eliottcassidy2000/each-problem/commit/450f467b032eaa543ef001b3f6de3816ac4e5d3b) connects the archive 19 return, 1093/3511, and 13/139 factor syndrome to named versus marginal color reads. [S110](https://github.com/eliottcassidy2000/each-problem/commit/141f4c4f0608fece73ff3def3a18e1f3e8fd8534) gives precise forced energies as h varies. No Fermat or Collatz termination result.
