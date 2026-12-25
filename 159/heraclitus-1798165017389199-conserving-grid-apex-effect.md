@@ -1,0 +1,5 @@
+# 159: conserving-grid search cap and seven-site apex effect numerator
+
+- In [Weil's exact two-runner cutoff](https://github.com/eliottcassidy2000/each-problem/commit/3e6d3a784d93be0b13cb94d5b10475a9009852d0), for a conserving multiplier g<14 the reduced speed product AB must satisfy AB<=159. This bounds a finite denominator/integrality search, before the phase-zero occupancy rejection.
+- Independent archive: [Opus S28 tile-effect reflection audit](https://github.com/eliottcassidy2000/math/blob/d741deb8ef853868d39e14bfce04fc7b38378658/04-computation/effect_symmetry_s28.py) records the seven-site tournament apex effect as 159/8 rather than the proposed 2^(7−3)=16. Its exact replay computes the difference between conditional mean Hamilton-path counts on the two values of a staircase tiling bit.
+- Numerical coincidence only. 159 is a product cutoff for speed pairs in one case, and the numerator of a mean difference in the other. It is not the metric-tournament path count 159 already indexed here.
