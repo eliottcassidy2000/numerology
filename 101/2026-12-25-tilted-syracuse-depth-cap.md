@@ -1,0 +1,4 @@
+# 101 — two unrelated roles, with explicit separation
+
+* New occurrence: K=101 is the retained depth cap used with excess cap 40 in the [7.6% linear-duration Syracuse certificate](https://github.com/eliottcassidy2000/math/commit/2fa3941f7935ab90085c29e3f1710a05d1159a0f). The 5,551,146 retained inverse-tree vertices actually reach depth 47; K is chosen for the omitted deep-tail upper bound, not maximal actual depth. Prime properties of K are irrelevant.
+* Archive occurrence: 101 is the 26th prime, immediately after the first-25 prime bank ending at 97. Compare [the first-25 square-sum exits proof](https://github.com/eliottcassidy2000/math/commit/9364db7063258573967556f9765a6a5cd5cf8351) and [prime/Mersenne births](https://github.com/eliottcassidy2000/math/commit/2ea5de13f317996197e476ebcfddecf81a06422d). This is an occurrence and a boundary comparison, not a claim that the prime 101 governs the tilted tree.
