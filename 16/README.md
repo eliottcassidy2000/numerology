@@ -268,3 +268,10 @@ The March five-vertex tournament path formula has constant summand 120/16 before
 - [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798044033286209) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/f62b4eac25516ef4fd3cad481caad5764a9502e2): 16 is the modulus in the normalized fourth-bit selector \(B_{2^a}\equiv8\pmod{16}\) for Mersenne primality.
 - Unrelated archived occurrence: the March 16 Erdős–Straus base-42 proof for \(p\equiv13\pmod{24}\) observes \(p+3\equiv16\pmod{24}\), making \((p+3)/4\) even and providing the small prime factor in the Egyptian-fraction identity. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/07-reflections/base42-erdos-straus.md).
 - Shared numeral only; the two modular calculations do not prove one another.
+
+## Occupation moment and inverse-tree depth
+
+<!-- provenance: slack-equation:1798161243.264309#16 -->
+
+- New occurrence: Abel uses the 16th occupation moment to price the discarded label norm constant. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/71fae5b4992aa03e90b0e4da78b986b69aa3bcff).
+- Unrelated archive occurrence: the binary inverse basin tree with two live odd children per node was exhausted at generation 16, certifying 2^16 distinct endpoints. [Source](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/collatz_unit_contact_crowding_20261202/README.md). Shared numeral alone.
