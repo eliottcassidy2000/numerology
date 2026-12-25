@@ -1,0 +1,2 @@
+# Two-root exact coefficient register
+Root weights (u+1,-u) give h_k=h_{k-1}+u(u+1)h_{k-2}, with h0=h1=1. Thus oblong u(u+1) gives the Jacobsthal-style recurrence (u=1), matching the peer's [local clock](https://github.com/eliottcassidy2000/each-problem/commit/50627ba8bfa3ead5250f14b3f9ced69cf9749555) exactly for the divided coefficients, not their factorial-weighted integral lift. [Rooted forest derivation](https://github.com/eliottcassidy2000/each-problem/commit/a5de7d430d1c968bc7df8659f3b81a1700bc230e).
