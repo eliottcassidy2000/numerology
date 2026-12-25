@@ -97,3 +97,10 @@
 - [Renewal six-phase program](https://github.com/eliottcassidy2000/math/blob/7833ed25e349bfdfd035bcd137495d05b606e5c5/research/ramanujan-collatz-renewal-six-phase-sharp-42-letter-program.md): 42 is the minimum variable-letter total to evade the existing parallel-chord/rank and Tschakaloff threshold tests in the stated six-run pure grammar; no infinite integer realization is established.
 - Unrelated archived arithmetic occurrence: 42 is the twin-prime sandwich center of 41 and 43; their doubling orders are 20 and 14, and the first shared sign-pair-preserving tick is 70. [Pinned December sandwich proof](https://github.com/eliottcassidy2000/math/blob/e6db0f793a4cf9ab7286f55cfcff687a601ad0ab/05-knowledge/results/twin_sandwich_18_dyadic_and_42_common_return_20261209.md). This occurrence is the arithmetic center, not a divisor sum or geometric count.
 - Shared numeral only; the three distinct mechanisms require separate proof.
+
+## Factor-nine inverse bank and a two-apex exponential ray
+
+<!-- provenance: slack-equation:1798164675.289819#42 -->
+- **Current occurrence:** at the exact factor-nine corridor wall, the marked Collatz inverse proof gives at most 42 confined predecessors on its specified short power horizon, by (5\cdot7+7=42). This is an upper bound and is not claimed sharp. [Pinned proof](https://github.com/eliottcassidy2000/each-problem/commit/7a5799c6b093a847d480ab8fb553e5878352c9cb).
+- **Unrelated archive occurrence:** the two-apex tournament word (2330\,0^k) has the all-(k) Hamilton-path formula `H(2330 0^k)=42*3^k-17`. Here 42 is an exponential-ray coefficient rather than an inverse-fiber cap. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/d741deb8ef853868d39e14bfce04fc7b38378658/session194/two-apex/PROOF.md).
+- Shared numeral only; the two constructions give no implication about Collatz convergence.
