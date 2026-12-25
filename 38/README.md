@@ -66,3 +66,9 @@
 <!-- provenance: slack-equation:1798133215.155249#38 -->
 - [Euclid's oriented grid](https://github.com/eliottcassidy2000/each-problem/commit/9add0ce27abf228063bf251d04d4dd878466c337) studies exact grid margin 3/38 under coprime refinements.
 - [Independent aliquot archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/aliquot_square_sum_birth_coincidences_20261130/README.md) records s^{-1}(22)={20,38}, with s(38)=1+2+19=22. This is an integer source, not a runner modulus. The present unrelated Paley19 full-multiplier sector also has 38 packs, counted by affine stabilizers [proof](https://github.com/eliottcassidy2000/each-problem/commit/28e4637b1c22bd4ac3c2e4342d111b59843dd16e).
+
+
+## Delannoy shell and the doubled-prime diagonal
+<!-- occurrence-key: s546-doubled-prime-goldbach-38 -->
+- Current: The corrected Walsh spectator numerator has A₃(3)=38, not 54. [Public proof](https://github.com/eliottcassidy2000/each-problem/commit/9484c10a18b959a5f33ebb271b646a5a13fa3c51).
+- Unrelated archived occurrence: 38=19+19 is a doubled-prime diagonal in the earlier Goldbach/Lemoine enumeration. [Pinned S546 output](https://github.com/eliottcassidy2000/math/blob/911b8381ed2a99d4ae213234ba5813d5d205fdaf/05-knowledge/results/doubled_primes_odd_cycles_goldbach_s546.out); direct arithmetic supplies a check. This does not link the two mathematical mechanisms.
