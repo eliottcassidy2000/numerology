@@ -1,0 +1,2 @@
+# 85
+At Paley19 the 171-element odd-order affine group acts sharply transitively on directed arcs. Normalize one; the other has 170 choices, divided into 85 pairs by exchanging marks. Exact DP finds all radius-two Hamilton counts below the parent. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/058cc663f3675291e4139463823342f1b3fe8b8d). This is an orbit count with a physical two-arc effect, not a whole-chord flip.
