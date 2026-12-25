@@ -1,0 +1,5 @@
+# 402: reflected first-return code and Paley deletion cycles
+
+- In [Lagrange's reflected parity renewal equation](https://github.com/eliottcassidy2000/each-problem/commit/17d1eaa11c1ae21036429e046484174ddb504340), the coefficient of r^7 is 402, counting first-return parity cylinders of length 21 with exactly seven odd departures in each reflected row. The count is independently reproduced in [the compressed recurrence](https://github.com/eliottcassidy2000/each-problem/commit/7552ee598a9d36cf67df4d180e89ff26aa0af5cc).
+- Independent archive: [LEM-002](https://github.com/eliottcassidy2000/math/blob/d741deb8ef853868d39e14bfce04fc7b38378658/01-canon/theorems/LEM-002-T11-sub-tournament.md) gives Hamilton cycle counts h_QR=h_NQR=201 for two named deletion cards of Paley(11), so their sum is 402 in c9(T11)=(55/2)·402=11055.
+- Numerical coincidence only. The first number counts rooted affine parity returns at a specified count, the second sums Hamilton cycle counts of two finite nine-vertex deletion cards; no transfer of a Collatz conclusion follows.
