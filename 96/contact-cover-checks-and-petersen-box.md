@@ -1,0 +1,3 @@
+# 96
+- [Gapped contact derivative](https://github.com/eliottcassidy2000/math/commit/584d081c05d267685036dcd1bb86caef6821edda): 96 exact ordered-cover second-difference checks (three left lengths, four middle lengths, four right lengths, and two cover counts).
+- [Integral Petersen drawing after deletion](https://github.com/eliottcassidy2000/math/blob/46e4d8540202294491ee096be6c4497412b480c6/research/integral-drawings-kuratowski-petersen-exact-repair-census.md): a 64 by 96 integer box after deleting a different-support pair; also a 96-edge length in the K3,3 repair. These are metric dimensions, unrelated to the number of DP tests; the shared idea is retaining the actual geometric gap or subdivision before counting.
