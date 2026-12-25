@@ -1,0 +1,2 @@
+# Eight-site SC+SF kernel
+Exact pair-orbit signed constraints give 412 self-flip masks, 165 classes, five SC+SF classes with H=621,637,641,653,657. Only four have blue-self masks; eight blue masks in total. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/52aad0c883fc91bd8e8a8e3075dea3c878564f3a). The anti-involution half-path DP [here](https://github.com/eliottcassidy2000/each-problem/commit/21610ab08d419e0c61459253eca9172566e06f96) keeps actual midpoint conditions rather than approximate fingerprints.
