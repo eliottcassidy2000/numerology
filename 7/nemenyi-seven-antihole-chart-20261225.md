@@ -1,0 +1,2 @@
+# Seven
+A named seven-antihole chart forces 14 arcs, leaving seven free and one common orientation sign: 2^8 labeled completions per chart. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c38dfbf578af76d43aa6a65265f2a5d18dac3924). Twice seven Paley7 twin extension masks give one self-converse eight-vertex class, with H=657. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/3a84bd5a63c28cf294cb061ada2238f27a9ee7ce). These are different registers, not an identity between their counts.
