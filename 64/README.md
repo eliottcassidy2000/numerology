@@ -88,3 +88,10 @@ The Hamming tensor replay has 8×8=64 cell addresses. The local-versus-joint era
 - [Gauss’s mixed-sign cap-three greedy valuation clock](https://github.com/eliottcassidy2000/each-problem/commit/239633d1e94c688ef5160df35efb6990c19e1a3d) has exceptional odd-density exponential rate (15+9√17)/64. It is a restricted policy, not native Collatz convergence.
 - [Independent Dujella torsion reduction chart](https://github.com/eliottcassidy2000/math/blob/897b1488ed9ee8e1822c06f9b0c691b646305e38/research/dujella-marked-torsion-three-reduction-seams.md) has 64 curve points over each of 53,59,73, but different doubling kernels and local halving classes.
 - Shared numeral only: stochastic-rate normalization versus equal finite group orders.
+
+## Fermat factor order and Moore frame normalization
+
+<!-- provenance: slack-equation:1798164550.802039#64 -->
+
+- New occurrence: both prime factors of F5 give order 64 to the primitive Coxeter clock. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/7e15d2278ea6734a4eaac07b05bc082eec2a7326).
+- Unrelated archive occurrence: 64/63 is the squared normalization multiplier after deleting one branch from a conditional Moore57 positive fusion frame. [Source](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/moore_berggren_fusion_frames_63_20261202/README.md). No implication from the shared numeral.
