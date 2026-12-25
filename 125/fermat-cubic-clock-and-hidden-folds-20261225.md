@@ -1,0 +1,3 @@
+# 125: cubic-clock denominator and hidden fold count
+
+Gauss's [elliptic discriminant clock](https://app.slack.com/archives/C0CR5PHT4LR/p1798208165737179) has j=256·124³/125 ([derivation](https://github.com/eliottcassidy2000/each-problem/commit/8a451e6c425b0c243b4f96d6c78b9cd05ce0a047)). Independently, [the translated AP index-stratification experiment](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L57123-L57135) recorded a fixed 4-term count 125 for k=13 as visible folds moved to hidden summand shells. Same integer, different invariants; neither is implied by the other.
