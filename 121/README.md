@@ -41,3 +41,9 @@ Shared numeral only.
 - [Pinned archive](https://github.com/eliottcassidy2000/math/commit/17b3423da6e64ec24deb07fbfe92b2640bf90598): the size-six tournament metagraph has 121 nonadjacent class pairs at minimum Hamming distance exactly three; order-three connectivity fills those 121 gaps. This is a finite tournament enumeration.
 
 Shared numeral only; the lag ceiling and the unrelated archive invariant are not equated.
+
+## Wrapped cycle-length coefficient and an independent cofiber multiplier
+<!-- occurrence-key: thm2771-primitive-target-polynomial-e1-u12-121 -->
+- From the [public wrapped-packing stock formula](https://github.com/eliottcassidy2000/each-problem/commit/c4d623bc0edd33e69e02a515a29996f2fb3196d2), the seven-site one-feedback contact word 100000 has odd-cycle length histogram (5,10,1) at lengths 3,5,7. Its unused-site weighted coefficient is 5·16+10·4+1=121, giving G(z,1)=128+121(z+2). The histogram follows by choosing 1,3,5 further transitive sites from the five after the first.
+- An unrelated LRC clock-by-target cofiber table has coefficient 121 on u^12 inside the first normalized row H_1/k_1; it is a physical coefficient multiplicity, not a cycle-length evaluation. [Pinned THM-2771, equation (4)](https://github.com/eliottcassidy2000/math/blob/6e0192a28ca49dc8edb115268e454c5746ad5f9e/01-canon/theorems/THM-2771-joint-c7-c13-right-wing-mixed-spectrum-and-commuting-square-no-go.md).
+- Shared integer only; no identification of the two coefficient mechanisms.
