@@ -1,0 +1,2 @@
+# Nineteen
+Order-three subgroup of Paley19 gives 21033 fixed two-colored odd packs, 390898596327 subgroup orbits. Paley7 analogue is 9 fixed and 69 orbits. These are gain-cycle counts, not an equivariant Hamilton path claim. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2c217b0fe35cebb4013e5e80bd1e1d64e7c95889).
