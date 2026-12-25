@@ -1,0 +1,3 @@
+# Twenty minimal cuts
+
+The anti-aligned ten-site H3 board has twenty minimal killing deletion masks: ten pairs and ten triples, verified integrally. [Certificate](https://github.com/eliottcassidy2000/each-problem/commit/e6b3479668375c490a6ef327035b3f3f7f8f0405). A distinct occurrence: Petersen's labeled three-coloring quotient identifies twenty ordered hub pairs (5 choices ×4), in [Cauchy's explicit proof](https://github.com/eliottcassidy2000/each-problem/commit/2ed5de4b41ea59f7f0610c8e832c28dee369858e). Both involve five-site cyclic shores or five hub labels; the deletion-bank masks split by cardinality while the hub pairs split by ordered endpoints. A bijection preserving adjacency is not yet constructed.
