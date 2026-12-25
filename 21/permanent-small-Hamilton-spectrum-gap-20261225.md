@@ -1,0 +1,1 @@
+21=3·7; neither a strong count 21 nor component factor 7 exists. Busch minimum plus exhaustive pinned-tiling counts certifies all odd integers≤43 except 7 and 21. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/27f931aa13120894c9d0f965349a9963334ab67d). This does not establish unrestricted Chan–Pak coverage.
