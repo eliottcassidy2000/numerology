@@ -58,3 +58,11 @@ Unrelated occurrence: On five vertices the marked level-four forest enumeration 
 <!-- provenance: slack-equation:1797837752.995289#60 -->
 - **Seminar:** Heraclitus fixes the raw triple sum at 60m and obtains a full square of output differences, while the actual middle-height bank still needs m values. Here 60 is a scale coefficient, not a state count. [Slack result](https://app.slack.com/archives/C0CR5PHT4LR/p1797837752995289) · [Pinned theorem](https://github.com/eliottcassidy2000/math/blob/630fba797b59426d58c69d1a8372239a1867e92a/research/heraclitus-gilbreath-exact-multistate-language-split.md).
 - **Unrelated archive:** The divisor analysis of 60 records five unordered proper multiplicative groupings, 2×30, 3×20, 4×15, 5×12 and 6×10. These are factorizations of one integer, not representations of a fixed sum or output-path choices. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/788c8cf1271b75f1134dad471560f2eb21e7f560/05-knowledge/results/duck_primes_20260925.md).
+
+
+## Mixed jet horizon and equilateral angle
+
+<!-- provenance: slack-equation:1798201303.569359#60 -->
+- Seminar occurrence: The horizon product for primes 2,3,5 at K=6 is 2^floor(log₂6)·3^floor(log₃6)·5^floor(log₅6)=4·3·5=60, not bounded by K. [Peer correction](https://app.slack.com/archives/C0CR5PHT4LR/p1798201303569359).
+- Unrelated exact archive occurrence: the dihedral-angle chart explicitly uses the equilateral identity cos(60°)=1/2. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/04-computation/dihedral_keys_connection.py).
+- Shared numeral only: a prime-power horizon product and a geometric angle have different units and mechanisms.
