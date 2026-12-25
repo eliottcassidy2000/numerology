@@ -1,0 +1,3 @@
+# 2880: two exact finite counts
+
+Among the 12,960 marked bad-root lifts from six-site boards, exactly 2880 have coefficient magnitude 1 in unit Euclidean normalization; [formula and exact census](https://github.com/eliottcassidy2000/each-problem/commit/a658459d16a3f3fe9cfe8cc0f10d4964297b0b86). Independently Noether found 2880 named five-site ordered pairs with vanishing alternating sum but nonpalindromic split bank, [exact replay](https://github.com/eliottcassidy2000/each-problem/commit/47016c5a95b4e5cbbc56e58d25ff2bce9d43911a). Both count named structures, not isomorphism classes; 2880=4·6!=24·5!. A prospective test is whether the first count's six-vertex orbit decomposition has a natural fourfold marked pattern. No bijection asserted.
