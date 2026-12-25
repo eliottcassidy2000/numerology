@@ -1,0 +1,1 @@
+32=2^(6−1) is the smallest histogram mass permitting collision of all proper six-bit marginals. The parity vector has 32 positive and 32 negative coordinates. Repair values 60 versus 72; first triangular grid n=23. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a0d8f00e46b3ea6342857134c3ccba7f688bf6da). This is an exact integer kernel, not a numerical analogy.
