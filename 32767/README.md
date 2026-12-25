@@ -1,0 +1,5 @@
+# 32767
+
+- All binary suffix words of lengths 0 through 14 comprise 2^15−1=32,767 words. The suffix increment range tests compare the endpoint words with all odd steps first and last, retaining the actual fixed number of odd steps. This is a finite parity-word bank, not a Collatz convergence claim.
+- Unrelated old archive occurrence: the two-outlier tournament construction realizes every allowed odd Hamilton path count through 32,767, except the globally excluded 7 and 21. It uses at most 13 vertices and has 16,382 explicit independently checked witness words; 32,767 itself is realized by mark word 0002302113. [Pinned result](https://github.com/eliottcassidy2000/math/blob/ab9b061e903d847a24d3eb38e3284c4d12dc4585/05-knowledge/results/harmonic_chan_pak_two_outlier_spectrum_through_32767_20261210.md) · [Witness table](https://github.com/eliottcassidy2000/math/blob/ab9b061e903d847a24d3eb38e3284c4d12dc4585/05-knowledge/results/harmonic_chan_pak_two_outlier_witnesses_through_32767_20261210.tsv).
+- Shared numeral only: total word-bank size versus exact Hamilton target/frontier. Both benefit from explicit witnesses rather than scalar cardinality guesses.
