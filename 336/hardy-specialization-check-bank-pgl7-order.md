@@ -1,0 +1,3 @@
+# 336: integer specialization bank and projective group order
+
+The [exact forward-specialization proof](https://github.com/eliottcassidy2000/each-problem/commit/9b5af9574228f7e2d0530394a4ae53c0cbeae8c9) compares 28 orders n=3..30 and 12 integer arguments x=−4..7, giving 336 gcd checks. Independently the [archive modular-form carrier](https://github.com/eliottcassidy2000/math/blob/2669666b253e32734442f528c7aedd5287b6af41/04-computation/lrc_threadA_modforms_kpswf5.py) records |PGL₂(F7)|=336=7(7²−1), twice |PSL₂(F7)|. A rectangular test bank and a projective symmetry group share this integer; no action of the group on the check bank is established.
