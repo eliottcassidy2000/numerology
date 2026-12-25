@@ -1,0 +1,2 @@
+# 116
+Exactly 116 reachable four-mask states in the paired-row transfer for three runs (two wraps) on cyclic interval tournaments once m≥4. The four masks are low, high, bridge and strict wrap flags. Finite-state size is independent of n; at n=19 the accepted word count is 222006748. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e43a2a6dc5e7d47fcb031d9fe3754e604e0fa667). This is structural occurrence, not a claim that other appearances of 116 share the same mechanism.
