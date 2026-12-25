@@ -1,0 +1,2 @@
+# 2721
+Hamilton paths of the directed triangle with three transitive vertices per fiber. Ordered-cover stock (1,6,6) gives 3(1+6+36+216+216+216+216)=2721. Independent arithmetic echo: 2721=3·907, with 907 prime (trial division by primes through 29). Also 2721=52²+17; 17 is a Fermat prime. These are numerical echoes only. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8ae71e259126d6a805b2ed190c300321c05fc152).
