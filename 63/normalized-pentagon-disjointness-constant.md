@@ -1,0 +1,3 @@
+# 63: a pentagon pair asymptotic denominator
+
+For uniformly sampled directed pentagon pairs on interval and Paley tournaments at prime p, the normalized disjointness difference is 380/(63 p²)+O(p^−3). The denominator arises from integrating the square of the scaled gap-gradient polynomial: Var(f)=19/630, times leading pair gain 200. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f203b2291e0e5fdb1e8d0d859996935c6f7e5701). The separate prior {7,21,63} Collatz/Zsigmondy motif also has 63; this occurrence is a rational variance from cycle correlations, not a modular recurrence or a new Collatz identity.
