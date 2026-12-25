@@ -1,0 +1,2 @@
+# 1729
+Paley-11 has 95095 ordered Hamilton paths, 55 affine symmetries, hence 1729 free path orbits. The exact endpoint split is 628+1101, with 20+17 reflection-fixed representatives, so 1729=37+2·846. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/5ed08022738a141badc3daac84213f605edf7ff8). The independent Hardy–Ramanujan taxicab identity 1729=1³+12³=9³+10³ is numerical; it does not identify Hamilton orbits with cube pairs. The 55 divisor is also the tenth triangular number, because the affine group acts transitively freely on ordered directed pairs.
