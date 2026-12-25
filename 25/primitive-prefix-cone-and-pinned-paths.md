@@ -1,0 +1,3 @@
+# 25: a literal integral cone
+
+The explicit 8-site zero inclusion witness has a 25-term signed 3-cycle in the seven-site child, primitive over Z by residual −1. Every term begins in marked vertex 0's outshore. Prefixing 0 gives a 25-term legal 4-chain, whose boundary is precisely the cycle. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d533663ac340788895a039340b852f4992ea1dae). It is a witness size, NOT claimed minimal. A separate occurrence is Hadamard's 25 raw cross-shore deletions in the anti-aligned 5+5 H3 founder; both keep the physical endpoints instead of averaging, but the cone and the double-deletion profile are different phenomena.
