@@ -1,0 +1,5 @@
+# 485 — near-wall ascent phase versus a generator-support sample
+
+Euler's [unimodular collar bank](https://github.com/eliottcassidy2000/each-problem/commit/786376c6a853d04e53c7990b51fc65e370ec5a07) includes a length-484 ascent with 306 odd departures; the one-halving wall defect is 485−306 log₂3≈0.001475.
+
+Unrelated archived occurrence: [H₃ generator support analysis at n=6](https://github.com/eliottcassidy2000/math/blob/3e70fc24f41b2f11aec9276d8d71fb5e2c85f842/05-knowledge/results/h3_gen_support.out) reports 485 tournaments with b₃=1 in the enumerated bank, and none of their displayed generators has a vertex lying in every support path (0/485). The former is a log-lattice wall coordinate; the latter is a finite sample count about named homology support. Numerical coincidence only; no implication. This source and mechanism are distinct from the other 485 entries (square-sum path, modulus, Hamilton height).
