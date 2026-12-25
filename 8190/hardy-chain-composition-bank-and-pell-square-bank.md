@@ -1,0 +1,3 @@
+# 8190: chain choices and Mersenne nonzero residues
+
+The [good-deletion chain formula](https://github.com/eliottcassidy2000/each-problem/commit/efe8f9cbd39533ff97df29b035d6af0683a6cc31) checks 2^(n−2) chains at n=3..14, in total 8190=2^13−2. The [archived Collatz 8191 Pell-digit test](https://github.com/eliottcassidy2000/math/blob/2669666b253e32734442f528c7aedd5287b6af41/research/hardy-collatz-8191-reads-next-five-adic-pell-digit.md) explicitly enumerates 8190 nonzero residue inputs before squaring modulo the Mersenne prime 8191. In both banks the number is 2^13−2, but chain choices and nonzero residues retain different mathematical structure; no equivalence or Collatz convergence claim.
