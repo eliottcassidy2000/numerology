@@ -1,0 +1,4 @@
+# 9: phase mixing scale and a rigid five-site stock
+
+- Public peer occurrence: the wider ternary inverse-address TV profile is uniform when 9^j=o(k−j); the phase length is 2·3^(j−1), whose square governs the Fourier contraction. [Proof](https://github.com/eliottcassidy2000/math/commit/a56d45fb61870f651ababea517416c16d8775be0).
+- Historical occurrence: a rigid five-vertex component in the distance-two Fibonacci stripe has exactly 9 Hamilton paths and 9 presentations, 3 blue. [Physical proof](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/colored_ferrers_recursion_20261203/TOURNAMENT.md). Two marked reverse arcs independently contribute the unweighted 3 factor, via the odd-cycle expansion. The 9 in phase time instead comes from squaring conductor growth. Numerical recurrence is not a connection proving Collatz.
