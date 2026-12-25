@@ -1,0 +1,5 @@
+# 3125 = 5⁵
+
+- Ramanujan's [asymmetric quinary seam](https://github.com/eliottcassidy2000/math/commit/d4459068ca7a46b9cb50005a15f1c740347e6b13) uses a ten-old-site founder of ordinary H=3125, W₂=79472 as a divisibility shore. Since gcd(3125,79472)=1, its clock has five quinary digits. [S6707](https://github.com/eliottcassidy2000/each-problem/commit/9d87d9caade20fd8e7c9a6549df3405e6e2095e3) gives the minimum height tariff for such two-shore compilers.
+- In the older [order-nine spectrum census](https://github.com/eliottcassidy2000/math/blob/aa7e54ae74689b2db2ae409190d9c34fd993a7c2/05-knowledge/results/h_spectrum_n9_gaps_monad_s6.txt), 3125 occurs as an *absent* Hamilton path count at order nine. The ten-site founder is therefore a useful exact contrast rather than a new order-nine witness.
+- In the separate [geo5 angular experiment](https://github.com/eliottcassidy2000/math/blob/aa7e54ae74689b2db2ae409190d9c34fd993a7c2/05-knowledge/results/verify_angleB2.out), 3125 is the sixth nonzero exponent in a geometric base-five bank. This is not a theorem about Hamilton counts.
