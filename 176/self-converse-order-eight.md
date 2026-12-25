@@ -1,0 +1,2 @@
+# 176
+Exactly 176 self-converse tournament isomorphism classes of order 8; the odd partitions of 4 are 1+1+1+1 and 3+1, contributing 2^12/24 and 2^4/3, respectively (sum 176). An independent echo is 176=16·11, with 11 the first prime congruent to 3 modulo 8 above 3. This arithmetic echo does not identify the two structures. [Derivation](https://github.com/eliottcassidy2000/each-problem/commit/31abcaf5ba47923d31de4c599bfa8b96e7755c35).
