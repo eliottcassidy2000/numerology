@@ -1,0 +1,2 @@
+# Six coordinate permutations
+Every nonbackbone tile is a nonnegative triple (i,j-i-2,n-1-j) with total n-3. The pin and tournament involutions swap two distinct coordinate pairs, generating S3. Tile orbit sizes 1,3,6; full binary-color stabilizer inventory by subgroup inclusion-exclusion. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/040963013c445b4cb488b854149fb932133db51a).
