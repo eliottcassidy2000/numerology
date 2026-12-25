@@ -57,3 +57,10 @@
 - **Unrelated archive occurrence:** a marked Gray cycle supports an exact 20-phase first-return clock. [Pinned source](https://github.com/eliottcassidy2000/math/blob/9ac58912691830c0bbe02581568ad4046664f915/05-knowledge/results/aliquot_20_metagraph_10_radix9_64_first_return_20261209.md).
 
 Shared numeral only; no theorem connecting the occurrences is claimed.
+
+## Petersen mixed Smith factors / aliquot input 20
+
+<!-- provenance: slack-equation:1798197576.435029#20 -->
+- New occurrence: Gauss proves the exact Smith tuple (1,2,2,2,2,4,20,20,20,0) for the ordinary Petersen graph polynomial. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/3690af68efe1d9886e166b0ea04bb771a61f851c).
+- Unrelated archive occurrence: the actual aliquot sum is s(20)=22, as recorded before the base-nine affine phase construction. [Pinned source](https://github.com/eliottcassidy2000/math/blob/5a0c0ba028993872c7d128c33cc8e6fd86a50c81/05-knowledge/results/aliquot20_base9_tournament_phase_decoder_20261209/README.md).
+- Shared numeral only: a Smith invariant is not an aliquot input.
