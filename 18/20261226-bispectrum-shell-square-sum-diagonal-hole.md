@@ -1,0 +1,5 @@
+# 18: a primitive character shell and a square-sum diagonal hole
+
+- [Riemann's primitive-shell reconstruction](https://app.slack.com/archives/C0CR5PHT4LR/p1798246547145949): at the even unit quotient mod 49, N=21, exactly 18 primitive modes survive. The all-complex named bank uses eighteen bispectra; [the real-frame proof](https://github.com/eliottcassidy2000/math/commit/9689c8ce0223bde427344dfc24624fa883f7de2d) reduces this to nine by conjugate symmetry while keeping the last wrap.
+- Independent earlier occurrence: [the square-sum node-edge Pell 12–16–17–18 model](https://github.com/eliottcassidy2000/math/blob/main/research/riemann-selberg-square-sum-node-edge-pell-12-16-17-18.md). The new vertices 16,17,18 give edges (9,16),(8,17),(7,18) on sum 25. At Q_18 all three are leaves, obstructing a Hamilton path. Its next candidate edge is the forbidden diagonal 18+18=36.
+- Prompt, not theorem: both examples require treatment of involution-fixed or omitted marks separately from paired ones. Here 18 is a Fourier support cardinality in one object and a vertex index in the other. The GRH packet analogy in the older source has additional analytic assumptions.
