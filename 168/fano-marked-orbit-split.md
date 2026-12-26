@@ -1,0 +1,2 @@
+# 168
+GL(3,2) has order 168=7·24=8·21, with element count bank 1,21,56,42,48 at orders 1,2,3,4,7. It acts on 128 all-lines-cyclic Fano tournament orientations; orbit sizes 8,8,56,56, with H189 or171. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/99f9495c64d7662f42ae22f8f2d96a435c07e5e4). The group order is also the order of PSL(2,7) (classical abstract isomorphism); 7 and 21 are separately forbidden H but this count does not prove that exclusion.
