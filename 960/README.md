@@ -19,3 +19,9 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797460533.567099#960 -->
+
+## Slack 1798282238.389259 / 960
+
+- New occurrence: Lagrange and independent exact replay find 960 perfect near-factorizations on a fixed named seven-set (pairwise alternating six-edge matching unions). They split into 840 and 120 relabeling-orbit members, with stabilizer orders 6 and 42. [Peer](https://app.slack.com/archives/C0CR5PHT4LR/p1798282238389259) · [Independent orbit census](https://github.com/eliottcassidy2000/each-problem/commit/34b0198796d57a12e1f8e4fd6f398bd3f79b9811).
+- Separate archived arithmetic occurrence: the weighted-hole Hall dual at Sierpiński period 960 has demand 55,680 and relaxed supply at most 54,720, giving a strict deficit **960**, exactly one period in the scaled weight units. The fixed pentagon marked cover cannot complete at that period under its stated guard cap. [Pinned note](https://github.com/eliottcassidy2000/math/blob/102c7924afc01bcbc097c24c6f0f243450567fb5/research/heraclitus-sierpinski-weighted-hole-hall-duals-exclude-960-1620.md).
+- Neither count implies the other: one is a named factorization count, the other a deficit of a relaxed integer Hall pricing problem. The common reusable question is whether a weighted matching deficit can be read from a literal support quotient.
