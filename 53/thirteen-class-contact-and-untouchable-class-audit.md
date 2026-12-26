@@ -1,0 +1,5 @@
+# 53 = 4×13+1: a literal contact count and a class-assumption audit
+
+[Exact marked prime-grid census](https://github.com/eliottcassidy2000/each-problem/commit/2c94bc5829bf8b3a91cbfc6dc3c9a1c358831d04) uses (Z/53)^*/±1 of size 26. At target 1/14, 13-class decks are blocked iff their complement contains no multiplier translate of {1,2,3}. The census of 10400600 complements finds 125140 blocked, just two pure character cosets. 130 maximize surviving classes, five orbits of 26.
+
+[Historical S57 audit](https://github.com/eliottcassidy2000/math/commit/fbd8460a66d46f0b323be49efac77777bcd4455b) measured the actual joint gcd-class failure of the Pollack–Pomerance untouchable-density model at y=13 and y=53 (62% and 82% in tested data), distinguishing it from a sufficient proxy or asymptotic. The pair {13,53} reappears exactly, but is a different experiment. Both teach that separate residue checks do not measure the named joint constraint. Neither supports a new global implication about untouchables, LRC, or Fermat primes.
