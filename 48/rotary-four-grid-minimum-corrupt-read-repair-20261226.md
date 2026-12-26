@@ -1,0 +1,5 @@
+# 48: sharp interval-read tariff
+
+The [four-grid scalar quantizer theorem](https://github.com/eliottcassidy2000/each-problem/commit/8ec6e5b9a50b7e5f1a678d7532c35f557cc04c8c) has 105 cuts, 106 cells, 120 original bin reports and 96 private cut vertices. One arbitrary bad report needs exactly 48 additional fixed interval reads (96 if only original-bin repeats are permitted); the repaired bank has 168 reads. All 48 may have interval width at most 4/63; 14,028 pairs of deleted reports independently replayed. This is the minimum-cut distance of the prefix measurement graph.
+
+The independent [cubic Prouhet discrepancy −48](https://github.com/eliottcassidy2000/each-problem/commit/467eb79f280493dc62a5591dee6cd6886287275a) is an exact numerical echo with a different proof mechanism. Also 96=2·48 and 168=7·24, but neither factorization supplies a new mathematical implication. The common methodological question is which named signed modes vanish under coarse measurements. The one-error theorem is a real scalar read model, not a theorem about general binary query banks, Collatz, or attention outputs.
