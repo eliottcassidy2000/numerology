@@ -1,0 +1,7 @@
+# 1512: second exponential Hamilton bias and conditional Moore moment coefficient
+
+Hadamard and independently Lagrange, December 26: after subtracting the full one-3-cycle automorphism contribution, the uniform-isomorphism-class mean Hamilton-path count divided by the uniform labeled mean has next exponential term −(1512+o(1))b_n²/n. The coefficient is 1536−24, from simultaneous disjoint 3-cycle automorphisms and normalization by mean automorphism order. The [published first term](https://github.com/eliottcassidy2000/each-problem/commit/c213d108e8b5c6ab4d2a1926099e8b11877988db) sets the subtraction; the second term was shared in the research discussion.
+
+Unrelated archive role: [conditional degree-57 Moore fifth-moment bound](https://github.com/eliottcassidy2000/math/blob/82d086e6d81b7e407aa0efe726d0be42725f5c4e/research/hardy-crypto-note-063-moore-binary-even-set-spectrum.md). A degree-28 girth-five residual graph A with centered spectrum in [−8,7] has f(x)=(x+8)(x−7)(x+1)^2. Its exact trace identity is tr(A f(A))=10 C5(A)+1512 n_U. This is conditional on the Moore carrier.
+
+Numerical echo only: the first coefficient comes from Burnside/rare automorphism expectation weighting; the second from degree and short-cycle trace identities. Neither implies the other.
