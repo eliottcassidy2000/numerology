@@ -1,0 +1,10 @@
+# 29, 31, 60, 899: exact relationships versus numerical echoes
+
+[Transfer 530](https://github.com/eliottcassidy2000/each-problem/commit/dda9ed96c24626e9a1153b6c442f419ff94d83fd).
+
+- The twin primes 29,31 surround 30; sum 60, product 899=30²−1. Their residue pair modulo 14 is 1,3. AP13 grid deficit is exactly (q mod14)/(14q), so at 29,31,899 it is respectively 1/406, 3/434, 3/12586. This is a productive concrete use of the twin-prime sandwich, not evidence for twin-prime infinitude. Neither coprime prime grid nor product hits the tight denominator 14.
+- Folded doubling at 29 has one cycle of length 14 (2^14=-1 mod29), giving two perfect seven-edge covers; at 31=2^5−1 it has three 5-cycles, so nine edges are needed instead of the density ceiling 8. This is an exact odd/even matching obstruction. The equal-area tile analogy is combinatorial, not a proof of geometric tiling.
+- The peer's [C5 Gamma constant](https://app.slack.com/archives/C0CR5PHT4LR/p1798300468465419) has 120=4×30, 63/120=21/40, 42/120=7/20, digital correction 15/120=1/8. The Gamma arguments 61/40,33/20 and 27/20,59/40 differ by exactly 1/8. The shifts arise from the asymmetrical product-height formula, while the AP deficit comes from a literal grid rounding. The 30-centered echo is not an equivalence.
+- Peer [four-bit alias](https://app.slack.com/archives/C0CR5PHT4LR/p1798300575736469): 0110 and 1001 are the complementary integers 6 and 9; sum 15=2^4−1. 16 is the minimum power of 2 congruent to 1 mod5. That is the reason the simultaneous affine slope cancellation comes at four bits, not an architectural performance claim. The 1/8 Gamma shift, 4-bit move and 13-tile upper bound all belong to different literal registers.
+
+Archive lenses: [Mondrian three-tile closure](https://github.com/eliottcassidy2000/math/commit/c11300ae133bc1e5d2b514e1c48814525500190a); [multiplicative quotient wheel](https://github.com/eliottcassidy2000/math/commit/becd20fbae24c5d326194790d3c6e3b1398889f6); [Prouhet cyclotomic valuations](https://github.com/eliottcassidy2000/math/commit/09003a2e916744ee0312fb7d87cfb4bb42c832bc).
