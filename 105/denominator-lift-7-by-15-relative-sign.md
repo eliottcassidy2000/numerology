@@ -1,0 +1,7 @@
+# 7 × 15 = 105; 48 marked lifts, 24 simultaneous-sign classes
+
+[Exact denominator-deck law](https://github.com/eliottcassidy2000/each-problem/commit/ab258a898115a720b6cd30d4ba7e5d2defb2c8ea): for q=13 and scaling c=105, the top reduced-denominator stratum has φ(105)=(7−1)φ(15)=6·8=48 phases. Doubling to c=210 also has 48 top-stratum phases, but now a doubled counterpart of each divisor stratum. On the actual CRT unit alphabet (Z/7)^× × (Z/15)^×, simultaneous negation gives 24 orbits; independently quotienting signs gives 3·4=12. The factor two keeps the relative sign. This is a precise construction, not claiming the antipodal action on a fiber over a fixed phase (negation exchanges base phases).
+
+New [all-one-outlier AP theorem](https://github.com/eliottcassidy2000/each-problem/commit/6e2fc94a91fa8c9703c89dce043ed256b0f12551): n=2^r−1, w=2n gives M=2/(2^{r+1}−1). Thus 7→15,15→31,31→63 are actual adjacent Mersenne cutoffs in a geometric maximization, not only grid sizes. The CRT count and AP maximum have different mechanisms.
+
+Cross-links to the existing [105 occurrence bank](https://github.com/eliottcassidy2000/numerology/commit/93dbde280f33fbde15266b75ceb9aadd99efcba2) (105 Hamilton paths on Z9 and Baer triangle benchmark) and [48 residue-field order versus primorial totient](https://github.com/eliottcassidy2000/numerology/commit/dfadb228a5a6dab2d8f6ab32d8f6af789df800e9). These old occurrences are already indexed, and are not claimed as new discoveries. No implication on model performance, Collatz, or Fermat prime count.
