@@ -1,0 +1,2 @@
+# 21
+PG(2,4) contains 21 points partitioned into three Baer Fano planes via field cosets. Each ambient five-point line meets precisely one Fano plane in three points and the other two in one each. Independently chosen 128 cyclic Fano orientations extend to at least 128³=2^21 regular 21-point tournaments. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4e6fe5d356345e1f4fc2b1bf27916ce43985d957). 21 is also a forbidden Hamilton count, but the projective plane orientation construction does not establish that exclusion.
