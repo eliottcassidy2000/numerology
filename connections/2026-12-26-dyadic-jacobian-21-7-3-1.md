@@ -1,0 +1,9 @@
+# 21:7:3:1 and the 2,4,8 ladder
+
+[Exact p-adic stabilization](https://github.com/eliottcassidy2000/each-problem/commit/f1e94196abebef509cd95ce34677d4911172e154): Alpöge's determinant −2 map modulo every 2^e for e≥3 has fiber sizes 0,2,4,6 with exact normalized counts (21,7,3,1)/32. The half-fiber generating polynomial factors as (3+t)(7+t²)/32, the distribution of independent Bernoulli marks with probabilities 1/4 and 1/8. This is an exact outcome of the actual counts, not a claim these bits can be read linearly.
+
+- 2,4,8 are the literal first three modulus rungs. 32=4·8. Counts stabilize beyond modulus8 by a general Smith/determinant theorem: for v_p(det DF)=a, the cutoff exponent is 2a+1 and each admitted marked ball has p^a preimages.
+- The even ring has permanent image fraction 11/32, but the equal-characteristic fields F_(2^e) approach image density 1. Do not confuse the two structures. The count at the origin in the field is 2q−1 (Mersenne), unlike the ring's maximum 6.
+- Ring variance at mod2,4,8 is 3/4,7/4,5/2, then fixed. Fourth raw moment after stabilization is 68. Compare the independently certified 68-digit one-apex H, a numerical echo only.
+- The [new 72-digit prime H certificate](https://github.com/eliottcassidy2000/each-problem/commit/3e962dd3812b5e94690ec568748998c0ab6d6132) has n=128=2^7 and 2^18=262144=512² distinct prime 2-strong tournaments. 18=2·3²; transfer has 27=3³ states. Five exact base-2 Pocklington tests, three trial-prime leaves. These counts emerge from the module construction and proof, not from the Jacobian law.
+- 21 and 7 are literal central weights; 3 and 1 complete the factorization. This is a structural numerical echo of the user's {2,4,8} twin-sandwich and {3,4},{10,11},{31,32} ladders, but does not prove any prime-run, Collatz, Fermat, Pollock or planar Jacobian conjecture.
