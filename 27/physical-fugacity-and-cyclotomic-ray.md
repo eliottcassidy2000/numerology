@@ -1,0 +1,2 @@
+# 27
+At z=27/100 two explicit 15-vertex packing polynomials 1+257z+510z² and 1+311z+310z² give the same value, but H counts differ. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4e94c524b667a6eaffabbd73a8c5256c00829e0f). The number 27=3³ also has a literal digit echo: φ(27)=18, so the primitive carousel skew eigenvalue has degree 18 and squared-degree 9, norm 3. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1cbeaf052833e4bcfcf16ba59be0b0d1c61811c0). These two structures are not identified by a numerical coincidence.
