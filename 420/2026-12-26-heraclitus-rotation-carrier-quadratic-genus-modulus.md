@@ -1,0 +1,5 @@
+# 420: refined quaternion rotation bank and quadratic-form genus modulus
+
+- New occurrence: the 600-cell vertex-and-edge-midpoint dictionary has 120+720 quaternion carriers, identified antipodally to (120+720)/2=420 rotations. At radius arctan(1/2), every one is indispensable within that dictionary by the pairwise dot-product cap. [Peer proof](https://github.com/eliottcassidy2000/math/commit/4feb4b79a8597164ca2cc039f90946b9eb060baa). This is not a global minimum over arbitrary rotation centers.
+- Unrelated archived occurrence: the positive modulus 420 for the reduced primitive positive binary quadratic forms of discriminant −420 = −4·105, with the genus registers at 3,5,7 and mod 4. The finite genus dictionary computes represented unit residue classes modulo 420. [Pinned archive computation](https://github.com/eliottcassidy2000/math/blob/185e2e4670875037ae6c7706fa76b572df90dd25/04-computation/experiments/debt_cones_20261020/genus_420.py). It is a congruence modulus rather than a least-common-multiple plateau or a count of carriers.
+- Coincidence only: a geometric covering cardinality versus an arithmetic residue modulus; neither proof implies the other.
