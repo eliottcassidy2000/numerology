@@ -1,0 +1,11 @@
+# Fifty-nine rows, five phases, nine phases, and the 48 boundary
+
+[Proof, exact bank certificates and scaled-core law](https://github.com/eliottcassidy2000/each-problem/commit/c64a6940d1d9e8d19b265350f22996408c54b4e3).
+
+- The corrected archive has 59 literal rows. Within q<=48, five **denominators** suffice, but nine fixed physical phases are necessary and sufficient. There are 44 optimal nine-phase banks up to the t↔1−t convention; 39 possible useful phases and 249 incidences. A disjoint named nine-row owner packing is the direct lower bound.
+- Allowing larger denominators makes exactly five fixed phases enough on the 59 rows: {21/46,17/48,15/59,29/59,8/45}. The *smallest* possible maximum denominator among five-phase banks is itself **59**. The row count 59 and the witness cutoff 59 are independently computed here, not asserted as a universal identity. The five-bank optimum holds at both 3/41 and 1/12 clearance, and q58 still needs six. The bank above uses only four distinct denominators. This illustrates why minimizing the number of labels and minimizing the largest label are different questions.
+- Four rows have exact maximum 1/12, all with the same 4-scaled base {4,8,...,44,52}. For that base any nonmultiple of **48=4·12** preserves the maximum, while every outsider 48m invokes the missing-prime ladder. General scaled-core law: for d≥3,g≥1, a nonduplicate outsider v keeps M=1/d iff gd does not divide v; otherwise it follows the rational ladder max(1/(d+2),m/(dm+R(d))). The integer 48 here is the actual modulus of a maximum phase, not a fitted cutoff.
+- The 59 maxima take 30 distinct values, with median 9/64 and maximum 15/71. 64 is a literal denominator here, separate from 64 tournament tilings or the 8×8 lattice. The four tight witnesses and 48-modulus law, not number matching, explain the minimum attainable common clearance.
+- 72,072 direct scaled-core peak checks include 68 small-d cases where an allowed phase is not a unit modulo gd, even though it is coprime to d. That is an exact information-loss distinction: the stronger full-unit restriction can lose correct witnesses.
+
+These results are for the named corrected atlas and the specified scaled-core family. They do not prove unrestricted LRC or a height-independent denominator bound, nor any of the unrelated number-theory conjectures.
