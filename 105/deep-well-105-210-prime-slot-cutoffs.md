@@ -1,0 +1,10 @@
+# 105 and 210: actual prime-slot cover thresholds
+
+[AP deep-well extension theorem](https://github.com/eliottcassidy2000/each-problem/commit/9d7499fea79f9b2f3b63b29a278ca6f21efc636b) starts with body 1,...,d−1 and killer dm, with m>=2. Its exact height is m/(dm+1), attained only at the two reflected times. Additional speeds maintain that height exactly iff their marked residues at those times stay in the allowable band. For Cover_N (every integer 2..N divides some speed), the number of new speeds is a hitting-set budget on the full prime-power slots of q=dm+1. For N>=2d−2 and N<q, when divisors remain uncovered the minimum is the number of largest slots required for their product to exceed N; N>=q is impossible.
+
+- q=105=3*5*7, d=13,m=8, killer104: height 8/105. Two new speeds for N=24..34, three for 35..104, impossible at105.
+- q=210=2*3*5*7, d=11,m=19, killer209: height19/210. Two new speeds for N=20..34, three for35..104, four for105..209, impossible at210.
+- q=169=13², d=12,m=14, killer168: height14/169. One prime-power slot; one extra speed suffices for every N<169 with unmet divisors, but no extension can preserve this height while covering169.
+- q=183=3*61, d=13,m=14, killer182: height14/183. The founder covers all divisors 2..14. One extra suffices for N=24..60, two for61..182, then impossible.
+
+Thus the 105→210 ladder has a *literal* extra prime slot and the 169-square case collapses to a single slot. This is a precise arithmetic cover mechanism to compare with the user's p²qr divisor board: exponents must be held as whole maximal prime-power slots, not separate copies of p. The previous [triangle tail](https://github.com/eliottcassidy2000/each-problem/commit/8cf80b2fb670773efdc0cded9ec6345e5d279260) also gives the number 8/105, from a different exact formula, and the rotary quantizer 7*15 grid has denominator105 (doubled lattice210) by another mechanism. These are cross-indexed, not assumed equivalent. This is not a general Lonely Runner proof, and imposing a total number of N−1 speeds is a different constraint.
