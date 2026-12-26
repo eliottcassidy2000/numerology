@@ -1,0 +1,2 @@
+# 16
+The leading residual Parseval energy after subtracting a rescaled fourth projection of the squared wedge statistic from the Hamilton fourth shell is 16/n³, from 1920 labeled five-site motif weights divided by 5!=120. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e1b7440a9476e62000fb9fe1193f39f3887f2337). Independent echo: 16 is the 2^4 possible masks of four binary moves, as in the four hidden prime-gap move variants; this does not equate their mixed apex with the Walsh energy.
