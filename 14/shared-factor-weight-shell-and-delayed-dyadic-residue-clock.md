@@ -1,0 +1,10 @@
+# 14: shared factors, weight shells and the delayed dyadic residue clock
+
+Two new derivations, independent of one another:
+
+- [Explicit equivariant cubic stabilization](https://github.com/eliottcassidy2000/each-problem/commit/f4211649732af0c7be2aaca74e7447a4cdd7428f): 3→6→8→14 coordinates, degrees 7→5→4→3. Eleven added coordinates; the last stage shares one xz factor across three product subtractions. The five weight levels -2,-1,0,1,2 have respective multiplicities 3,5,4,1,1. Hence ten nonzero coordinates, four fixed directions, four magnitude-two and six magnitude-one coordinates; sum absolute weights = 14 exactly, squared weight sum = 22, signed sum = -8. These integers are derived from the constructed chart; they are not constraints on all cubic maps.
+- [Delayed residue height](https://github.com/eliottcassidy2000/each-problem/commit/e9853202e95a320004ba56beefaa11a32fdf77bb): N=2 has no interior resonance band, whereas N=3 permits one. For D=12,e=3,f=4, K=(2+M)4+1=4M+9, the first nonconstant residue costs max(8,2M+5). The exact costs for M=0..10 are 8,8,9,11,13,15,17,19,21,23,25. For height j the cost is max(8j,ceil((4M+9)j/2)); the value group is visible at degree 2 throughout. The odd rail 2M+5 is an exact arithmetic progression after M=2, not an orbit law. The prior seven-phase interval cost and 1/8 Collatz wedge are comparisons only.
+
+In particular, 14=2·7 is a runner-pair echo, 11 is the earlier level-11 prime, 17 is a Fermat prime and 23,25 are square-sum/Pollock numbers from older sessions. The arithmetic equality 25−8=17 occurs at M=10 by the explicitly chosen parameters. Neither the coincidence nor the 3-to-5 or 2-to-3 transition proves primality, Collatz, Pollock, Moore, or the general shtuka question.
+
+The two new results do have a structural analogy: preserve the signed named factor or slice until the product is formed. Degree cap alone does not determine which program can be executed. The binary residue chart has only endpoint bounds, while higher-base charts can require an extra phase mask. Mixed cubic degree reduction keeps the torus action, unlike pure power-linear reduction.
