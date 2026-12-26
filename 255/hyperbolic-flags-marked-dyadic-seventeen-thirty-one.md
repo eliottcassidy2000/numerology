@@ -1,0 +1,7 @@
+# 255=2^8−1 geometric flags and the 17 → 31 dyadic budget
+
+[Peer circumcircle classification](https://github.com/eliottcassidy2000/each-problem/commit/a07899b6bbf2c019b6ab64ee6520fe739cdb8ea8) gives sorted integer-angle hyperbolic right triangles with finite circumcircle: seven p-bands with sizes 162,43,22,13,8,5,2.
+
+[Exact follow-up](https://github.com/eliottcassidy2000/each-problem/commit/9c24e7514334a690b1b51182a79d8a8848dbc6f3): locally minimal contiguous power-of-two block counts are binary popcounts (3,4,3,3,1,2,1), sum 17. Label the flags lexicographically 1..255, reserving all-zero word; global aligned dyadic blocks retaining p require 31, so the extra boundary cost is 14. Changing missing word from zero to 255 instead gives 23: the alignment convention matters. The tail bands p≥7 and p≥8 have 15 and 7 entries; a local four-bit encoding can read p=7 from the high bit. The full coordinate partial order has width 7, not the Boolean subset lattice's 70, so the encoding does not prove a geometric Boolean symmetry.
+
+The numerical echo 255=3·5·17 is exact, with 17 a newly computed row-preserving dyadic budget; 7,15,31,255 are Mersenne counts appearing under explicit conventions. These do not explain Fermat primality. Cross-reference the existing [255 midpoint and Heegner occurrence](https://github.com/eliottcassidy2000/numerology/commit/c278088e024e2b3574c9a2ba1cbdf3a6577d0697) and [pair-index cap](https://github.com/eliottcassidy2000/numerology/commit/df6a2401f3859c59199ce40821e76a6ca450f76d). Distinct carriers, not implications.
