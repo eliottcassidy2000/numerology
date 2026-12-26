@@ -1,0 +1,5 @@
+# A000568: a tournament enumeration bit exactly detects Mersenne primality
+
+[Proof and independent Burnside replay](https://github.com/eliottcassidy2000/each-problem/commit/b6e8513a060ee4b72d5e60bbc4f1139079e23620): for r≥6, normalize the tournament count a(2^r) by 2^(2^(r−1)). The result modulo16 is 8 exactly when 2^(r−1)−1 is prime and 0 otherwise. Thus v₂(a(2^r))=2^(r−1)+3 iff the preceding Mersenne number is prime. The four-cycle-type partition layer with two fixed points gives the neighboring φ(n−2) term and carries the bit.
+
+Examples: 64→31, 256→127, 16384→8191, 262144→131071, 1048576→524287 produce residue8; 128→63, 512→255, 1024→511, 2048→1023 produce zero. The implication is exact, not a generic prime correlation. The numbers 64,128,256 are also quantizer/Boolean ladders; 262144=2^18 is the size of the earlier two-apex prime-H cube, a separate numerical occurrence. This does not produce a faster primality test, an infinitude theorem or a proof about Fermat primes. The mechanism is odd-part Burnside and the Euler totient of n−2.
