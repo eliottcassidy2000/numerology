@@ -1,0 +1,6 @@
+# 494
+
+- **Petersen cycle-observer bases.** Of the 924 six-element subsets of the twelve pentagon circulations, exactly 494 span its six-dimensional cycle space over Q. Two have integral chord determinant of absolute value 2, the others 1. Independent noisy tariff calculations: [Heraclitus](https://github.com/eliottcassidy2000/each-problem/commit/5fb7a3dc1e494cbb565a09dc854695c9a7369e86), [Ramanujan](https://github.com/eliottcassidy2000/math/commit/e3ac7875b463a5324285f42021e1c2a7ea086eca). This is the count of bases, not the rank.
+- **Unrelated lonely-runner killer log.** In the archived S128c61 finite experiment with core {2,...,12} and 88 bits, the integer killer 494 is recorded with kill fraction 1/2 and divisors 19,26,38 in the tested interval [15,40]. [Actual source log](https://github.com/eliottcassidy2000/math/blob/0a3170ab63ce5de27a8acdd1ab2b6ef81de4e953/05-knowledge/results/kill_fraction_kps_S128c61.out). Indeed 494=2*13*19, confirming the three bounded divisors. The log's counting obstruction is not a full lonely-runner proof.
+
+Numerical coincidence: both calculations concern what remains distinguishable after removing a finite bank of checks. In the first 494 counts possible bases; in the second it is a speed label with divisor-induced overlap. No mathematical implication linking them is claimed.
