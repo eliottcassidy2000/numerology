@@ -1,0 +1,6 @@
+# 53, 55 and the 28–45–53 triangle
+
+* [Full bounded q55 slice theorem](https://github.com/eliottcassidy2000/each-problem/commit/bd88edf29ba2898578d89fe10b7a5c0260cb42be): the exact minimum is 4/53 with three physical boards, followed by nine at 1/13. The denominator 53=4×13+1 occurs at a marked cusp, two less than the source-band modulus 55. The older restricted q38 census minimum had denominator 45.
+* The exact Pythagorean triple 28,45,53 comes from (7,2): 28=2·7·2, 45=7²−2², 53=7²+2². This is an arithmetic identity, not evidence of a triangle mechanism forcing either runner extremum.
+* [Archived 53-symbol radius-one CA translation of Leng's Goldbach machine](https://github.com/eliottcassidy2000/math/commit/8d208611ece481ce21b04c053f9ba654effe2472): the CA and TM were checked at every step through 200,000; other FRACTRAN tests required a repaired alignment. This is a separate alphabet count, not a halting or number-theory proof.
+* [55-site all-prime-admissible cap-six cone with apex 2 at depth53](https://github.com/eliottcassidy2000/math/commit/44a95311fc92e94abd9703ba092b2557a26892f9) uses a different parity period and cannot establish consecutive-prime occurrence unconditionally.
