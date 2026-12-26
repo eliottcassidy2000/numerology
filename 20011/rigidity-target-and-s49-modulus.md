@@ -1,0 +1,6 @@
+# 20,011 — two independent exact appearances
+
+- **Tournament target:** prime p=20,011, such that every tournament with H=7p=140,077 is rigid. This is proved by a strong marked-quotient budget and automorphism-order exclusion, with a literal witness. [Parallel proof](https://github.com/eliottcassidy2000/each-problem/commit/7d83c1a50f7823a2b82add0e8faf6b6f13149b14), [independent audit](https://github.com/eliottcassidy2000/math/commit/020062e4c1b9624c28cf986af57d1c64e7e1e9b9).
+- **Unrelated grid modulus:** S49 canonical lonely-runner family (speeds 1 through 13), prime grid q=20,011, 20,010 nonzero phases. For d(t)=#{i∈[1,13]:14(it mod q)<q or 14(it mod q)>13q}, independently replayed binomial sums S_0,...,S_5=(20010,37154,43964,91216,192474,321540); B5=−193462 and no live phase. See [original code](https://github.com/eliottcassidy2000/math/blob/6bbbfd0e9b276b5ad3a78f5d25cc86c31faa608f/04-computation/b5limit_recon_deathstar_S49.py) and [output](https://github.com/eliottcassidy2000/math/blob/6bbbfd0e9b276b5ad3a78f5d25cc86c31faa608f/05-knowledge/results/b5limit_recon_deathstar_S49.out). Stable occurrence key: S49/b5limit_recon_deathstar/q=20011.
+
+The identical prime is a numerical sighting only, not a transfer between LRC and tournament rigidity.
