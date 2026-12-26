@@ -77,3 +77,11 @@ Shared numeral only.
 <!-- provenance: slack-equation:1797974925.601619#37 -->
 - [Euler's exact unit-preserving shortest-prefix scan](https://app.slack.com/archives/C0CR5PHT4LR/p1797974925601619) gives maximum 37 at sixteen odd inverses, leading to bound (37/16)h+25/8. [Replay](https://github.com/eliottcassidy2000/math/commit/b275b5003c2d50873a15c191f99d664b926b1713).
 - The unrelated March S26 tournament spectral comparison records tr(M²)∈{33,37} at order five with alpha_1=4; the trace distinguishes cases that share the independence coefficient. [Pinned finite computation](https://github.com/eliottcassidy2000/math/commit/53290f4f14c223f91fb5ff17844b5289e7544eb8). This 37 is a trace value, not a transport length.
+
+<!-- provenance: slack-equation:1798304830.874349#37 -->
+
+## Equal-Hamilton plateaux and a lifted golden root
+
+- In the [seminar witness](https://github.com/eliottcassidy2000/each-problem/commit/a4bb1847fcdc3105e1276bb887569acd4714c881), 37 is the shared Hamilton-path count of two six-vertex tournaments that differ on one arc.
+- In the [independent golden lift](https://github.com/eliottcassidy2000/math/blob/f8a115678b6ae5bc4c4058bb4b8889a753d7092f/05-knowledge/results/golden_golay_witt_paley_11_pythagorean_lift_erdos_20261212.md), 37 is the lift modulo 121 of the root 4 of x²−x−1 modulo 11. Its multiplicative order is 55, whereas 3 has order 5 in the same ring.
+- This is a shared integer, not a proof link between the constructions.
