@@ -1,0 +1,9 @@
+# 13/6, 9/4 and the fourteen-phase run maximum
+
+[Exact amortized unit-inverse clock](https://github.com/eliottcassidy2000/each-problem/commit/55c66e3d72a37d06e4621316d0ea59f33db643cb) supplies a real relationship between 13 and 6: a 13-trit decision register has a scaled integer potential of range 47, and each step has scaled cost 6e−13. Hence E<=floor((13r+47)/6) for r odd inverses. One million sixty-two thousand eight hundred eighty-two unit classes checked, with the chosen legal exponents occurring in symmetric counts: 1/2 each 287006, 3/4 each 177147=3^11, 5/6 each 67275, 7/8 each 13. This symmetry is a property of the chosen residue policy, not a theorem of all Collatz strategies.
+
+The smaller ten-trit register already proved the earlier 9/4 ratio, with scaled potential 27. The dimension-11 register proved 11/5. The numbers 9/4,27,47 echo the earlier matrix-multiplication, Moore and Lucas work, but the exact mechanism is a finite adversarial-lift inequality. No implication of a matrix multiplication exponent or Collatz convergence follows.
+
+[Sharp global seven-slack run maximum](https://github.com/eliottcassidy2000/each-problem/commit/865da7279302a4765ecb9eec50f1de56560c2935) has exact staircase Pmax=3 floor(D/14)+e mod14. For D>=135 all maximizers are additive; the bounded census of 328954 directions shows no nonadditive improvement, with positive nonadditive ties only at D6,8. The residue-eight row is e=1 because its apparent gain requires nonprimitive a=4. The first D for 3k,3k+1,3k+2 mirror pairs is 14k,14k+3,14k+7. Unlike a bare 14/3 appearance this is a proved counting law for actual projected chambers.
+
+Archive S128c84 explicitly credits the prior 2/21 sojourn proof and distinguishes the 1/12 runner witness (no speed divisible by12) from zeta(-1)=-1/12. Our new run-count result is a stronger statistic, not a priority claim on the older sojourn theorem. The distinct 1/12 mechanisms remain distinct.
