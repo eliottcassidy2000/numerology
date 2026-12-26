@@ -1,0 +1,6 @@
+# 1053: a literal affine group identification and a separate path-profile echo
+
+- [Length-three minimum for the named triangle tuple (3,13,9)](https://github.com/eliottcassidy2000/each-problem/commit/0d96103959fbbb7f3855309979c0b831b1cf89c7): 13·3^4=1053.
+- [Historical Paley(27) group](https://github.com/eliottcassidy2000/math/blob/b5ef3b6e7eae78a9a706a23e6ecc5b101c6ee019/05-knowledge/results/prime_power_plus_one_20261029/ARITHMETIC.md): 27·13·3=1053. [Explicit new proof](https://github.com/eliottcassidy2000/each-problem/commit/5babee9be5e5af407dffbfcd54e3847284c77abb): this is not a coincidence; Frobenius and affine βx+1 generate the whole group and their product has order nine. It achieves the minimum named quotient.
+- Separate exact archive occurrence: [duck tournament root path-profile](https://github.com/eliottcassidy2000/math/blob/b5ef3b6e7eae78a9a706a23e6ecc5b101c6ee019/05-knowledge/results/duck_tournament_20260925.out) gives (13635,1053) in six profiles and (13635,2106) in six further profiles. This is a named Hamiltonian root statistic, not proved to arise from the same group.
+- Also [circulant triangle-overlap correction at order 13](https://github.com/eliottcassidy2000/each-problem/commit/8c22bf70e74fb0541b4ffd7ea63cc2927180b0c7) differs by 1053 despite equal pair intersection bins. No proven relationship to the affine quotient.
