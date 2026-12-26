@@ -1,0 +1,5 @@
+# 168 → 24: exact phase cutoff, unrelated Kaprekar digit product
+
+[Complete Farey component spectrum](https://github.com/eliottcassidy2000/each-problem/commit/d3636f78bef6d2c53ff2c8cbf27d410ef4b23c5b) proves that at target 1/14 the consecutive 12-core has longest positive component 1/168. A full-period survival argument would demand w>168, but an exact worst-phase bad-arc argument only demands w>24. The ratio 168/24=7 is the inverse bad duty, not an adjustable fitted constant. At the terminal 13-core no positive components remain and six singleton phases survive.
+
+[Historical 6174 geometry](https://github.com/eliottcassidy2000/math/commit/45aa79d996c5eeeb8a6b0a246a8a1042256b0efb): 6174=7641−1467=2·3²·7³, and digit product 6·1·7·4=168. This occurrence is a decimal fixed point and not a Farey length or group action. Separately 168=(7)(24) is standard Fano/PSL(2,7) order from the archive, but the shared factors do not transfer any theorem. Exact arithmetic identities, numerical coincidence across carriers.
