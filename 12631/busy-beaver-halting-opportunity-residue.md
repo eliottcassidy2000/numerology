@@ -1,0 +1,3 @@
+# 12631
+
+In the unrelated [BB6 A8 halting opportunity census](https://github.com/eliottcassidy2000/math/blob/a8cd89a3bb90ab0211dda94349d3ec8345713c7a/04-computation/bb6_cryptids_s56/halting_opportunities.out), the a−k halt at (0,1) has 50,111 sampled opportunities. Its mod-4 residue counts are (0,12468),(1,12631),(2,12432),(3,12580). Thus **12631** is a literal residue-bin population, unrelated to the upper Perron bound ρ(A)<12631 in the [strong score-fiber Hamilton transfer](https://app.slack.com/archives/C0CR5PHT4LR/p1798348127730389). This is a numerical sighting, not an identity connecting the two mechanisms.
