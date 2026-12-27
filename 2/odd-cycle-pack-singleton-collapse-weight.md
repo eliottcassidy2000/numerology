@@ -1,0 +1,1 @@
+Closing a selected even-length path into an odd cycle costs one unbiased connector arrow, so its cycle packing weight 2·1/2=1, matching an unused singleton block. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e88011e2ca59ffa89010b74c39004c1a4773e0b8). This local weight drives the full EGF exp(2atanh(z/2)), not an arbitrary coincidence.
