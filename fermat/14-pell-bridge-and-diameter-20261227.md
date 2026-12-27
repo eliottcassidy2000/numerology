@@ -1,0 +1,5 @@
+# 14: a Pell bridge core and a diameter clock
+
+On fixed square-sum Q12, base labels 9 and 5 are in distinct components. c²−2a²=−14 leads to optional pair a²−9,a²−5 with sum c². Sparse Pell subsequences yield unbounded topological Boolean degree. Source https://github.com/eliottcassidy2000/each-problem/commit/3de69bf5ddfa7e6b34c64536f6a0f880ef548cc6.
+
+Unrelated occurrence: archived clasp-deleted 14-gon has six independent diameter edges, whereas other channels have seven maximum matchings; https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L58537-L58538. Both mark a physical pair before aggregating, but equality of 14 is not a transfer. Also the signed cross-resonance archive has apex-14 coupling with 2*7=14: https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L42751-L42762.
