@@ -1,0 +1,5 @@
+# Seven: rotor modulus, physical triangle core, and antipodal marks
+
+The Fermat Gaussian rotor has order 8 modulo 7 and its valuation >=r phase has period 6·7^(r−2) for r>=2; https://github.com/eliottcassidy2000/each-problem/commit/75593bea5b7107c67ea6996e808fc1efa9346de7. Separately a seven-site founder with two independently variable transitive ports and a triangle reversal has a rank-three exponential matrix and actual 18-digit twin Hamilton counts; https://github.com/eliottcassidy2000/each-problem/commit/96a61aad0a3f0d145a3976385492d5bc6d76487a. The two uses of seven are not a theorem connecting prime valuation with Hamilton extrema.
+
+Archive independent occurrence: 14=2·7 antipodal equioscillation index counts three pairs, with exact 6 unit-numerator witnesses in the recorded AP chart: https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L40383-L40392.
