@@ -1,0 +1,1 @@
+Joint cycle count q and defect d give rank 1+Σ_(q≤n/3)(floor((n−q)/2)−q+1). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8c87d0a28ae3c024dceb74f4d551aeafa0a5f5d2). A 5-cycle and two triangles share deficit 2 but differ component count, hence the second variable separates them. This is a literal combinatorial mark.
