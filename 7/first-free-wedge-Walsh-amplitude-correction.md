@@ -1,0 +1,1 @@
+At n=7, selected monomial consisting of one rooted edge, one free wedge, and one unused ordinary vertex has amplitude 1/8 instead of 1/16 because the wedge can be traversed in both directions. [Exact replay](https://github.com/eliottcassidy2000/each-problem/commit/f12083d4a931363cd2172e686deacb23f039f46d). The factor is literal, not a 7-site numerological analogy.
