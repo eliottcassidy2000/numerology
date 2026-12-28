@@ -1,0 +1,2 @@
+# 2: symmetric contact variance
+At fixed defect probability θ the log of the multiplicative Hamilton approximation tends to N(−θ,2θ). Each unordered contact gives coefficient 2/n (two directed adjacency possibilities); this is an exact projection, not a shared-numeral argument. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8fe2d08317c97b12264baac1e17026ff2e8a964a).
