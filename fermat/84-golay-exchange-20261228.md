@@ -1,0 +1,2 @@
+# 84
+Exactly 84 of 144 one-slot exchanges preserve the alternating Golay 12-of-24 information set (each systematic row has weight seven). This is an exact marked code count, not an equivalence with 84 runner gates. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b8c0df0f01abce2e3d83a7fb134b05a4232f155e).
