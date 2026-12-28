@@ -191,3 +191,11 @@ Shared numeral only; a probability denominator and a signed matrix determinant e
 - [Hadamard's lower-odd-count competitor sieve](https://github.com/eliottcassidy2000/each-problem/commit/de9cfa040f807b9583c20ec4bb0382be8bbe16bf): through dyadic depth 24 every finite strict physical height cutoff is at most 27, and the first 27 seeds reach 1.
 - [Unrelated March S26 tournament computation](https://github.com/eliottcassidy2000/math/commit/b9bcb0ba6c4cef41e424299b5a8253deb094c36c): among regular order-nine circulants the archived transfer-coefficient experiment reports tr(c_0) in {0,−9,27}, although the highest three even coefficients tie. This is a reported finite computation, not an all-order theorem.
 - Both readings isolate a low-level residual invisible to the leading asymptotic register: an affine cutoff versus a constant polynomial trace. Their common numeral does not transfer a proof.
+
+
+## Binary critical-period degree and tournament packing-polynomial classes
+
+<!-- provenance: slack-equation:1798473527.324269#27 -->
+- [Gauss's binary critical-period factor deck](https://github.com/eliottcassidy2000/each-problem/commit/14dbd17e4d96c164a4105e54a08f0111642b0f69) reports four sextics and one cubic at exact period six, giving 24+3=27; [seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1798473527324269).
+- Unrelated [March S92f exact tournament census](https://github.com/eliottcassidy2000/math/blob/4396d5db9e87a05c38a2ea540e50e41390a4443e/05-knowledge/results/equidecomp_verify_s92f.out): 56 six-vertex isomorphism classes give exactly 27 distinct odd-cycle packing polynomials, as enumerated in the displayed grouping. This is a finite census, not a factor-degree theorem.
+- Shared numeral only: one is total polynomial degree, the other a count of distinct polynomials.
