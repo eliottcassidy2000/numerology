@@ -1,0 +1,3 @@
+# The 183 denominator's one-tail safe mass
+
+For q=13, h=1/14, W=182m, the exact minimum physical safe measure is 2/182·(Σ_{s=1}^{12}1/s−13/14), uniquely m=1. The same m gives maximum clearance 14/183. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e381394b9cf1b748dc4cd526be12c2c8443aae59). Different scalar outputs share one minimizing physical architecture, not a universal invariant equality.
