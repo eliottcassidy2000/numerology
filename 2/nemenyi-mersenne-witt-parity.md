@@ -1,0 +1,2 @@
+# Mersenne Witt support
+The nonlinear big Witt coordinates of [2]−[1] are odd precisely at powers of two, unlike the binary necklace coefficients. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/fade7bf7db7f67bc2563f73ecb169b858a32b782).
