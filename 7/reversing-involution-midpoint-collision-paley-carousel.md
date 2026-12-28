@@ -1,0 +1,3 @@
+# Seven: same involutory midpoint chart, two different tournaments
+
+C7 with steps {1,2,3} and Paley7 with steps {1,2,4} share exactly seven reversing involutions x↦c−x, κ=1, and the same labelled near-factorization. Their ordinary automorphism groups have cardinalities 7 and 21; their rooted out-shores are respectively transitive and cyclic. Exact permutation replay: [source](https://github.com/eliottcassidy2000/each-problem/commit/8a4aba3e76bf3d142ab0ec3dd5c2a3c73f43a0be).
