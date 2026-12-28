@@ -1,0 +1,3 @@
+# Two in the balanced endpoint denominator
+
+[Historical S23b](https://github.com/eliottcassidy2000/math/commit/a3265ed8f3f9011aec42759f64570272570bee28); [proved transform](https://github.com/eliottcassidy2000/each-problem/commit/7841e91f4610efba835ddf130d4e1dcf1e3dc4c1). For one inward and one outward root, D(X)D(−X) retains 2 times each even-cycle log term; its inverse is the even-cycle pack polynomial at weight two. Thus modulo 2^s only packs with fewer than s cycles survive in the denominator, irrespective of cycle length. The 2 comes from adding the two complementary log carriers, not from the odd-cycle Hamilton formula's subtraction.
