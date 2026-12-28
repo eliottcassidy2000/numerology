@@ -1,0 +1,2 @@
+# 14: primitive septimal sheet covariance counterfamily
+For R={1,7,49,343,2401,16807,117649}, N_R∈{0,6,12} with probabilities (39962,62062,15625)/117649. CV²=2973732697/4353564672>3029/7751, defeating the proposed separated estimate in [S2](https://github.com/eliottcassidy2000/math/commit/e65df3358ccdf7046eabc3b6bd7d9dc89b4051d7). The floor itself may remain positive: scale-aligned downstream Q has exactly zero covariance. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ebb88c9ee8e0165690c9bd0b3fb764369e58b79b).
