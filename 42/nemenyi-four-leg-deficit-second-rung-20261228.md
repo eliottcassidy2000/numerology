@@ -1,0 +1,3 @@
+# 42, 43, 44: discrete reciprocal-deficiency rungs
+
+Among four sorted integer denominators with positive unit deficit, the two smallest are 1/1806 at (2,3,7,43) and 1/924 at (2,3,7,44). [Proof and 18-prefix certificate](https://github.com/eliottcassidy2000/each-problem/commit/588a55983bd7bd016cf20f35086e70d4706e4e62). This is related to the Hurwitz triangle (2,3,7) via its exact remainder 1/42, not to a general loss of information after 42.
