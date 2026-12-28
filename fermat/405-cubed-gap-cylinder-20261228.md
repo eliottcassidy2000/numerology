@@ -1,0 +1,3 @@
+# 405³ = 66,430,125
+
+The 30 ballot word offset bank has 405 different normalized signed digits, yielding exactly 405³ cylinders. Separately 405=3⁴·5, a factorization that echoes the 3-to-5 triangle/solid studies without implying a shared structural proof. The actual reason for the cube is distinct residue choices at three successive checkpoint blocks. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6b76f52313a78e141e56066ce2bd6312111d9113).
