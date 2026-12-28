@@ -1,0 +1,3 @@
+# Seven residues, two lifted sheets
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/256cbe228d41f5b72a0e9aae826759178c698c76). The sole mod-seven doublet {1,3} supports both a transparent physical core {1,3} and an obstructed {1,17}; the latter kills both lifts on a set of mass 4/119. The entire b=3+14k family shares its cyclotomic doublet gap but conflict fraction tends to 2/49 and the exact decorrelation varies. This is not a numerical echo of the seven-core bound, but a counterexample to identifying its value with the physical one-step ratio.
