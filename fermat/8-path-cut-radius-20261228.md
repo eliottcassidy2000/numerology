@@ -1,0 +1,3 @@
+# 8: two-cut precision closure
+
+Modulo eight, the all-radius Hamilton correction reduces to one scalar D1 because three or more cuts cancel. For even n it is −2n mod8, for odd n it adds four times the parity of proper directed odd cycles. Compare the independent eight-state affine and odd CRT clocks, whose precision laws retain different carriers. https://github.com/eliottcassidy2000/each-problem/commit/d3bcec24758ec14f41589795810326aea8e228b6
