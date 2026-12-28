@@ -1,0 +1,2 @@
+# Numerical marks: 1/2, 1/4, 1/8
+The tournament bound is −1/2, while Delannoy diagonal probabilities are <1/2 and square mean/variance bounds n/4,n/8. These constants come from different arguments, not a universal equivalence. Sources https://github.com/eliottcassidy2000/each-problem/commit/14cef95605ac1eb5c7fe1bdb0245af319b83790c, https://github.com/eliottcassidy2000/each-problem/commit/fb0e42001f6fe5f03f3e72437e58d49ea37b4498. Tribonacci memory gap ~k^-2: https://github.com/eliottcassidy2000/each-problem/commit/9b2a23617ffea358186d854065900cfa3478f4fb.
