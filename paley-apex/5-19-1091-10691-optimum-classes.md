@@ -1,0 +1,2 @@
+# Paley apex optimum classes
+At p=7,11,19,23 there are respectively 5,19,1091,10691 unmarked optimizing one-apex extension classes. Their single self-converse class is a clone pair. The order-eight H comparands have correct odd-cycle counts 186 and 218, with 72 and 55 disjoint pairs. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/7fefc7aa74f5d83b294135c3e0a3b8624dfec71b/tournament-hamilton-extremality/paley-apex-optimum-stabilizer-and-cycle-census.md).
