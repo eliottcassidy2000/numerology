@@ -1,0 +1,2 @@
+# 125
+Minimal finite commutative unital extension of Z/25 embedding the base and containing a golden root is Z_5[√5]/(√5)^3, cardinality 125. This is a ramified minimal ring, not the 5³ Moore/Pollock solid model. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/dfe67e464a5892eebd336864e56e06e399dec16d).
