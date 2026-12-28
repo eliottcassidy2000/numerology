@@ -1,0 +1,2 @@
+# 14: sharp two-sheet conflict at radius 1/14
+The peak reduced pair (1,9) gives ordered cross-sheet danger 2/63; runner-up ratios 1:11 and 3:11 give 2/77. Six distinct odd speeds have at most five ratio-9 edges, yielding both-sheet failure ≤580/693. This is a literal measure of the 14-clock, not an extremal claim for arbitrary thirteen speeds. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c857fa2320517682adabe0ea1c2c7f154a3b0200); [S35 even fold](https://github.com/eliottcassidy2000/math/commit/1238fc0c10c7a6b1f57a0539099227713ca98e20).
