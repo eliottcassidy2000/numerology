@@ -1,0 +1,3 @@
+# 16: fourth cut at even order 2 modulo 4
+
+The all-radius Hamilton response has D4=8 precisely n≡2 mod4, and D3=0 mod16. The same 16 arithmetic precision differs from the archive 16 root-filter cutoff (dyadic selector needs two pairs at q=16), and from the 16-state Heisenberg mark. These are distinct marked compression phenomena, not numerical implication. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4f317189adac51a3075a868d6e969a26a17cb127).
