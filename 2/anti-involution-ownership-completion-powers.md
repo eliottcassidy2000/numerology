@@ -1,0 +1,2 @@
+# 2: marked GS completion
+Every single ordered pair-transversal has zero or a power-of-two number of grid-symmetric completions. The exponent is the number of compatible double sign demands, not a class-wide invariant. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8c0ccf1891803bf8309e0ba6bfccdcded57e6586).
