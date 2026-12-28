@@ -1,0 +1,3 @@
+# 3: a third aligned block eventually becomes mandatory
+
+In hypothetical GE3/GE11 positive-source survivors a uniformly bounded number of consecutive aligned blocks at every sufficiently large scale K and O(K) offset must use at least three types. The number three is the first possible hidden block dimension after excluding two-type windows; compare the independent cycle-cut mod-two truncation at r=3 and the three remaining Moore modular tests. These thresholds have different mechanisms. https://github.com/eliottcassidy2000/each-problem/commit/a9d3e1d5b37fd94b173d08a19356de54ba3c439e
