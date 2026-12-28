@@ -1,0 +1,3 @@
+# 8, 25 and odd-prime shores
+
+8 is the generic dihedral orbit size in the odd primitive Gaussian shell; it is not an arbitrary weight. Among the first25 primes, precisely 11 are 1 mod4, 13 are 3 mod4 and 2 is the exceptional diagonal prime. The pointwise parity join detects prime powers, but the actual primitive-point population has weighted multiplicity which increases on every large adjacent-square shell. [Uniform collision theorem](https://github.com/eliottcassidy2000/each-problem/commit/f62ece5020829f94cd62162ba189426e3765f0ca). The five-square/25 and eightfold junction are separate numeric faces; no implication for Fermat cutoff.
