@@ -1,0 +1,2 @@
+# 7: Paley deletion versus self-flip
+The six-site Paley(7) deletion has H=45, 24 score-compatible Hamilton paths, and no self-flip paths. A different maximal six-site class has six self-flip paths. Both have automorphism group size three. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ba730c8a25fd6e4d9bfccd2cad3caff46ac1ac9b).
