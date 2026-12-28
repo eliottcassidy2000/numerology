@@ -1,0 +1,2 @@
+# Kaprekar base-5m prime owners
+K=m(5m−1)(75m²+20m+3); all primes except 2,3 have a unique factor slot. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8993e4a386c6fbb58cb711845858ecffb321a118).
