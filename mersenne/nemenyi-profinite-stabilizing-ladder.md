@@ -1,0 +1,2 @@
+# Catalan–Mersenne ladder
+All later rungs are 1 mod every previous rung; all starts≥2 share one profinite limit. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/555e9d4ab878e2a1de8587ac68f28cde98cfa7a7). Not a primality theorem.
