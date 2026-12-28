@@ -1,0 +1,1 @@
+Relative subdivision windows are disjoint iff ε≤1/(2N−1) under strict acceptance; max ambiguity N−floor((1−ε)N/(1+ε)). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f633e6e5651f522ae7a80f93cd8a66aa8e830ddd).
