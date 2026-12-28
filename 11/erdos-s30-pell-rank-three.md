@@ -1,0 +1,3 @@
+# Eleven has Pell rank three
+
+In 3w²−2u²=1, U_3=11, w=9, giving shifted indices 2,20 and 11³=1331 as two positive tetrahedral numbers. The same fixed prime cannot occur at any other cubic exponent, because its order of 5+2√6 in the quadratic finite field is exactly 3 and a pure prime-power Pell coefficient requires prime index. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/7e87f7dad0c210e29ab5756a554d8d8b95cbaf40). The separate noncubic 11² and 11⁴ exceptions survive; prime ownership alone does not imply every exponent.
