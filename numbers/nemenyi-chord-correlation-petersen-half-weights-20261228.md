@@ -1,0 +1,2 @@
+# 2, 3 and 5/2
+The chord mean and shift correlations are local factors, not prime gap counts (https://github.com/eliottcassidy2000/each-problem/commit/ebafaf24023ad63fb002f63b181f196ed95a48cb, https://github.com/eliottcassidy2000/each-problem/commit/c8d7b408c1b9cf224e7fef80b535ad74e3d27a0b). Petersen's 5/2 fractional chromatic number arises from five stars of weight 1/2, uniquely (https://github.com/eliottcassidy2000/each-problem/commit/a215784fc07eccde3797538723b72d70186f0d7d). The half-weight echo is not a prime-gap relation.
