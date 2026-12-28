@@ -1,0 +1,8 @@
+# 58, 60, 15, 24: the conditional Moore second binary shell
+
+[Proof and HS replay](https://github.com/eliottcassidy2000/each-problem/commit/3fa3e752f4c8369c12736a1cc5ba2e04edfa84a7). The degree-57 Moore graph is a hypothetical undirected carrier, not a known graph. For its two complementary even binary subspaces the minimum nonzero weight is at least58. At weight60, the exact defect budget is 60·(60−58)/2=60.
+
+- In the null code, support components must be cycles of length≥5 or isolated vertices. The latter split into quartets each with one external four-contact owner. At most15 owners, giving 60=4·15.
+- In the even adjacency image, support components are edges (2), tetrahedral star K_(1,3) (4) or double-star (6). A defect owner covers three selected sites if it lies inside, four if outside. At w60, selected owners t=0,4,8,12,16,20 and external u=15,12,9,6,3,0 satisfy 3t+4u=60. There are exactly24 arithmetic component templates before actual embedding constraints. At the t20 endpoint all ten components must be double-stars.
+- The HS weight10 null shell has exact count7770, split into2520 pairs of 5-cycles and5250 six-cycles plus a common-owner quartet; no 10-cycle. At weight8 the known null word count750 and even-image count0 distinguish the two codes. These are actual named support data, separate from the Moore 21-dimensional image and Fano semilinear action of order21.
+- The number60 also occurs in A5 and the divisor board at 60, while 15 and24 recur in the Moore eigenvalue discriminant and tournament symmetry. Their occurrences here are derived from the local excess law, not proof of an equivalence or a proof that exactly five Fermat primes exist.
