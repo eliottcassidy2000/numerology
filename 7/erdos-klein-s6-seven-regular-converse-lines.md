@@ -1,0 +1,2 @@
+# 7 as number of regular pairs
+At order five the rational converse-odd dimension seven is seven regular C2 lattice pairs, not an order-seven action. Integral eigensum index 2^7, with five independent trivial lines. [Source](https://github.com/eliottcassidy2000/math/commit/0003e9c11267c355b6e86ad34d517f3671caa0e1); [integral proof](https://github.com/eliottcassidy2000/each-problem/blob/70ce5bb6dd0bfdbbc52b99463a817bac882f0e33/tournaments/erdos-named-02549-klein-s6-integral-converse-module.md).
