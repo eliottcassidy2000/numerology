@@ -1,0 +1,3 @@
+# 21 and 42 share a CHORD correlation
+
+For deterministic CHORD weight the two-point correlation constant depends only on distinct odd primes of the shift. Thus shifts 21 and 42 have exactly the same limiting correlation, approximately 2.58272, unlike a literal prime gap count. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/446b685b426e1ee807eddb93a0955594953c37bb). This is a specific arithmetic equality, not a shared physical site.
