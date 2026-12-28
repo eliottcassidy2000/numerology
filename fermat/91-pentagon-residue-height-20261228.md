@@ -1,0 +1,2 @@
+# 91 = 7·13, a marked height budget
+In S6894 even address v implies G(v)≥(91/2)v+23 from coefficient 41 and half of 9. Hence G(2w)≥91w+23, while every odd-compatible residue occurs at positive address density. Source https://github.com/eliottcassidy2000/each-problem/commit/2e4414daaeaef3c985ada8960e3462454ec7ffb0. The number 91 also equals 1²+2²+3²+4²+5²+6² (sum-square shell), and binom(14,2) (pair labels at 14 sites). Those identities do not factor the gate or imply a prime cutoff. The separate first-burst heavy tail is at exponent log_{3/2}2, not directly controlled by 91.
