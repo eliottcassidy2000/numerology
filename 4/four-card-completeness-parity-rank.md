@@ -1,0 +1,3 @@
+# Four-card parity detects local completeness
+
+[Historical S24](https://github.com/eliottcassidy2000/math/commit/6928755c7af86695f08f476e50063dbba2f12de9); [proof](https://github.com/eliottcassidy2000/each-problem/commit/e9fa9fe1d14476d93eb80d6f80fe30c7768407b9). A signed two-root cover on four labeled vertices has six candidate path covers. Every present skew edge forces the other five adjacency bits of its four-card equal if odd centered coefficients vanish for all root choices. Hence only the empty, single-edge and complete supports pass. In the weighted chart the same 4-card recovers edge-offset differences with rank binom(n,2)−1 globally. These are literal local read counts, not identification with a tetrahedral symmetry group.
