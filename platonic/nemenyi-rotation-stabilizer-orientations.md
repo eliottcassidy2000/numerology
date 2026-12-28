@@ -1,0 +1,2 @@
+# Platonic physical edge orientations
+Maximum rotation stabilizers of the three dual families are 3,12,5 with named counts 16,2,384. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/63d0e1ab0d50984e210d4a740332ab179c51fb06).
