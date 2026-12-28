@@ -1,0 +1,3 @@
+# Seven-phase weighted gap has fourth and sixth powers
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/df663921b7b12121c87e3c229b21fb574071bd8f/lonely-runner/erdos-named-02553-klein-s9-weighted-cyclotomic-gap-exponent.md): raw gap Θ(N^−4), normalized Θ(N^−6), derived from the three real embedding pairs of Q(ζ_7). The binary minimum is 2+2cos(6π/7); its normalized unique-size minimizers are five-subsets. The small multiset (1,0,2,0,0,2,0) already evades the binary constant. This is a literal cyclotomic exponent, not an assertion about four-power or sixth-power arithmetic elsewhere.
