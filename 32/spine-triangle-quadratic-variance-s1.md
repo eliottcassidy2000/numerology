@@ -1,0 +1,2 @@
+# 32: independent spine-tiling quadratic triangle variance
+The exact quadratic variance contribution is (n−2)^2(n−3)/32, distinct from linear boundary variance (n−1)/8. These are exact Walsh coefficient denominators, not observed universal numerals. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/348e0930fdc3455864af6b3c0c41dd3282df1309); [archive](https://github.com/eliottcassidy2000/math/commit/a9f451f4d37dfabc2c1c9559ded48b33c5e87c74).
