@@ -1,0 +1,3 @@
+# 27 and the five-cycle gate
+
+In the five-cycle sector, the four-distinct-coprime-nonunit correction first has room for lengths 3,5,7,11 plus one unit, total 27. The relative valuation is three, one beyond v₂(5−1)=2; a repeated pair of 3s reaches that same relative bit for a different reason. This is independent of 27 as three cubed or the ternary Berggren address size. [Proof and census](https://github.com/eliottcassidy2000/each-problem/commit/288d77cfc68aab29d5dae9325f0111f4ccccca91).
