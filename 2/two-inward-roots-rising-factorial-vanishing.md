@@ -1,0 +1,3 @@
+# 2: a two-root denominator disappears modulo two
+
+[Source S22](https://github.com/eliottcassidy2000/math/commit/032a7fc68559ae62b71b7c8d38d6a4f210935a0f) and [multi-root proof](https://github.com/eliottcassidy2000/each-problem/commit/d9439bf726e858495cc0a9c4ec6110c4c5bed3be). In the occupancy ring, the inward-root count k changes the denominator power to (1+q)^(−k). At k=2 in characteristic two, all positive powers vanish because k(k+1)... starts with 2; hence the common denominator disappears. For k=1, the linear correction survives. This is the same factorial parity carrier as the Sierpiński divided-power multiplication table, not a numerical coincidence claim about two-root symmetry alone.
