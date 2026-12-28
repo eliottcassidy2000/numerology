@@ -1,0 +1,3 @@
+# 441 = 21² as a determinant with multiple integral splits
+
+[Fibonacci stride theorem](https://github.com/eliottcassidy2000/each-problem/blob/c2f4a9d24ed1a15ac727eaed6ad1e53612bb3a2c/number-theory/nemenyi-rectangular-fibonacci-hankel-smith-20261228.md) gives determinant 441 for stride (8,8) and Smith factors (1,441), (3,147), (21,21), depending on starting-index gcd. [Historical Cassini source](https://github.com/eliottcassidy2000/math/commit/88e4d6d8a1ee984a27973d9e6129f6b9e7a65214). 21 also occurs in [earlier seven/21 versus 12/24 marked carrier](https://github.com/eliottcassidy2000/math/commit/5420b8aa5a15d0baf877ccd1c7a94ceadf52e839). Repeated numerical value is not an equivalence of carriers.
