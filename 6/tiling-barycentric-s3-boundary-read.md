@@ -1,0 +1,2 @@
+# Six: two tiling reflections generate S3
+On the triangular address grid the two swaps generate the faithful six-element group for n≥4. The common-fixed tilings choose one bit per unordered triple, and their triangle difference has an additional parity selector. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b8ae9317505f1254bd5f0912f210317362fc2e5b); [archive](https://github.com/eliottcassidy2000/math/commit/ee1b454dcbb62cd948871f193eb26322f47b54f2).
