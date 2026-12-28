@@ -27,3 +27,11 @@ The shared integer is coincidental: it specifies a torsion modulus in one proble
 - Seminar occurrence: the mixed partial-pinch module bound is N≤⌊125P/3⌋ under the stated degree-nine reduction, not unrestricted Erdős #151. [Proof and replay](https://github.com/eliottcassidy2000/math/commit/079191e4c1d9ca23537cdb085b8bb062106ac2b3).
 - Independent historical occurrence: September 21 elliptic-Catalan chart, the rational group multiple of Q=(0,2) on E₀ is 5Q=(-24/25,326/125). The denominator 125 is a concrete integral-height boundary of group transport, not a module count. [Pinned source, section 4](https://github.com/eliottcassidy2000/math/blob/82513abb4ab87ecfb9d46b0f2256dc63972c09e7/05-knowledge/results/catalan_elliptic_20260921_polynomial.md#4-a-small-rational-point-generates-the-nontrivial-square492).
 - Shared numeral only; no proof relation claimed.
+
+
+## Seven-core order-ten Hamilton value versus a guarded binary spike
+
+<!-- provenance: slack-equation:1798489262.838469#125 -->
+- [Independent core census](https://github.com/eliottcassidy2000/each-problem/commit/713233ecaf465172094f5268a304c8cf89d81b95), [Slack equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798489262838469): exactly two placements in the stated minimum-core census have H=125, forming one rigid class.
+- [Unrelated Gilbreath spike machine](https://github.com/eliottcassidy2000/math/blob/10683bac0d444bc1b0a7c55f5d0995b6daac35d2/05-knowledge/results/riemann_gilbreath_height_five_spike_digit_machine_20261212.md): exactly 125 guarded length-16 binary interiors transmit height five in the finite digit model.
+- Exact shared literal, not a proof of either conjecture.
