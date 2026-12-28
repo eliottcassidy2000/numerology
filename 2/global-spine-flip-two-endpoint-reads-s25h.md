@@ -1,0 +1,2 @@
+# Two: endpoint degrees read all triangle difference
+A global non-spine flip changes the directed triangle count by n minus the two marked degrees. On a GS board the degrees agree, giving the even-step binomial difference. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/470748cc9d9e1ff0491404ad54b81ff3876b763f); [archive](https://github.com/eliottcassidy2000/math/commit/ff54f4c4b00e08b4fd8278e93da7856e2453987d).
