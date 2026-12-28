@@ -1,0 +1,3 @@
+# Seven-cycle and the integral factor four
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/37e1c77c3985bc558f5e4e641eb53481decfc9e2). The seven-cycle doublet unit-weight Gram has least real eigenvalue 4sin²(π/14), but its cokernel is Z/4, while the unsquared incidence operator has Z/2. This holds for every odd cycle, not just seven. Weighted pair a=2,b=1 at L=7 gives last Smith factors 43,387. Ambient even order need not give a zero if the marked difference has odd period.
