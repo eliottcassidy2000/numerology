@@ -1,0 +1,2 @@
+# 13: quartic phase register
+[Source/proof](https://github.com/eliottcassidy2000/each-problem/commit/8145845f6f91bcc812dd1e0531c0fd375b58a5dc). The all-order fixed-point coefficient of u² is 13/24; combining even and odd phases with 12/13 exactly matches exp(u)-1 at degree two. The 13-runner reference in the [moment LP](https://github.com/eliottcassidy2000/each-problem/commit/330d08ad522ffffff849f626a203280fab903f36) is independent: a finite named budget versus a coefficient from Lagrange inversion. No identity is claimed.
