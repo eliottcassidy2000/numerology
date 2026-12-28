@@ -1,0 +1,3 @@
+# 2: dyadic triangle score and first ghost-clock rung
+
+[Exact derivation](https://github.com/eliottcassidy2000/each-problem/commit/60213fc96ea260f2e5e344bf8b10aa148aeb570d): the only integral score N with primitive dyadic normalized reciprocal triangle is 2, realized by (1,1,2) at k=2. Separately the 2-adic second-run length of the signed Fermat rail is j+1, first j=1 gives 2. These are unrelated numerical occurrences with a common valuation method, not a proof of either global conjecture.
