@@ -1,0 +1,3 @@
+# Modulus 183 and maximizing residue 68
+
+D=14²−14+1=183 gives the sharp ratio between cyclic-distance numerator and shortest Eisenstein lift length of 68/√19. The maximizing lift is (-2,5), norm square 19; both residue 1 and residue 14 have norm one. [S28 proof](https://github.com/eliottcassidy2000/each-problem/commit/452160aebd47d788c294b6fdfb43b37a7c85565d). This is a metric identity on the quotient, not a claim that 68/183 is an LRC optimum.
