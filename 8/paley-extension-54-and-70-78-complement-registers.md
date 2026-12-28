@@ -1,0 +1,2 @@
+# 8: the 54 versus 70/78 register
+The unique self-converse Paley(7) extension has H=657 and triangle-only weighted incidence 54 uniformly. Full odd-cycle weighting instead gives 70 on six sites and 78 on the two intrinsic twins. 5,248 balanced named self-converse charts, 128 with uniform triangle read, zero with uniform full read. [Exact proof and census](https://github.com/eliottcassidy2000/each-problem/blob/688a569c7580e2e4075c2737412b26ee0c8a130e/tournament-odd-cycle-conflict-graph/regular-deletion-twins-and-complement-cycle-register.md).
