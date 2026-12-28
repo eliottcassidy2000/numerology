@@ -15,3 +15,9 @@
 - All 21×3×3=189 joint cells of (Hamilton path count mod42, directed-triangle count mod3, all odd-cycle count mod3) have strong eight-site witnesses. [Pinned proof](https://github.com/eliottcassidy2000/each-problem/commit/e5d5f91b96ac8b53a0f63e4c2f78e067afd22f7c). The full bank persists at every n≥8 congruent to 8 mod6. [Amplification](https://github.com/eliottcassidy2000/each-problem/commit/0900bf12d34e13f4fe5c0f159ec45003220ef1a7).
 - Unrelated previous archive: row-110 Gilbreath Boolean adjacent-pair erasure has exactly 189 minimum matched aliases per 128-period: 31·binom(4,2)+binom(3,2). Their pair-start differences are multiples of 32. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/4f0facce90e16335a645c99cf87f3ea575f95f42/research/nemenyi-gilbreath-sharp-mixed-adjacent-pair-parity-alias.md).
 - Same numeral, distinct units; the first exhausts residue cells and the second counts hidden input aliases. Both counsel named, not scalar, reconstruction; no bijection claimed.
+
+## Regular seven-site pair register and a separate Collatz valuation witness
+
+- In the regular seven-site tournament pair-triangle census, the histogram (0,21,0) has H=189. The paired incidence read determines H at that order, not at order nine. [Seminar result](https://app.slack.com/archives/C0CR5PHT4LR/p1798487936386849).
+- Unrelated archive occurrence: 189=27·7 has exact ternary valuation 3, yet the shortcut odd Collatz map sends it to 284 and the odd-to-odd map sends it to 71, below its start. This separates a prime-depth mark from a real first-return height. [Pinned source](https://github.com/eliottcassidy2000/math/blob/a06d2db0dcc8cca2991dedb2b3e5fd449a445210/05-knowledge/results/kaczynski_collatz27_odd_cycle_smith_and_elliptic_three_way_20261212.md).
+- Shared numeral only, no equivalence between the tournament count and the Collatz basin.
