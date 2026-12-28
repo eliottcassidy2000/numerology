@@ -1,0 +1,4 @@
+# 61: least inverse density and a simplex shelf
+
+- [New Collatz inverse-fiber theorem](https://github.com/eliottcassidy2000/each-problem/commit/cf92ffcd01a1f0c32a78b65f788e063da1f8104e): exact density of minimal two-step preimages among positive odd units mod 3 is 61/256. The 61 counts a weighted sum of inverse clock residues, not a seed or a prime cutoff.
+- [Pinned geometric/combinatorial archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/golden_quintic_moore_simplex_dimensions_20261207/README.md): 61 is the first positive missing representation height on ranks (2,3,6); the rank-(18,36) shelf supplies 56 and repairs 61 by 3+1+1+19+37. This is a distinct occurrence; no implication from numerator to simplex representation.
