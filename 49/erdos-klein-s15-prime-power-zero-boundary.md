@@ -1,0 +1,3 @@
+# Forty-nine and the two zero-frequency levels
+
+[Exact count](https://github.com/eliottcassidy2000/each-problem/commit/b60bbee16bb9ff461f833899b65d3026c45b0703). For modulus 49, 132,282,418,046 binary cores have a nontrivial Fourier zero: the order-seven count is 132,282,417,920, the primitive-order-49 count is 128, and only empty/full occur in both. The 7-to-49 transition is an exact residue-count equality, not a persistence of prime-seven nonzero gap.
