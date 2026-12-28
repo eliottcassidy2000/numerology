@@ -1,0 +1,2 @@
+# Bounded coordinate precision
+B bins distinguish asymptotically 2√(2B) natural addresses. To separate the first N requires B~N²/2. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/bf9703ff2f3e16375c93853684c7e698755dfde1).
