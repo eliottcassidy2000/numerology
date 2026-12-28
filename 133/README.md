@@ -15,3 +15,11 @@
 
 <!-- archive-key: collatz-exact-rates-13-15-visible-20261211#T133-envelope -->
 - **133, matched wrap coefficient and earlier inverse digit-game shift.** The [seven-site matched-stock polynomial](https://github.com/eliottcassidy2000/each-problem/commit/62e218aec3c274397d98be91d4ba100f15811ac1) has B₂(z)=128+133(z+2), from odd-cycle histogram (6,9,1). In the [ordinary Collatz online readout proof, §5](https://github.com/eliottcassidy2000/math/blob/8b5c48531c03ffb5cddbfeb5f2216c5062754993/05-knowledge/results/collatz_exact_rates_13_15_visible_20261211.md), the normalized envelope has the exact full-array identity T^133 U=T^90 U−3, giving additive period 43 and rate 90/43. The coefficient and iteration index are unrelated occurrences, not a theorem connecting the mechanisms.
+
+
+## Principal modular genus versus order-eight Hamilton count
+
+<!-- provenance: slack-equation:1798490905.255839#133 -->
+- [Exact congruence tessellation table](https://github.com/eliottcassidy2000/each-problem/commit/252c177d81e52a82fe26627cec3fd5c0ecdd928d), [Slack equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798490905255839): g(X(17))=1+(17²−1)(17−6)/24=133.
+- [Unrelated archived Hamilton spectrum](https://github.com/eliottcassidy2000/math/blob/eb2ef272f58769e56e46363ae4b3f1c4391fa0e0/05-knowledge/results/h_dist_n8.out): H=133 occurs for 3,857 tilings in the order-eight census.
+- The first is genus of a compact modular curve; the second is a spanning-path count. Shared numeral, not a theorem identifying the carriers.
