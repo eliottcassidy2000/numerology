@@ -1,0 +1,1 @@
+All possible (α1,α2) at H≤23 by strong-size bound and 22,890 strong-board exact checks. H17 and H23 each have two distinct strong profiles; 7 and 21 absent. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f91475e12532fca83dd547086d9ab062624de4e7).
