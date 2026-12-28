@@ -1,0 +1,3 @@
+# 5 and 8 as exact harmonic-reader core capacities
+
+The quantity 3p−1 is the number of physical vertices per excess edge in a fully subdivided cubic core, with chain capacity p−1. At p=2 it is 5, at p=3 it is 8. A single leaf can add one vertex without decreasing one-error tolerance. At n=6,g=2, the minimum bank is seven edges; n=9,g=3 needs ten. [All-order proof](https://github.com/eliottcassidy2000/each-problem/commit/39c697afba4a7bb0c4f3dcad609a4fe16b30e337). The familiar numerical 5/8 coexistence in dyadic/ternary clocks is a separate mechanism; here the capacities come from cubic degree counting.
