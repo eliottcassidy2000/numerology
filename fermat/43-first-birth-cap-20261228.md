@@ -1,0 +1,5 @@
+# 43 as a sharp floor-dependent cap
+
+[Birth barrier](https://github.com/eliottcassidy2000/each-problem/commit/a2dbf78e005afe6b143b51fc16ff82653e1be539): keeping floor25 while reaching 35 needs cap43 for the six-core seed. [Neutral activation](https://github.com/eliottcassidy2000/each-problem/commit/e63eee935d680a7fc01f8cfcef3120f411bcf622) starts its distinct rail at h_1=43. The first is a minimax route, the second is an exponential path-count formula; equality is numerical, not a map.
+
+Separate elementary geometry: 43=1+6+6² counts the root, six children and thirty-six grandchildren of the complete depth-two 6-ary tree. It is also the point-count formula q²+q+1 at q=6; this does NOT assert existence of a projective plane of order 6. The root and two generations are a physical marked-count echo, not evidence for Chan–Pak.
