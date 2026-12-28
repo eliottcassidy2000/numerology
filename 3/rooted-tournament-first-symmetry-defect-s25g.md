@@ -1,0 +1,2 @@
+# 3: smallest actual nontrivial tournament automorphism support
+The first exponential deficit in nA_n−P_n is exactly the 3-cycle term, not a swapped pair; the next terms distinguish one 5-cycle from two 3-cycles. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/25f7b24aeda6f8e4d80c7ad6d6b67b5cedfbf2fa); [archive](https://github.com/eliottcassidy2000/math/commit/d8f3d98a2b1440b68565bbca07f06cdfa0918ecc).
