@@ -1,0 +1,3 @@
+# 55 and 54
+
+The full 2187/2048 variable word bank has maximal physical checkpoint merger gap 55, but 54 is absent. 55 is independently the tenth Fibonacci number and the size of the Petersen seam's 55-address residual complement in earlier Moore work; no identity follows. 54 is the number of positive reachable merger gaps, not the maximal attainable gap. [Exact inverse graph](https://github.com/eliottcassidy2000/each-problem/commit/44ef57eb90cfa75074520b30bbf2e947bec2e9c5).
