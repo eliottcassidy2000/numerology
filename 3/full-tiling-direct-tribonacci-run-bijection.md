@@ -1,0 +1,3 @@
+# 3: the exact Tribonacci carrier in the full-tiling family
+
+[Transfer 315](https://github.com/eliottcassidy2000/each-problem/commit/55713fbfd673f271f00fc1a89a330bc437e4c018) provides the all-order direct bijection asked for in [S6](https://github.com/eliottcassidy2000/math/commit/c7d9c22ff5d17d2e985d0bdebcaf591423613551): descending run compositions with no two adjacent singleton runs ↔ compositions in 1,2,3 avoiding leading 2 ↔ two-colored odd interval packs. Their recurrence has order three. The signed all-cycle determinant instead has generating function (1-t)/(1-t+t³); its invertible three-step recurrence has no run of three zeros, supplying the generic inflation slope obstruction. These are literal carriers, not arbitrary numeral echoes.
