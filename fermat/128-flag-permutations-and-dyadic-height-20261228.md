@@ -1,0 +1,2 @@
+# 128: seven return slots and a distinct literal height budget
+The seven 3-cycle slots of the 21-flag two-successor graph give exactly 2^7=128 permissible permutation maps, 56 one-cycle maps. Independently 2^7=128 exceeds (10/3)^4 and 125; a true four-odd positive Collatz prefix with total halving valuation ≥7 before hitting 1 contracts by ≤625/648<125/128. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e259dc31bd0871958e911f21fe927cb8e4902f1a). These are distinct mechanisms; the arithmetic echo is not a proof of either open conjecture.
