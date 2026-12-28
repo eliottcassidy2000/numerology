@@ -1,0 +1,3 @@
+# Four sites: two cyclotomic unit patterns
+
+[Archive](https://github.com/eliottcassidy2000/math/commit/4037304e1682f53eb70b439714dfe3322b074eca) · [Proof](https://github.com/eliottcassidy2000/each-problem/blob/ae2485059605f903225977e5b0bfe8110dbd3bbd/lonely-runner/erdos-named-02566-klein-s22-unit-flatness-gap-scale.md). The four-site sets 0,1,2,3 and 0,1,3,4 both have unit norm at prime p≥11, so their flatness agrees. Their nonzero-difference squared sums are 28 and 20; the latter has a synchronized pair of near-half zero factors and gap order p^-4, versus p^-2 for the interval. Four here is support cardinality and also the exponent of the second spectral scale, a proved bridge for this family rather than a universal law.
