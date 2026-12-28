@@ -1,0 +1,1 @@
+Natural circle addresses of conductor m contain one/even or two/odd representatives, full Galois closure only m=1,2,3. −i occurs at 7, +i is absent; antipodal pairs {1,3},{2,11}. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/3fe97544421651f795fe41f6e3094f61e81fd3f3).
