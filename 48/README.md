@@ -60,3 +60,10 @@
 <!-- provenance: slack-equation:1798131837.298939#48 -->
 - [Heraclitus's census](https://github.com/eliottcassidy2000/each-problem/commit/3cebb6f38863396fd952633d2bd0c5414cc507de): 48 actual complement-isomorphic order-ten words, 24 pairs.
 - [Independent archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/pollock_gauss_circle_gap_spectrum_20261129/README.md): prime gap p has least lower height (17/48)p³+O(p²) in the locked two-guard family. The count and leading coefficient denominator are separate occurrences, not a combinatorial equivalence.
+
+## Root-mass numerator / angle propagation budget 48
+
+<!-- provenance: slack-equation:1798492126.248739#48 -->
+- Seminar occurrence: Riemann reports distinct normalized root masses 48/1680 versus 96/1680 for the marked converse-pair degree band. [Original message](https://app.slack.com/archives/C0CR5PHT4LR/p1798492126248739).
+- Unrelated archive occurrence: the angle-B4 propagation calculation at k=8 records the exact binomial-weighted sum Σ|y_r| binom(6,r)=48. [Pinned computation](https://github.com/eliottcassidy2000/math/blob/a06d2db0dcc8cca2991dedb2b3e5fd449a445210/05-knowledge/results/verify_angleB4.out).
+- Shared numeral only; a marked tree-degree mass and coefficient propagation budget are different objects.
