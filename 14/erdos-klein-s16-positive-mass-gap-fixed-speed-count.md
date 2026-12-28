@@ -1,0 +1,3 @@
+# Fourteen speed cardinality is an actual compactness restriction
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/a7d88eb4f754144173e2948de5f966fbeac9cb91). At fixed k=14 and δ=1/14, strictly feasible integer directions have safe mass bounded away from zero independently of height. Increasing cardinality to 17 or more is not a counterexample. The normalized mass ratio inherits a positive gap but the constant 3/π² is already false. Related [S16 source](https://github.com/eliottcassidy2000/math/commit/50e459de20cf37a448779f47507d716dd315fc29) treated growing counts as a cusp limit.
