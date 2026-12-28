@@ -1,0 +1,2 @@
+# 21: four distinct archived adjacent-doublet maxima
+At base sizes K=9,10,11,12, the full inner-sector-coverage mass over all integer adjacent far doublets M,M+1≥15 is maximized at M=21 (K=8 instead M=20). Exact K=10 peak is 1301/2940. This is certified by a finite periodic Bernoulli endpoint bank and a convex quadratic, not numerology from 21 alone. [Source S1](https://github.com/eliottcassidy2000/math/commit/a4be5298c6b8671b729f6b85b9d7a8d7ece11f52); [proof](https://github.com/eliottcassidy2000/each-problem/commit/9be89693999d8f32dbfd5c6a025b08cc3b66dae2).
