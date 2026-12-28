@@ -1,0 +1,3 @@
+# 2 and 6: signed run correction
+
+The second moment of the normalized path count is exp(2θ)(1+(2−6θ)/n+O(n⁻²)). The constants arise from isolated selections versus one adjacent pair. θ=1/3 kills this first correction; θ=1/2 gives e and θ=1 gives e² as second-moment limits. The numbers 2 and 6 also occur in the prior physical six-run inversion and signed two-contact correction; the recurrence is not evidence of an implication. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ea0c25c86a39f4814a90fd545e8dfedd2d0a7fa6).
