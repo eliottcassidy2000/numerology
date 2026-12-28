@@ -1,0 +1,3 @@
+# 64: affine maps on the binary square
+
+4 translations × 16 linear matrices =64 maps; nine graph types, only16 strict-contraction-metrizable. The older 64 in the six-vertex parity-guard cut quotient is a count of six free edge bits; it is a distinct carrier. For the exact normalization and dynamics see https://github.com/eliottcassidy2000/each-problem/commit/e4eeeb648277d617b90bd9e802a98c7e9ed868d1. Numerical equality is not a dynamical equivalence.
