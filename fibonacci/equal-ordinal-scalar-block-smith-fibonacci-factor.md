@@ -1,0 +1,3 @@
+# Fibonacci in the largest Smith factor
+
+Normalize l equal odd scalar tournament blocks by H/m². Their largest Smith factor is m²F_(l+1); an odd number of blocks replaces one unit and one m² by two m factors. Examples two directed triangles (1,1,3,3,9,18), three (3,3,9,9,9,9,9,27,81) before/after the indicated global factor. [Exact law](https://github.com/eliottcassidy2000/each-problem/commit/68d44aaf95bdd9cfa3e450a63643c0d9d0235ecc).
