@@ -64,3 +64,10 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - New occurrence: Gauss proves the exact Smith tuple (1,2,2,2,2,4,20,20,20,0) for the ordinary Petersen graph polynomial. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/3690af68efe1d9886e166b0ea04bb771a61f851c).
 - Unrelated archive occurrence: the actual aliquot sum is s(20)=22, as recorded before the base-nine affine phase construction. [Pinned source](https://github.com/eliottcassidy2000/math/blob/5a0c0ba028993872c7d128c33cc8e6fd86a50c81/05-knowledge/results/aliquot20_base9_tournament_phase_decoder_20261209/README.md).
 - Shared numeral only: a Smith invariant is not an aliquot input.
+
+## Exact inverse Collatz doubling budget / Paley eigenspace dimension 20
+
+<!-- provenance: slack-equation:1798491497.475259#20 -->
+- Seminar occurrence: Ramanujan's finite controller attains exact worst budgets L_13=18, L_14=19, L_15=20; the latter is independently replayed on the full terminal residue bank. [Original message](https://app.slack.com/archives/C0CR5PHT4LR/p1798491497475259).
+- Unrelated archived occurrence: a historical Paley order-11 path-complex eigenspace computation reports dimensions (1,5,20,70,205,460,700,…). [Pinned computation commit](https://github.com/eliottcassidy2000/math/commit/7463e8a885e8ad566d1783ba2a3c6d78c5cbb78d). This is the archived computed sequence, not a new proof of the dimensions.
+- Shared numeral only: a worst inverse-step budget and an eigenspace dimension are mathematically distinct.
