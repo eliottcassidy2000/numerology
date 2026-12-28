@@ -1,0 +1,3 @@
+# 8 paired sites: first unavoidable ownership conflict
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/c1f1d205109fab0b082b464b58fcca907553c92b). A fixed anti-involution can attain the per-order completion upper bound simultaneously iff its ownership tournament has every outdegree <=1. Thus m=3 cyclic pairs can, m=4 pairs (eight physical sites, or nine with a center) cannot. Complete census of 65,536 m=4 charts gives at least four failed pair orders, attainable. The all-order mark theorem is distinct from this finite equality census. The number eight is not an unrestricted symmetry cutoff.
