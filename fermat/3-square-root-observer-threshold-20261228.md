@@ -1,0 +1,3 @@
+# (√3−1)/2 observer threshold
+
+The positive root of 1−2θ−2θ²=0 decides whether two adjacent or two disjoint pair reads explain more Hamilton variance. Above it the matching bound extends to all path lengths. This is distinct from the same square root appearing in the 30° phase or quadratic norm work; its source is a two-wedge variance identity. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d364b76fe4976c3a30c926526294ee996955fd07).
