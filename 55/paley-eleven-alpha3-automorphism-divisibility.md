@@ -1,0 +1,2 @@
+# 55: safe-prime Paley packing automorphism order
+The archived alpha3=1155 for Paley11 is divisible by 55 as a consequence of fixed-pack counts for the translation and multiplier subgroups. This proof covers all safe-prime Paley orders, not just the numeral 55. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d622489a95673e7ce9f920bf8ff9690fef58069f).
