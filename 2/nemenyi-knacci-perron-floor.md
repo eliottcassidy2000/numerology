@@ -1,0 +1,2 @@
+# Dyadic Mersenne residual
+For k≥2, 2^k−(k+1)/2<τ_k^k<2^k−k/2, so its floor is 2^k−floor(k/2)−1. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/31fae7b557981d10bc01341f1d43b3b76e962c4c). Not a primality criterion.
