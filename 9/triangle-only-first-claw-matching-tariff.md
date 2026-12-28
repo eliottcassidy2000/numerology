@@ -1,0 +1,3 @@
+# 9: first induced claw in the directed-triangle overlap carrier
+
+The historical [S5 finite check](https://github.com/eliottcassidy2000/math/commit/95ea1a527e44555e6dd97d2480d103226931181b) motivated the [exact minimum](https://github.com/eliottcassidy2000/each-problem/commit/baa3736e4eb006956b29ca369b0e7bc29b4d4881): three pairwise disjoint leaf triangles consume 3*3=9 physical sites, and a central directed triangle can meet one site of each. Hence nine is both necessary and sufficient, not an accidental cutoff; the general triangle-free overlap cost is 3m-|E|-nu(G[deg<=2]). On C5 this gives 8 rather than 9. The number 9's other tournament occurrences are not implied by this count.
