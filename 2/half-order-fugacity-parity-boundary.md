@@ -1,0 +1,2 @@
+# 2: parity threshold at s=1/2
+The fugacity parameter s=1/2 makes the two coefficient singularities contribute at the same residual scale, yielding two parity-dependent limiting variances. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/62d3752057bba69f750d99b1adbee75320c36c66). This is structural, not a numerical coincidence.
