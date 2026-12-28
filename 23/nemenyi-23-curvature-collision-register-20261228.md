@@ -1,0 +1,3 @@
+# 23: same Hamilton count, different cyclic-triangle count
+
+Six-site masks 81 and24 have H=23 but C=5 and6. Ordered joins of K such blocks realize H=23^K with every C from 5K through 6K. Thus 23 allows arbitrary modular adjustment of curvature without changing H modulo any 42-smooth modulus after a neutral exponent. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/0ca6fba22771e2b7193f07ee75a6be958031a968). Separate from the prior inert 23 factor in Paley19: literal common integer, different structure.
