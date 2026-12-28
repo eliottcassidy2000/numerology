@@ -1,0 +1,1 @@
+Prime log phases are orthogonal at distinct integer products. Fourth moment 2S²−S2, sixth 6S³−9SS2+4S3; Gaussian random-time law under log X=o(log T). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2325a5d9b54e8a7d57f97c8ccbfb60e2a43dd536).
