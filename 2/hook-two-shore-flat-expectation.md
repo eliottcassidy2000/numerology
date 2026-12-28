@@ -1,0 +1,2 @@
+# 2: hook two-shore expectation
+Disjoint shores give independent Hamilton means, so inner coefficients of E B_T are twice the endpoint mean; division by 1+t leaves the same mean on every hook. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6551e63366325cc7effa9f1ad964feb9c9d94b3a).
