@@ -1,0 +1,3 @@
+# The fourteen-speed two-bank floor
+
+[Proof and full census](https://github.com/eliottcassidy2000/each-problem/commit/6c23a2611420c02e0f75e3e2206cb25800963b81). For R,Q⊆[1,13] with |R|+|Q|=14 and 2≤|R|≤12, exact normalized safe-mass minimum 460343/1995378 occurs uniquely at R=[1,13] without 7 and Q={1,13}. Consecutive Q has unique minimum 114382/332563, so 3/π² survives in that finite slice but not the general finite bank. The first bounded cardinality failure is |R|=11. The 14 is the source's physical speed count, not a proof of LRC.
