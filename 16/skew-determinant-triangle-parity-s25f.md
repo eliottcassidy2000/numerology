@@ -1,0 +1,2 @@
+# 16: the first varying skew determinant bit
+Every even skew sign tournament determinant is 1 or 9 modulo 16, exactly selected by odd/even triangle count. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/98bb3dbaeea7b95d37946b010076d3fcb117090c); [archived 4-vertex observation](https://github.com/eliottcassidy2000/math/commit/745d2f9883cfe5fe780a1d374e670b98d86d2dd7). This is a congruence, not an equality at higher order.
