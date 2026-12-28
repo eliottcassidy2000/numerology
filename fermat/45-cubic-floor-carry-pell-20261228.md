@@ -1,0 +1,3 @@
+# 45: first corrected cubic-floor square
+
+N=45,q=15, i=15, N-i=30. The uncorrected norm is 675; the active carry gives 676=26². This is Pell (2+√3)^3=26+15√3 on ray N=3q. Exactly four corrected marks occur through N=4001. The earlier arithmetic number 45 in Fermat/Chan–Pak work is a numerical echo, not an implication. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/0be5ef056cf938f99d7c05d49254bde731f7e3b2).
