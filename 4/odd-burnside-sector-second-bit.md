@@ -1,0 +1,2 @@
+# 4: a factorial-interval gate
+Odd cycle sectors of unlabeled tournaments: the next bit modulo 4 after removing the leading 2-power is supported on the nonunit 2- and 3-part profiles exactly at k=3 mod4. This is a valuation result, not numerology-based evidence. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f0236b0625ac0558a6a6039f51b5b2b691178383).
