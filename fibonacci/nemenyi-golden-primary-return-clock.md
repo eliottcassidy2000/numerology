@@ -1,0 +1,2 @@
+# Golden projective prime-power clock
+Exact apparition r_j=r q^max(0,j−e), Lucas lies at the halfway phase, with ramified 5 separately. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b72fc09311ab8b0e7ee11d51fcf40158875cbb99).
