@@ -1,0 +1,2 @@
+# 21: twelve nonnormal selectors that still reverse
+In C7⋊C3, 12 of 16 marked lexicographic selectors are nonnormal but all have an alternative abelian regular action and are self-converse. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e345f06bf9dca4307a40af8ce952ae7a38921542); [archive](https://github.com/eliottcassidy2000/math/commit/bf5e3d3c61965163b244e6880e62a94a90011c3e). This extends the order-21 non-SC warning without conflating group marks and intrinsic isomorphism.
