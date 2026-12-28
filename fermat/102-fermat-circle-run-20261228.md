@@ -1,0 +1,2 @@
+# 102
+The actual F5 Farey matrix comes from three runs of lengths 6,4,102. The last run adds 102 times (25,4) to (6,1), yielding (2556,409); the dot 65536 determines the Fermat norm factorization. 102 is a literal Euclidean run, not a general Fermat index. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2cb27426de25c297deba49c056095e8c15142bc0).
