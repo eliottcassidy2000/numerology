@@ -1,0 +1,1 @@
+Degree-two graph independence evaluations at 2 form multiplicative monoid of paths and cycle values; prime spectrum gives exactly Wagstaff, Mersenne, Fermat and path 5. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/df817aada06861470043b48a395605c4c317978d).
