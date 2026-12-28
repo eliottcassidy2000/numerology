@@ -1,0 +1,3 @@
+# 39 as a maximal reflection multiplicity at size eight
+
+[Exact census](https://github.com/eliottcassidy2000/each-problem/commit/3abd2f85d02e7d29c9efc708fbebcb69bab6eb4c). In the 4096 blue tilings of order eight, grouped into 176 classes, exactly two have multiplicity 39 and three have multiplicity one. The 39 is a finite maximum, not a new universal cutoff. Compare [Klein S13](https://github.com/eliottcassidy2000/math/commit/6fe3cc730ce8e331ed3212c5ea83d12aee66880b) which tracked the square/pronic exponent but not this distribution.
