@@ -1,0 +1,2 @@
+# 724
+Number of exact variance/covariance checks across seven odd prime products and lengths L≤min(2P,192). 724 is also 4·181; this arithmetic factorization is not asserted to explain the replay count. The replay and its conductor check are in [C069](https://github.com/eliottcassidy2000/each-problem/commit/fecc5ab4de86d27a3bfb4f6778bbc1eff8fe7244).
