@@ -1,0 +1,1 @@
+k-nacci Perron root 2−δ with δ=2^−k+(k/2)2^−2k+O(k²2^−3k), log₂ τ irrational by unit norm. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/db4bfd0314bc6100b067d105bf7187b6617bdad0).
