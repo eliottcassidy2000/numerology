@@ -1,0 +1,2 @@
+# 2,3,7 and 7→28
+42,6174,6353046 share the quadratic 7-valuation ladder (https://github.com/eliottcassidy2000/each-problem/commit/35fb4c4bdaa8f8118428ebf2dba4b4b6a8e2b667). The true depth test is n=2^d−1, T_n perfect iff n prime (https://github.com/eliottcassidy2000/each-problem/commit/87e538149edb17e0b8643bd1db464d7b568e7532). The 3,5,7 factors give 2,4/3,6/5 and product 16/5 for gap 210, not gap 30 (https://github.com/eliottcassidy2000/each-problem/commit/63f29b323d399a357e81ce4cb16ed0354140ea63). Exact arithmetic, distinct interpretations.
