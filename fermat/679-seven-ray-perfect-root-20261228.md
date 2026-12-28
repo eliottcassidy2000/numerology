@@ -1,0 +1,3 @@
+# 679, 784, 28: physical seven ray
+
+https://github.com/eliottcassidy2000/each-problem/commit/abd75f2003373ac8ac7626142de48507278d28b7: 679=7*97 is the strong seven-ray rung t=4, H=7(6*2^t+1), with sigma=784=28^2 and sigma(28)/2=28. The previous rung 343=7^3 has sigma=400=20^2 and sigma(20)/2=21. For a distinct-prime cofactor on this ray, the square-sigma condition occurs only at t=4. The previous rung is a separate prime cube, not an example of the distinct-prime formula. The coincident forbidden count and perfect number do not imply Chan–Pak or Fermat primality.
