@@ -1,0 +1,2 @@
+# 75: first odd Hurwitz equality group
+(3,3,5) branch orders yield 2/15 defect; order75 is minimal, genus6. Signed regular tournaments exist iff 4 does not divide group order. [Surface proof](https://github.com/eliottcassidy2000/each-problem/commit/b8f622cbf7dd13b094edf90003b0d4760c620b2d) and [signed census](https://github.com/eliottcassidy2000/each-problem/commit/93ab71a58d1f8ee75dca4f400e7649a66f60ee3d).
