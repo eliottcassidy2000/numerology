@@ -1,0 +1,3 @@
+# Four as a strong-shore count gap
+
+The second and third distinct path counts in the cyclic uniform-three-module tournament architecture are 3·2^(n−3)−1 and 3·2^(n−3)+3 for every n≥8, whose difference is exactly four. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c6be97e9ee9e6eef8b063260711cf043822d4ae5). The old [S25 Pascal archive](https://github.com/eliottcassidy2000/math/commit/3de2d987a1977a862a403b9a1b102c1dbee3acd3) has 4 as the near-central entry binom(4,1)=2 Catalan(2). The shared numeral is coincidence; a structural bridge requires the ordered run profile, not numerical equality.
