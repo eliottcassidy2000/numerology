@@ -1,0 +1,3 @@
+# 8 vs 6 vs 9
+
+Two odd steps and three halvings allow eight signed tapes, six affine constants, octal source classes and ternary-square target classes. Densities (3/4)^k and (2/3)^k; one additional bit at each ±1 label accounts for all eight-history multiplicity. This is an exact identity, not just a shared numeral. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/517635e12efd95a4a75d75c5561d155266d68645).
