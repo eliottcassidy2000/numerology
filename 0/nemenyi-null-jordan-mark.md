@@ -1,0 +1,1 @@
+Archived M(0) has a size-two nilpotent seam hidden from powers' traces. Resolvent detects order-two pole; perturbation gamma=E32−E12 controls square-root splitting. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/11f059fe6bc5b626fc2054e51acec953243cb37c).
