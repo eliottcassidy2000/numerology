@@ -1,0 +1,5 @@
+# 120: triangular factorial and golden clock
+
+Occurrence: 120=5!=15·16/2; it is the largest of the three triangular factorials by Hotta's cyclic-height argument, audited in [this note](https://github.com/eliottcassidy2000/each-problem/blob/27dbbf38386e97703da8f85751dbcd269f7016c1/exponential-factorial-equations/nemenyi-triangular-factorial-smooth-multiples-height-audit-20261228.md). [Source prompt](https://app.slack.com/archives/C0CR5PHT4LR/p1798476321046539).
+
+A separate occurrence is SL₂(F₅) of order 120 in the archived [12-state golden clock](https://github.com/eliottcassidy2000/math/blob/a06d2db0dcc8cca2991dedb2b3e5fd449a445210/05-knowledge/results/twelve_120_decimal_fibonacci_packets_20261205/README.md). The ordinary factorial counts permutations whereas SL₂(F₅) has a central order-two kernel on its projective representation. Coincidence of order is not a group isomorphism or proof of the factorial classification.
