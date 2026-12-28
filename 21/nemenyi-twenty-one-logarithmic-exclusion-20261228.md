@@ -1,0 +1,3 @@
+# 21: short finite strong-core exclusion
+
+Busch's minimum strong order-seven count is 25. Since 21 cannot factor into attainable nonunit SCC counts (7 is missing), a witness would have order≤6. Exact labeled enumeration shows none. [Proof and masks](https://github.com/eliottcassidy2000/each-problem/commit/4971e1d03c04244348acda0304d149b2782ed73a). This verifies the known hole and gives a sharp general singleton-reduced bound N≤3 log_3 H, unlike an inferred cuboid obstruction.
