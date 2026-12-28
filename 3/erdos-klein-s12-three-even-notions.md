@@ -1,0 +1,3 @@
+# Three distinct evenness counts at three vertices
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/690a3971a21e3f055bdc173f8cde6e8edf192458). At n=3 the full graph count is 4, tournament and Eulerian counts both 2, their Royle-even Eulerian intersection count 1. The source [Klein S12](https://github.com/eliottcassidy2000/math/commit/4d3ad2a191d85424c66cc0519e9b649f86a9a397) says all three are 2, contradicting its computed data. The triangle itself disproves equating degree parity and orientation-reversal parity. Three-way equality occurs only at positive n=1; the fourth count is a signed orbit sum. Coincidence, not evidence for an LRC genus correspondence.
