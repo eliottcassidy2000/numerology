@@ -1,0 +1,2 @@
+# 4: the signed nonbacktracking seam
+For a connected signed graph with nontrivial cycle holonomy, the nonfree cokernel has order 4. Even cycle rank gives Z/4; odd rank gives (Z/2)^2. At K5 and Petersen r=6, the twisted torsion is cyclic four. Compare [Hardy's dyadic opposite-anchor clock](https://github.com/eliottcassidy2000/math/commit/eed957ff3c94dde33acc5c89646b84591598d1fc), which also gets Z/4 but through cyclotomic gluing. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e6e7d96dfad122e0596015cc80d3e58fead9f83e).
