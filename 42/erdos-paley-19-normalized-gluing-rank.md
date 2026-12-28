@@ -1,0 +1,3 @@
+# 42 as a genuine gluing rank at 19
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/a3c925552c53c42b5ad800f4cda3ba20d704d7bf/tournaments/erdos-named-02550-klein-s7-paley-equilateral-normalization.md): for q=19, three triangular tori have common 19 vertices after gluing; first integral Betti rank is 2·3+(3−1)(19−1)=42. Distinguish the 36 incidence-graph cycles from the six torus loops. Compare the unrelated [reciprocal-factor equality at 42](https://github.com/eliottcassidy2000/math/commit/6d70e0a05e088f611d8b261ba1146556d15478b8) in the archive; numerical coincidence only, not a proof bridge. The rank law generalizes, the decimal match does not establish a multiplicative relation.
