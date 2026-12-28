@@ -1,0 +1,1 @@
+n supported in 2,3,5,7 divides F_n iff n is a power of 5 or v2(n)≥2,v3(n)≥1, with v2(n)≥3 if v7(n)>0. First qualifying multiples of 42 and 210 on that support: 168 and 840. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4f715ef87a0daad12a9db1bc5c241aac69b20d79).
