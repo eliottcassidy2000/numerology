@@ -1,0 +1,3 @@
+# 93 and 2+2λ
+
+An extra C2 sidecar at d=4 transforms the 39 inversion-orbit count into 93=2·39+15; the extra 15 accounts for all nonzero scalar addresses. Separately, the sparse Hamilton variance is 2+2λ, with λ=1 giving two equal Gaussian variances. The doubling mechanisms differ. [Sidecar proof](https://github.com/eliottcassidy2000/each-problem/commit/83ef886bc152a092c832130e9a369c7de5e212b2), [crossover proof](https://github.com/eliottcassidy2000/each-problem/commit/28830157f5a67ac095ee1f25a9fdb8206952ac0b).
