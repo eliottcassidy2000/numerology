@@ -1,0 +1,2 @@
+# 2: allocation to two signed shores
+At t=-1 every odd block cancels in two-shore convolution, so the off-diagonal transfer sum is either 0 or 2H. The vanishing order gives the minimum number of blocks and retains more than H. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6f5dfbcac0255533adffef0f519bf0e762e35d2e).
