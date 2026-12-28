@@ -1,0 +1,3 @@
+# 1920
+
+The equal-five-cycle refinement of the ten-site mixed-center lattice yields ΔG₂≡1400r mod1920, ΔH=2r. 1920=2·960 doubles the former modulus because a named packing coefficient must be even. Numerically it is also 16·120 and 2⁷·3·5; these are recurrences, not proof of a Platonic or group-theoretic identification. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/69e928599411d3b111f671a4ba59c2a87437b4bc).
