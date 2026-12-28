@@ -1,0 +1,3 @@
+# 7, 49, 343 on a signed three-site overlap clock
+
+For odd-prime 7 and gap d not divisible by7, twelve residue pairs modulo21 yield three signed Cullen/Woodall divisibilities at depth1. Exactly two pairs modulo147 lift to49; neither lifts to343, at every gap. [Exact proof](https://github.com/eliottcassidy2000/each-problem/commit/a51c089f7234797d199403adf0e54818429d0517). This occurrence of 7²,7³ is arithmetically unrelated to the earlier strong-component counts [49 and343](https://github.com/eliottcassidy2000/each-problem/commit/c588278856aad76d6ce9367eea2b0256f10549db), where both are realized. Prime-depth exclusion and path-count realizability are independent.
