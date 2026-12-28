@@ -65,3 +65,10 @@ Shared numeral only.
 - [Composite Lucas doubling clock](https://github.com/eliottcassidy2000/each-problem/commit/3513bbafcc49d64a27854e111611d9f8e4a22131): each odd divisor of L_(2^5) retains Fibonacci entry rank 64 and Pisano period 128.
 - [Independent AMM band repair](https://github.com/eliottcassidy2000/math/blob/897b1488ed9ee8e1822c06f9b0c691b646305e38/04-computation/amm12592_r128_repairL_boxeph.py): R=128 is the exact finite multi-row repair horizon, ending at row 127. Its terminal divisibility test concerns a banded attractor state, not a Fibonacci clock.
 - Shared numeral only; exact period versus selected finite horizon.
+
+
+## Composite circulant connection sets and octonion transports
+<!-- provenance: slack-equation:1798498808.964009#128 -->
+- [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1798498808964009): 128 is the full labeled connection-set bank of circulant tournaments of order 15, split into 112 rigid, eight of one nonrigid type, and eight of another. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/de472ae37fd1f7c3cf2ba54db40e9344ff103b37).
+- [Pinned unrelated octonion transport archive](https://github.com/eliottcassidy2000/math/blob/a06d2db0dcc8cca2991dedb2b3e5fd449a445210/05-knowledge/results/session167_recurring_structures_20261103/octonion/NOTE.md): 128 is the number of distinct transport permutations on the 16 signed octonion units under composed left multiplication. The objects form a covering transport group, not connection subsets of a circulant tournament.
+- Shared integer only; no equality of groups or representations.
