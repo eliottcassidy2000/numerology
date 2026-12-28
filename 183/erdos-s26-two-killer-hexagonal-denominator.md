@@ -1,0 +1,3 @@
+# 183 arises on two different dense-core families
+
+At q=13 the exact two-tail winner k=1,l=14 is [1,12]∪{13,182}, fourteen speeds: M=13/183. The archived thirteen-speed one-tail set [1,12]∪{182} has M=14/183. Both denominators are q(q+1)+1=183, but the additional speed changes the numerator and binding seam. [S26 archive](https://github.com/eliottcassidy2000/math/commit/cfdf2752f5368d1d863080c358efdbfedeac44d4), [all-height proof](https://github.com/eliottcassidy2000/each-problem/commit/83e1d255ac399452bb71b17f02098ddf63db5148). Structural equality of denominator, not equality of safety.
