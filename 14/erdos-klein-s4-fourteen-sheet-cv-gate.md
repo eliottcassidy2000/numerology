@@ -1,0 +1,3 @@
+# 14: orbit count and separation from zero
+
+At the literal 14-grid the mean sheet count equals 14m and its CV² lies between 1/(14m)−1 and 1/m−1. The archive's R={1,…,13} minus 12, Q={1,2} gives CV²=1585289/181476 while the ratio of actual coverage to independent product is 14/11. The 14-grid is a genuine arithmetic register, unrelated to the 14-vertex tournament core as a numerical echo. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/768e4155a7c4a6da8e8e8a8e4eb18ca1a9b75657); [source](https://github.com/eliottcassidy2000/math/commit/ad4f6d40b982969f10126b9fa563a0850c71b049).
