@@ -1,0 +1,2 @@
+# 32: exact Fermat equivalence
+Exactly five Fermat primes iff the number of positive φ-preimages of 2^k is 32 for every k≥32. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/44508a40401fb4515be0a6e6f7887c871aecb8d1).
