@@ -1,0 +1,3 @@
+# 183 → 11163: the missing reflection shore
+
+[Source](https://github.com/eliottcassidy2000/math/commit/92ee992443a158d75f91ac901c44a73b418203b0) · [Proof](https://github.com/eliottcassidy2000/each-problem/blob/c6e7cbdf840ffcea47dd08ad678d156f1a43b6e0/lonely-runner/erdos-named-02568-klein-s24-minimal-dihedral-hexagonal-lift.md). For n=14, v=183=3·61, the cyclic Eisenstein quotient retains the rotation r=14 but not reflection. The minimal joint mirror-compatible quotient has 183²/3=11163 sites and additive invariant factors 61 and 183. This is a derived lattice index, not a continuous density. A (v,k,1) difference set of k≥3 never admits inversion up to a translate.
