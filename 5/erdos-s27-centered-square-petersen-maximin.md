@@ -1,0 +1,3 @@
+# Five is the first centered-square maximin rung
+
+n=m²+(m+1)²=2m²+2m+1 starts 5,13,25,41,61. The unique affine two-rail matching up to marked cycle dihedral symmetries has slope ±(2m+1), whose square is −1 mod n. At m=1 this is Petersen and every pair minimizes the bracket at 10; at m≥2 precisely 4n pairs minimize, and the bracket is 2mn. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/fdb1b9e280217023f6a38cb766329d13889752b8). The first rung's flatness is not sustained at larger rungs; no claim of degree-57 Moore construction.
