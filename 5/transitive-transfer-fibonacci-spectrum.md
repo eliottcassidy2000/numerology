@@ -1,0 +1,2 @@
+# 5: transitive marked transfer
+Real spectral radius approaches sqrt5 while integral determinant magnitude is F_(n+1). These are two exact reads of the same tridiagonal matrix, not just a numeric resemblance. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/bc3237bc71af4df09a142ffc03187b68b1795416).
