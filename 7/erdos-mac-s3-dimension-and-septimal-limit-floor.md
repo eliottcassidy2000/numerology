@@ -1,0 +1,2 @@
+# 7: singular reflected-digit physical floor
+The septimal two-lane observer uses 6 of 7 reflected choices per lane, 5 common. Its limit has dimension log_7 6, while every bounded six-speed Q⊂[1,13] has at least 5/24 physical safe mass under the normalized measure from depth3 onward. Exact minimum limiting mass 6162413/23514624. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f0b29ad20db5f0bf2bcb1e29a4084f87d2ec37d3); [S3 source](https://github.com/eliottcassidy2000/math/commit/f69e7ba509c772892d1124ff398ed7a6c787a68b).
