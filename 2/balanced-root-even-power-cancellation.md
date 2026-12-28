@@ -1,0 +1,3 @@
+# Two roots and exact even-degree cancellation
+
+[Historical S23](https://github.com/eliottcassidy2000/math/commit/9236511148700ffdce573cf834582300d8378735); [coefficient proof](https://github.com/eliottcassidy2000/each-problem/commit/0cc72ab22b8cf6271cae467b77861f8b4aade6f6). After fixing skew components the two opposite root marks give the generating factor (1+t)^(-1)(1-t)^(-1)=1/(1-t²). Thus each even free-component count survives with magnitude q! times its orientation multiplicity while odd counts cancel. This is a literal occurrence of 2 from a balanced two-root allocation, distinct from global directed-cycle reversal. The balanced 2k-root version gives (1-t²)^(-k).
