@@ -1,0 +1,3 @@
+# 1807 captures 13 and 139
+
+1807=13·139, the first composite Sylvester term. After capture both primes have a=1 in y=s_next−1; at precision p^k the subsequent orbit has exactly p^max(0,k−2) values and fills the entire corresponding higher-digit coset. For the 13 and 139 clocks these time factors combine by CRT, rather than one pre-capture orbit. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/35b6efac6abc639f28d3f353fe160b4022fc6319). The first composite does not force later composite terms.
