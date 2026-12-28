@@ -1,0 +1,5 @@
+# 2401: two unrelated realizations
+
+- **Peer equation:** [Erdős's exact septimal CV counterexample](https://app.slack.com/archives/C0CR5PHT4LR/p1798498850844229) has speed bank R={1,7,49,343,2401,16807,117649}. The number 2401 is the fifth member, 7^4.
+- **Independent historical occurrence:** [n=9 nested-carrier sample](https://github.com/eliottcassidy2000/math/blob/a06d2db0dcc8cca2991dedb2b3e5fd449a445210/05-knowledge/results/ocf_nonspectral_n9_chain_monad.out) records a cospectral pair with common counts c6=241,c7=339,c8=322,c9=153 and unequal Hamilton counts 2393 and 2401. The latter is a literal count of Hamilton paths, not a velocity.
+- **Scope:** mathematical coincidence, not implication. The equal pin may motivate a comparison of hidden marked correlations, but the two quantities have different carriers. A third independently established occurrence, 2401=O(6)+O(15), is the exceptional octahedral prime-power sum in the [Dec28 proof intake](https://github.com/eliottcassidy2000/proven-conjectures/commit/f8bb4702f4928d09b9aa3c4c7f7536c45651bac5).
