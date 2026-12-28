@@ -1,0 +1,3 @@
+# Seven sheets, six nontrivial modes
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/7b6411372f276ed6c06583af045f3d0ecac46e25/lonely-runner/erdos-named-02551-klein-s7b-cyclic-sheet-cross-spectrum.md): speeds 1,3 have seven-shift difference histogram (1,0,1,0,0,1,0)/3, with determinant 3^(−6) and a negative cross-eigenvalue. Compare the source's [seven-conductor S75e square](https://github.com/eliottcassidy2000/math/blob/a06d2db0dcc8cca2991dedb2b3e5fd449a445210/04-computation/lrc_cap_cyclotomic_field_macmini_S75.py). This is a contrast between two cyclotomic objects, not an identification of the Fejer square and the cross-pair kernel.
