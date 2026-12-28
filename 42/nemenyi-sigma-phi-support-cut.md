@@ -1,0 +1,1 @@
+σ=2n+φ: squarefree unique 42, ≤2 distinct prime factors unique 12; odd solutions with ≥2 primes require exactly one odd exponent, at a prime and exponent both 1 mod4. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/0ca1eab8a28a3897b2dc6a3071aa3ebf29418612).
