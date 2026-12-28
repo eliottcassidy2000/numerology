@@ -1,0 +1,3 @@
+# 183 = 14²−14+1
+
+[Source](https://github.com/eliottcassidy2000/math/commit/615e60b9417c216dd2adfe599c6bc4ffd6d3793a) · [Exact orbit proof](https://github.com/eliottcassidy2000/each-problem/blob/e8f1d77577da472832f5c4c1b1b8698cf85f58af/lonely-runner/erdos-named-02567-klein-s23-singer-affine-orbit-continuous-obstruction.md). The Eisenstein norm 183=3·61 counts points of PG(2,13). Its 14-term cyclic Singer design has 182 named differences and 7320 affine positive representative sets. Their continuous safety ranges from 24/169 to 46/167; 560 have zero safety on the 183-grid. The arithmetic identity and design incidence are rigorous; identifying 14/183 with a general runner extremum is not justified.
