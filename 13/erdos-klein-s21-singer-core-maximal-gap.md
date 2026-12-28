@@ -1,0 +1,3 @@
+# Thirteen-site Fourier ceiling three
+
+[Proof and exact orbit census](https://github.com/eliottcassidy2000/each-problem/commit/5370535755f366a9ff0606a1d80a0e2387ca439c). The order-13 maximal nontrivial-mode minimum is 3. The balanced sizes 6,7 fail to attain it by the integer difference-count variance bound; the (13,4,1) difference sets and complements attain it, 104 cores in total. At size four, all 52 sets form one affine orbit. This is an exact spectral maximum, not a physical Lonely Runner measure cap.
