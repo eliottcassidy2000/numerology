@@ -1,0 +1,3 @@
+# 28: logarithmic horizon exponent denominator
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/e53ac9d8861adc016805eb7d5ad7c6ed90798321). Combining carry decay Y^(α−1)/√ln Y with log-form margin k⁻¹⁴ gives allowable power of ln Y strictly below 1/28. Separately 28 is triangular (7·8/2), the number of pairwise contacts on eight named sites, a different occurrence in prior antipodal switching work. The numerical echo does not identify the two objects.
