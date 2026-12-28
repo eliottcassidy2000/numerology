@@ -1,0 +1,3 @@
+# 42: identical cyclic counts, different dihedral orbits
+
+The 42 heptagon triangulations give six free C7-orbits, but under D7 split into two size-seven and two size-fourteen orbits. Ordered distinct pairs instead have three size-fourteen orbits. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6dfa67d35cdf67a630ea382423f72580ea378183). This is an exact symmetry obstruction to treating the numerical coincidence as a marked isomorphism.
