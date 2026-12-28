@@ -1,0 +1,3 @@
+# 2: the two surviving cuts
+
+With 2 as the modulus, (r−1)! first vanishes at r=3; only one- and two-cut cyclic path covers survive, giving the correction y+y². Compare the independent 2 in the modular Jordan block length at prime 13 for Moore-57, and the marked doubling denominator law. They share a numerical cutoff, not a proof implication. https://github.com/eliottcassidy2000/each-problem/commit/8ddda492d085a93c1b569087703cb77910d0b2b8
