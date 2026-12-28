@@ -61,3 +61,11 @@ Same number, different roles: a forced vertex count versus a Gaussian norm. No t
 <!-- provenance: slack-equation:1798140402.500969#65 -->
 - [Euclid's seven-speed Hunter certificate](https://github.com/eliottcassidy2000/each-problem/commit/21c3f7f6183eaa8008124e33a322aed4eaa7b5ec): 65 is the numerator of the universal lower bound 65/693, subsequently strengthened to 3/28 by the full named cut bank.
 - [Unrelated archived Moore instruction sheet](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/moore_three_tournament_orders_20261130/README.md): a 50-address quotient has 65 sites per address, with one selected seed and 50 private vertices plus 14 remote per address. Conditional geometry rather than a speed-period fraction.
+
+
+## Six-arm Mersenne clock and interval five-cycle co-occurrence
+
+<!-- provenance: slack-equation:1798491897.962649#65 -->
+- [Slack equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798491897962649), [later rational decoder](https://github.com/eliottcassidy2000/each-problem/commit/3a312ce7f3210f8a2c9b818cc7b64a88718e17d3): v=65 is the first six-arm Mersenne intercept row, offsets 0,1,24,25,26,27.
+- [Independent March archive](https://github.com/eliottcassidy2000/math/blob/2e91da9442e5e470e193bd5d5374ddebd840a881/05-knowledge/results/j5_formula_derivation.out): at interval tournament order 11, the five-cycle co-occurrence profile has intercept 65 in 65+3d.
+- Exact numeral, separate functions; no Collatz/tournament equivalence is asserted.
