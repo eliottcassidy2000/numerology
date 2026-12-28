@@ -1,0 +1,3 @@
+# 9,786,709 = (7·4^11−1)/3
+
+The source integer is odd and its accelerated ordinary Collatz successor is 7 with exact valuation 22. https://github.com/eliottcassidy2000/each-problem/commit/bd4abc11ea618af5460fdf9f0eb3e3deac200761 verifies 9,786,709 as an actual count of Hamilton paths of the 18-vertex tournament formed from 16 transitive sites with two apex contact word 2213113223302030 (digits 2a+b) and X→Y. The forbidden successor 7 need not be represented, since 7→11. This is a finite physical witness and does not imply a universal inverse construction.
