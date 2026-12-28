@@ -1,0 +1,3 @@
+# 23: literal inert factor beyond symmetry
+
+In the Paley tournament of order 19, H=1172695746915=171·6857869865 and its affine-automorphism quotient is 5·7·11·23·774463. The prime 23 is inert in the Eisenstein lattice and exceeds 19, so survives the full automorphism quotient. [Exact DP and proof](https://github.com/eliottcassidy2000/each-problem/commit/0d4209eff1579c0d81c7d27707cd3f63d9afddae). Distinguish this occurrence from the earlier archive's numerical role of 23 among the signed clock residues: same integer, different mechanism. It demonstrates the limitation of the 1729 split-prime pattern at 11.
