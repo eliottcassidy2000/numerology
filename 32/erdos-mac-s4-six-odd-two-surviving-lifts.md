@@ -1,0 +1,3 @@
+# 32 and six odd constraints: exact capacity cutoff
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/185fcb6a8b74382332db788bb4a22e127a3c9c9c). 32=2^5 yields ceil(32/7)=5 danger slots per odd speed at threshold 1/14; six can eliminate 30, leaving at least 2. At 16=2^4, six can eliminate all 16, because ceil(16/7)=3. At g>=5 six are universally admissible, while seven never are under a pointwise sheet-count criterion. The number 32 is an exact threshold of this particular resource bound, not a universal cutoff for unrelated problems. The occupancy table 1,3,3,5,6,... is attained by rational physical witnesses.
