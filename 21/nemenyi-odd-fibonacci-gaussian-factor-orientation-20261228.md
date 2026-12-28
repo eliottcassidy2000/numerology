@@ -1,0 +1,3 @@
+# 21 as an odd index and a Hamilton exclusion
+
+[G_21=89+55i, divisible by G_7=3+2i with quotient 29−i](https://github.com/eliottcassidy2000/each-problem/blob/c10f47ae79637559985cae65567319490aeb6b23/number-theory/nemenyi-odd-fibonacci-gaussian-strong-divisibility-20261228.md). The source [S116l4](https://github.com/eliottcassidy2000/math/commit/8d44f25692d9acf396da45051753d622e93997e9) marks F_8=21 and discusses forbidden Hamilton count 21. [Independent earlier seven/21 versus 12/24 comparison](https://github.com/eliottcassidy2000/math/commit/5420b8aa5a15d0baf877ccd1c7a94ceadf52e839) concerns tournament carrier counts, not Gaussian factorizations. The repeated 21 is a prompt; no implication of Chan–Pak follows.
