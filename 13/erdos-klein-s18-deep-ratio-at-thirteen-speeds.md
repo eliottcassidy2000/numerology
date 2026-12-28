@@ -1,0 +1,3 @@
+# Thirteen speeds with an arbitrarily deep small decorrelation
+
+[Proof and exact census](https://github.com/eliottcassidy2000/each-problem/commit/5ad14cab3db4e760230d44cf326d7222194502e6). S={1}∪2^j[1,12], j≥1, uses 13 speeds and has genuine level-j ratio 17815/77824 at δ=1/14. The 0.56 bound observed on later levels was a sampling statement, not universal. With one additional speed by taking T=[1,13], the deep ratio is zero while its denominator is positive. This is not a counterexample to weak LRC.
