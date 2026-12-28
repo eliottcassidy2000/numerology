@@ -1,0 +1,3 @@
+# 2: literal wedge as first observable energy
+
+Exactly two adjacent edges are the first nonconstant Walsh support of the random Hamilton-count normalized polynomial. Every even-path forest contains such a marked wedge, yielding the quantitative variance tariff. The two-edge even run has a mechanism here rather than a shared numeral. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8a609d8f27e6efa6fe938a5f3b5940a7ece387e5); [source](https://github.com/eliottcassidy2000/math/commit/5726967785b8358c95b6552b6c9834ec04725d22).
