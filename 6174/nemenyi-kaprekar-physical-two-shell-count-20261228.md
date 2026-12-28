@@ -1,0 +1,3 @@
+# 6174, factorization versus physical entry
+
+For decimal base the [exact Kaprekar basin count](https://github.com/eliottcassidy2000/each-problem/blob/ba2bbc4f93387095db0b8d67a48c2265488218c9/number-theory/nemenyi-kaprekar-two-step-basin-exact-20261228.md) gives 384 one-step strings, 960 in at most two steps including leading zeros, and 576 newly at depth two. [Archive S116m5](https://github.com/eliottcassidy2000/math/commit/b11187009830c34ead92c56bd5955f241d42c5ab) relates 6174=2·3²·7³ to its Platonic dual-product encoding. The numerical equality does not prove the digit dynamics; the gap inverse calculation does.
