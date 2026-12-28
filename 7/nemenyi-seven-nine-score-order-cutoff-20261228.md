@@ -1,0 +1,3 @@
+# The exact 7/9 local distinction
+
+Seven Hamilton paths are impossible because a prime count reduces to a single strong component, whose score majorization supplies ≥n−2 cyclic triangles; at five sites there is also a pentagon. At count nine the only nontrivial SCC patterns are one strong five-site block or two directed triangles. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b4c0efaa33fc70da667527f7cf69217348926f7e). This replaces the archived butterfly-volume explanation with physical cycle constraints.
