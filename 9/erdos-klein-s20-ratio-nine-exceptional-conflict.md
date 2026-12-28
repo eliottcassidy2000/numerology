@@ -1,0 +1,3 @@
+# Ratio nine is the maximal physical opposite-lift collision
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/143a981a389a568cd63c08fdb4f02d522e620db0). Normalized pair a:b=1:9 uniquely attains conflict mass 4/63 at the 1/14 threshold, rather than the transparent 1:3 or 1:5. The 1:11 and 3:11 ratios tie at 4/77 as second-best. Actual ratio-nine edges form paths and can occupy only r−1 of the r-choose-2 pairs. This is exact arithmetic, not a coincidence with Moore or tournament numerology.
