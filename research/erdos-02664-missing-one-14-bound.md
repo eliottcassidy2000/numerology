@@ -1,0 +1,3 @@
+# The 14-rung: 91/961 and 91/829
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/bbfb0725a222e4e4151773d3eeb577cf0a2e6367). The two arbitrary high outliers bound at n=14 is 91/961 >14/183. Fixing one outlier 182 improves the universal bound to 91/829. The shared numerator 91=7*13 comes from 2n(n-1) after reducing. The apparent finite CRT impossibility fails: w=644283200380463598754800 kills all radius-one reads and all rotation witnesses at h0=14/183, but cannot kill the real interval. The numbers therefore encode distinct discrete and continuous certificates, not an exact minimum.
