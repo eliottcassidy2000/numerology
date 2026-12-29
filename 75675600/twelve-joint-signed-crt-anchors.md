@@ -1,0 +1,3 @@
+# 75,675,600 and the twelve residual discriminant classes
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/dbdec9d9bb02761a33fbca07b10ae3feb3d34d60). In three-return square-upper-neighbor residual slices L=3,5, lifted odd-prime order wheels at factors 2,3,5,7,11,13 collapse to 8 and 4 joint classes modulo 75,675,600. Combined with the Catalan fence excludes a<75,675,600 in the residual domain a≥4. This is finite-exact and does not prove all future lifts. The [reciprocal budget](https://github.com/eliottcassidy2000/each-problem/commit/60a7ee1957d9c4002402191a2c63ac78575cf5fb) uses a different shell count; no numerical equality inferred.
