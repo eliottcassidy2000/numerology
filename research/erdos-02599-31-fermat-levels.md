@@ -1,0 +1,2 @@
+# 31 as a Fermat-level count
+For odd N≥3, exact bare multiplier mass 2^((N−1)/2)/φ(N) iff N is a nonempty squarefree product of Fermat primes. Thus 31 such levels iff exactly five Fermat primes; not a proof that there are five. Leading correction has exponent 2N/9 on multiples of 9. At modulus 14 primitive projective density is 1/(24ζ(2)). [Proof](https://github.com/eliottcassidy2000/each-problem/blob/b3289bd5a7b914e9f3fdc807f13692dd4fc30029/tournament-metagraph/erdos-named-02599-mac-mini-s20-composite-circulant-fermat-mass.md).
