@@ -1,0 +1,2 @@
+# 2: Smith defect from fixed harmonic card read
+The two-fiber mask41 family has fixed-parent harmonic integer pairing index 1 when p,q odd, index 2 otherwise, although its rational rank is always three. The root-star basis has six distinct nonzero column types. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/9757f723a05e3f16d78e42bd496abf3bb5af299e) and [archived restriction test](https://github.com/eliottcassidy2000/math/commit/dfdb9be32c9f40a69a22b16ca304561a69c0d261). The number two here is a cokernel order, not a count of bad vertices.
