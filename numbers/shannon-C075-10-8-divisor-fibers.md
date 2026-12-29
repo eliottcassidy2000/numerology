@@ -1,0 +1,3 @@
+# 10→8 proper divisor fiber, and the fourth-power limitation
+
+[C075](https://github.com/eliottcassidy2000/each-problem/commit/7f51b88d5a52375f3145f7a71fa4f335ee41f2f5): p²qr has ten proper nontrivial divisors, binary residues fill six singleton and two doubled fibers. The named exponent lengths 3,2,2 are nevertheless reconstructed exactly because unresolved product equals 2². In arbitrary higher exponent patterns, invisible q-divisible lengths admit multiple allocations. Lengths (3·2^H,2^H,2) and the swapped version give same histograms through H binary precision levels. Thus the number four does not impose a universal exact reconstruction boundary. This is a structural proof specific to the marked divisor bank, not a coincidence-based Fermat or Collatz proof.
