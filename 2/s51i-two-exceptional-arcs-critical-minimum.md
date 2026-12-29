@@ -1,0 +1,2 @@
+# Two exceptions to reverse transitivity
+Reverse only 2→0 and (n−1)→0 in the reverse transitive order. The resulting strong tournament has exactly n−2 directed triangles and H1=0, yet {0,2,n−1} is a critical TT. Revert 0→2 and H1 rises to Z. Thus maximal TT redundancy minus n−2 can retain criticality. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ad57f2566236e6a6c5a86f6173a592f70dd0b98c) and [source](https://github.com/eliottcassidy2000/math/commit/0c97276f73690ce0661c8baa30eeb310c4c7e1cd).
