@@ -1,0 +1,3 @@
+# 504 actual triple fills
+
+[Normalized seven-site bad-card diagram](https://github.com/eliottcassidy2000/each-problem/commit/e883b9254508de99e4a86766409548ee8be04f0e): of 592 normalized triple-bad boards, 504 have three live pairs and a primitive triple filling; 88 have two live pair links. At n6 counts 24 and 12, at n5 0 and 2. These diagram types are now proved for all n, but the counts quoted here are finite exact. [S51c](https://github.com/eliottcassidy2000/math/commit/721afae065fe3d5331f817db68c3c2571632a0e3) normalized witness.
