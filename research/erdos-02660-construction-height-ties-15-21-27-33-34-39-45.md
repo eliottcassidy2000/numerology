@@ -1,0 +1,3 @@
+# Eight additional ties and infinitely many more
+
+For n=15,21,27,33,34,39,45 the two-hole class at the construction height has extra exact ties (two at 33). The infinite d=3,k=2 family is n≡3 mod6, d=3,k=3 needs 30|(n−3), d=4,k=2 needs 30|(n−4). Factorial i=(2K)! gives unbounded tie multiplicity via all k=2,...,K. [Proof and all-height census through n=50](https://github.com/eliottcassidy2000/each-problem/blob/31e4273a96fce1676f40b506a433116007d1618b/lonely-runner/erdos-named-02660-mac-mini-s55-unbounded-construction-ties.md). Rational uniqueness of n/(n²−n+1) does not imply unique realizing list.
