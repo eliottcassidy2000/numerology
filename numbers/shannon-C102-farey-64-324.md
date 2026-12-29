@@ -1,0 +1,3 @@
+# 64 and 324 in the consecutive-runner chamber count
+
+[C102 proof](https://github.com/eliottcassidy2000/each-problem/commit/13cb6af4c5e602dee84c249b3df5d29c76664196): Σ_{d≤14} φ(d)=64, Σ_{d≤32} φ(d)=324. Thus n=15 and 33 runners meet the same numerical echoes as the archived 64 tournament-tilings/column ambiguity and 324=18² (e.g. the order-eight-deck gap in the [mixed-apex proof](https://github.com/eliottcassidy2000/each-problem/commit/773d627de73c59b3e5124decfc468c7c1a306f1f)). These are numerical echoes, not asserted bijections. Actual structural identity: the totient sum counts oriented labeled cyclic orders induced by successive Farey chambers.
