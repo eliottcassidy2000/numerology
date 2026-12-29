@@ -1,0 +1,1 @@
+The stable degree-eight typed-packing Walsh rank is exactly five, the partitions of four; minimum-site types 9, 7+3, 5+5, 5+3+3, 3+3+3+3. This is a partition transition, not an identification with five solids. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d3d405feb2e57b0d6d19a18b2185d96959fd1d9a).
