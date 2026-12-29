@@ -1,0 +1,3 @@
+# Nested primorials give arbitrarily many equal-height punctures
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/7fc2e329cbdfa4d12174e8fdf7da6fb758225c6c). r_1=3, r_(i+1)=r_i+P_i, P_i=product primes ≤2(r_i−1). Then r_2=9, P_2=30030, first displayed two-puncture order 30039: remove 30036 and 30030, insert doubles. Every n≡r_k mod P_k, n>3r_k, has the same maximum n/Φ6 as the dense construction, with k holes. The shared even mark prevents erasing the critical inverse port.
