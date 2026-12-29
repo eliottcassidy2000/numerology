@@ -1,0 +1,3 @@
+# The heptagon's 2³ torsion per Paley triple
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/138dbe7538bc717a9a405e432f93574408e680a9/lonely-runner/erdos-named-02641-mac-mini-s36-heptagon-coherent-smith.md). At seven sites the two degree-three factors of Φ7 modulo two identify conjugate torsion directions. For two Paley triples the augmentation index is 64 in either chirality pattern, yet Smith lists 1,1,1,4,4,4 and 2,2,2,2,2,2 differ. The complement-symmetric proper-mask counts are 14,42,42,14,14. Three step classes multiply their doublet squared eigenvalues to 1. These are algebraic identities, not numeric parallels alone.
