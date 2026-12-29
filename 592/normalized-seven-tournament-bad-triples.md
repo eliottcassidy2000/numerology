@@ -1,0 +1,3 @@
+# 592 normalized seven-tournament bad triples
+
+[Proof and exact census](https://github.com/eliottcassidy2000/each-problem/commit/096134733038ceec26e97a330224d5eb513de33f): fixed ordered labels 0→1→2,0→2 for all three bad vertices. 592·210=124320; 280/240/72 normalize the three possible newly added TT counts. Different occurrence from the index of Erdős #592; unrelated label, not mathematical inference. [Source S51](https://github.com/eliottcassidy2000/math/commit/2fb49f36b6b176316215a00c54f43a447d417e76).
