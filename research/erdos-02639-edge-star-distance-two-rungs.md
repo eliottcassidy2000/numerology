@@ -1,0 +1,3 @@
+# The n−2 and 2n−6 face-distance rungs
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/b047cf6d9a3f26c38370c8bfd286496556f92769/tournaments/score-classes/erdos-named-02639-mac-mini-s34-ternary-curl-erasure-distance.md). At n=5,6 the first two distinct nonzero ternary curl weights are (3,4) and (4,6), respectively. Minimum multiplicities 20 and 30, from two nonzero scalar choices on each named edge. The adjacent-edge cancellation gives the second weight exactly, not a numerical correlation with Pythagorean triples or tiling counts. S34's real cycle dimension is binom(n−1,2); that is the exact code dimension, a separate coordinate.
