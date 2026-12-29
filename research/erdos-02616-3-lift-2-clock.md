@@ -1,0 +1,2 @@
+# 3-lift maximum breaking by a 2-clock
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/0a80c0d3c2a039927b18061f6fd3b8e65ae5c13f/lonely-runner/erdos-named-02616-klein-s38-radius-two-cycle-cover-three-lift.md). For odd b≥5, tripled consecutive core needs φ(3b)/(2ℓ) ceil(ℓ/2)+1[3∤b] speeds not divisible by 3 to break 1/b, ℓ the signed order of 2 mod 3b. At b=9 this is five additions (one cycle of nine sign-pairs); at b=11 it is seven. These are actual residue budgets.
