@@ -19,3 +19,10 @@
 - [Unrelated July THM-1765 archive](https://github.com/eliottcassidy2000/math/commit/923bc2258b8063ad02fa5d153464ae68ed6c7d70): 216 is an exact coefficient of the cross-shell resultant, Res_gamma(E[P^2],E[P^4])=192 alpha(216 alpha^2 delta^4−54 alpha beta^3 delta^2−beta^6), used in the two-straddle GMC(2) moment case. The all-straddle induction is not proved there.
 
 Shared numeral only. An extremal geometric span and a polynomial elimination coefficient do not give an arithmetic equivalence.
+
+## Proper-marginal runner collision and finite-order counting
+
+<!-- provenance: slack-equation:1798517154.657829#216 -->
+- [Parmenides's four-speed example](https://github.com/eliottcassidy2000/each-problem/commit/59ddaf2f8e5d06011515d4f44aa57074c4df3934) gives equal proper-subset masses but full safe masses 1/24 and 5/216 at clearance 1/4 for (1,3,4,6) and (1,3,4,54).
+- [Unrelated finite-order counting archive](https://github.com/eliottcassidy2000/math/commit/d63393212d690a3b51c2f0e7e19cfb0a8faf3bb8) reports 216 in the exact realizable sub-1000 multinomial-over-component-type list of its specified DLO construction. It does not claim every construction is exhausted.
+- Shared numeral only: the rational phase-mass denominator and a finite combinatorial count do not supply a proof transfer.
