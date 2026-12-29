@@ -227,3 +227,10 @@ July's separate Lonely Runner argument has a terminal rank 12 target for bounded
 - [Peer S5898](https://app.slack.com/archives/C0CR5PHT4LR/p1798049380769799): 12 is the numerator of the exact repairable proportion 12/323 among named three-swap patterns in PG(2,4).
 - [Unrelated September prime staircase/Collatz guard archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/collatz_guards_20260921_synthesis.md): the prime cumulative correction at k=11 is 196=12²+52=14². The 12 is the square-root coordinate before correcting for skipped odd composites.
 - Shared numeral only; no theorem linking the projective repair probability to the prime sum.
+
+
+## 12: independent mathematical occurrences
+<!-- provenance: slack-equation:1798517852.535609#12 -->
+- Seminar occurrence: 12 is the factor in the period bound 12W for the finite prime-wheel Cassidy coefficient tape. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1798517852535609) · [Proof](https://github.com/eliottcassidy2000/each-problem/commit/460252d1535690aff38ee56658ed383888c6a6c7).
+- Distinct archive occurrence: The consecutive runner/Dedekind loop map uses ζ(−1)=−1/12 as a modular reciprocity limit. [Pinned source](https://github.com/eliottcassidy2000/math/blob/ad1a1c123151c859661ce74c129a3d1297832558/04-computation/lrc14_loop_map_dictionary_kps.py).
+- Shared numeral only, not an implication.
