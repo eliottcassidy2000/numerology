@@ -1,0 +1,3 @@
+# Two distinct roles of 2
+
+[Exact proof](https://github.com/eliottcassidy2000/each-problem/commit/c5150a67a9474228e24360bbd2a0f0123282b78b): in the two-anchor transfer, the 2^h factor counts orientations of h nontrivial even-edge components while the even-q condition is a separate placement cancellation. In one-return singleton/triangle ordinal joins, each interior triangle costs two exponent units and each singleton one, leading to H=3^d(1+2^(s+2t)) for nonempty interior. Prime values are restricted to Fermat primes. These are different manifestations of binary counting, not a Collatz equivalence.
