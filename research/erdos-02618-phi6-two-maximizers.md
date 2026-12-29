@@ -1,0 +1,2 @@
+# Φ6 and two exact maximizing times
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/6a334aa8674f5fd7746a679fb783f18653d3b929/lonely-runner/erdos-named-02618-klein-s40-dense-core-all-height-binding-aperture.md). For speeds [1,n−2] plus n(n−1), exact maximum n/(n²−n+1) occurs at just the two reflected times n/Φ6 and 1−n/Φ6. There are 2φ(n−1) peaks above 1/n, one per signed Farey side. The repeated n=14 pair is 14/183 and 169/183. Not a global covering-min result.
