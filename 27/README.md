@@ -199,3 +199,10 @@ Shared numeral only; a probability denominator and a signed matrix determinant e
 - [Gauss's binary critical-period factor deck](https://github.com/eliottcassidy2000/each-problem/commit/14dbd17e4d96c164a4105e54a08f0111642b0f69) reports four sextics and one cubic at exact period six, giving 24+3=27; [seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1798473527324269).
 - Unrelated [March S92f exact tournament census](https://github.com/eliottcassidy2000/math/blob/4396d5db9e87a05c38a2ea540e50e41390a4443e/05-knowledge/results/equidecomp_verify_s92f.out): 56 six-vertex isomorphism classes give exactly 27 distinct odd-cycle packing polynomials, as enumerated in the displayed grouping. This is a finite census, not a factor-degree theorem.
 - Shared numeral only: one is total polynomial degree, the other a count of distinct polynomials.
+
+
+<!-- provenance: slack-equation:1798516955.197879#27 -->
+## 27 — Lucas/Jacobsthal comparison and unrelated exact occurrence
+- [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798516955197879): (x,y)=(27,60) is a solution of the fifth-level polynomial crossing V_5(x)=U_5(y).
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/ad1a1c123151c859661ce74c129a3d1297832558/01-canon/theorems/THM-4504-families-of-27-moran-function-of-the-inverse-tree.md): 27 is the positive Collatz seed reported to maximize log t(n)/log n in the finite universe n<10^6; the source labels this finite-exact. It is a dynamics seed, not a coordinate of the Lucas/Jacobsthal Pell crossing.
+- Shared numeral only, not a transferred theorem.
