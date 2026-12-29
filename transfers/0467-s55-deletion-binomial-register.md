@@ -1,0 +1,2 @@
+# S55 3 versus 2
+[Public proof](https://github.com/eliottcassidy2000/each-problem/commit/4a7196829164f368bc062613eba6988047796b33): positive deck (1+3z)^r, inclusion deck (1+2z)^r. At j=r the invisible fraction is 1−(2/3)^r. Paley factors multiply rank by 6^s.
