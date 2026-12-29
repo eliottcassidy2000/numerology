@@ -1,0 +1,3 @@
+# 2: pair atoms and ternary voltage stars
+
+In the [signed Worpitzky theorem](https://github.com/eliottcassidy2000/each-problem/commit/5a7a89e67e3a5fe521af943d9a992013d87424b2), independent exchanges of disjoint two-site atoms leave precisely the partitions of ceil(n/2) atoms. This is a mod-2 fixed-point count after dividing by b!, not mere parity of the original path count. The separate [ternary voltage star filter](https://github.com/eliottcassidy2000/math/commit/da7a49847ef8fa794b02e9c118d1fb39cbad7eda) uses two-edge incidence stars and a sign average to retain whole stars. Both are exact parity filters; their objects and group actions differ.
