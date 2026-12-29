@@ -1,0 +1,2 @@
+# Three factors per outside speed
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/d963f05e3bd609884813cc7ce628d5c9606b57c3/lonely-runner/erdos-named-02617-klein-s39-three-factor-prime-band-prefix.md). At n=1000, two outside speeds under quadratic height and below the construction threshold force all speeds 1..950. At n=10000 the same budget forces 1..9962. These are exact order statistics of the radius-one band primes and a factor divisibility bound.
