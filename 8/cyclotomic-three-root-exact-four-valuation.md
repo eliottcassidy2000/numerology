@@ -1,0 +1,3 @@
+# Eight and four: cyclotomic tournament valuation
+
+At n=3²-1=8 the cube-root ascent polynomial of every tournament has uniformizer valuation 4, i.e. integer value up to unit divisible by 9 and not 27. This is forced by the unique maximal base-three digit sum 22_3=8, not a special orientation. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/28baba49dda39d86d3989daa95c2a6d7c1960251). Contrast the independently archived 8-site binary cut rank law: [even Fibonacci cut clock](https://github.com/eliottcassidy2000/math/blob/ad1a1c123151c859661ce74c129a3d1297832558/research/rule30-fibonacci-cut-register-exact-even-clock-lift.md). Numerical coincidence alone is not an implication.
