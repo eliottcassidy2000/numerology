@@ -1,0 +1,2 @@
+# The literal mod120 Platonic register
+The coordinate splitting conditions sqrt2,sqrt5 give density 1/4 among primes, with cube scalar body diagonal sqrt3 added give density 1/8, residues 1,49,71,119 modulo120. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d47d0c17f871dde61d523ad656cbbcd1f1f4394e). This is not a group order identity.
