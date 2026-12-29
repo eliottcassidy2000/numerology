@@ -1,0 +1,3 @@
+# 371 = 243+128 = 7·53
+
+[Composite uniform switch bank](https://github.com/eliottcassidy2000/each-problem/commit/a0141d05b313c7c365e1236f279559b97c8e701e): S=243/128≡−1 mod371, so binary sums of consecutive powers span an interval with exactly K+1 residues until wrapping. 370 slots necessary and sufficient; largest among tested moduli ≤1000. This is a literal clock identity, not a universal linear bound.
