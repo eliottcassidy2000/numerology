@@ -1,0 +1,1 @@
+An individual arc reversal has universal Taylor order at least two at x=1, sharp at n≥3; the leading squared energy is 2(n−2)((n−2)!)². A mixed perfect matching over all even-order vertices gives zero identically. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a2587a9777246a0e2f3ccde1f3eecf8e56ae01e7).
