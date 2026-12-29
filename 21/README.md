@@ -133,3 +133,11 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - [Collatz partner-fiber replay](https://github.com/eliottcassidy2000/each-problem/commit/9dd3b405f237573a31e2718d94022fca0f5ed45d) gives at h=21 a fiber N=1048609 with odd counts {3,4,11,12}, and 458606 distinct numerator fibers. The two disjoint adjacent count pairs come from the EE/EO collision at the formal root -1.
 - [Unrelated S706 cyclotomic archive](https://github.com/eliottcassidy2000/math/commit/80b90241a972656d608f8bfb70c03f4e55b38543): the LRC modulus at index 11 is 21=2·11−1; the cyclotomic field has degree 12 and 42 roots of unity, with antipodal-orbit count and density quantum 21.
 - Exact structural analogy: a free two-element switch produces paired data before a quotient read. The respective counts are a finite word depth and a cyclic orbit size, so no arithmetic implication between the two problems follows.
+
+## 21 — matching-subdivision trees versus cubic companion trace
+
+**Shared numeral only.** In the regular matching-subdivision/root ladder at m=2, the tree count is 21, from (2m−1)[(m−1)(3m+1)]^(m−1). [Peer proof](https://github.com/eliottcassidy2000/each-problem/commit/463a1c6f038273c282b219cbb9a5bbef37a089f9) · [Slack occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1798524241564009).
+
+**Independent historical occurrence:** The fifth power trace of the tribonacci companion with characteristic polynomial x³−x²−x−1 is p₅=21=p₂p₃=3·7, by the Newton recurrence. [Pinned historical reflection](https://github.com/eliottcassidy2000/math/blob/ffb0a805fb165186603eae4798a93fa2cf791740/07-reflections/riemann-zeta-tournament.md). This indexes only the arithmetic trace identity, not the reflection's speculative Hamilton or zeta implications. No equivalence with the tree count is asserted.
+
+<!-- provenance: slack-equation:1798524241.564009#21 -->
