@@ -1,0 +1,2 @@
+# −1/12 and the two adjacent rungs
+At D=k(n−1)+1, 12s(k,D)=(n−1−k)(D−1)/D. The k=n−1 rung gives zero exactly (order four); k=n gives the negative approach to −1/12 (order six). Both geometric margins are positive. Thus the signed anomaly vanishes at the square rung without the physical safety margin vanishing. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/4c86ef84d02eb61358f7f895e8416542a39c1485).
