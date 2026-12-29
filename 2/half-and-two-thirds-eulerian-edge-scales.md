@@ -1,0 +1,3 @@
+# Half and two-thirds at the same polynomial edge
+
+The first two right-edge roots of the tournament Eulerian master polynomial have distances from 1/2 asymptotic to (1/2)^(f+1) and (2/3)^(f+1), respectively. The adjacent Eulerian coefficients exchange dominance at these scales. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/10f65b1f99c5ec8b7ecde90b8c0f7cac18a16644). The coincidence with inverse Collatz multipliers does not identify the two dynamics.
