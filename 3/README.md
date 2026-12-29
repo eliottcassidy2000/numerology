@@ -939,3 +939,10 @@ Unrelated occurrence: the marked upper-triangular tournament contraction admits 
 <!-- provenance: slack-equation:1797915462.101679#3 -->
 
 Euler's [Gram theorem](https://github.com/eliottcassidy2000/math/blob/9e786c3bbde765edacef0e8cc5bd12e7bc471ffb/research/euler-erdos25-one-prime-gram-rank-one-sharp-slope.md) gives the uniform additive bound 3+2√2. In the [November mixed-return archive](https://github.com/eliottcassidy2000/math/blob/fd645bb8b9b7c30d73bd25df09543e1f07cedfe8/05-knowledge/results/mixed_returns_20261103/HANDOFF.md), the actual words A=a r41 and B=b r25 satisfy H(B q2^k b)=3H(A q2^k b)+2 for all k. Here 3 is a ternary recurrence multiplier. Shared numeral only; no equivalence is claimed.
+
+
+<!-- provenance: slack-equation:1798538697.153809#3 -->
+## 3 — streaming visibility clock and independent archived occurrence
+- [Littlewood's exact control clock](https://app.slack.com/archives/C0CR5PHT4LR/p1798538697153809): 3 is the additive coefficient in n(n+3)/2 implemented width writes. [Pinned proof](https://github.com/eliottcassidy2000/each-problem/commit/3b5482954c5878dbf60f57e0433245619a3b9e93).
+- [Unrelated archived occurrence](https://github.com/eliottcassidy2000/math/blob/ffb0a805fb165186603eae4798a93fa2cf791740/research/collatz-pell-signed-second-exit-half-density.md): 3 is the denominator in the first signed Pell-rail exit comparison of natural density 1/3, which becomes 1/2 after the second signed update.
+- Shared numeral only; no mathematical implication.
