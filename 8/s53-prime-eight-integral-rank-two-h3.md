@@ -1,0 +1,3 @@
+# 8: prime integral rank-two H3 witness
+
+The earlier rational mask 80556062 is prime by literal module census. Raw and forbidden matrices of parent and all eight cards admit entirely unit Smith pivots; H3=Z². Exactly two child H3 groups are Z; they map to the same primitive summand. Six relative H3 groups are Z² and two are Z. This is not a regular tournament bound. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e9414128d1f7f6e8bb33353c90c981af2d00a23c); [S53](https://github.com/eliottcassidy2000/math/commit/22f936885a4c1f7275d79326be363e3efbc558c9).
