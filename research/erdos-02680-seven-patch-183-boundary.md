@@ -1,0 +1,3 @@
+# The arithmetic of 14/183 and seven patches
+
+At h=14/183, p=28/183, the sharp reduced ratio 1:12 gives pair overlap p/12=7/549. Seven single charges minus six pair credits leave 1/183 exactly. The sufficient gcd threshold rounds 179.8324225865 to 180 times the interval-count/length ratio. The identities are derived from rational Bernoulli differences, not shared decimal digits. [31 exact pairs and the all-height bound](https://github.com/eliottcassidy2000/each-problem/commit/253a9e2d721792a613792307f28635a5a5061c04).
