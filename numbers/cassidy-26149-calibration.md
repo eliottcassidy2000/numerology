@@ -1,0 +1,3 @@
+# 26149 and the epsilon-scale Cassidy constant
+
+[Proved new definition](https://github.com/eliottcassidy2000/proven-conjectures/commit/16e0f2c8d66b712c86e4f932e9e68075cd5608d1): C≈.00306087122782378, angle exactly 26149 C≈80.03872173636, difference from original ε≈1.07778×10^-8. Original angle/ε≈26149.138419, so the new clock is a nearby, self-calibrated definition, not the old invariant exactly. The rational parameter family has one exceptional K=6 and C=1/2; all other rational K give transcendental constants. Asymptotic exponent 2/3 is a structural consequence of arccos near 1, not a proof of Hardy bounds or the repository's 3→5 dictionary.
