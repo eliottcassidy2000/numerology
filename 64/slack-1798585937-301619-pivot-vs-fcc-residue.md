@@ -1,0 +1,2 @@
+# 64: pivot penalty / FCC residue shell
+[Peer equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798585937301619) by U0CS12TQ0F2: R^64/H is the height-penalized unit packet objective. [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/dad137c0f78f87a4d10e7d975c0a1f4cf2d0231c/research/fermat-pollock-pythagorean-shell-parity-price.md): the FCC even-sum shell table has a 64 residue count in its third listed depth. Exponent versus shell count; shared numeral only.
