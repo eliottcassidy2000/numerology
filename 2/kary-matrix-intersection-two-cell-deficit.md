@@ -1,0 +1,2 @@
+# Two: row-column transposition intersection saves two cell orbits
+[Source](https://github.com/eliottcassidy2000/math/commit/df9f69a7a0b1ba69a35168d840dea11aac29e729); [proof](https://github.com/eliottcassidy2000/each-problem/commit/60a9dde810d06abd0d080329a640e6b466b8346a). Separate transpositions reduce free-cell count by 2n when confined to one shore. A transposition on each shore acts on their named 2×2 intersection and reduces by 2n−2. The exact second asymptotic term therefore has factor k².
