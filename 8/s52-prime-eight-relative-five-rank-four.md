@@ -1,0 +1,3 @@
+# 8, 5, 4: prime strong relative rank counterexample
+
+Eight vertices: Paley7 and apex beating only 0. Marked apex deletion yields H4 dimension6, parent dimension2 and inclusion rank2, so relative H5 dimension4 over Q and F2 in the distinct-vertex convention. This is an exact marked rank calculation, not the absolute H5 rank. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/55a7db72b9493657c713ca4f3c136fe8e230b6cb); [historical S52](https://github.com/eliottcassidy2000/math/commit/f22f76c31092bfbf790d177a1c96917ef4ba75c6).
