@@ -1,0 +1,2 @@
+# Last-hole exception at order eight
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/60f397eedb9d8a96517780483d212ef24be2bab1/lonely-runner/erdos-named-02620-klein-s42-last-hole-all-height-reduction.md). In the last-hole family {1,...,n−3,x,y}, all 172,673 candidates inside a proved all-height fence were checked for n=5..30; only n=8, x=7,y=24 beats its construction threshold (M=4/29). At n=14 the cap on x is 301, on y 6585; all 3,470 covering pairs excluded. These are exact named bounds, not unrestricted LRC.
