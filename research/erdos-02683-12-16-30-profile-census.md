@@ -1,0 +1,3 @@
+# 12, 16, 30 as shift moduli
+
+For k=15,16,17 moving speeds the nine modulus/profile banks have 823814 gcd-primitive profiles; all-divisor shifts exclude 4901 more profiles than prime-only shifts. At k=17,G=30 the exact gain is 1176. These are counts of a sufficient conditional lower-case criterion, not complete prime gates. [Exact replay](https://github.com/eliottcassidy2000/each-problem/commit/6a6aed17053a3d834dc71b4b98c902b26b48321e).
