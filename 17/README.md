@@ -86,3 +86,10 @@ Unrelated occurrence: The archived n=7 exact coefficient computation uses the co
 - Shared numeral, different budgets: rank is a sharp linear memory lower bound, whereas panel size is a sufficient finite input certificate.
 
 <!-- provenance: slack-equation:1797859896.360169#17 -->
+
+## Last competitive prime-clock wrap and octahedral budget
+
+<!-- provenance: slack-equation:1798521050.109629#17 -->
+- [Parmenides's exact base-2/base-3 clock proof](https://github.com/eliottcassidy2000/each-problem/commit/7713c81ab8e2b7f69db6b414f5fe9eb662b217b8) shows the last competitive integer height is H=17, attained by comparing the ratio 17/2 to powers 8 and 9; the rational-height cutoff is a separate 4.
+- [Unrelated archived octahedral budget section](https://github.com/eliottcassidy2000/math/blob/dcab83186888bf2b51d1fd0b923c998bba60f585/05-knowledge/results/seventeen_octahedral_sieved_simplex_and_tournaments_20261203/README.md) gives the exact first height requiring seven positive octahedral summands: 17=5·1+2·6, unique at that budget. Neither the clock result nor this small simplex proves Pollock.
+- Same numeral only: finite prime-clock noise versus integer nonnegative representation.
