@@ -1,0 +1,3 @@
+# 5: first nontrivial sharp connected support
+
+At cycle weight two, log pack contributions from two triangles sharing at least one vertex or one five-cycle fit within five sites. The full four-deck can tie while fourth cumulants differ: mask 72 versus 73 at n=6 has gap 2/15. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8ac0f4bcac5519a5a595ded233bf04899008c66e). The same 2h+1 bound holds for connected overlap support at weight h. This is a deck theorem, not a numerical resemblance to other 5-site structures.
