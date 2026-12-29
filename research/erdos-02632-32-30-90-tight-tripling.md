@@ -1,0 +1,2 @@
+# 32,30,90: a true tight tripling
+Delete 30 from [1,31], insert 90. The least eligible Farey flank B=7, and j(n−q)=6≤7, so M=1/32. Every prescribed multiplier j has infinitely many tight examples via primorial divisibility through 2j−1. This is an actual arithmetic construction, not a numerical echo. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/03f81435870cfb66e4e6dcc7a3bcb08922785ae6/lonely-runner/erdos-named-02632-klein-s54-all-top-half-patch-law.md).
