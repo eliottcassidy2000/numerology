@@ -1,0 +1,2 @@
+# Twenty-four and the three adjacent phases
+For the canonical rung matrix, eta phase is exp(2πi(k−n−2)/24). The k=n,n−1,n−2 phases have orders 12,8,6, respectively. The 24-state register is a modular cancellation, not a proof of matching platonic or runner geometry. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/57b1289c85dc1900863b0f42d78ad11ba6b81988).
