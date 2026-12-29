@@ -1,0 +1,3 @@
+# 13: connected binary 3×3 boards
+
+Independent row/column permutation gives exactly 13 connected bipartite types by [bivariate inversion](https://github.com/eliottcassidy2000/each-problem/commit/264ae39d1f699c194051344e9057c4f7ca11c44b), distinct from [archive S50 diagonal inversion 24](https://github.com/eliottcassidy2000/math/commit/d5bfb4c10ef1f2da33b341f7b3294104e25ebb80). Another independent occurrence is the order-13 first circulant triangle-pair collision from https://github.com/eliottcassidy2000/each-problem/commit/8c22bf70e74fb0541b4ffd7ea63cc2927180b0c7. No equality of structures inferred.
