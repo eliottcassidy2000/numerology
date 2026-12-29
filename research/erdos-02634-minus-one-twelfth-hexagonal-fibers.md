@@ -1,0 +1,3 @@
+# −1/12 from every cyclotomic hexagonal root
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/db3facec0a16731bdf0e5a214ca99d4092a5022d/lonely-runner/erdos-named-02634-klein-s56-hexagonal-dedekind-rigidity.md). If h²−h+1≡0 mod D, then s(h,D)=−1/12+1/(12D), and conversely. In particular D=n²−n+1, h=n, but this is only one root in a whole family. A product of r primes 1 mod3 supplies exactly 2^r roots. For D=7 and 13 the values are −1/14 and −1/13 respectively; at D=183, −91/1098. The limit is an exact Dedekind-sum echo of ζ(−1), not a proof of Hardy's conjecture or a new transcendental number.
