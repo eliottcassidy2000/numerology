@@ -1,0 +1,3 @@
+# 90 → 60 → 50
+
+At n=14, the 90 formal triangular residue pairs reduce to 60 primitive and then 50 actual first-band witnesses. The first fixed-radius coefficients of n²/π² are 3,3,5,13/2,77/10,97/10; no assumption of independent phases. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/fda288f1c2455c04626e8fd237e5bcae8d2f71d0/lonely-runner/erdos-named-02663-mac-mini-s58-primitive-witness-area-hierarchy.md).
