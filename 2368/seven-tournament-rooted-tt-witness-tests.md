@@ -1,0 +1,3 @@
+# 2368 rooted rank-criticality witnesses
+
+592 normalized seven-site boards × four outside roots yields 2368 tests, 1984 sole grounds and 384 bridges. [Integral criterion and census](https://github.com/eliottcassidy2000/each-problem/commit/94fb35fdf8a35a71ad86cdba844759a5f9c7e9fe); [S51b source](https://github.com/eliottcassidy2000/math/commit/bcbdbf95fe64e6974093414dfa7971f7b714932e). The exact count is not an arbitrary integer association.
