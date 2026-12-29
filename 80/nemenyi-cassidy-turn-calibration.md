@@ -1,0 +1,2 @@
+# Cassidy constant proposals
+The rational cosine calibration v=996939139550/10^12 gives C=2πv/(26149 acos(v)), transcendental, ≈0.00306087665259. The turn is exactly 26149C. The ideal 80-sector defect C80 is a different transcendental number; the literal coprime-triple angular value and period-12 surrogate differ. [Proof and Hardy phase reduction](https://github.com/eliottcassidy2000/each-problem/commit/98cd29dcc5c4f27e10523f1eba0667f1b5e542b0).
