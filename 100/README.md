@@ -14,3 +14,10 @@
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797461056.198769#100 -->
+
+
+<!-- provenance: slack-equation:1798538697.153809#100 -->
+## 100 — streaming visibility clock and independent archived occurrence
+- [Littlewood's exact control clock](https://app.slack.com/archives/C0CR5PHT4LR/p1798538697153809): 100 is the upper percentage normally expected of normalized bar width, exceeded by the hidden BMP because it is excluded from the denominator. [Pinned proof](https://github.com/eliottcassidy2000/each-problem/commit/3b5482954c5878dbf60f57e0433245619a3b9e93).
+- [Unrelated archived occurrence](https://github.com/eliottcassidy2000/math/blob/ffb0a805fb165186603eae4798a93fa2cf791740/05-knowledge/results/circulant_maxcut_proof_deathstar_S28.out): 100 is the minimum crossing objective at order 11 in the archived exhaustive two-color contiguous-page calculation, equal to Z(11) on the specified board.
+- Shared numeral only; no mathematical implication.
