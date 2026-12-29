@@ -1,0 +1,2 @@
+# Six: two DT-defective tournament types
+[Historical source](https://github.com/eliottcassidy2000/math/commit/ca78083c7b478f04d4b531f86461d0046b01fa48); [proof](https://github.com/eliottcassidy2000/each-problem/commit/00e2d8f2c860e0cf84680042fe6383a27977ff46). Among six-tournaments the DT-defect census contains two classes, labeled orbit sizes 720 and 240, deficits 1 and 2. Three-path corrections fill both, while a lone cancellation pair cannot. All 56 representatives have unit-pivot full ranks.
