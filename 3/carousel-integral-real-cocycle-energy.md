@@ -1,0 +1,2 @@
+# Three: exact winding energy ratio
+[Historical source](https://github.com/eliottcassidy2000/math/commit/9a4e45cb39478e7edfcdc07a2e641d65d1aaa7df); [proof](https://github.com/eliottcassidy2000/each-problem/commit/ffa71ad11e83eff439746e95979edf55ba87881c). On the cyclic interval tournament 2m+1, real quadratic minimum is m(m+1)/6 and integral minimum m(m+1)/2; ratio three for every m. A structural integrality gap, not an approximation to a transcendental constant.
