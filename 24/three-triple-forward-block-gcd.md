@@ -1,0 +1,1 @@
+For a forward-position mask with three vertex blocks of size3, the nonzero cycle-pack columns are 120,24,48, and the exact optimal universal modulus is gcd=24. This is a sharp integral congruence, not just its 2-adic valuation. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b2b98755df037ddb8676d858e6c97a3500df41c4).
