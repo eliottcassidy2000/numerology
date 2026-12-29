@@ -1,0 +1,3 @@
+# Quarter: coupled and independent triangle clocks
+
+Two marked cyclic triangles under simultaneous rotation have three cross-orbit bits. Separate rotations are possible only for the two constant bit patterns out of eight, hence one quarter. The remaining three quarters are coupled. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/fc0f9fd65881527daf7ca3ba99cccf15c38c39bf). This is a literal loss of two bits rather than a shared occurrence of four.
