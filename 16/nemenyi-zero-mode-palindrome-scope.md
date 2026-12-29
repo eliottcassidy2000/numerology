@@ -1,0 +1,2 @@
+# The n=5 palindrome 3,5,5,3
+The archived zero projection reflects Walsh degree and converse parity, not the missing integer 7. Zero space exists when n≡0,1 mod4; its converse parity is n modulo8. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/05df673a9c35cacade3c830e575d140d75289e2a).
