@@ -1,0 +1,2 @@
+# Nine: Hamilton query gap denominator
+[Source](https://github.com/eliottcassidy2000/math/commit/73ef48638286e61cd4771edd1f97a9946befc708); [proof](https://github.com/eliottcassidy2000/each-problem/commit/ae7c60c00c1121bad72adcfd6d1bb544f563a89c). Reversing a cross-block edge creates a triangle meeting at most two C3 blocks, costing at most 3² in the original product; positive new packings give relative gain at least 2/9. The disjoint relative-error intervals yield 1/10 threshold. These are concrete ratios, not numerical analogies.
