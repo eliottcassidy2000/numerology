@@ -1,0 +1,1 @@
+The archived K6-minus-two-edges route to 21 forces six odd cycles at order six, hence four triangles and two 5-cycles. The four minimum-triangle strong types have H=15 or17. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/cd17a6c833643f8031e707ecace02753fa9387c7).
