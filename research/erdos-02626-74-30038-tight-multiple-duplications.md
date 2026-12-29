@@ -1,0 +1,3 @@
+# Multiple tight omissions: 74 and 30038
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/5757f9f6793ba1725ff11df708fd2ba697e0bac6). N=74, holes 72,70 (offsets 2,4), doubles 144,140; exact M=1/74. For N=30038 take offsets 2,8; both omitted residues remain absent and both doubled residues duplicate retained residues. These are explicit examples of true tight sets, and nested primorials yield arbitrarily many distinct duplicated residues. No general classification or least-order claim.
