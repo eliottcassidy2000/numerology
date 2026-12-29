@@ -1,0 +1,1 @@
+At n=8 and H=25, cycle-rich tournaments consist precisely of ordered H=5 four-vertex cores, with 40,320 labelled realizations. The full bank through 39 separates active order from singleton padding. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/2acd742dd688d8fe0f117ae8e10296ce160805eb).
