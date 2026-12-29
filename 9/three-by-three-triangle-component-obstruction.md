@@ -1,0 +1,1 @@
+Two disjoint live cyclic triangles would each demand six opposite-shore contacts, twelve in a nine-edge 3×3 bank. This is the integral H1 rank-one fence. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/9476c795b62b5c06d26c81f50ca6590fc5992b74).
