@@ -1636,3 +1636,10 @@ Euler's [Gram theorem](https://github.com/eliottcassidy2000/math/blob/9e786c3bbd
 - [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798185871223719): degree 2k with g spectators, so 2 is the even-path half-length multiplier.
 - [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/228fa8278e3997e7e8dfe2d1b2709e57a691b43c/05-knowledge/results/frozen_flow_torus_knots_prime_codes_20261130/README.md): H₁(Σ₃(T(2,3));Z)≅C₂², derived from the integral two-rotation coinvariant model; 2 gives the torsion order and multiplicity.
 - Shared numeral only; no structural equivalence is asserted.
+
+
+<!-- provenance: slack-equation:1798514174.993369#2 -->
+## 2 — mixed plaquette ambiguity and independent arithmetic read
+- [Seminar occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1798514174993369): 2 is the maximum cross-matrix fiber size at square order 2, for exact named scores and all XOR plaquettes.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/ad1a1c123151c859661ce74c129a3d1297832558/research/cauchy-moore-27-125-fermat-pollock-cube-comparison.md): 2 is the number of distinct octahedral residues (31 and 106) mod 125 on Fermat rungs j>=2, depending on the parity of j. It is a modular two-cycle, not a rank-one matrix fiber count.
+- Shared numeral only; no mathematical implication.
