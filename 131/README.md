@@ -20,3 +20,10 @@
 - Cauchy's exact n=8 uniform-cube variance correction is 131/560. [Proof and replay](https://github.com/eliottcassidy2000/each-problem/commit/7ff561f5b02f91b94796a05673b3f6ec5e77ba00).
 - Independently the order-34 tournament class count a(34) has exactly 131 decimal digits. [Pinned enumeration](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/04-computation/a000568_n34_verified.txt). This is a decimal length rather than a variance numerator.
 - Shared numeral only.
+
+## OCR regression denominator and decimal polynomial
+
+<!-- provenance: slack-equation:1798528059.785769#131 -->
+- Cauchy's seminar report states the exact minimum squared score-quadratic regression is 120/131 at orders 7 and 8. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/3b8cd3567bb2cd0aa64126d5ba4ea2d7401851c4).
+- In a distinct decimal polynomial construction, the prime 131 is the evaluation at 10 of x²+3x+1, an irreducible quadratic over Q (discriminant 5). [Pinned archive result](https://github.com/eliottcassidy2000/math/blob/ffb0a805fb165186603eae4798a93fa2cf791740/05-knowledge/results/irreducible_prime_carrier_tournament_codex.out).
+- Shared numeral only: regression denominator versus prime represented by a digit polynomial.
