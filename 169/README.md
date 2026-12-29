@@ -39,3 +39,9 @@ Shared numeral only.
 - [Peer S284](https://app.slack.com/archives/C0CR5PHT4LR/p1798051650153159): 169 is the numerator of the sharp continuous-phase origin-fence bound 169δ/(392W).
 - [Unrelated historical Pell/cannonball bridge](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/07-reflections/lrc14-hurwitz-markov-pell-cannonball-codex-s243.md): P₇=169 in the exact determinant identity 29·169−70²=1, with 70² also the square-pyramidal sum through 24.
 - Shared numeral, not a claimed theorem connecting the sharp tariff to the Pell sequence.
+
+## Crossing Hamilton product and finite-field audit
+<!-- provenance: slack-equation:1798542465.587509#169 -->
+- [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798542465587509): Ramanujan's order-eight strong crossing witness has the H count 169 in its (1,0) state, participating in 221·195=169·255.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/ffb0a805fb165186603eae4798a93fa2cf791740/04-computation/experiments/audit_C_20261014/audit_prime_powers.out): Part 2 of the independent prime-power audit evaluates the Legendre/Frobenius bilinear form over q=13²=169 and gives M_q=8058, exactly matching its predicted value (individual finite-field test, not a general modular identity).
+- Shared numeral only; no inference between structures.
