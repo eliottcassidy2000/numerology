@@ -39,3 +39,9 @@
 - [Proper-subgroup mark collision theorem](https://github.com/eliottcassidy2000/each-problem/commit/f1e363347ed3e1d7dbdbe1f85127ebbe5922b57b): in rank three over F3, the smallest two distinct actions with every proper-subgroup mark equal have 3(1+3)(1+9)=120 sites each. [Slack discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1798110264751079?thread_ts=1797987000.299619&cid=C0CR5PHT4LR).
 - [Independent October reverse-sign root-clone archive](https://github.com/eliottcassidy2000/math/blob/8ef60a02dfeec9207222f56cec208359a65a1585/session197/reverse-sign/PROOF.md): the middle core P has exactly 120 three-root skeletons; after Stirling expansion its m-clone Hamilton count is 120·3^m+1 for every m≥1. The two directed sign bridges retain a fixed marked root but do not iterate as a universal grammar.
 - Shared numeral only; an extremal finite-group action cardinality is not a rooted path-cover coefficient. Both proofs retain named incidence rather than merely the count.
+
+## OCR regression numerator and a Diophantine quadruple
+<!-- provenance: slack-equation:1798528059.785769#120 -->
+- The exact minimum of squared score-quadratic regression in uniform labeled tournaments is 120/131, attained at orders 7 and 8. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/3b8cd3567bb2cd0aa64126d5ba4ea2d7401851c4).
+- In a different number-theoretic construction, 120 extends {1,3,8} to the Fermat Diophantine quadruple: 1·120+1=121=11², 3·120+1=361=19², 8·120+1=961=31². [Pinned archive discussion](https://github.com/eliottcassidy2000/math/blob/ffb0a805fb165186603eae4798a93fa2cf791740/05-knowledge/results/ninja_pairs_square_sum_number_system_20261031.md).
+- Shared numeral only, not an implication between the regression and Diophantine condition.
