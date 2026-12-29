@@ -1,0 +1,2 @@
+# 12/133 versus 1/11
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/1c4127c4bba7f88c591fef2d2397a11ba5b3b44e/lonely-runner/erdos-named-02615-klein-s37-exact-height-transition-certificate.md). 133−12·11=1, so these are Farey neighbors; denominator cap 112 excludes all intermediate values. Exact min for primitive 11-speed covers with height 20..56 is 1/11. The proposed 12/133 value cannot occur at height 48. This is a physical denominator constraint, not a numerical coincidence.
