@@ -1,0 +1,1 @@
+The equality binom(16,2)=125-5=120=5! is not equivariant under S4 fixing the fifth vertex. At most 96 objects can match equivariantly; [orbit census](https://github.com/eliottcassidy2000/each-problem/commit/aa03b81cbcd5d1f67dd52ea7b12c2ae2fae21ce6). This distinguishes the numerical identity from the geometric symmetry structure.
