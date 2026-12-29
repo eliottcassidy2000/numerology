@@ -1,0 +1,2 @@
+# Four: sharp relative cone witness
+[Historical S42](https://github.com/eliottcassidy2000/math/commit/23f9620b3aae0781335bd04214fe973be17b0d38); [proof](https://github.com/eliottcassidy2000/each-problem/commit/4559c129c01409a3009c0d05386207dd135cb6b1). Four transitive faces through a deleted vertex always suffice to detect a killed primitive H1 class, and a five-vertex board needs all four in that grammar. This is a chordless quadrangle threshold, not a numerical association with unrelated quadrangles.
