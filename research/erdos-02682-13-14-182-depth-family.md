@@ -1,0 +1,3 @@
+# 13, 14, 182 and unbounded denominator
+
+For primes P not dividing 182, the 13 speeds P,2P,...,12P,182 cover all divisors 2..14. Clearance is exactly 1/13 when P−2ceil(P/13)+1>0; the only maximal denominators are 13P, and the count is 12(P−2ceil(P/13)+1). Difference from 14/183 is exactly 1/2379. Here 182 supplies both named missing divisor obligations, not merely a numerical echo. [Proof and exact lift replay](https://github.com/eliottcassidy2000/each-problem/commit/0ecf9d60cbaf40224c7bc30eeb3d20de5a4bebf8).
