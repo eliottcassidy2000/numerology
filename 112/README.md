@@ -28,3 +28,10 @@ Shared numeral only.
 - Shared numeral only: a depth where uncertainty no longer affects binary cooling is not the size of a lattice intersection.
 
 <!-- provenance: slack-equation:1797797679.998019#112 -->
+
+
+<!-- provenance: slack-equation:1798539579.977029#112 -->
+## 112 — reflected runner phase and unrelated arithmetic occurrence
+- [Euclid's exact maximizing phase comparison](https://app.slack.com/archives/C0CR5PHT4LR/p1798539579977029): c₃(13/14)=112 on the stated GW family; the phase is named rather than averaged. [Pinned proof](https://github.com/eliottcassidy2000/each-problem/commit/fc389febb3d5d28e633f65c8bd95e2d98069ee67).
+- [Independent archive](https://github.com/eliottcassidy2000/math/blob/ffb0a805fb165186603eae4798a93fa2cf791740/research/euler-riesel-critical-two-sign-frontiers.md): 112 is the period of a two-sign prime-guard wheel whose exact minimum total-hole count is 34, in the independent-CRT arbitrary-phase model, not a universal Riesel proof.
+- Shared numeral only; no mathematical implication.
