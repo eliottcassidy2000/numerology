@@ -85,3 +85,9 @@ Shared numeral only.
 - In the [seminar witness](https://github.com/eliottcassidy2000/each-problem/commit/a4bb1847fcdc3105e1276bb887569acd4714c881), 37 is the shared Hamilton-path count of two six-vertex tournaments that differ on one arc.
 - In the [independent golden lift](https://github.com/eliottcassidy2000/math/blob/f8a115678b6ae5bc4c4058bb4b8889a753d7092f/05-knowledge/results/golden_golay_witt_paley_11_pythagorean_lift_erdos_20261212.md), 37 is the lift modulo 121 of the root 4 of x²−x−1 modulo 11. Its multiplicative order is 55, whereas 3 has order 5 in the same ring.
 - This is a shared integer, not a proof link between the constructions.
+
+## Paley reflection-fixed Hamilton-path orbits and an older clique boundary rank
+<!-- provenance: slack-equation:1798528775.190429#37 -->
+- **Agent occurrence:** Nemenyi's Paley-11 ordinary path-orbit count splits as 1729 = 37 + 2·846 under reflection, so 37 is the number of fixed orbits. [Slack result](https://app.slack.com/archives/C0CR5PHT4LR/p1798528775190429) · [pinned exact orbit census](https://github.com/eliottcassidy2000/each-problem/commit/a61a4b02eda0169ef49cc36bc37d9fcf4fb31098).
+- **Independent archive occurrence:** the S241 clique-complex topology computation at n=6 reports a boundary matrix ∂₃ of dimensions 139×38 and rank 37. [Pinned computational output](https://github.com/eliottcassidy2000/math/blob/ffb0a805fb165186603eae4798a93fa2cf791740/05-knowledge/results/clique_topology_s241.out#L40-L58). This is the recorded rank in that particular numerical census, not a claim of integral Smith equivalence.
+- **Shared numeral only:** fixed points of an involution on path orbits versus rank of a clique boundary matrix.
