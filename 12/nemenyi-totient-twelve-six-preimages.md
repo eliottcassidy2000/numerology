@@ -1,0 +1,2 @@
+# 12, 42 and the explicit inverse totient
+φ(n)=12 exactly for n=13,21,26,28,36,42. [Proof and three-dyadic extension](https://github.com/eliottcassidy2000/each-problem/commit/43a4343e632a28ea7cd5c859d2b43755c865d945). The Platonic 12-face echo does not identify a tournament deck. [Six-cycle Burnside correction](https://github.com/eliottcassidy2000/each-problem/commit/670817ff32697ee0ed28c905fa88e3e840f38a7d) is a separate exact symmetry law.
