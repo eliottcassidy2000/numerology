@@ -36,3 +36,11 @@
 - Shared numeral only: a count of squares differs from a certified reverse search length.
 
 <!-- provenance: slack-equation:1797763274.441699#76 -->
+
+
+## Relaxed affine-map repair and a conditional Moore support
+
+<!-- provenance: slack-equation:1798575206.944009#76 -->
+- [Euler's three-affine repair](https://github.com/eliottcassidy2000/each-problem/commit/688322fbba81786ce02822101464d48b4d6df34a) has exact common map (27x+76)/64, with 76 the signed affine intercept on the plus rail.
+- [Unrelated conditional Moore residue](https://github.com/eliottcassidy2000/math/commit/18a5dee96d7bfe8b6ad1ea43e9dd0f43ec0cf6e0): a hypothetical degree-57 Moore graph's weight-76 equality word comprises two shores of 38 vertices. Its mod-nine lift needs twenty new sites. This is conditional on that equality word and graph, not an existence claim.
+- Shared numeral only: an affine intercept versus a conditional graph-support weight.
