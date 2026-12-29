@@ -1,0 +1,2 @@
+# 6: signed triangle projector
+Six permutations of three marked vertices give an alternating projection onto their triangle circulation inside the graph cycle space. It cancels every edge with fewer than two endpoints in the triple, and acts as six on the oriented triangle. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/70bf8ccef220ffb7a21bffe3985503187831c15a), [archive](https://github.com/eliottcassidy2000/math/commit/731b1f75b71ae0d398f06a2d234db88d76788871). This is the S3 sign projector, not merely the count of order-three tournaments.
