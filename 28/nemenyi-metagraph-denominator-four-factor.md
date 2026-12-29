@@ -1,0 +1,2 @@
+# 28 arcs, denominator 14
+At order 8 the cubic root-star Walsh function has eigenvalue 11/14. The denominator is not 7, despite earlier orders agreeing with the odd-core guess. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b20f11e80a846143d66865e12242d6786755b434).
