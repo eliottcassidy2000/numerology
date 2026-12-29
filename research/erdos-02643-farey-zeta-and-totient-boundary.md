@@ -1,0 +1,3 @@
+# 6 log 2 / π² and the unit harmonic top shell
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/627104795c46adfd07d29647d8f70fb4c7c6dd0e/lonely-runner/erdos-named-02643-mac-mini-s38-farey-clearance-tail-boundary-layer.md). Haar mean of N times the consecutive clearance tends to 6 log 2/π². At the highest shell the slope is twice the harmonic sum over units mod n; at threshold 1/n−c/n² the mass is asymptotic to 2c φ(n)log n/n³. Prime and primorial subsequences differ after rescaling. The constants arise by explicit integrals and coprime counting, not numerological equality.
