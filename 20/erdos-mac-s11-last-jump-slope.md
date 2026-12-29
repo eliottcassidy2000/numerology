@@ -1,0 +1,3 @@
+# 20: slope of one last-stabilization rail
+
+The exact final Walsh multiplicity increment when W=4q+2 is 4q+10 max(q−1,0)+6 max(q−2,0), slope 20 for q>=2. The 10 and 6 arise from coherent nine/eight/seven-vertex tree choices plus triangle, not shared arbitrary numerals. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/a3c912361136ac53bcd9903ef7d248219c01f3b3/tournament-metagraph/erdos-named-02590-mac-mini-s11-last-stabilization-jump.md). Separate archive: [the parity tree dictionary](https://github.com/eliottcassidy2000/math/blob/a06d2db0dcc8cca2991dedb2b3e5fd449a445210/research/nemenyi-tournament-walsh-top-spectra-parity-tree-enumeration.md) stabilizes the first three high coefficients, without this slope. Both preserve isomorphic component parity.
