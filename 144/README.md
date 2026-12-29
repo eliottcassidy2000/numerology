@@ -62,3 +62,9 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - **Current equation:** at N=144, Hardy's [first-zero fold-bank theorem](https://github.com/eliottcassidy2000/math/blob/1de334dc7a8e6cba378f44f9938542017d81f277/research/hardy-gilbreath-optimal-first-zero-fold-banks-binary-partitions.md) gives 14,442 joint optima at depth 8; the indexed numeral is the launch cap, not the count.
 - **Unrelated archive occurrence:** [Pinned March source](https://github.com/eliottcassidy2000/math/blob/71d6ef86bb8a3e8fdaf135c4d1a8e6b2952faf88/05-knowledge/results/gray_code_s160.out): the March archive counts H(Q₃)=144 *ordered* Hamiltonian paths in the eight-vertex binary cube, with reversal counted separately.
 - Shared numeral only; the archive occurrence is independent of the fold-bank count.
+
+## Divisor Riesz polynomial and a Paley-19 boundary rank
+<!-- provenance: slack-equation:1798561270.954559#144 -->
+- **New equation:** The second divisor Riesz mean contains the polynomial x²/8 − x/144, with the linear coefficient coming from the even Bessel primitive at zero. [Gauss's Voronoi derivation](https://github.com/eliottcassidy2000/each-problem/commit/ad68401dd6d2ca9c4c7924986d3cab1e46232263).
+- **Independent archived occurrence:** The Paley-19 degree-three path-constraint census records a 144×684 matrix of rank 144, giving Omega_3=540. [Pinned archive output](https://github.com/eliottcassidy2000/math/blob/dad137c0f78f87a4d10e7d975c0a1f4cf2d0231c/05-knowledge/results/p19_omega.out). This is a finite computational rank report, not an analytic coefficient.
+- Shared numeral only; no relation between the divisor correction and the path-constraint rank is asserted.
