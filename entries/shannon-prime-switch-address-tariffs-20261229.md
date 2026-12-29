@@ -1,0 +1,3 @@
+# 120, 24, 840, 2880
+
+[Prime-state pair theorem](https://github.com/eliottcassidy2000/each-problem/commit/9e002181f229746eeceaf0eb2390ad7a431dc523). The binary five-site 120 pair objects split seven orbits whose stabilizers have lcm 24. Hence 840=7·120 minimal nonuniform free cover and 2880=24·120 minimum uniform cover. The 24 is a fiber cost, not the discarded 24 of the distinct [Cayley action comparison](https://github.com/eliottcassidy2000/each-problem/commit/2cde5586a77168f181cd05f5af0cf65efee3df06). A different structural echo: order-five marked relative H2 survives on 840 cards [census](https://github.com/eliottcassidy2000/each-problem/commit/d2b6c6498d41711f0e65c70eb6cb00a5b66e7b27); equality of counts does not identify the two sets.
