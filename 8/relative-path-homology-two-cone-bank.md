@@ -1,0 +1,2 @@
+# Eight: two legal cones
+[Historical source](https://github.com/eliottcassidy2000/math/commit/52e525137cb5a0c9f2a9652979444674dec77228); [proof](https://github.com/eliottcassidy2000/each-problem/commit/a835ac32d22679d3936c3993c40e97887af9976f). Chordless legal cycles use ≤4 faces. Since their connecting readings are 0 or ±1, at most two cones generate each kernel element in a generating bank (not every kernel element individually). The number eight bounds signed relative supports of absolute lifts, not their full absolute supports.
