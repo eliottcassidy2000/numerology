@@ -1,0 +1,1 @@
+The rank-two escape condition in a near-regular tournament is S²1=−1. It is equivalent to both intrinsic score shores being regular, attained precisely at odd half-order, and gives Perron minimum (n+sqrt(n²−4)−2)/4 in that class. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e4696d8fcfb8400ab8a1936dc883c15cd011731c).
