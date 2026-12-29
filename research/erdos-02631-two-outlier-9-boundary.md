@@ -1,0 +1,2 @@
+# 9 precludes two-fiber collapse
+For primitive d[1,b−1] plus two outliers not divisible by d, b≥9 forces M=1/b. If a divisible outlier extends the AP, M≥1/(b+1). 174,581 exact lifted-grid controls. The q=2 double-outage is ruled out by the unit numerator, not just parity. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/003a80a03ff341d8950ccdc67eb2e81e05fc8ef3/lonely-runner/erdos-named-02631-klein-s53-dilated-two-outlier-exact.md).
