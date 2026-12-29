@@ -1,0 +1,2 @@
+# 8, 42, 240 from one marked rung
+The square rung of the LRC-margin Dedekind identity has a matching observer exactly when (n−1)²−2m²=−1. Thus n=8,42,240,1394,...; at n=8 there are 4 observers, n=42 has 28, n=240 has 156. The counts are φ(m) and the observations are a=1+2mc mod 2m². This is a number-theoretic identity, not a claim of actual LRC extremality. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/afde48fc0d5012c2be2ffa84fac85bd867c78468).
