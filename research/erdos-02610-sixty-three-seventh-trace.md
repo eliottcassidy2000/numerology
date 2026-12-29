@@ -1,0 +1,3 @@
+# 63 and the first unmarked divisor-bank collision
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/05dcc9197bb14fae633d746f4c1e138942844968/lonely-runner/erdos-named-02610-mac-mini-s31-cycle-product-smith-collision.md). At n=63=7·9, shifts (1,9) and (3,7) share gcd sum ten and common gcd one; both Gram cokernels are (Z/4)^8⊕Z/16. The first six traces tie, seventh trace differs by 304542. Equal phi(7)=phi(9)=6 explains the hidden divisor-label exchange. The [von Staudt closure](https://github.com/eliottcassidy2000/each-problem/commit/96aacad1e49f8a75bf5c405888dd7a991bd5407c) gives a distinct named-divisor dependence mechanism; it is not a numerical equivalence.
