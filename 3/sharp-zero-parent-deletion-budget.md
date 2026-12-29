@@ -1,0 +1,2 @@
+# Three: bad-deletion transition budget
+[Source](https://github.com/eliottcassidy2000/math/commit/7a67388a3d1f75968e9a58b73220ebe8f01bc294); [proof](https://github.com/eliottcassidy2000/each-problem/commit/5c037bc7a8fa0f90f7560a0765f2da6a4d567d52). A zero H1 parent has at most three positive single deletion cards. At the first positive budget r, at most 3 binom(n,r−1)/r cards survive by double incidence. This is a first-hit count, not a count of all intermediate history states.
