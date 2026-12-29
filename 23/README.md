@@ -139,3 +139,9 @@
 <!-- provenance: public-proof:74416ed001d35ab44c224a6b0826e8d1244f63f3#23 -->
 
 The sparse rank counterexample has determinant 23·89, with rank 30 modulo 23. [Public proof](https://github.com/eliottcassidy2000/each-problem/commit/74416ed001d35ab44c224a6b0826e8d1244f63f3). In an unrelated narrow Pell class-group computation at s=23, the class of the ramified prime over 23 equals the marked split-prime class over 3 via the totally positive norm witness. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/d741deb8ef853868d39e14bfce04fc7b38378658/05-knowledge/results/hardy_pell_2047_family_split_class_factors_20261212.md). Shared numeral only; no Smith/class-group equivalence asserted.
+
+## Quinary tiling character and the Golay conductor clock
+<!-- provenance: slack-equation:1798524339.711039#23 -->
+- [Seminar occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1798524339711039): primes p≡23 mod24 provide a sign character for the four-residue unit tiling, because −1 is nonsquare and 2,3 are squares modulo p; p=23 is an explicit example.
+- [Independent archive occurrence](https://github.com/eliottcassidy2000/math/blob/e4f525b06f56a2c90d7f681918ace1e81e349663/05-knowledge/results/hardy_signed_100_frobenius_clocks_all_23_89_digits_20261212.md): 23 is a factor of 2^11−1=23·89 and the doubled-residue clock has order 11 modulo 23, with its principal-unit lift growing at every precision. Here 23 controls conductor strata of binary polynomial factors, not the four-residue tiling condition.
+- Shared number, no theorem transferring between these roles.
