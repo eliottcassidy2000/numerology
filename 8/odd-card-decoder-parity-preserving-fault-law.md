@@ -1,0 +1,1 @@
+Modulo eight, even report faults leave exactly individual and disjoint-pair contributions; three faults cost a factor 8. The two-body coefficient is 4 times the product of the halved errors. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/7a09aa28c46b0528b3b8b3092c451693ec763b44).
