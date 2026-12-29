@@ -1,0 +1,3 @@
+# 16 kernel generators in the regular zero-inclusion card
+
+[Exact regular H3 zero map](https://github.com/eliottcassidy2000/each-problem/commit/54848a11bef3611c49fed6eb1960c18c9cd33d7d): 123 allowed degree-three paths minus raw rank107 gives 16 kernel coordinates; all reduce into the parent's raw degree-four span despite the rank-one absolute groups. [S51d historical hidden cycle control](https://github.com/eliottcassidy2000/math/commit/bb20cadff37ffcf466508ee2c082514169c63b05) reads a different degree. No implication from matching numerical dimensions.
