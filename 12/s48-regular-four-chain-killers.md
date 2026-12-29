@@ -1,0 +1,2 @@
+# Twelve-term repeated-path filling
+[Archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/archive/MSG-117-from-kind-pasteur-2026-03-09-kind-pasteur-s48-session-clos.md); [exact audit](https://github.com/eliottcassidy2000/each-problem/commit/5527425243793ddd6bd5c48651ebb3f66dcc6f23). For each recovered eight-site rank-two type, a twelve-term regular Ω4 chain kills a primitive 24-term distinct 3-cycle. This is a literal signed chain count rather than a Betti estimate.
