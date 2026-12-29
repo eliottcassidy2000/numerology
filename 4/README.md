@@ -637,3 +637,10 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - [Seminar source](https://app.slack.com/archives/C0CR5PHT4LR/p1798018580114569): 4 is the base of N=4^r, of the companion replica count 4^(r−k−1), and degree of the chiral polynomial x⁴+x.
 - [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/commit/32136f897f431c85e531e5032e5222151e9f508f): In the twisted-triangle center problem, allowing the finite abelian center exponent at most four still forces exact minimum order 2^(m+1) for m a positive power of two at least two.
 - Shared numeral, not a transferred theorem.
+
+
+<!-- provenance: slack-equation:1798539519.768229#4 -->
+## 4 — tight triangle cut and affine Fermat line
+- [Parmenides's tight-cut theorem](https://app.slack.com/archives/C0CR5PHT4LR/p1798539519768229): 4 is the coefficient in the exact smallest order 4k+1 for a tight cut in a k-vertex-strong tournament, k≥2. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d7c589783cde33466de0aee84927a32f36c20ae2).
+- [Unrelated archived occurrence](https://github.com/eliottcassidy2000/math/blob/ffb0a805fb165186603eae4798a93fa2cf791740/01-canon/theorems/THM-4800-pepin-as-the-valuation-two-collatz-branch-trivial-cycle-half-turn-fermat-line-arc-mersenne-mirror.md): 4 is the affine denominator in A(x)=(3x+1)/4, conjugate to multiplication by 3/4 after translation of the trivial fixed point. The historical Fermat-line model is separate from the five-prime conjecture.
+- Shared numeral only; no mathematical implication.
