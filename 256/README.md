@@ -33,3 +33,8 @@ The cyclotomic seam replay computes ideal Smith exponents in a quotient modulo 2
 - In the [byte-aligned run-code cutoff](https://app.slack.com/archives/C0CR5PHT4LR/p1798531387982549), 256 is both the grayscale alphabet cardinality and the first infeasible scan width under the three simultaneous code-length promises.
 - The [unrelated Pell square-observer archive](https://github.com/eliottcassidy2000/math/blob/ffb0a805fb165186603eae4798a93fa2cf791740/research/collatz-pell-square-observer-eightfold-dyadic-period-loss.md) uses 256 as an actual residue precision: starting (1,0), the full period is 128, the squared x-stream period 16, squared y-stream period 32.
 - Shared numeral only; alphabet capacity and Pell residue modulus are different arithmetic regimes.
+
+## Radial charge tail cutoff (Dec 29)
+
+- [Pass 614](https://github.com/eliottcassidy2000/each-problem/commit/5634eb36bbc59b4b1e529dc795bd511415e7aeaf): for charges a=b=L, all L>=**256** are excluded by the exact Sylvester resultant's Cauchy root radius, after 255 finite checks. [Slack source](https://app.slack.com/archives/C0CR5PHT4LR/p1798558629934779).
+- [Unrelated F6 large-prime degree construction](https://github.com/eliottcassidy2000/math/commit/4e480f622ecc8590551a3e2d613436dc24810632) uses the exact 256-character palette (0,255a,−a) and degree 255(q−1)/256. Here 256 is intrinsic to the character phase, unlike the proof cutoff. Exact 256=2^8=4^4; no implication to Fermat-prime finiteness.
