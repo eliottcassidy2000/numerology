@@ -1,0 +1,1 @@
+The 25=5² occurrence is the exact residue-2 correction at active order 3a+2≥8: min H=25·3^(a−2); the other residues give 3^a and 5·3^(a−1). This is a size replacement theorem, not a numeral coincidence. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/464d0520fadb1abd6b7d44a09690def806364430).
