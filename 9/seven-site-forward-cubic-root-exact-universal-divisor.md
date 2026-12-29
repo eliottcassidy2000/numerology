@@ -1,0 +1,1 @@
+The archived n=7 universal F(ω) divisor 9 is exact. At odd n=2m+1 it is 3^(m−floor(log_3(m+1))); at even n=2m it is 3^(m−floor(log_3(2m+1))). The transitive Eulerian value may be more divisible than the universal lattice. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/df3df68658f6c5df34b2a790ee78a41e8267b70d).
