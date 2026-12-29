@@ -1,0 +1,3 @@
+# 8: the first additional proper-subdeck coordinate
+
+At modulus eight a tournament's complete ascent polynomial is determined by its Hamilton count modulo eight and one further proper-induced-Hamilton deck bit. At modulus four, the Hamilton count alone suffices. A second apparent bit is killed by reciprocity, leaving a one-vertex deletion parity law. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/eebf41108bdfaabed1c727af4f8a2ff6b754c6b3). Compare the odd-prime block bank; the finite number of digits is a factorial price, not a size-eight tournament claim.
