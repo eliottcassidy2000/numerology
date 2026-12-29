@@ -1,0 +1,2 @@
+# Six: one missing pair
+[Source](https://github.com/eliottcassidy2000/math/commit/5a09423815a97f398110c71a325848809370fad9); [proof](https://github.com/eliottcassidy2000/each-problem/commit/37778a0518ea473e6e8609f3a781c87fbfed79f1). A six-site digraph has 14 of its 15 possible unordered arc pairs and primitive H2=Z. The first displayed dual uses seven forbidden rows. This is a concrete contrast to the five-site twin mechanism, not a numerical equivalence with other sixes.
