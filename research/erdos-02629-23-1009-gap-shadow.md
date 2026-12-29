@@ -1,0 +1,2 @@
+# 23, 1009 and a four-gap selector
+The eleven antipodal residue slots at 23 give 22 distinct primitive speeds after doubling slots. A named guard kills 2..46 excluding multiples of 23; all 23-grid readings equal 1/23. At denominator 1009 every phase is 504/1009. 990 exact grid evaluations. This is a CRT mechanism, not a coincidence between primes. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/6a85316ae724ebbfe5ac4168713e9a2d8d4d17ab/lonely-runner/erdos-named-02629-klein-s51-antipodal-gap-invisibility.md).
