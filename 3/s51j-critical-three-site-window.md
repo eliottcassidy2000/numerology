@@ -1,0 +1,2 @@
+# Three-site critical window
+A rank-critical TT must occur consecutively in some Hamilton path. The three vertices contract to one with no missing adjacency. The other three faces of any transitive tetrahedron would already span its boundary, ruling out an external intermediate. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/fe445f2ae0192589881a467a8334e3291c58efb6) and [archived failed 3D quotient](https://github.com/eliottcassidy2000/math/commit/b929bacd9a05f85a87390e8e0a4cfc023ce7ab9f). This is a precise role of 3, not a claim of universal rank 3.
