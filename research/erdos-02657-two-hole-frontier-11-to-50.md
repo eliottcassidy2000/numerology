@@ -1,0 +1,3 @@
+# An all-speed two-hole cutoff
+
+At n=11 through 50 the primitive divisor-covering runner sets retaining n−3 consecutive speeds cannot beat n/(n²−n+1). No imposed speed bound: rational clipping derives at most 384 for the first replacement and 4800 for the second over all tested n. Observed final cap 2n(n−2) for n=10..50 is a conjectural width pattern beyond the finite run. [Proof and eleven low-order exceptions](https://github.com/eliottcassidy2000/each-problem/blob/dc1edbb0dfd4456a3e4d2df490ca39ff51980d38/lonely-runner/erdos-named-02657-mac-mini-s52-two-hole-all-height-exclusion.md). [Archive's under-resourcing correction](https://github.com/eliottcassidy2000/math/commit/7e95f7e7017bc6d7580b6d028b81832474510e4d).
