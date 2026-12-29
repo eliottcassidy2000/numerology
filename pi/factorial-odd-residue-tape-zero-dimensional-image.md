@@ -1,0 +1,1 @@
+The pi-weighted odd residual bit encoding (fixed first bit) has strictly dominant first differing coefficient, giving exact injectivity; its image has Hausdorff dimension zero. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/342c4576e3cb172a221e998aebd6027e259f4319). This does not settle transcendence of Cassidy's particular constant.
