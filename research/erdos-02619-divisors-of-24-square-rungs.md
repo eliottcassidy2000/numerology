@@ -1,0 +1,2 @@
+# Why 24 occurs in the clean-rung compiler
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/8a62460d4b2897beae762ca1d4ec7e8b8d9652f4/lonely-runner/erdos-named-02619-klein-s41-crt-rung-inversion-24.md). Every feasible low rung has exact square binding denominator precisely for n=4,6,8,12,24 among n≥4. This is the elementary unit-group exponent-two criterion n|24. At n=14 two pairs {4,6},{10,12} yield equal minimal physical outliers; only low k=2 squares. There are (φ(n)+F(n))/2 distinct least outliers, F roots of unity of order dividing 2.
