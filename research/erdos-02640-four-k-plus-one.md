@@ -1,0 +1,3 @@
+# 4k+1 as a physical cutoff
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/bd6377d6cf609ce0618de1ebf5622c2d398311db/tournaments/score-classes/erdos-named-02640-mac-mini-s35-triangle-erasure-connectivity.md). The least order of a k-strong tournament with a vertex on exactly k cyclic triangles is 4k+1 for k≥2. The two shores have at least 2k vertices each by summing scores, and the matching construction attains equality. At n≥4k the same two-shore construction attains cyclicity k(n−2)+2k(k−1)(k−2)/3. The 4k threshold has a concrete degree/return matching origin, not a numerological inference.
