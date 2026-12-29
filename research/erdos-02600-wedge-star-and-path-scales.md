@@ -1,0 +1,2 @@
+# Wedge scales
+Equal n−1 arc budgets: star λ gives −(χ²₁−1)/√2, path gives standard normal. Relative higher Walsh mass O(W/n⁴), bounded-degree W=Θ(n) has O(n⁻³) relative correction. The scalar explained variance alone does not determine the law. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/4dc68b81efa8799fe9a6eb9f82b51630b7d278b3/tournament-metagraph/erdos-named-02600-mac-mini-s21-hamilton-observer-limit.md).
