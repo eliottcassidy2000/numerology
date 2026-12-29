@@ -1,0 +1,2 @@
+# 120 and 240: equal height histograms, different optima
+On speeds {1,2,120} and {1,2,240}, the triple bank at 1/5,1/4,1/3 has exactly the same 15 nonzero masses and both additive energies are 15. Their physical maxima differ, 40/121 and 80/241. The general source is the rational cell denominator L=120 and independent integer rotations, not a coincidence of small values. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/53ebb17de4346f09174bc0165a3ad5a7e924ccf3).
