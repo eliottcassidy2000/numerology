@@ -1,0 +1,3 @@
+# 7, 42, 36: Paley relative deck diagonal
+
+Seven relative groups of rank7 give deck rank49; connecting quotient rank7, kernel rank42, quotient by diagonal parent rank6 gives rank36. Mod7 the latter has translation Jordan sizes 1,7,7,7,7,7 and multiplier-twisted nonprojective line χ². The diagonal is integral primitive yet vanishes on translation coinvariants. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/316677e02dbb16d8eea5c08472df61a9a0bc9a79); [historical S54](https://github.com/eliottcassidy2000/math/commit/de30198be2b3ac17ceece4bfbeb184b717db6753).
