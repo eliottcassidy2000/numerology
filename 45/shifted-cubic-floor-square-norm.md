@@ -1,0 +1,1 @@
+At M=45,s=15 the cubic floor correction creates square 676, even though the unshifted Eisenstein norm is 675. [Exact composite count and shifted branch](https://github.com/eliottcassidy2000/each-problem/commit/c3f92f56bf778023bcfb9ff5b65d308ca19ddb0a). It is distinct from the primitive p=23 square seam; every shifted contact needs 3|M.
