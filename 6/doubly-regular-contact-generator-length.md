@@ -1,0 +1,2 @@
+# Six: universal contact generator length
+[Source](https://github.com/eliottcassidy2000/math/commit/950752fe908e469bfe0ea07ff531e8da4e7b4bff); [Paley theorem](https://github.com/eliottcassidy2000/each-problem/commit/b3cd2292584dd7967231d9f4e94b88fc0b920085). Contact shores of a doubly regular tournament have degree more than half their size. Therefore four- and six-cycles generate their graph cycle lattices. A six-cycle uses three inshore vertices, allowing a cubic Hasse point-count witness. This is a physical six-cycle result, not numerology alone.
