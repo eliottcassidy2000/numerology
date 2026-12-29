@@ -1,0 +1,2 @@
+# 14, 24, 169: patch height and residue
+At thirteen base speeds, deletion twelve and insertion twenty-four alone give a nontrivial single replacement attaining 1/14; the exhaustive height fence is 13²=169. For lower-half holes the three forbidden residue classes 0,±k modulo the coprime successor D give density 1−3/D, not a conjectural resonance. [Proof and exact replay](https://github.com/eliottcassidy2000/each-problem/blob/d16e9f8e0dcaa922b046af4bd190218f133a61e4/lonely-runner/erdos-named-02627-klein-s49-exact-patch-plateau.md).
