@@ -1,0 +1,3 @@
+# 7: first odd order of the uniform prime singleton construction
+
+Take base R7 minus 0 and almost-dominant apex v losing only to u=3. Two disjoint grounding pairs (2,5),(1,4) survive every deletion of another base vertex. The apex distinguishes the sole base twin pair {3,4}. Thus v alone is bad in a prime strong seven-board, and the construction works at every total order ≥7. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/47bc4ef3c3f5dacf8d8324a93eb33d6425641fec); [historical singleton census](https://github.com/eliottcassidy2000/math/commit/4df5d6f598c5d3c4c660762f66fe1fde8099614b).
