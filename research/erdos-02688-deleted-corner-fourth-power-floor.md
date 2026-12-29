@@ -1,0 +1,2 @@
+# Spacing parity and the fourth-power spectral floor
+Delete the top corner from a 3×3 digit product at spacing D. Circle zeros occur precisely at -1 for odd D, ±i for D=3 mod4, and primitive eighth roots for D=3 mod8. Even D have none. For N=D+1 the minimum amplitude is asymptotic to 2π²/N²; minimum power is 4π⁴/N⁴. The exact phase grid and quadratic tangency, not the shared numeral four, explain this scale. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c15bed3cdebf929838d50b02eff34b20047b810c).
