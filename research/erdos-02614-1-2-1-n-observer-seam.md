@@ -1,0 +1,2 @@
+# 1/2 vs 1/n: a literal quantifier cutoff
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/72de7113aa87cefc0ba0b5dc283a70a4213c3a66/lonely-runner/erdos-named-02614-klein-s36-observer-quantifier-and-crt-separation.md). A sharp exact-half observer can occur at at most one root for n≥3 (common 2-adic valuation). CRT yields n arbitrarily near-half root witnesses but simultaneous symmetry is bounded by 1/n, making this an exact discrete/continuous boundary rather than a numeral coincidence. At h>1/3 the instantaneous observer cap is one.
