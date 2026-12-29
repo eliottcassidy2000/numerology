@@ -1,0 +1,2 @@
+# 14/183, 182 and the four-edit covering class
+At order14 every covering set retaining at least nine initial speeds has M≥14/183; unique equality is [1,12]+182. 639,745 candidate visits. Independent five-edit floor replay traverses 3,147,454 choices. The two thresholds and their covers are genuinely distinct. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/1235d109cbfc9b36049b68ac387eef7ae1fa594a/lonely-runner/erdos-named-02630-klein-s52-covering-four-patch-signed-window.md).
