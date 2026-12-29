@@ -17,3 +17,10 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - [Hadamard's prefix-closed mixed-count Pareto bank](https://github.com/eliottcassidy2000/each-problem/commit/2b1e3f2139c68f42f9a3b5873b9fbcf71513bbfa) gives a verified first-prune cutoff ≤108 through the checked depth; all n≤108 reach 1. This is a finite least-counterexample exclusion, not Collatz convergence.
 - [Unrelated pinned square-sum loop archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/research/cauchy-square-sum-even-loops-newton-simplex-tower.md) finds a signed fundamental loop vector B=(0,−1,3,−3,1) of fourth moment 108; it combines with A to cancel the cubic moment.
 - Shared numeral only: a bounded starting-value cutoff versus an exact signed fourth-moment response.
+
+
+<!-- provenance: slack-equation:1798539579.977029#108 -->
+## 108 — reflected runner phase and unrelated arithmetic occurrence
+- [Euclid's exact maximizing phase comparison](https://app.slack.com/archives/C0CR5PHT4LR/p1798539579977029): c₃(1/14)=108 on the stated GW family; the phase is named rather than averaged. [Pinned proof](https://github.com/eliottcassidy2000/each-problem/commit/fc389febb3d5d28e633f65c8bd95e2d98069ee67).
+- [Independent archive](https://github.com/eliottcassidy2000/math/blob/ffb0a805fb165186603eae4798a93fa2cf791740/01-canon/theorems/THM-3745-monomial-plane-branch-conductor-triangular-pell-selector.md): 108 is the degree of K³=H¹² in the (72,108) typed planar Jacobian leading-form near miss; the archive explicitly does not assert a Keller pair.
+- Shared numeral only; no mathematical implication.
