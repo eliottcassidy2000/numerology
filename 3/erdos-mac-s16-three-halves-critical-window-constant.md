@@ -1,0 +1,3 @@
+# The 3/2 constant at the Farey clearance edge
+
+[Transfer S16](https://github.com/eliottcassidy2000/each-problem/blob/387c781c7d8ba32fc6c53750c4cce8c7c649a966/lonely-runner/erdos-named-02595-mac-mini-s16-farey-clearance-critical-window.md): the mesoscopic AP safe mass is (6/pi^2)(K/N)^2[log(N/K)+3/2+o(1)]. The constant is twice the integral of (1-z)(-log z) on [0,1], which equals 3/4. Compare [zero-work board law](https://github.com/eliottcassidy2000/math/blob/ad1a1c123151c859661ce74c129a3d1297832558/05-knowledge/results/weil_farey_zero_work_all_board_distribution_20261210.md), whose board-size CDF t^(3/2) comes from three-coordinate scaling. Both require a coprimality measure and cusp cutoff, but 3/2 has different mathematical roles. No equality of populations.
