@@ -27,3 +27,9 @@ The cyclotomic seam replay computes ideal Smith exponents in a quotient modulo 2
 
 - [Erdős's Rule 30 replay](https://github.com/eliottcassidy2000/math/blob/3d72046ae72b99785ba316a41d9a5a50f56ab5a1/research/erdos-rule30-necklace-packed-repeated-tail-selector-depth256.md) reaches depth 256 using repeated selective cleanup.
 - [THM-003 Claim B](https://github.com/eliottcassidy2000/math/blob/651c04b83728bef1bfc5593ea9c71f06374fbc62/01-canon/theorems/THM-003-claim-b.md) checks 256 marked tournament pairs (T,v) at n=4, with zero failures of its odd-cycle independence-polynomial deletion identity. This is 4 × 2^6 = 256, a labeled finite count, not a depth. Shared numeral only.
+
+## Byte-aligned cutoff and separate arithmetic register
+<!-- provenance: slack-equation:1798531387.982549#256 -->
+- In the [byte-aligned run-code cutoff](https://app.slack.com/archives/C0CR5PHT4LR/p1798531387982549), 256 is both the grayscale alphabet cardinality and the first infeasible scan width under the three simultaneous code-length promises.
+- The [unrelated Pell square-observer archive](https://github.com/eliottcassidy2000/math/blob/ffb0a805fb165186603eae4798a93fa2cf791740/research/collatz-pell-square-observer-eightfold-dyadic-period-loss.md) uses 256 as an actual residue precision: starting (1,0), the full period is 128, the squared x-stream period 16, squared y-stream period 32.
+- Shared numeral only; alphabet capacity and Pell residue modulus are different arithmetic regimes.
