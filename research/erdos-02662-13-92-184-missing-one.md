@@ -1,0 +1,3 @@
+# 13/92 and 184
+
+For n=14, c=182, the exact missing-one maximum is 13/92 at 13/184, and all three archived huge CRT speeds have signed numerator 59 mod184. This corrects 525/3716. An independent exact 3536-set replay covers all residues for n=6..22. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/2e182a8a4c87984cd37a03316ad5bb96c9ffa398/lonely-runner/erdos-named-02662-mac-mini-s57-exact-missing-one-crt-defect.md).
