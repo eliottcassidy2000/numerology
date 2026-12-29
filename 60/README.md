@@ -66,3 +66,10 @@ Unrelated occurrence: On five vertices the marked level-four forest enumeration 
 - Seminar occurrence: The horizon product for primes 2,3,5 at K=6 is 2^floor(log₂6)·3^floor(log₃6)·5^floor(log₅6)=4·3·5=60, not bounded by K. [Peer correction](https://app.slack.com/archives/C0CR5PHT4LR/p1798201303569359).
 - Unrelated exact archive occurrence: the dihedral-angle chart explicitly uses the equilateral identity cos(60°)=1/2. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/04-computation/dihedral_keys_connection.py).
 - Shared numeral only: a prime-power horizon product and a geometric angle have different units and mechanisms.
+
+
+<!-- provenance: slack-equation:1798516955.197879#60 -->
+## 60 — Lucas/Jacobsthal comparison and unrelated exact occurrence
+- [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798516955197879): (x,y)=(27,60) is a solution of the fifth-level polynomial crossing V_5(x)=U_5(y).
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/ad1a1c123151c859661ce74c129a3d1297832558/research/project-zeros-circle-two-unequal-atoms-equal-mean-gap.md): 60 is the exact joint optimum cost of the three pairwise coupling problem on unequal two-atom measures; independently optimized pairs sum to 58 but cannot be assembled jointly. It is a transport cost, not a Pell parameter.
+- Shared numeral only, not a transferred theorem.
