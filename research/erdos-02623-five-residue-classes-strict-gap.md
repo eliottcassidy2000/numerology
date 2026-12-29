@@ -1,0 +1,3 @@
+# Exact six-class arithmetic split
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/0e66bc45eee34396cea5d6b4dfc9cb1f10ba2b1f). n=h+3≥8: when h divisible by 6 the nondense covering family ties the dense construction at T=n/Φ6; all other five residue classes have a rational witness exceeding T by T/[4(h+1)]. The two primes 2 and 3 select the inverse j; 6 is also the large-clock residue W mod h. 599581 exact speed checks. This classifies one family, not all coverings.
