@@ -1,0 +1,3 @@
+# Odd signless cycles, 4 and the two order-two factors
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/689e141ae1f46e32c27733ff4e9c3961e9f13d1d/lonely-runner/erdos-named-02612-mac-mini-s33-signless-odd-cycle-tail-and-gram.md). A pure odd ell-cycle gap 4sin²(pi/(2ell)) has an exact tail deterioration to pi²/(4n²) in worst-case graph order, even if ell fixed at 3 or 7. The same determinant four gives inequivalent Smith groups on the two incidence shores for even order: Z/4 versus (Z/2)^2. This is an integral parity theorem, not a numerical match to the prior mod8 Bott gluing law. [Gauss distance fence](https://github.com/eliottcassidy2000/each-problem/commit/446c2041b549055f82863a5a9e32b15f3b7e8ff0) is the companion trace-norm read.
