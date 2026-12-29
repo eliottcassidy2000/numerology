@@ -1,0 +1,3 @@
+# 3 in the harmonic bad-triple curl
+
+For three bad cards, the sum of the three harmonic edge values is (n−3)/(n−1) times the critical parent curl. [Exact projection proof](https://github.com/eliottcassidy2000/each-problem/commit/05a7dbe5e4d2a6a098ce1af17ba3ace4b1c9a08a), [S51e](https://github.com/eliottcassidy2000/math/commit/43e4ca54032283f98fd55a9fe700c9dea7312b9e). The numerator 3 comes from three omitted stars whose skew cross corrections add twice the curl.
