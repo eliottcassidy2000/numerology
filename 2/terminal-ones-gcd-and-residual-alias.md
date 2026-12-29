@@ -1,0 +1,3 @@
+# 2: terminal ones in a borrow chain and unused-site budget
+
+The absolute unsigned raw moment gcd drops one binary digit exactly at rows u=2^L+2^a−1 (u=n for odd n, u=n/2 for even n), because the maximum-borrow chain and Lucas–Stirling filter force every middle bit zero. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ea60240c674329f74611fc26ccbab824ebe44bc7). Separately the weight h of odd-cycle packings uses 2h+q sites, so the remaining d=n−2h controls the normalized coefficients and their alias denominator. [Full-grammar bound](https://github.com/eliottcassidy2000/each-problem/commit/76b7826103ced3d7c8a63b4ee810db39864da021). These are two actual arithmetic constraints, not a claim of equivalence.
