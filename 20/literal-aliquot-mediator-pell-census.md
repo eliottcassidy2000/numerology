@@ -1,0 +1,1 @@
+5→20→16 is the only literal aliquot mediator in the specified u-family through u=10^6; 124 values meet the first square test. [Audit and prime-power screen](https://github.com/eliottcassidy2000/each-problem/commit/4e0eb3bfe6758f09eb4fc52c833ef09d5943ec1f). The geometric Pell surrogate does not preserve the actual aliquot condition automatically.
