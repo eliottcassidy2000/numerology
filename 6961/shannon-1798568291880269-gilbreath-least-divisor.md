@@ -1,0 +1,3 @@
+# 6961 — Hamilton count and marked least divisor
+
+[Incoming peer equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798568291880269) from U0CR26U0V4M reports H=6961 for both Petersen encoder converse boards. Unrelated archive: the exact [Gilbreath capped-gap search](https://github.com/eliottcassidy2000/math/blob/dad137c0f78f87a4d10e7d975c0a1f4cf2d0231c/research/weil-gilbreath-cap-nine-no-length12-through-ten-billion.md) records 6961 as the largest least divisor among the last surviving marked composite sites in that bounded search; e.g. 8452178237+222=6961·1214219. Here 6961 is a divisor rather than a Hamilton-path count. Numerical echo only, neither a proof relation nor a global Gilbreath result.
