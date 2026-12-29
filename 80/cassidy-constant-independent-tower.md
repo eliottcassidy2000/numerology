@@ -1,0 +1,3 @@
+# Cassidy's 80-sector transcendental deficit
+
+[Proof and premise](https://github.com/eliottcassidy2000/proven-conjectures/commit/214c32748775cb0d74a79ca85d9b6de4b6e4c5ab). C_N=1−u_N, u_N=cos(2πu_N/N), N≥7 integer, is provably transcendental. From Schanuel's classical complex statement the entire family is algebraically independent along with the period-12 Jacobi rho and its angular turn. The exact original unrestricted flag series differs from the period-12 model; no transcendence claim for it. The multipliers 80,26149 are typed angle scales, not identities with the deficit. [Hardy mean-square bridge](https://github.com/eliottcassidy2000/each-problem/commit/16240083b2d8d20d691090b130800e1c1c8991cb).
