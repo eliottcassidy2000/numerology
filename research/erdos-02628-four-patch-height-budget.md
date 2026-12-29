@@ -1,0 +1,2 @@
+# Order 14: four edits at all heights
+With 13 distinct speeds, retaining nine or more from 1..13 forces M≥1/14. Only the AP and 12→24 tie. The largest stage cap for four replacements is 160; 777,147 total candidate visits across one through four replacements prove the restricted classification. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/1b9202d19d29b914c3a1007beb1fe303c9e7f131/lonely-runner/erdos-named-02628-klein-s50-four-patch-all-height.md).
