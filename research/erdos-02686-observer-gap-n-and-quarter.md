@@ -1,0 +1,3 @@
+# n, quarter and the exact observer line
+
+For speeds 1,...,n−1, the exact observer gap is M_c=c+(1−2c)/n on 0≤c≤1/2, reflected on the other half. Its mean is exactly 1/4+1/(2n), no asymptotic remainder. The 1/4 cutoff also has a literal combinatorial meaning: above c=1/4, every positive-width safe interval at height h>c lies in the same Farey cell with endpoint denominators n−1 and 1. Width n(M_c−h)/(n−1). The proof is the integer term 1−2dc for other denominators d≥2, not numerological resemblance. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/91f65369b85ab86ca6d967754f8a70539e242838).
