@@ -1,0 +1,5 @@
+# 31 as a tied projective alphabet
+
+The identity σ(16)=1+2+4+8+16=31=1+5+25=σ(25) is also an equality between the numbers of projective lines of F₂⁵ and F₅³. In a random common-CRT-independent-pair problem with independent uniform rows in these two spaces, conditioned on full local rank, the probability of no common independent pair is asymptotic to 62(7/100)^h as the number h of sampled rows grows. Both slots have 31 distinct maximizing obstruction slices; their overlaps are exponentially smaller. Thus the divisor-sum equality directly doubles the leading multiplicity. This concerns common independent pairs, not common full bases at these unequal ranks.
+
+[Exact proof and general many-slot theorem](https://github.com/eliottcassidy2000/each-problem/commit/d14039fb206c85aa9bf6a38d91b62d91148bde70).
