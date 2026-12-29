@@ -1,0 +1,3 @@
+# 7: first prime carousel two-bad short flip
+
+At order 7, reversing step 1 gives bad sites {0,1,4}, reversing step 2 gives {0,2}, reversing step 3 gives positive H1 and quotient R5. The latter merges {6,0} and {3,4}. The pattern extends to 2m+1 with step classes 1,2..m−1,m. This is exact deletion homology, not a Hamilton height claim. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e21b79705338522934b5fd3a7bf312f017bb5995); [S51n](https://github.com/eliottcassidy2000/math/commit/fcbab37127c5d3e2469ebd12d5738eca618a7633).
