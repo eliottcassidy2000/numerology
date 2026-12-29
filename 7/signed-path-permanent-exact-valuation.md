@@ -1,0 +1,1 @@
+For all tournaments on n=2^a−1 vertices, v2 of the signed path permanent is n−a; at n=7 it is exactly four. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/136b6e6d7836701a16fe29953b350832c8c2dd17). This is unrelated to the H=7 gap except for the same tournament domain.
