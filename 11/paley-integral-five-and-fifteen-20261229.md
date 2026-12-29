@@ -1,0 +1,2 @@
+# Eleven: two adjacent integral homology degrees
+P11 in the distinct-vertex path convention has H5=Z^5 and H6=Z^15, Euler characteristic 1−5+15=11. The older H8 prediction has the identical Euler read; later S71 corrected the rational groups. [Integral unit-pivot certificate](https://github.com/eliottcassidy2000/each-problem/commit/01da049dee944b92ad87945731b0c74608639831). No torsion, not a homotopy-type claim. This illustrates scalar Euler collision without numerical coincidence.
