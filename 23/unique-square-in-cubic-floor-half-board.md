@@ -1,0 +1,1 @@
+For p=23 the paired cubic floor norm at j=3 is 169=13². This is not exceptional: for every prime p≡±1 mod12 there is exactly one square in its half-board; no other prime has one. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ad1b88f1260540c82ec2b793b559a02f48103046). Unit orbit t modulo 2log(2+sqrt3) and conjugation determine the unique window.
