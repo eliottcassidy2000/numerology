@@ -1,0 +1,3 @@
+# 456 distinct one-apex signature classes
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/f9e6334c6c3c6195614cac987bd0eb0631e3bebc). The single-apex quadratic response, canonicalized with named linear and symmetric pair coefficients, distinguishes all 456 unlabeled seven-site tournaments. At n6 the 32,768 labeled boards give 31,244 distinct signatures; every collision preserves the ordinary packing profile. These are finite exact observations. The [four-register physical Gram](https://github.com/eliottcassidy2000/each-problem/commit/d5b31b5b81a8490be0bd11786e60f29a619ae80c) is a different observer with named frequency tests.
