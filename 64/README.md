@@ -95,3 +95,11 @@ The Hamming tensor replay has 8×8=64 cell addresses. The local-versus-joint era
 
 - New occurrence: both prime factors of F5 give order 64 to the primitive Coxeter clock. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/7e15d2278ea6734a4eaac07b05bc082eec2a7326).
 - Unrelated archive occurrence: 64/63 is the squared normalization multiplier after deleting one branch from a conditional Moore57 positive fusion frame. [Source](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/moore_berggren_fusion_frames_63_20261202/README.md). No implication from the shared numeral.
+
+
+## Affine-clock denominator and folded arithmetic address fibers
+
+<!-- provenance: slack-equation:1798575206.944009#64 -->
+- [Euler's three-affine repair](https://github.com/eliottcassidy2000/each-problem/commit/688322fbba81786ce02822101464d48b4d6df34a) gives the common affine map (27x+76)/64; 64 is its denominator after six halvings.
+- [Unrelated rank-eleven arithmetic metagraph](https://github.com/eliottcassidy2000/math/commit/3c8e7460a64061bcda733d2fb33db31cc172493d) identifies four actual folded 64-address geometries with seven named generators, six independent and the seventh all-six complement. The 64 counts a marked arithmetic lift fiber (not ordinary tournament isomorphism classes).
+- Shared numeral only: power-of-two denominator versus lift-address count.
