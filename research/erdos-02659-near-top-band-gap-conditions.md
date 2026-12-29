@@ -1,0 +1,3 @@
+# The fixed d near-top modular seam
+
+For hole i=n−d, the missing-unit conditions disappear iff gcd(i,s)>1 for all d<=s<=2d−2. At d=2,3,4,5 these are respectively 2|i,6|i,10|i,70|i. They produce actual primitive divisor-covering band aliases at b=lcm(n,i) below n(n−1), infinitely many n at each fixed d. Physical flank sampling excludes these as construction beaters for n>3d+2. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/cdc30494014bc355ca38094d3311a7d225c621b0/lonely-runner/erdos-named-02659-mac-mini-s54-radius-one-band-exact-one-hole-classification.md). Exact CRT/gcd conditions, not isolated numerical coincidence.
