@@ -1,0 +1,3 @@
+# 75, 285, 23175
+
+At n=75 and285, offsets 3 and5 yield four exact construction-height ties each (1,432 binding comparisons across eight sets). The common progression is n≡75 mod210. At n=23175 the offsets 3,5,9 have shields 6,70,858, giving eight choices. Primorial menus yield K∼(log n)/2. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/480b8085fba1650e1b80f83b733ec646fe3f3537/lonely-runner/erdos-named-02661-mac-mini-s56-shielded-choice-logarithmic-capacity.md).
