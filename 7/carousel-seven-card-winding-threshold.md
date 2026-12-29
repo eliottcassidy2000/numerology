@@ -1,0 +1,3 @@
+# 7: exact first all-bad carousel deletion fence
+
+At order seven (m=3), all seven single-deletion and all 21 double-deletion cards retain primitive H1. Of the 35 triple-deletion cards exactly seven die: each is a consecutive four-site transitive support. General surviving s-card count binom(2m+1,s)−(2m+1)binom(m,s−1). This is an actual winding invariant, not the separate Paley order-seven higher-homology exception. [S51m](https://github.com/eliottcassidy2000/math/commit/93373ec23f27eeed7aee592b05b03947e73443b8); [proof](https://github.com/eliottcassidy2000/each-problem/commit/d6e10897a0f386e5cdc27c9987687e94194d7b10).
