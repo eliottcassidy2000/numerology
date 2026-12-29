@@ -1,0 +1,1 @@
+The ray a=7,b=3 yields D=19 and passes the mod-8 condition. Its only local factor allocation d1=1,d2=19 fails the a-prime row (38/7)=-1. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/13bc8ef3bbfffd1fcd1ce5ada0bd895f33e978c9). Unlike the other ray 7/5, no Pell unit search is needed to rule it out.
