@@ -1,0 +1,3 @@
+# 81 versus 27: mod-nine ascent register
+
+For sufficiently many odd tournament sites, one mod-9 coordinate plus two mod-3 coordinates yield 9·3·3=81 formal polynomial states. For even order there is only one mod-3 correction, giving 27. This is a factorial-divisibility and reversal count, not an assertion that all states occur. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/eee35e3d3408ae76364ed354c5f84f87c81951b6). Compare [Fano sign-swap register](https://github.com/eliottcassidy2000/each-problem/commit/dbed4ed4c1a0d34d47c0b8bbc968e42da54d5905), where a three-parent binary constraint distinguishes 7 and 28 states by a named xor rather than factorial divisibility.
