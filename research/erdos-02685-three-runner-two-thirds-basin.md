@@ -1,0 +1,3 @@
+# The exact 2/3 and 1/3 split
+
+For speeds 1,2,3, nearest-safe sweeps at 1/5<h≤1/4 have false attractors at (1+h)/3 and their reflections, cycling through (1−h)/2 inside one sweep. Exactly 2/3 of phases succeed and 1/3 fail, including the optimum itself; at h=1/5 all succeed. This is a literal basin law, not a numerical echo. [Proof and rational replay](https://github.com/eliottcassidy2000/each-problem/commit/b14e30e000b976ab6c2eefaf78b505576679c5a8).
