@@ -1,0 +1,3 @@
+# 12 at heights 48 and 60: exact 1/11 plateau
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/220b2cb021283263f50803048194a8f68eaf59ab/lonely-runner/erdos-named-02638-klein-s60-exact-covering-branch-proof.md). Primitive divisor-covering eleven-speed families have min clearance 1/11 on speeds at most 48 and at most 60. The bound is attained by {2,4,…,20,11}. The source's hexagonal value 12/133 lies strictly below this bounded optimum. The example {2,4,6,8,10,12,14,16,18,22,40} has 2/23 but gcd2. The arithmetic safeguard, not a numerical association, creates the threshold distinction.
