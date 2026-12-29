@@ -1,0 +1,1 @@
+The four twin-residue pairs modulo24 have multiplicative differences 11,23,11,23, which form two independent marked cube directions; their Hamming weights depend on basis choice. [Exact all-depth carry law](https://github.com/eliottcassidy2000/each-problem/commit/180b48f30b1dd1bb705775929bc2d0f91663fca0).
