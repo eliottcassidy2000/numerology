@@ -1,0 +1,2 @@
+# Single-LCM covering skip: 4 and 8
+[Transfer 365](https://github.com/eliottcassidy2000/each-problem/blob/3b814da7b5baa05d8099119f177f83b15f1b360c/lonely-runner/erdos-named-02647-mac-mini-s42-lower-nonunit-skip-all-heights.md) plus [the earlier unit and upper-half theorem](https://github.com/eliottcassidy2000/each-problem/commit/1d1cf7a350def966ecaa8ac198a81e32177a5b4e) yield exactly n=4,8 exceptions to greedy minimal-LCM replacement. At general lower nonunit multipliers one more exception is (6,2,3), M=2/11. The n=14 drop-two family loses uniformly.
