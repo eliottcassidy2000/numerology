@@ -1,0 +1,2 @@
+# 168 = 8·3·7 and the true local limit
+The finite mod168 echo does not determine the limiting primitive p-adic mass. At the three primes the masses are 1/32,1/9,45/343, giving 5/10976. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f3c99d0c6fc313b584f4ff16cba2595ed16f65b4). The seven factor retains a distinct zero-pair sector. No global cuboid conclusion.
