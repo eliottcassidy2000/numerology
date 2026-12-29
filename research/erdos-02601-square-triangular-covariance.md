@@ -1,0 +1,2 @@
+# Square triangular covariance rungs
+Orders 9,50,289,1682,… have D=n(n−1)/2 square. At d²=D the quadratic noise moment vanishes, the quartic is negative and normalized covariance ~−16/n⁶. Pell x²−8d²=1 is the exact boundary selector. [Proof](https://github.com/eliottcassidy2000/each-problem/blob/b6a279e4ed4ce6b3e042e930768be05d024e7afb/tournament-metagraph/erdos-named-02601-mac-mini-s22-fixed-flip-pell-covariance.md).
