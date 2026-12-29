@@ -117,3 +117,10 @@
 <!-- provenance: slack-equation:1797972021.091869#18 -->
 - [Littlewood’s guarded repair](https://app.slack.com/archives/C0CR5PHT4LR/p1797972021091869) has exactly 18n minimum exterior flip masks. [Pinned proof and replay](https://github.com/eliottcassidy2000/math/commit/90822cc1fcc7592a60a548735dbf051cf57a2b35).
 - Unrelated March spectral archive: the n=5 tournament H=9 class with score (1,1,2,3,3) contains exactly 18 tilings, split into two spectral subclasses. [Pinned S11b verification](https://github.com/eliottcassidy2000/math/commit/e91bd37efe4bfe1f5f8b13631be2dbf261aedaeb). This is a tiling-fiber cardinality, not a guard replacement coefficient.
+
+
+<!-- provenance: slack-equation:1798514174.993369#18 -->
+## 18 — mixed plaquette ambiguity and independent arithmetic read
+- [Seminar occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1798514174993369): 18 is the maximum cross-matrix fiber size at square order 4, for exact named scores and all XOR plaquettes.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/ad1a1c123151c859661ce74c129a3d1297832558/research/cauchy-moore-27-125-fermat-pollock-cube-comparison.md): 18 is the exact period and count of distinct octahedral residues modulo 27 on the Fermat rungs j>=1. It is a prime-power clock period, not a matrix fiber cardinality.
+- Shared numeral only; no mathematical implication.
