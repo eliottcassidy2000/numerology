@@ -1,0 +1,3 @@
+# Exact Jacobsthal denominator after one omission
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/7b33dd6c5f19173adad1a1324e13decf46c91a54). Example m13,k6 requires first D≥20 coprime6, D=23, so M=2/23. For m12,k6 D=19. Formula all m≥3, 2k≤m. For 2k>m max=1/k. 10,497,591 exact evaluations. Same autocorrelation for opposite holes, but ratios can tend to two: numerical echo is a proved observer loss.
