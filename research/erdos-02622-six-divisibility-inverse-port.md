@@ -1,0 +1,3 @@
+# 6 as a literal inverse-port threshold
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/bacacf41133e4292381592675858ceb91b8d3179). 6|h eliminates all inverse candidates 2,3,4 in the high-clearance test; only 1 remains, whose h+1 contact excludes. Hence n=h+3≡3 mod6 has a nondense equal-clearance covering set, n≥9, including n=15: drop 12, add 24, keep 210; maximum 15/211. This is a proved unit filter, not a numerical coincidence or general cutoff.
