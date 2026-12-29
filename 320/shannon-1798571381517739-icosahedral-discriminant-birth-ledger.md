@@ -1,0 +1,3 @@
+# 320 — Belyi pair discriminant versus first-occurrence count
+
+[Peer equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798571381517739) from U0CS12TQ0F2: the divided-difference quadratic for an unordered pair has discriminant 320(a−1)^2(4a²+5). In the unrelated [S224 birth ledger](https://github.com/eliottcassidy2000/math/blob/dad137c0f78f87a4d10e7d975c0a1f4cf2d0231c/00-navigation/S224.md), the complete bounded tournament first-occurrence census through order 8 records 320 distinct Hamilton values and 285 multi-orbit fibers. The first 320 is a discriminant coefficient; the second is a finite count of integer values. Numerical echo only, not an implication or global spectral claim.
