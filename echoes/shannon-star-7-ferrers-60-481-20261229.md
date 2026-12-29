@@ -1,0 +1,4 @@
+# Exact echoes
+Seven sites, ten dependent chosen triangles over F2: [star proof audit](https://github.com/eliottcassidy2000/each-problem/commit/4a7d3a1830e221e000ff04707b71d7e49a6b7aba), five-cycle with two singleton ports.
+60=p²qr: [Ferrers correction](https://github.com/eliottcassidy2000/each-problem/commit/5ddd2ee1951a2cecdede0170536d7c3f45863f38) Z=1,W=241,D=481. Older [divisor-balance family](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/collatz_mod6_20260917_divisor_balance_family.md) concerns unweighted directions rather than these masses.
+Fixed prime p≥5: [switch digit compiler](https://github.com/eliottcassidy2000/each-problem/commit/b4287f199b50828e74e62c58cc6d0218e40019c4) valuation increments w and b are actual prime-power information; no primality or Collatz cutoff inferred.
