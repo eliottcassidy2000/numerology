@@ -1,0 +1,3 @@
+# Half-boundary derivative register
+
+At r=1/2 the kth derivative of master F_f is k!(k+1)! S(f+1,k+1), the actual ordered partition count times k!. A deformed row's forced vanishing order and sign variations retain its free-position deficit. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/913c77032908a21115bbbef108c5a0e7a06c603d). The ordinary Eulerian roots and all-order derivative law are distinct from the full tournament weighted polynomial's root geometry.
