@@ -1,0 +1,3 @@
+# 89 as the physically binding sum 84+5
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/c938738672e8741248001f175af5df7d831c40f2/lonely-runner/erdos-named-02594-mac-mini-s15-one-replacement-covering-spectrum.md): missing speed 12, insert L divisible 84, M=L/[12(L+5)]; at 84 the denominator is 89. Other archived occurrence: [signed 89/11 curvature layers](https://github.com/eliottcassidy2000/math/blob/a06d2db0dcc8cca2991dedb2b3e5fd449a445210/05-knowledge/results/signed_89_11_curvature_moore_layers_20261208.md) concerns signed recurrence coordinates, not runner clearance. The local addition 84+5 is a literal opposing-slope crossing. No general identity of the objects, and 7/89 is not even the minimum of all one-replacement covering families.
