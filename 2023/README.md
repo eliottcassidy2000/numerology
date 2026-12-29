@@ -1,0 +1,5 @@
+# 2023: two distinct marked weight numerators
+
+- [Exact projected tournament 4-design](https://github.com/eliottcassidy2000/each-problem/commit/dd31d3e80e62df54ae2bf0a3225fff35e38b6df1): the largest possible weight of mandatory orbit 8 is **2023/5120**; the minimum is 289/3200. Exact factorization: 2023=7·17²=7·289, and the ratio of maximal to minimal orbit weight is 35/8.
+- [Independent LRC near-doubling ray-network control](https://github.com/eliottcassidy2000/math/blob/532780af8942d144740b02d7d835e7571fc1da8e/05-knowledge/results/lrc14_near_doubling_ray_network_closure_thm4420.out): the tuple (1,145,289) has displayed value 122/2023, alongside other exact lane values. [Separate character experiment](https://github.com/eliottcassidy2000/math/blob/532780af8942d144740b02d7d835e7571fc1da8e/05-knowledge/results/charsum_occupancy_opus_S84.out) records maximizing character index k=2023 mod 2197 in a specified finite scan.
+- These are genuine numerical occurrences, not proof of any cross-problem implication. Compare [289](../289/README.md).
