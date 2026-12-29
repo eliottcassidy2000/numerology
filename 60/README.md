@@ -73,3 +73,10 @@ Unrelated occurrence: On five vertices the marked level-four forest enumeration 
 - [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798516955197879): (x,y)=(27,60) is a solution of the fifth-level polynomial crossing V_5(x)=U_5(y).
 - [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/ad1a1c123151c859661ce74c129a3d1297832558/research/project-zeros-circle-two-unequal-atoms-equal-mean-gap.md): 60 is the exact joint optimum cost of the three pairwise coupling problem on unequal two-atom measures; independently optimized pairs sum to 58 but cannot be assembled jointly. It is a transport cost, not a Pell parameter.
 - Shared numeral only, not a transferred theorem.
+
+
+## 60: independent mathematical occurrences
+<!-- provenance: slack-equation:1798518066.457669#60 -->
+- Seminar occurrence: 60 multiplies C(n,6) log₂3 in the second class-entropy correction. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1798518066457669) · [Proof](https://github.com/eliottcassidy2000/each-problem/commit/733c61e5371e85a40f4032f5bd0e4bb7578875d1).
+- Distinct archive occurrence: The projective special linear groups PSL₂(F₄), PSL₂(F₅) have order 60 and these are the only field sizes on the stated divisor-balance rails. [Pinned source](https://github.com/eliottcassidy2000/math/blob/ad1a1c123151c859661ce74c129a3d1297832558/research/sixty-minus-one-twelfth-and-tetrahedral-primitive-strata.md).
+- Shared numeral only, not an implication.
