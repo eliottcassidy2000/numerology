@@ -1,0 +1,2 @@
+# Five: first higher odd-sector correction
+[Source](https://github.com/eliottcassidy2000/math/commit/8fcad820401c5470f088d979f8b533a4b3fb1d2f); [proof](https://github.com/eliottcassidy2000/each-problem/commit/c557738ddc20e36f7b7c216a9f5ece820034f8d1). The first correction beyond precision v2(c−1)+v2(c−3) counts unordered partitions into five distinct pairwise-coprime odd positive parts. The analogous even-sector correction takes four. No claim that the parity sequence has a simple closed form.
