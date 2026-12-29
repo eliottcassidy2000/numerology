@@ -1,0 +1,3 @@
+# 183, 61 and the two clocks
+
+The 13-speed founder contains nine units mod183 and four multiple-of-three residues, which belong to the reduced mod61 orbit. Correct random-strata expected witness count is 120(102/120)^9(52/60)^4=15.6805...; the additive all-residue main term is 15.0639..., and the actual clock count is two. Neither expectation proves the worst case. [Proof and exact prime-bank comparisons](https://github.com/eliottcassidy2000/each-problem/commit/9bb735fa11a2adcf1f529a1a854ab7b8f92b08d6).
