@@ -1,0 +1,3 @@
+# Three: signed versus missing coordinate
+
+Modulo 3 every partial-tournament path-block polynomial retains only j=1,2. With one missing adjacency and odd n, the first possible order n-2 defect comes from the unsigned-marked two-block coefficient. At the midpoint this disappears. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/651f5cbf83404031297df2c33f425f37b9fc03a0). This is a genuine ternary arithmetic threshold rather than a three-parent analogy.
