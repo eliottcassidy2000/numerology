@@ -1,0 +1,2 @@
+# 6 versus 4: cyclic doubled modules
+For three size-two transitive fibers in a directed cycle, all six deletion cards have H1=Z, but the joint normalized harmonic read has rank four and Smith factors 1,2,2,12. This refutes the archived rank-equals-positive-cards claim with parent H1=1. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/1d1889f0b601905c3d9d8b341cc71a6ed39cb95b) [source](https://github.com/eliottcassidy2000/math/commit/5c0950213cc47eb2920c9ce0219c975d557667ea).
