@@ -1,0 +1,2 @@
+# Seven: first repeated-root boundary beyond DT
+[Historical source](https://github.com/eliottcassidy2000/math/commit/17c632fd33fac3c69e9b65933c7ddad211799375); [proof](https://github.com/eliottcassidy2000/each-problem/commit/8d5f0b14310f8d26ccdbf75c580816287c2463c7). All smaller tournaments have regular-only boundaries in the DT span; at seven, a six-term repeated path repair contributes a missing primitive direction, also supplied by a distinct three-term repair. In a doubly regular order 4h+3 tournament the per-root regular excess is h(2h−1).
