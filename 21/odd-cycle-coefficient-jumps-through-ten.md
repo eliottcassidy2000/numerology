@@ -1,0 +1,1 @@
+For every tournament with c=8 odd cycles, the disjoint-pair coefficient cannot equal 1; at c=10 it cannot equal 0. The complete all-order product bank recovers the known 21 exclusion and corrects the small-order p=2 extrapolation. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/323fcf523a8f3552a27e5ab2493d06b94e1d8994).
