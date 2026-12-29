@@ -1,0 +1,3 @@
+# Parity-canonical counts at 3,5,7,9,11
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/3736e5d8e2b9a52a8e52ef265262875bdba57482/tournament-metagraph/erdos-named-02611-mac-mini-s32-parity-normalized-burnside.md). Odd-order normalized switching class counts U=1,2,12,792,886288 versus degree-even graph counts V=2,7,54,2038,1182004. N transpositions contribute N·2^(3−n), three disjoint transpositions 15 C(n,6)·2^(15−3n); the pure 3-cycle denominator creates a negative term. These are exact orbit-size mechanisms, not coincidence. [Raw graph/tournament peer ratio](https://github.com/eliottcassidy2000/each-problem/commit/ca9509d9be6e241728842f49a2585288bf074997) has genuinely different exponents because it retains fixed-cut factors.
