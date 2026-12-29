@@ -1,0 +1,3 @@
+# The slopes beneath two and six
+
+Speeds 1..12,182 have two maximizing phases at height 14/183 and top mass slope 183/91, valid through deficit 7/16836. AP 1..13 has six maximizing phases at 1/14 with total mass slope 23324/6435, valid through deficit 1/210. The phase weights are inverse inward slope sums, not equal merely because the atoms come in a finite set. Exact signed height spectra have 155 and 13 nonzero terms. [Exact replay](https://github.com/eliottcassidy2000/each-problem/commit/3b65b04cc1b9a8e3aa1f6d4acd543742a4331941).
