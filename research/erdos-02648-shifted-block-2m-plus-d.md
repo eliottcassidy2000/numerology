@@ -1,0 +1,2 @@
+# 2m+d is the exact phase denominator
+[Transfer 366](https://github.com/eliottcassidy2000/each-problem/blob/f8340121b44d33bae703af11ecd2a5f95c4a2020/lonely-runner/erdos-named-02648-mac-mini-s43-shifted-block-exact-phase-law.md). All shifted blocks have M=m/(2m+d); e.g. n14,m2 gives 1/8. The local width is linear in h, and the high-shift micro-shell is a discrete sum over jd. No numerological implication to general LRC.
