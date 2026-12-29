@@ -1,0 +1,1 @@
+The six-bit even/complement quotient has 16 states in S4 orbits 1,3,12. The 16 K4 spanning trees have orbits 4,12, and even the size-12 stabilizers differ (single versus double transposition). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/f56478b44827d04b2e8f8c218bd70a1d4592a6c8). No nonempty equivariant partial bijection exists.
