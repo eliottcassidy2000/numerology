@@ -1,0 +1,2 @@
+# Binary versus mixed-radix cancellation
+[Transfer 364](https://github.com/eliottcassidy2000/each-problem/blob/03026ace650bcd6adb87874aef4f5691c32d9cf2/lonely-runner/erdos-named-02646-mac-mini-s41-mixed-radix-product-gap-sharp.md). The best leading log squared gap in collision-free progression masks is −(log p)²/log2. Near-optimal masks require (1−o(1))log2 p binary factors. Neither the common numeral 7 nor X0(2p) genus establishes physical LRC positivity.
