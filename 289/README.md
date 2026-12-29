@@ -9,3 +9,8 @@
 - [Current forest proof](https://github.com/eliottcassidy2000/math/blob/bf0da9292f02f2bfd9a73b3b0b230e92fcd846db/research/erdos600_forest_endpoint_modulus_gate_sharp_order_20261214.md): 289 is the minimum order of a subcubic tree passing the mark test modulo 49 and failing modulo 343.
 - [Pinned older archive](https://github.com/eliottcassidy2000/math/blob/36d09b48e60fc79e3909de0321dda727f28d1492/05-knowledge/results/h_dist_n8.out): In the archived order-eight tiling census, Hamilton-path count 289 occurs in 8,092 tilings.
 - Shared numeral only.
+
+## Mandatory projected five-tournament orbit (Dec 29)
+
+- [Exact weighted 4-design](https://github.com/eliottcassidy2000/each-problem/commit/dd31d3e80e62df54ae2bf0a3225fff35e38b6df1): the minimum weight on the forced mask-8 orbit is **289/3200** (maximum 2023/5120). The numerator 289=17², and 2023=7·289; compare [2023](../2023/README.md).
+- [Unrelated LRC near-doubling literal control](https://github.com/eliottcassidy2000/math/blob/532780af8942d144740b02d7d835e7571fc1da8e/05-knowledge/results/lrc14_near_doubling_ray_network_closure_thm4420.out) uses speed tuple (1,145,289), with recorded surviving value 122/2023. The same relationship 2023=7·289 holds arithmetically; the moment dual and runner clearance are different mechanisms.
