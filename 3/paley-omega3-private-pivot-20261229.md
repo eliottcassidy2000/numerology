@@ -1,0 +1,2 @@
+# Three: Paley Omega3 register
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/9334ef30fa1af0a958f463b5d7e625e55aaf346d). At p=7, d=3, the per-root distinct path-chain rank 9 is the specialization of d(d−1)(2d−3)/2. At 11 the rank is 70. This is an integral kernel count, not a three-cycle count or a Betti number. Source [S39](https://github.com/eliottcassidy2000/math/commit/7b74ae785c7911bdd8317af02ec1312a586a64a1).
