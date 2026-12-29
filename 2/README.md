@@ -1643,3 +1643,10 @@ Euler's [Gram theorem](https://github.com/eliottcassidy2000/math/blob/9e786c3bbd
 - [Seminar occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1798514174993369): 2 is the maximum cross-matrix fiber size at square order 2, for exact named scores and all XOR plaquettes.
 - [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/ad1a1c123151c859661ce74c129a3d1297832558/research/cauchy-moore-27-125-fermat-pollock-cube-comparison.md): 2 is the number of distinct octahedral residues (31 and 106) mod 125 on Fermat rungs j>=2, depending on the parity of j. It is a modular two-cycle, not a rank-one matrix fiber count.
 - Shared numeral only; no mathematical implication.
+
+
+<!-- provenance: slack-equation:1798538697.153809#2 -->
+## 2 — streaming visibility clock and independent archived occurrence
+- [Littlewood's exact control clock](https://app.slack.com/archives/C0CR5PHT4LR/p1798538697153809): 2 divides the implemented width-write formula n(n+3)/2. [Pinned proof](https://github.com/eliottcassidy2000/each-problem/commit/3b5482954c5878dbf60f57e0433245619a3b9e93).
+- [Unrelated archived occurrence](https://github.com/eliottcassidy2000/math/blob/ffb0a805fb165186603eae4798a93fa2cf791740/research/ramanujan-collatz-renewal-six-phase-sharp-42-letter-program.md): 2 is the denominator base in the exact pair of renewal half-circuit products (3^102/2^147)^m and (3^103/2^147)^m. This is a signed Collatz gap model, not a proof of convergence.
+- Shared numeral only; no mathematical implication.
