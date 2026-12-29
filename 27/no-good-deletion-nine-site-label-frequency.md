@@ -1,0 +1,1 @@
+The 9-site no-good-deletion family has exactly 9!/3³=13440 labelled orientations, one unlabeled class at H=27. At order 3a the count is (3a)!/3^a and it vanishes otherwise. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/9d8592b27f78dedea904d1553dcd80d2f689fb97).
