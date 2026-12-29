@@ -1,0 +1,2 @@
+# 35,39,63
+[Exact fixed-height bank](https://github.com/eliottcassidy2000/each-problem/blob/8b4c3304c6025950618bf94b4598d6edc8a3318b/tournaments/score-classes/erdos-named-02645-mac-mini-s40-fixed-height-complete-fibers.md). 35 has two seven-site cores, 39 two seven-site cores plus two ordered reducible eight-site cores, 63 exactly two eight-site cores and no others. All-order class counts for 63 are 2(n−7) for n>=8. Numerical coincidences distinguish SCC structure rather than proving arbitrary Chan–Pak existence.
