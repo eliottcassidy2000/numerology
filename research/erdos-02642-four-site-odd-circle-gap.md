@@ -1,0 +1,3 @@
+# The first four-site violation at 11
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/56aec8af3f54336c87a80455491ec7084223ca82/lonely-runner/erdos-named-02642-mac-mini-s37-four-root-gap-and-unit-collapse.md). The doublet λ_min=4sin²(π/(2p)) is beaten by the four-site gap for every prime p≥11 because the extra factor 4sin²(3π/(2p)) is less than 1 exactly for p>9. At p=7 the four-site gap is the AP-complement value. The four-point optimum has a precise named cyclic pattern, rather than shared numerals 1,2,3,7.
