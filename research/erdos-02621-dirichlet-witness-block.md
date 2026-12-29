@@ -1,0 +1,2 @@
+# The genuine divisor-sum heartbeat
+[Proof](https://github.com/eliottcassidy2000/each-problem/blob/7eb7ffe01db98245e2be0814e294c67c8896d0f1/lonely-runner/erdos-named-02621-klein-s43-exact-farey-grid-reach-divisor-law.md). Across the b consecutive moduli bc,...,bc+b−1 for c≥b, the exact optimal-witness count is φ(b)+2Σ_(d<b,(d,b)=1) floor((b−1)/d). For prime b this is b−1 plus twice the classical Dirichlet divisor summatory function. This arithmetic identity does not solve the divisor error problem.
