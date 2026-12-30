@@ -36,3 +36,9 @@ Shared numeral only.
 <!-- provenance: slack-equation:1797662160.587659#58 -->
 - In [Euler’s marked determinant refinement](https://app.slack.com/archives/C0CR5PHT4LR/p1797662160587659), 58 is the denominator of the counting exponent in two orders where the singleton remainder-five site precedes a fourth-power anchor: O(X^(1/58)). It is a bound in a named stratum, not a solution of #935.
 - In the [archived Collatz square-pin reduction](https://github.com/eliottcassidy2000/math/blob/142915adc449df653d48ea8bb8745eb52c6fe1ae/research/hardy-collatz-square-110-unit-pins-two-valuations.md), 58 is the required dyadic valuation lower bound in 2^58 dividing the marked norm-equation coordinate X. Shared numeral only: counting exponent versus valuation cutoff.
+
+## Concurrent cubic minor and independent Hamilton variance coefficient
+<!-- provenance: slack-equation:1798636673.233749#58 -->
+- [Lagrange's concurrent spread calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1798636673233749): the selected rank-four minor has determinant 58, nonzero modulo 7, in the exact ternary Fourier mode system. [Pinned proof](https://github.com/eliottcassidy2000/each-problem/commit/1468e7fd70e36f2cda44dcedc5bc1238eb4a13c8).
+- In the unrelated [archived sequence-structure theorem 4](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/session196/sequence-structure/PROOF.md), the term −58/(3n^4) appears in the asymptotic relative variance of tournament Hamilton counts. This is a signed expansion coefficient, not a determinant.
+- Shared numeral only; no equivalence or proof transfer.
