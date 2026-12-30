@@ -1,0 +1,2 @@
+# 10, 33, 2, 21: a structural relation
+For alpha1=10 the odd-cycle-pack polynomial catalogue has 33 distinct products. The smallest two-cycle-pack count is 2, achieved by three strong founder classes. 1+2·10=21 cannot be a Hamilton count for this cost because the next term contributes at least 4·2. Strong core census at orders 3 through 8 is 1,1,6,9,3,0. These are exact enumerative cutoffs rather than coincidental integer echoes. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/c6f16f9b5a6bf717bf4df4d9bf0afe968172796a).
