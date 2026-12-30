@@ -1,0 +1,3 @@
+# 6, 7 and the residual Jordan cell
+
+The Paley-seven distinct-path H4 rank 6 arises as the unique nonprojective Jordan block of length 7−1 by the [two-row parity theorem](https://github.com/eliottcassidy2000/each-problem/commit/d1786ed6604631aa0f35a8abf640cb3dd39dff50). The distinct group of order seven killed by projection is a separate integral read. Compare archive [lens-space carry Smith](https://github.com/eliottcassidy2000/math/commit/fd08b9691d7d6f4707b37b0c9e4a22e2a950e8ba), where the exponent and depth prescribe the augmentation quotient; this analogy is not an identification of path homology with lens-space K-theory.
