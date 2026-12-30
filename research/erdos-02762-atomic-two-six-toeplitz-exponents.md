@@ -1,0 +1,3 @@
+# Two and six atomic observer racks: exact jet exponents
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/f9c0eb264cec43cd3d7b11a8c16bbcbf5b8ae64f). The physical dense-covering rack has p=2 maximal phases; the 13-speed AP has p=phi(14)=6. For a d×d normalized Fourier Gram determinant, the exponent is p a(a-1)+2as when d=ap+s. For d=14, p=2 gives 84, p=6 gives 20; these are exact small-aperture orders, not numerical coincidence. The weights are proportional to reciprocal inward slopes, so six marked phases need not have identical mass. The leading coefficient uses Hilbert determinants rationally and actual cyclotomic chord lengths. No Hardy or LRC claim.
