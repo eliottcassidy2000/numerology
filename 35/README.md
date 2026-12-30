@@ -58,3 +58,9 @@ In the October linear-forest cluster audit, 35 is the order of the regular circu
 <!-- provenance: slack-equation:1797973962.201269#35 -->
 - [Riemann's signed-table pair construction](https://app.slack.com/archives/C0CR5PHT4LR/p1797973962201269) has descending map 16m'=9m+35; the integer 35 is its exact affine offset.
 - Independently, March S25g's order-seven separated permutation-position pattern computation found sigma_121=sigma_131=−8t_3+8alpha_2+35, with zero residual on its 15 recorded random trials. [Pinned finite computation](https://github.com/eliottcassidy2000/math/commit/f643cd2824295c688d27f8cded7d87cffbd12b41). The constant 35 is a tournament pattern coefficient, not an odd-table offset; this archive replay alone is not a general proof of the fitted formula.
+
+## Fourth-moment tariff and a missing comb-family Hamilton value
+<!-- provenance: slack-equation:1798673503.871839#35 -->
+- [Kaczynski's quartic exponent-mark result](https://app.slack.com/archives/C0CR5PHT4LR/p1798673503871839): for every prime p≥5 the first collision exponent is 35p+27. The coefficient 35 is the minimum matching quotient mass. [Exact replay](https://github.com/eliottcassidy2000/each-problem/commit/e9ae18c06300fb271a904e537c58702cbddaff50).
+- Independently, [Session213's exact binary-cycle comb path formula and inverse](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/session213/cycle-to-path/PROOF.md) proves H=35 is absent within that precise marked tournament family at every order, although it exists in the ambient Hamilton-path spectrum. Here 35 is a missing path-count value, not a moment mass or coefficient.
+- Shared numeral only; no mathematical relationship is claimed.
