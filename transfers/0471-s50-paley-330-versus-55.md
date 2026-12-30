@@ -1,0 +1,2 @@
+# Paley 11: 330 versus 55
+[Public proof](https://github.com/eliottcassidy2000/each-problem/commit/44a173245a870fcfe984935b69257fe65f89e3ef): 330=6·55 top paths, 55 arcs. Their 3410 face rows have 3190 singletons and 220 double incidences; each column has 9 or 10 private rows. This is the first failure of the claimed Paley Omega palindrome.
