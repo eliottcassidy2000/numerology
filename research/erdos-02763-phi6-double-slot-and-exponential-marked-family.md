@@ -1,0 +1,3 @@
+# The Φ6 double slot
+
+[Source theorem and replay](https://github.com/eliottcassidy2000/each-problem/commit/54292781234c743a6fb4a2c2254b64cda743a4e9). q=n²−n+1, n inverse is 1−n modulo q. So the 2(n−1) forbidden sites form n−1 neighboring pairs rather than random defects; safe count is (n−1)(n−2). At n=14, q=183, safe count156, patch182, and 2048 distinct primitive covering boards with the same marked height14/183 and denominator183. Exact finite testing distinguishes global equality (one board) from local equality (all 2048).
