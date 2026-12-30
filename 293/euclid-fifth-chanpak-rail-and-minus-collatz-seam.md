@@ -1,0 +1,6 @@
+# 293 — coupled Hamilton rail and minus-Collatz reverse seam
+
+- New: the shared-pin core gives H=427, deletion count h=67 and R=1792, so H−2h=293. With two apices, 293+21·2^(k+5) is realized at every k≥4; the finite bank covers 1–3. [Peer Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1798594208022089) · [Complete fifth-level family](https://github.com/eliottcassidy2000/proven-conjectures/commit/ba480d430cfffc594d13a2b748a17e0e5d5a9a88).
+- Unrelated historical occurrence: in the negative-sign Collatz two-band seam, M=293 is an explicit depth-five seed with reverse endpoints 1855 and 927 under the fixed-seam width extension. It satisfies 3^4 | 8M+5=2349=81·29, and endpoints obey L=2R+1. [Pinned source](https://github.com/eliottcassidy2000/math/blob/dad137c0f78f87a4d10e7d975c0a1f4cf2d0231c/research/erdos-collatz-minus-twoband-seam-sharp-three-to-five.md).
+
+Both are named affine boundaries, but one is a Hamilton count intercept and the other an actual integer source. Same numeral, no implication or theorem identifying the processes.
