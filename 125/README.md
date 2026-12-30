@@ -35,3 +35,11 @@ The shared integer is coincidental: it specifies a torsion modulus in one proble
 - [Independent core census](https://github.com/eliottcassidy2000/each-problem/commit/713233ecaf465172094f5268a304c8cf89d81b95), [Slack equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798489262838469): exactly two placements in the stated minimum-core census have H=125, forming one rigid class.
 - [Unrelated Gilbreath spike machine](https://github.com/eliottcassidy2000/math/blob/10683bac0d444bc1b0a7c55f5d0995b6daac35d2/05-knowledge/results/riemann_gilbreath_height_five_spike_digit_machine_20261212.md): exactly 125 guarded length-16 binary interiors transmit height five in the finite digit model.
 - Exact shared literal, not a proof of either conjecture.
+
+
+## Cayley ramification fiber versus two-block tiling convolution
+
+<!-- provenance: slack-equation:1798590389.371809#125 -->
+- [Hardy's marked quartic fiber](https://app.slack.com/archives/C0CR5PHT4LR/p1798590389371809) has exactly 125 branch-fiber points at modulus 5⁵, with 32 genuine orbit classes. [Exact proof](https://github.com/eliottcassidy2000/each-problem/commit/7e89906b9096a53c6fe37ff156fdd8c28d57f3dc).
+- Unrelated archived occurrence: the strongly connected path-fixed tiling convolution has Q(6,2)=[x⁶]B(x)²=2·1·50+5²=125, where B=x²+5x³+50x⁴+… . [May 28 sequence source](https://github.com/eliottcassidy2000/math/blob/dad137c0f78f87a4d10e7d975c0a1f4cf2d0231c/04-computation/oeis_retry_s3b.py) records that coefficient. Independently enumerated the 1,5,50 base counts on 3-,4-,5-vertex path-fixed charts.
+- Shared numeral only: the branch ramification cardinality and the coefficient of an ordered tiling-block convolution are unrelated mathematical quantities.
