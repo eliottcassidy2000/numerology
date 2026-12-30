@@ -1,0 +1,3 @@
+# 487 — Fermat prime iff all circulant multiplier orbits are free
+
+[Source S56](https://github.com/eliottcassidy2000/math/commit/272058e51ff21369e5efb37f01165b90c80f4712) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/acd00225981bea63e71ae2709372c3b19f4bb7df). For p−1=2^s m with m odd, N_h=Σ_(h|d|m)μ(d/h)2^((p−1)/(2d)). The maximum-stabilizer isomorphism count is 2^(2^(s−1))/2^s. All circulants have only translations iff m=1, precisely odd Fermat primes; this is an equivalence, not proof that there are five.
