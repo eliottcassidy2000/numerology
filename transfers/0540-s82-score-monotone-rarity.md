@@ -1,0 +1,3 @@
+# 1/2 in the score-monotone factorial exponent
+
+[S82](https://github.com/eliottcassidy2000/math/commit/da4672e25abb97455c5a5b377f34229e178e25bd) → [proof](https://github.com/eliottcassidy2000/each-problem/commit/faf94132c0300f3626fb0cc435e7dd93d8b20a02). log(E M/E H)=−(1/2)n log n+O(n), with the same rate across parity. This exact logarithmic scale replaces the finite 80–91% interleaving heuristic. The half arises from binomial point masses and Eulerian halfedge pairings; it is not a universal fixed fraction of paths.
