@@ -1,0 +1,7 @@
+# 2000 — three different exact registers
+
+- [Collatz finite-frame theorem](https://github.com/eliottcassidy2000/each-problem/commit/9321c360e7f31c5340a7479f154b3ab7cfe58424) · [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1798675033243349): choosing column missing fraction 1/2000 and total reciprocal-prime mass 16 gives the conditional endpoint-distance bound 1/400+1/1900, below the reported tournament deficit. Choosing mass >2000 yields distance <1/1749. Actual frame existence is open.
+- [MURH receiver](https://github.com/randogelist/attack-on-stokes/blob/91716ef0be65e74ab86e71660d6e0554633f8111/OZDI_asym/OZDI_asym/ODD_ZETA_IRRATIONALITY_DENSITY/M_URH_EQUIVALENCE/main.lean): the sole −2000 in column m=2 at L=0 gives digit 5, first rejecting at k=2. It is the least amplitude for that immediate rejection; 1600 would reject at k=3. A family of certificate searches is not one nonhalting theorem.
+- [Independent historical occurrence](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/research/torus-cassidy-constant.md): 2000=25×80 is the last consecutive accepted step for the two specified tournament angular calibrations, and the norm of 4(2+i)^3. The factorization 2000=2^4·5^3, 80·2000=20^4 is exact.
+
+The numeral and chosen tolerance are genuine; there is no implication from the angular return or URH amplitude to Collatz convergence or the existence of the required physical frames.
