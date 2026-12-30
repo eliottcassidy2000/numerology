@@ -1,0 +1,3 @@
+# 484 — cubic weighted gap and the middle plateau
+
+[Source S59b](https://github.com/eliottcassidy2000/math/commit/8dd609fc4225d291f371cfa02ae3ceaca4bdae00) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/f5614b131611e40bac9eb68c074ea81919322c42). For n=2m+1, J5(1)−P5(1)=C(m,2), and the second-winding increment is (m−2d)(m−2d−1)/2. The unique plateau is d=floor(m/2). Directed pair counts strictly increase for n≥9, so a plateau of the extra multiplicity and a plateau of the full weighted count must not be conflated.
