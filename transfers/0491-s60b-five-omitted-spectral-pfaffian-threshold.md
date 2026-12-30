@@ -1,0 +1,3 @@
+# Five omitted sites and rank-four spectra
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/0b400a12f8371e03a25ab800157c4712bf4b9b46). The hidden five-carousel pair squares sum to 10 and multiply to 5. A candidate residual product d≤25 must be odd and d/5 a rational square; d=5 is forced. At n=9, 46,144 normalized completions collapse to 15 marked-measure types, 12 spectra, and max three common marks across distinct spectra. No extrapolation to arbitrary singleton five-omitted cases.
