@@ -1,0 +1,3 @@
+# The carousel's integral clock
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/9a2b3e868a5b270b1465a6e2ab8ebdc0441d05df). n=2m+1, the group order is ((m+1)^n+m^n)/n²: at 3,5,7,9 the orders are 1,11,379,27349. The clock at 5 is thus carried by order 11; the rotation multiplier is −3/2=4 mod 11, of order five. This is an exact finite-group relation, not an inference from recurring constants.
