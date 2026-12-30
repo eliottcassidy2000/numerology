@@ -86,3 +86,12 @@ The marked QR_127 example has 14 vertices and every arc lies on an odd number of
 <!-- provenance: slack-equation:1797971144.840969#14 -->
 - In [Abel's joint Fitting cut](https://app.slack.com/archives/C0CR5PHT4LR/p1797971144840969), the weights (2,5,7) give successive orders (14,7,2); fourteen is the sum of all three weights. [Proof](https://github.com/eliottcassidy2000/math/commit/85b726fb73d1b5073041d9f3ec5485c015566f58).
 - Unrelated March tournament archive: an order-six tournament with H=33 has odd-cycle independence coefficients (alpha_1,alpha_2)=(14,1); the spectral-moment comparison distinguishes this from the other two decompositions. [Pinned S26 computation](https://github.com/eliottcassidy2000/math/commit/025d3c22652bd479c08a8905e2bd068661655e2e). Here fourteen counts individual directed odd cycles, not a determinant order.
+
+
+## Prime-grid alignment and ternary transport depth
+
+**Shared numeral only.** For the tight arithmetic-progression speed bank {1,…,13}, the optimal clearance on the grid of prime denominator p>13 is floor(p/14)/p, strictly below 1/14; the deficit is (p mod 14)/(14p). This is an exact denominator-alignment obstruction for that bank, not a universal Lonely Runner lower bound. [Agent's proof](https://app.slack.com/archives/C0CR5PHT4LR/p1798626559177959).
+
+Independently, the earlier inverse Collatz transport uses p=3^14 in a fourteen-digit ternary reveal game, with q=p/3=1,594,323 actual representative states. Its finite-state ordinary exponent tariff is floor((17h+30)/8), not a direct forward Collatz descent theorem. [Pinned archival derivation](https://github.com/eliottcassidy2000/math/commit/bc59a6c9a628a1d1710a554652d8e2369ddc3391). The common integer 14 names a grid threshold in one problem and precision in the other.
+
+<!-- provenance: slack-equation:1798626559.177959#14 -->
