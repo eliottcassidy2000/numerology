@@ -1,0 +1,3 @@
+# 485 — global Fibonacci product and Morgan–Voyce lower bounds
+
+[Source S59c](https://github.com/eliottcassidy2000/math/commit/8b73fd950c1442dc91cfdda4413718d46d084087) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/42af0ad7f87c8a6bef4bd13a1e991adc062ba5ac). For n=2m+1, e_j(Q)≥C(m+j,2j), and prod(1+Q)≥F_n. Each coefficient is bounded above by C(m,j)((m+1)/2)^j, attained at doubly regular flat spectra. For j≥2 the lower equality is unique carousel among regular boards. Integer Pfaffian parity, not numerical coincidence, creates the Fibonacci bound.
