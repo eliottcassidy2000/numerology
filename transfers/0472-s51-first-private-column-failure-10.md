@@ -1,0 +1,2 @@
+# Sharp first individual private-face failure at 10
+[Public proof](https://github.com/eliottcassidy2000/each-problem/commit/9067e2ee49fdeb3d0823cf492663f953de27a3ff): a path with no initial private row must be 3-monotone and all movements have length ≥5. Ten vertices suffice; 180 top columns, 1410 face rows; one column has no private row but the entire bank peels.
