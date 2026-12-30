@@ -1,0 +1,3 @@
+# 0.27, 1/4, and 13/45 in tournament information
+
+[S79](https://github.com/eliottcassidy2000/math/commit/c6cd7a20784600770d69ceaf1b3b750076ce883f) → [replay and new theorem](https://github.com/eliottcassidy2000/each-problem/commit/faa8a2dca3dcb20f4dd2a2d3288e6354c4fa1be9). Archived 0.27 information bits per arc is a small-size ratio, not an asymptotic constant (proved limit zero). The sum of all named score pair informations tends to 1/4 nat; collective total correlation diverges. At n=6 the fully enumerated relative Hamilton variance is 13/45, correcting the first-20,000-mask sample. Exact structure, not a numerical identity between these three quantities.
