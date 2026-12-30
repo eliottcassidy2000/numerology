@@ -1,0 +1,3 @@
+# Five omitted, hidden frequencies 3 and 7, first exchange sum 2530
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/40b712f62e8f5f1b056c43afd11d76e44d642272). The five-site skew factor is x(x⁴+10x²+e), e∈{5,13,21}; its only integral squared frequencies are 3 and 7. The odd Pfaffian ratio and congruence a≡2 mod4 force first disjoint exchange a=2530 (ratio (29/19)²), hence N≥1013 by missing trace weight. This is only a necessary arithmetic possibility, not a realizability witness.
