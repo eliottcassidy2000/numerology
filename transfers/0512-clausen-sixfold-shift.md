@@ -1,0 +1,3 @@
+# Sixfold tropical cutoff, 18 and 6
+
+Δ=−1/6,−1/2,+1/6 at odd n mod6. The 1/n coefficient of the carousel log-tropical sum is π√3/18 in the two unit classes and −π√3/6 at multiples of 3. Reflection splits the unit classes at n^-2 via ±4π²/81. These are literal endpoint quadrature terms, not a claim about Collatz or prime gaps merely from the shared numbers. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/395159b5151891b25c15ed3f7ceb9fd58557d4df), [source](https://github.com/eliottcassidy2000/math/commit/58ef3967b451589ea4ab9e1d5140b5dbc6099114).
