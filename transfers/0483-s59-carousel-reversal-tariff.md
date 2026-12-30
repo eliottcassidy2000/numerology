@@ -1,0 +1,3 @@
+# 483 — three-gap tariff and second levels
+
+[Source S59](https://github.com/eliottcassidy2000/math/commit/ab6349af890af1e5a4bfdac816b0f09c4cc11783) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/06fb88dbd4bf64aaaa35b969fbee307ed228c58e). At n=2m+1, gap triple (1,m,m) costs zero, while (2,m−1,m) attains the minimum positive single-reversal deficit 4(m−2). In particular second-best disjoint triangle-pair counts lose 4 and 8 at n=7,9; no global second-level theorem for n≥11. The historical Paley gap formula remains valid, and variance of interval gap is (m²−1)/12.
