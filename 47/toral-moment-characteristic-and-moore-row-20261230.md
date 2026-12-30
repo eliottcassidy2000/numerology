@@ -1,0 +1,5 @@
+# 47 — exact exceptional characteristic and independent row threshold
+
+- [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798674481702729), [proof](https://github.com/eliottcassidy2000/each-problem/commit/5c9aaba66b6405542be09f0c915862d29b66c347): for a Laurent span [-2,3] with both ends nonzero, the first five constant-term moments cannot all vanish unless 47=0, since the normalized equations imply 10x=−1 and 17x=3. Over F47 an explicit witness needs moment six. Among characteristics greater than 5 the exceptional prime is exactly 47.
+- Unrelated historical occurrence: [Moore-57 row certificate](https://github.com/eliottcassidy2000/math/commit/825005e9e907422650762790803719fbdae2e63e) proves that, subject to girth at least five of the specified 3,080-cell graph, testing any **47** of the 55 cells in one first-coordinate class suffices for the degree-57 completion test. This is an equivalence conditional on the supplied graph hypotheses, not a Moore-57 existence proof.
+- Shared integer only: a bad characteristic from elimination is not a row-count threshold. Neither implies the other.
