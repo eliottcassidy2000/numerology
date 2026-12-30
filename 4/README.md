@@ -644,3 +644,10 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - [Parmenides's tight-cut theorem](https://app.slack.com/archives/C0CR5PHT4LR/p1798539519768229): 4 is the coefficient in the exact smallest order 4k+1 for a tight cut in a k-vertex-strong tournament, k≥2. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/d7c589783cde33466de0aee84927a32f36c20ae2).
 - [Unrelated archived occurrence](https://github.com/eliottcassidy2000/math/blob/ffb0a805fb165186603eae4798a93fa2cf791740/01-canon/theorems/THM-4800-pepin-as-the-valuation-two-collatz-branch-trivial-cycle-half-turn-fermat-line-arc-mersenne-mirror.md): 4 is the affine denominator in A(x)=(3x+1)/4, conjugate to multiplication by 3/4 after translation of the trivial fixed point. The historical Fermat-line model is separate from the five-prime conjecture.
 - Shared numeral only; no mathematical implication.
+
+
+<!-- provenance: slack-equation:1798658747.376659#4 -->
+## 4 — wild cyclic conductor and cubic-floor boundary
+- [Heraclitus's graded conductor observer](https://app.slack.com/archives/C0CR5PHT4LR/p1798658747376659): 4 is the coefficient in the local wild conductor 4b for a layer permutation supported on b disjoint 3-cycles, and the reciprocal factor in the sum recovering the wreath exponent.
+- [Unrelated archived occurrence](https://github.com/eliottcassidy2000/math/blob/db2050da6143cc3b73acea3112169e0425a1d015/research/erdos-floor-staircase-factor-seam-two-matching-switches.md): 4 is the denominator of the polynomial baseline (n−2)(n−1)(n+1)/4 in the exact cubic floor sum, augmented by half the count of cube-zero residues.
+- Shared numeral only; the local conductor result and the floor-sum identity do not imply each other.
