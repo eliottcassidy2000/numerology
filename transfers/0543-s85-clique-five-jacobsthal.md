@@ -1,0 +1,3 @@
+# 85 = 5·17 at the fifth conflict-clique threshold
+
+[S85](https://github.com/eliottcassidy2000/math/commit/488fdaff147e4a18ede273b282508d4bdf0dc51a) → [proof](https://github.com/eliottcassidy2000/each-problem/commit/e226ae373da493531453c14b454a032730f1f819). Restricted Hamilton values with full conflict clique≤5 have prime support {3,5,11,17}. Elementary LTE gives the exact Jacobsthal intersection {1,3,5,11,85}. The 85 realization has minimum ten vertices, one four- and one six-component. This is an exact structure, not a general spectrum claim.
