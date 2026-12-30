@@ -1,0 +1,3 @@
+# e from minimal-port overlaps, not Hamilton growth
+
+[S80](https://github.com/eliottcassidy2000/math/commit/b70fe974facbb0bf51a7ac12044c124eabf0642f) → [exact second moments](https://github.com/eliottcassidy2000/each-problem/commit/c010a56b97d6a58ecd95e71e1ad568ac74d5457b). Independent fair minimal-port arcs give relative second moment sum_{j=0}^k 1/j! → e; fixing each row to half its columns cancels this factor asymptotically and gives relative moment 1. This is a physical matching overlap identity. Separately the universal factorial modulus includes r!(r−1)! and minimal width 2(r−1).
