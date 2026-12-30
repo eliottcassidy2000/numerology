@@ -1,0 +1,3 @@
+# 2 ln2/3 as an actual Hamilton closure limit
+
+[S83](https://github.com/eliottcassidy2000/math/commit/1cef150d26a1b19f515e3a28a203478a90a5638a) → [proof and values](https://github.com/eliottcassidy2000/each-problem/commit/fb49eaf9cd8be16de526b369a083e5d1e43b0d94). In C3[TT2] 30 of 45 Hamilton paths close. In C3[TT_m] overall closure fraction tends to 2ln2/3≈0.462098, and the directed cycle count has an exact m^-2 prefactor times (m!)³(ln2)^(-3m). This is the local-limit consequence of the three physical run modes, not a numerical coincidence or general extremal theorem.
