@@ -1,0 +1,3 @@
+# The spectral log gap sqrt(e)/cosh(1)
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/ed43bb342f270218ac878840d4e408ffba9172b6). At n=2m+1 the DRT/carousel centered determinant ratio tends to sqrt(e)/cosh(1), and the log gap is 1/2−log cosh(1). At p=7 the truncated log gap is 7/729; at p=11 it is 825099/19531250. These are exact spectral quantities, not inferred extremal Hamilton ratios.
