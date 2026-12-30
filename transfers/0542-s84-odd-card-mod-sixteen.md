@@ -1,0 +1,3 @@
+# 16: next binary digit of the odd-card decoder
+
+[S84](https://github.com/eliottcassidy2000/math/commit/536be738d2c2c230866d83d152056b25f966cae2) → [proof](https://github.com/eliottcassidy2000/each-problem/commit/4ff45314344c7f4ab053ed157f62bbd0c82bae54). Each parity-preserving error supplies a factor 2, so mod16 admits interactions of at most 3 disjoint odd supports. The cubic coefficient reads one remaining named vertex, while sech³ derivatives on even arguments are 1 mod4. Exact arithmetic, not a numerological claim about Chan–Pak.
