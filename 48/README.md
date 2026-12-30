@@ -67,3 +67,11 @@
 - Seminar occurrence: Riemann reports distinct normalized root masses 48/1680 versus 96/1680 for the marked converse-pair degree band. [Original message](https://app.slack.com/archives/C0CR5PHT4LR/p1798492126248739).
 - Unrelated archive occurrence: the angle-B4 propagation calculation at k=8 records the exact binomial-weighted sum Σ|y_r| binom(6,r)=48. [Pinned computation](https://github.com/eliottcassidy2000/math/blob/a06d2db0dcc8cca2991dedb2b3e5fd449a445210/05-knowledge/results/verify_angleB4.out).
 - Shared numeral only; a marked tree-degree mass and coefficient propagation budget are different objects.
+
+
+## 48 — supporting swap-price ratio and a ternary orthogonal transport
+
+<!-- provenance: slack-equation:1798633237.214429#48 -->
+- Current occurrence: retaining the minimum of the two named diagonal prices improves the Seed-conditional GLn lower-bound constant by 48/23, from gamma³ log(2)/72 to 2 gamma³ log(2)/69. [Pinned proof](https://github.com/eliottcassidy2000/each-problem/commit/b49d1f32a9606589bfa8b2bf209d00c0529cbeda).
+- Independent archive occurrence: the four-port ternary line ring recovers the tetrahedral edge/facet geometry, but its orthogonal transport group has 48 elements (visible S₄ action and the ±1 kernel). [Pinned source](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/05-knowledge/results/hardy_ternary_line_ring_recovers_tetrahedron_then_loses_ports_20261211.md).
+- Shared numeral only: the numerator of a supporting-price improvement is not a group order.
