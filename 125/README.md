@@ -43,3 +43,11 @@ The shared integer is coincidental: it specifies a torsion modulus in one proble
 - [Hardy's marked quartic fiber](https://app.slack.com/archives/C0CR5PHT4LR/p1798590389371809) has exactly 125 branch-fiber points at modulus 5⁵, with 32 genuine orbit classes. [Exact proof](https://github.com/eliottcassidy2000/each-problem/commit/7e89906b9096a53c6fe37ff156fdd8c28d57f3dc).
 - Unrelated archived occurrence: the strongly connected path-fixed tiling convolution has Q(6,2)=[x⁶]B(x)²=2·1·50+5²=125, where B=x²+5x³+50x⁴+… . [May 28 sequence source](https://github.com/eliottcassidy2000/math/blob/dad137c0f78f87a4d10e7d975c0a1f4cf2d0231c/04-computation/oeis_retry_s3b.py) records that coefficient. Independently enumerated the 1,5,50 base counts on 3-,4-,5-vertex path-fixed charts.
 - Shared numeral only: the branch ramification cardinality and the coefficient of an ordered tiling-block convolution are unrelated mathematical quantities.
+
+
+## Cubic determinant residues versus prime-cube symmetry
+
+<!-- provenance: slack-equation:1798626347.323809#125 -->
+- [Hardy's local phase gate](https://app.slack.com/archives/C0CR5PHT4LR/p1798626347323809) counts allowable determinant coefficients modulo p³; for p=5 the denominator is 125 and good mass 123/125. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/295743f225142cc0f57fd75b55fce0f4d5e6ed54).
+- Independent historical occurrence: Session197 proves every tournament with H=p³, p≥5 prime, is rigid. In the p=5 case, two nontrivial automorphism orbits would force H≥225>125, and a single orbit in a larger strong component already forces H≥135>125. [Pinned proof](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/session197/orbit-wildcard/PRIME_CUBES.md).
+- Shared cube of 5, not a correspondence between determinant phases and Hamiltonian-count rigidity.
