@@ -1,0 +1,3 @@
+# Zero versus one surviving coarse coordinate
+
+Even skew tournament fibers contribute zero rank-one coupling after Schur elimination. Odd fibers contribute exactly one normalized sum coordinate. This parity dichotomy produces a literal projection from n module labels to only the odd-size labels, retaining the product determinant root. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/bc4834ab1d303f63008d4423b71263f46a835804), [source](https://github.com/eliottcassidy2000/math/commit/b84afeba39c2e1176522ec348463ce1393e2ee13). No unrestricted Hamilton count realization result follows.
