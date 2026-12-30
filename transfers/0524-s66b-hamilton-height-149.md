@@ -1,0 +1,2 @@
+# 63,107,119,149
+The exact strong carrier counts of these four Hamilton heights at n=8 are 2,10,12,14; at n=9 they are 0,4,8,12. None occurs in larger strong cores. 63 has 31 odd cycles (8 triangles,17 pentagons,6 heptagons) in each of its two converse cores; the other heights are not numerical coincidences but specified finite path counts. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/071d1eea8adacbd4de20934b022509f5fa1126ae).
