@@ -1,0 +1,3 @@
+# 160 and 120 hidden five-site structures
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/94a61babe0afc762e1ef8cd015f97f329190d932). 160=10·2·8 counts directed triple modules plus arbitrary orientations of the three contracted sites; 120=5·4·3·2 counts the ordered pair, singled third site and ordered two sites of the hidden-seven seam. Their exterior alphabets have sizes eight and six; a marked signed score magnitude three is present only in the former.
