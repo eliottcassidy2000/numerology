@@ -1,0 +1,3 @@
+# 481 — the corrected 3-ratio and quadratic peak cost
+
+[Historical S57](https://github.com/eliottcassidy2000/math/commit/11f2dd247d88f6cf32811868cdae25e16e9c97ff) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/7c23affb43c18030eb55277e9d576a74b1153e6c). The 3 comes from the second *odd* phase r=3 in the exact cotangent chart, not from treating j=2 as the runner-up. The smallest k spectral losses have exact tariff 4 sum sin(pi r/p), bounded below by 4k(k+1)/p, and for k=o(p) asymptotic 2pi k(k+1)/p. These are proved numerical identities; they do not establish Hamilton extremality.
