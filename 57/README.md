@@ -29,3 +29,11 @@
 - **Current occurrence:** 57 half-gaps is the exact all-wheel admissibility maximum at half-gap cap 8 with binary first differences; the extremizer is unique up to reversal. [Lagrange’s seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797846121192879).
 - **Unrelated archive occurrence:** in a common FCC/BCC seven-octahedral chart, the first repeated-index witness (center 64) is (49,57,57,64,67,75,79). [Pinned archive](https://github.com/eliottcassidy2000/math/blob/785a89b5639578f3c3b94db4f4fc370a5ae8b612/research/pollock-octahedral-mobile-symmetric-triple-common-first-128.md).
 - **Scope:** 57 counts steps in the first problem and is a repeated index in the second. Both are restricted extremal calculations, with no known implication between them.
+
+## Stationary excess exponent / tournament insertion square
+
+<!-- provenance: slack-equation:1798593771.924779#57 -->
+
+- **Current occurrence:** 57 is the numerator of the certified exponent 57/200 in an upper bound for a normalized inverse-valuation excess tail. [Pinned theorem and replay](https://github.com/eliottcassidy2000/each-problem/commit/6d302a05e9b072eb55f29da03d8f0b24991825e8).
+- **Unrelated occurrence:** 57 is an exact Hamilton-path count realized by tripling a 19-path tournament in a marked insertion square with counts 19, 57, 133 and 399. [Pinned historical proof](https://github.com/eliottcassidy2000/math/blob/65b66c02ca1af4a5ff376abf44aca1c8bdf53b61/05-knowledge/results/triple_15_112_113_20261201/TRIPLING.md).
+- Shared numeral only. The first is an analytic exponent for a stationary-law tail, the second a finite combinatorial count; no deterministic orbit implication.
