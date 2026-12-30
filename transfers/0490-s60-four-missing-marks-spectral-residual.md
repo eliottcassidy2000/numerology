@@ -1,0 +1,3 @@
+# Four missing marks, seven-site obstruction
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/afaded59fa98d3f1929e2b30afed07ed89473d01). In regular odd tournament order N, N−4 exact singleton deletion roots suffice for full parent spectrum, whereas the order-21 three-seven-block construction preserves every one of 14 outside marks while changing the spectrum. The intermediate five/six-site threshold is open. The number four arises from conjugate-pair weight (<1/2 per vertex), seven from the actual alternative modules.
