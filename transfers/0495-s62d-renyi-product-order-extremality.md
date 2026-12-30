@@ -1,0 +1,3 @@
+# Nine-site spectral majorization counterexample
+
+[Proof](https://github.com/eliottcassidy2000/each-problem/commit/de896a748bc7310918851e5b40ddcf8fdee0f7f3). The two largest squared skew frequencies of a regular nine-board sum to 18+4√7+4√3>35.48 while the carousel's top two sum below 35.3. The carousel still minimizes Rényi through order2. The numbers arise from exact characteristic factors, not from Hamilton counts.
