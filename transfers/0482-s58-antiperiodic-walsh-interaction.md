@@ -1,0 +1,3 @@
+# 482 — exact 7,561,negative-19 clock
+
+[Historical S58](https://github.com/eliottcassidy2000/math/commit/388d05231e0dfbcb3a27c1e86fcf8979403d616e) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/d8452718f7ecbba557f972b86f90d277d5060033). p=7,11,19 have exact Paley degree-two eigenvalues 7,561,-278761242080/512. For p=19 there are 30 signed-shift orbits and 18 maximizing orientations, maximum 1,184,212,824,763. The signed real mode exists at every p=3 mod4; its sign is not controlled by this classification.
