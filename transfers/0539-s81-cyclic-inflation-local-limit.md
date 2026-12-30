@@ -1,0 +1,3 @@
+# 45 and 1.944090325 in cyclic inflation
+
+[S81](https://github.com/eliottcassidy2000/math/commit/2b50eaca19ddb36afd2e4b6ec8e313125bd619e2) → [exact formula and asymptotic](https://github.com/eliottcassidy2000/each-problem/commit/0231a2dd7d2449cb75831beb3ba1fd09ed52d5e6). C3[TT2] has 45 Hamilton paths, versus the product 3. C3[TT_m] has sharp asymptotic constant 3√3/[4π ln2 (1−ln2)]≈1.944090325 multiplying (m!)³(ln2)^(-3m)/m. Constant arises from the ordered-Bell pole and triple local Gaussian overlap, not a guessed numerical resemblance.
