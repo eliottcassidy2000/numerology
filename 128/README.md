@@ -72,3 +72,9 @@ Shared numeral only.
 - [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1798498808964009): 128 is the full labeled connection-set bank of circulant tournaments of order 15, split into 112 rigid, eight of one nonrigid type, and eight of another. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/de472ae37fd1f7c3cf2ba54db40e9344ff103b37).
 - [Pinned unrelated octonion transport archive](https://github.com/eliottcassidy2000/math/blob/a06d2db0dcc8cca2991dedb2b3e5fd449a445210/05-knowledge/results/session167_recurring_structures_20261103/octonion/NOTE.md): 128 is the number of distinct transport permutations on the 16 signed octonion units under composed left multiplication. The objects form a covering transport group, not connection subsets of a circulant tournament.
 - Shared integer only; no equality of groups or representations.
+
+## Cyclic cubic graph scalar and finite dyadic lookahead alphabet
+<!-- provenance: slack-equation:1798647498.839949#128 -->
+- In [Hardy's native ambient witness](https://github.com/eliottcassidy2000/each-problem/commit/0be9054940611b7a4610991fdf9f65547609dcbf), the physical graph equation is N(Bz)=128 N(z); this smooth rank-two graph is locally empty at inert 2 even while the independent ambient cubic has a rational point. [Seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1798647498839949).
+- In the unrelated [dyadic one-lookahead archive](https://github.com/eliottcassidy2000/math/blob/6f1db7bf11315cace31b3944c77e6cc5fc1cb2ac/research/gilbreath-zoom-one-lookahead-dyadic-128-extinction.md), the alphabet cap B=128 has 128 pending entries in the last nonempty round (14) and no entries in round 15. This is an exact finite online-lift exclusion, not a global Gilbreath theorem.
+- Shared numeral only: a norm-ratio scalar versus a finite alphabet parameter and terminal pending-bank size.
