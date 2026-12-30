@@ -1,0 +1,3 @@
+# 1,3,9,39: even reversing-pair bank
+
+[S78](https://github.com/eliottcassidy2000/math/commit/6452ad8b92171158d8a769947d59168aabb8f42a) → [exact 4165 board census](https://github.com/eliottcassidy2000/each-problem/commit/f58e6d5606257c545ffab1947acf55f3fa2f2747). For 1,2,3,4 reversing pairs, maxima of half-path counts are respectively 1,3,9,39. These are finite maxima only. The first three are powers of 3 but the fourth is not: controller demand collisions, not a free ternary tree, govern the count. All-positive controller labels attain the ordinary quotient path count. Mean across named pair blocks is m!.
