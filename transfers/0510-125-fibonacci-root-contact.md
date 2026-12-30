@@ -1,0 +1,3 @@
+# 125 = 5³ on the five-site carousel
+
+At n=5, m=2, P₂(t)=1+3t+t². Evaluated at t=1 the two conjugate frequency blocks each give 5, and the constant block contributes 1+m²=5, giving 125. This is a literal three-factor determinant, not evidence that Pollock's five tetrahedra, degree-three Moore, or five Fermat primes follow. Further exact values n=3→8, n=7→1690. [All-order proof](https://github.com/eliottcassidy2000/each-problem/commit/f8454d34ba1a3aa98cdf9ea207ad1d9770a2b04c); [S67f](https://github.com/eliottcassidy2000/math/commit/b828c0dfed84ee0c215daf221ffff75d62a9f52a).
