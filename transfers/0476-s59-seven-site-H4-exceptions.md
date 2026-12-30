@@ -1,0 +1,2 @@
+# Seven-site relative ledger
+[Public proof](https://github.com/eliottcassidy2000/each-problem/commit/f856e87063500ade1f189bb74e69dc6d4b4dbf74): 422 types with β3=β4=0, 32 with (1,0), one each (0,1),(0,6). All 24 rank-one-to-rank-one cards are integral isomorphisms; 22 child cycles die when parent H3=0.
