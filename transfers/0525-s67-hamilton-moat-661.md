@@ -1,0 +1,2 @@
+# 661 and the nine order-eight holes
+The largest height at order eight is 661. Besides 7,21, the missing odd heights are 611,615,617,619,623,625,635,647,655; each first occurs at order nine. Minimum orders 1..9 contribute exactly 1,0,1,1,4,12,58,243,9 new heights in this range. These are exact enumeration values, not predictions for the unrestricted sequence. [Replay](https://github.com/eliottcassidy2000/each-problem/commit/f84c06af57a3d426ae63fb58a46dd8310ba0c62f).
