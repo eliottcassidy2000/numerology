@@ -1,0 +1,3 @@
+# Five in the golden forest clock
+
+At weight one the carousel half-determinant is F_(2m+1). Its contact mean is m/√5+O(1) and variance 2m/(5√5)+O(1); the √5 comes from the discriminant of r²−3r+1. Flat Paley's deficit tends to Poisson(2). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/a58ae555e73997c5144ef84c959c7634c4ca2787), [S67g](https://github.com/eliottcassidy2000/math/commit/3564d8cbed535ffb1a7a803687bbd3256e3e17d9). No inference for five Fermat primes or degree-three Moore solely from this occurrence.
