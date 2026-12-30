@@ -1,0 +1,3 @@
+# 486 — exact seventh-order coefficients 7,7,7,−7
+
+[Source S60](https://github.com/eliottcassidy2000/math/commit/aef7d8714390088e3cdee60d4bee57832fe8e1e0) · [proof](https://github.com/eliottcassidy2000/each-problem/commit/43d7944a1a8c10789bb3daa28953354bb5e804d3). The actual centered seventh trace obeys 128 tr C⁷=n⁷−7n⁴S+7n²T+7nS²−7U, where S,T,U are squared norms B^j1 for j=1,2,3. The integer 7 comes from the named first rank-one mark, not a numerical extrapolation. In regularity all defects vanish.
