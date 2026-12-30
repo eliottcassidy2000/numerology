@@ -1,0 +1,6 @@
+# 16807: five symbol positions versus seven labelled sites
+
+* In the [corrected 14-bin micro-staircase replay](https://github.com/eliottcassidy2000/each-problem/commit/0b92a737b3f37bbc682d98eebf33b3244eb2d58c), the largest remaining branch has five free coordinates on the left, each with seven options. The 16,807 left words index queries against the right bitsets; they are not 16,807 complete solutions. This uses the replacement argument, not the withdrawn resolution counts.
+* The [projective MST referee](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L9195-L9205) independently compares two packet values across 16,807 labelled spanning trees.
+
+There is a concrete enumeration bridge: choose an order on the seven labels and use each left word as a Prüfer sequence. Repeatedly attach the least remaining label absent from the remaining sequence to its first letter, then delete that label and first letter. Join the last two labels. Deleting the least leaf repeatedly recovers the word. Thus this particular bitset sweep can index every seven-site tree once. An equality clause on a letter tests a leaf-deletion neighbor at a specific time, not whether a fixed edge belongs to the original tree. The packet values and satisfiability tests do not transfer.
