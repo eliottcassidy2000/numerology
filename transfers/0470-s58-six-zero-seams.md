@@ -1,0 +1,2 @@
+# Eight-card seam register
+[Public proof](https://github.com/eliottcassidy2000/each-problem/commit/058028c2407d15ae5af4f305b77efda85783037e): all eight pure-through-v ghost ranks vanish, yet six seam quotients are Z and only two zero. Three positive children, two preserve the parent generator.
