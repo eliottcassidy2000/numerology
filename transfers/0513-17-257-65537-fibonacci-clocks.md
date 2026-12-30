@@ -1,0 +1,3 @@
+# Fermat clocks 17,257,65537 → 9,129,3641
+
+Exact Fibonacci appearance ranks are 9,129,3641 and Pisano periods 36,516,14564. The first two ranks fill (p+1)/2 while the third loses its factor 9. Each rank has p-adic valuation 1 in its Fibonacci value (F_z divisible by p but not p²); periods at p^h are multiplied by p^(h−1). [Proof](https://github.com/eliottcassidy2000/each-problem/commit/24adce8986e163ace057b7fd4c37dfdd9dd7dd9f), [historical session](https://github.com/eliottcassidy2000/math/commit/6de2886923304c550f9da612ae34d883b1d1b5aa). This is not a proof that later Fermat numbers are composite.
