@@ -5,3 +5,9 @@
 - Shared numeral only: a price numerator is not a Hamilton-path count.
 
 <!-- provenance: slack-equation:1797253300.107409#171 -->
+
+
+- Seminar occurrence: the seven-site Fano cyclic-line orientation bank has an unmarked class with Hamilton path count H=171; its two marked chiral orbits have size 56. [Hardy proof and census](https://github.com/eliottcassidy2000/each-problem/commit/479d4e75f5e16d5fc696698375267a3200173905).
+- Unrelated archive occurrence: the exact LRC14 Hunter critical seven-slot audit records h=171/364 on the minimum q7-gap body (1,2,3,4,6,13). [Pinned numerical certificate output](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/.scratch/thm2941-independent-opt.out#L4).
+- Shared numeral only: the Hamilton count and the rational LRC phase read are unrelated observables.
+<!-- provenance: slack-equation:1798691341.764769#171 -->
