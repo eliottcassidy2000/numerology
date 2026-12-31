@@ -1,0 +1,6 @@
+# 152103: a peak in a scan and an ordered response
+
+* In the [fifteen-guard comparison at 2²² half-gaps](https://github.com/eliottcassidy2000/each-problem/commit/735ae2478675d456dcae76a40d1f51c0569e9069), 152,103 is the peak number of frontier records. It depends on the chosen prime guards and on the representation. It is neither the binary row index nor a claimed lower bound on memory.
+* In the earlier [two-feedback tournament family, m=5, second port](https://github.com/eliottcassidy2000/math/blob/7f04d85d9a8881722055cd72d0c50defb4569941/05-knowledge/results/return56941_two_feedback_20261103/feedback_ports.json#L2497-L2501), the named pair (6, feedback_q) has [ordered_W2 = (0, 152103, 7293, 0)](https://github.com/eliottcassidy2000/math/blob/7f04d85d9a8881722055cd72d0c50defb4569941/05-knowledge/results/return56941_two_feedback_20261103/feedback_ports.json#L2665-L2692). The [extraction code](https://github.com/eliottcassidy2000/math/blob/7f04d85d9a8881722055cd72d0c50defb4569941/05-knowledge/results/return56941_two_feedback_20261103/feedback_ports.py#L22-L32) keeps all four entries of the ordered query, separately from the full Hamilton count 3(1243·2⁵ − 1061) = 116145.
+
+Numerical coincidence only: a maximum over processing positions in one calculation equals one marked entry, not the total, in the other.
