@@ -69,3 +69,11 @@ Same number, different roles: a forced vertex count versus a Gaussian norm. No t
 - [Slack equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798491897962649), [later rational decoder](https://github.com/eliottcassidy2000/each-problem/commit/3a312ce7f3210f8a2c9b818cc7b64a88718e17d3): v=65 is the first six-arm Mersenne intercept row, offsets 0,1,24,25,26,27.
 - [Independent March archive](https://github.com/eliottcassidy2000/math/blob/2e91da9442e5e470e193bd5d5374ddebd840a881/05-knowledge/results/j5_formula_derivation.out): at interval tournament order 11, the five-cycle co-occurrence profile has intercept 65 in 65+3d.
 - Exact numeral, separate functions; no Collatz/tournament equivalence is asserted.
+
+
+## Four marked ports and an unrelated even-graph fiber
+
+<!-- provenance: slack-equation:1798744759.176509#65 -->
+- [Non-erasing combinator register](https://github.com/eliottcassidy2000/each-problem/commit/ad542ac2c50b3aa6931cdcedf7f2688477b1c3cb): 65 distinct ordered-support histories on four named ports, sum of the partial permutations.
+- [Earlier even-graph metagraph archive](https://github.com/eliottcassidy2000/math/blob/7f04d85d9a8881722055cd72d0c50defb4569941/07-reflections/even-graphs-through-the-metagraph.md): 65 tournament isomorphism classes are reported in one seven-site even-graph fiber with ten edges, spanning 20 score types.
+- Same numeral only: free ordered-support states versus a computational fiber count.
