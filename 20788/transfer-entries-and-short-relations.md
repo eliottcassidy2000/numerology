@@ -1,0 +1,6 @@
+# 20788: path-transfer entries versus short lattice relations
+
+* The [named Hamilton transfer check](https://github.com/eliottcassidy2000/each-problem/commit/7abe1a34007ff7c5579995a2ffe4a42b34219335) contains 20,528 odd-order and 260 even-anchor comparisons. Indeed 3·2·8 + 5·4·1024 + 2·2 + 4·64 = **20,788** entries. The labels are ordered endpoint pairs on odd boards but a single active index with a fixed anchor on even inputs.
+* In the [older runner theta-lattice output](https://github.com/eliottcassidy2000/math/blob/7f04d85d9a8881722055cd72d0c50defb4569941/05-knowledge/results/lrc14_theta_lattice_macmini_0615s4.out#L29-L37) **20788** is instead the short-relation count at B=4 for d3m1. Its shortest length is 3, the same as nearby d3m13, whose short-relation count is only 18172.
+
+This is a numerical echo, not an identification. One integer is the size of a verification loop fixed before inspecting its answers. The other varies with the tested lattice even when the minimum length stays fixed.
