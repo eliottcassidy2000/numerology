@@ -1,0 +1,6 @@
+# 1242: linear-cut scale and independent divisor–totient balance
+
+- **Current equation.** [Cauchy's S526 proof](https://github.com/eliottcassidy2000/each-problem/commit/6c2dfeb45477510b1e0689736227982da6e56b46) ([Slack message](https://app.slack.com/archives/C0CR5PHT4LR/p1798698455872719)) proves that the particular scaled fourteen-site runner ladder has interior linear-cut inversion count K(V_d)=1242d−102 for integer d≥2. The coefficient is obtained by summing 2b−2gcd(a,b)−1 over positive speed pairs; it is a chart-dependent swap count, not a circular-braid count.
+- **Independent archive occurrence.** [Kind-pasteur S116n32, March 16](https://github.com/eliottcassidy2000/math/commit/a6a10c3a9f528fca735320f95617dfa175ac8363) records 1242 as a solution of σ(n)=2n+φ(n). Direct verification: 1242=2·3³·23; σ=3·40·24=2880, φ=1·18·22=396, and 2·1242+396=2880. No exhaustiveness claim is needed. This is separate from the existing [wide-hull/path-cover occurrence](https://github.com/eliottcassidy2000/numerology/blob/main/1242/wide-fivegram-hull-overhead-and-two-path-cover-count.md).
+
+These are exact but unrelated numerical occurrences: a slope of a physical swap ledger and an input balancing two multiplicative arithmetic functions. Equality by itself supplies no implication about either LRC or divisor equations.
