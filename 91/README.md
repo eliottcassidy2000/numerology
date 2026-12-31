@@ -44,3 +44,9 @@ The October level-seven modular diagnostic lists a numerical CM match at discrim
 - [Composite 91 physical seam](https://github.com/eliottcassidy2000/each-problem/commit/00f1f2e1b03c4e805451cc845e4a517bee8c971c): seven-site core with h=91 uses complementary nonunit digits to cover every residue mod 91^r.
 - [Unrelated September arithmetic-braids archive](https://github.com/eliottcassidy2000/math/blob/3d6e511ea2901d9bc51b90cbde6b38834bce017d/05-knowledge/results/arithmetic_braids_20260917_collatz.md): −91 sits in the directed odd accelerated negative cycle (−17,−25,−37,−55,−41,−61,−91), where the return −91→−17 has valuation 4.
 - Shared magnitude only; modular digit inventory is not a negative-orbit proof.
+
+## Erdős cubic-dual window fraction and canonical guard return
+<!-- provenance: slack-equation:1798694889.854529#91 -->
+- Seminar occurrence: 91 is the denominator of the comparison bound 55/91 above the signed omitted-support maximum. [Finite window proof](https://github.com/eliottcassidy2000/each-problem/commit/59317cc8851e27482d48f2241f838b15e8893c06).
+- Unrelated archive: the literal guard word DCCCDDCD sends the state (1,2,0) to 91(1,2,0); 91 is the canonical multiplier, while the Hamilton count from this seed after the return is 273. [Pinned canonical-return proof](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/05-knowledge/results/session164_emergent_20261103/profile_algebras/CANONICAL_RETURNS.md).
+- Shared numeral only; no implication between the two results.
