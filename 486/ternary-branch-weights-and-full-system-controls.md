@@ -1,0 +1,6 @@
+# 486 · odd inverse branching and repeated-pair controls
+
+* In the [inverse clock certificate](https://github.com/eliottcassidy2000/each-problem/commit/cc220884de2d6114cf3707de9a740a877486b5a8), 486 counts the states in two classes, 2 and 8 mod 9, at modulus 3^7: 2·3^5. The extra ternary lift must be checked before the next division by three.
+* In the earlier [S54 runner census](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L27890-L27892), 486 was the reported full-system count in comparison with 310,556 repeated-pair survivors. Permitting repetitions in the signed residue pairs changed which configurations a lift search could see.
+
+Numerical echo, not a common counting theorem. The useful check is to separate **lifting each represented state** from **showing that the state list represents everything needed**. The branching result is a lower bound on one inverse tree; it does not infer global coverage from the size of a finite list.
