@@ -1,0 +1,5 @@
+# 41/28 — one exact excluded Bessel coordinate and independent Rule 30 tariff
+
+- [Neutral-boundary Bessel jet proof](https://github.com/eliottcassidy2000/each-problem/commit/3306d57682cd3365d47da305cfec2707c8621c9d): the doubly tuned complex physical quadratic pair, if its first two moments vanished, would force y=−41/28±3i√3/28, which cannot be a zero of F(y)=Σ y^j/(j!)² because all such zeros are real negative. The real part −41/28 is an exact algebraically derived obstruction, not itself a Bessel zero. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1798677164438549).
+- [Historical Rule 30 adaptive-prefix shield](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/05-knowledge/results/littlewood_rule30_adaptive_prefix_shield_20261211.md): an actual zero-error read algorithm on fair inputs has expected read cost n+(41/28)t+O(1), using the exact matrix reward recurrence. It is not asserted optimal.
+- Shared rational magnitude only. The complex root obstruction and expected read rate arise independently. Neither solves unrestricted Rule 30 or the Gaussian moment conjecture.
