@@ -1,0 +1,3 @@
+# Number 2: sharp amplification cutoff
+
+[Source](https://github.com/eliottcassidy2000/math/commit/678c69a0fd4d578c281b40bad9d11e99eec1c855); [proof](https://github.com/eliottcassidy2000/each-problem/commit/d16d3396517a4b5256e1cf32756c75924553e08d). F_4(u)-F_5(u)=u(2-u)/60 exactly; no universal degree-amplification monotonicity beyond u=2. The all-order proof compares every initial bank weighted by 2^j, not individual energies. The cutoff is not a Collins/Collatz convergence constant or a Hamilton forbidden value.
