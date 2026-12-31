@@ -1,0 +1,3 @@
+# Cubic birthday constant 12
+
+[Source](https://github.com/eliottcassidy2000/math/commit/026c10776a8933c697a89f291057df8ed3c04463); [proof](https://github.com/eliottcassidy2000/each-problem/commit/688cf48f2e225b32a3e30b9a367741c863b8cea6). For k=o(N), k->infinity, log normalized Cayley coefficient ~k³/(12N²); at k/N^(2/3)->s the correction exp(s³/12) is a literal three-cycle activity. Not the Tribonacci forbidden-value conjecture or a usual square-root collision rate.
