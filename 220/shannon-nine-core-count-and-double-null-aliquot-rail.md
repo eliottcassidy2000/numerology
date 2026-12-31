@@ -1,0 +1,5 @@
+# 220: nine-core subset count and double-null aliquot rail
+
+- [Exact nine-core tight classification](https://github.com/eliottcassidy2000/each-problem/commit/d9ced6aeacda654b0b87977eec972f00a5fe8e92) has C(12,3)=220 cores and exactly 220 zero-width terminal visits. Every visit describes the same full AP14, one per core.
+- [Archived double-null log-zeta filter](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/05-knowledge/results/aliquot_220_820_double_null_log_zeta_20261209.md) selects 220=2²·5·11 uniquely on the stated 20r core rail; its divisor count is τ(220)=12 and the simultaneous nulls force three distinct prime factors. The number of three-element subsets of its 12 divisors is therefore also 220. Its aliquot partner is 284.
+- The shared exact binomial value is numerical, not an identification between divisor subsets and speed sets. The equality of terminal visits is structurally explained by all cores representing the same tight AP, not by amicability.
