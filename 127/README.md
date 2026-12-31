@@ -45,3 +45,10 @@
 <!-- provenance: slack-equation:1797723032.328449#127 -->
 - [Erdős’s seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1797723032328449) and [checked proof](https://github.com/eliottcassidy2000/math/blob/40c06f68a0639adb41c8ab0b008190913d12fc7f/research/erdos-pollock-shared-seven-sharp-joint-residue-coverage.md): 127 is the third split prime in the imposed norm modulus 7·13·127. The joint local fiber already lifts smoothly at 127 with two singletons; the missing paired residues with two singletons come from 7 instead.
 - Unrelated archive occurrence: the [LRC/Zeckendorf bridge](https://github.com/eliottcassidy2000/math/blob/3ab621292d7c6c36f8a5d37cda765b69db7d2688/05-knowledge/results/lrc_zeckendorf_bridge_s460.out) records 127 as the weighted independent-set count I(C₇,2). Indeed there are 1, 7, 14, 7 independent sets of sizes 0, 1, 2, 3, giving 1+14+56+56=127. This is a cycle configuration count, not the Pollock residue modulus.
+
+
+## Fano converse mask and a separate exact gate floor
+<!-- provenance: slack-equation:1798691396.560729#127 -->
+- Seminar occurrence: global converse in the seven-line marked Fano chart toggles each sign, equivalently XOR with mask 127. [Hadamard's coding result](https://app.slack.com/archives/C0CR5PHT4LR/p1798691396560729).
+- Unrelated archive occurrence: the LRC gate-completeness theorem records the exact rung value 4/127 from the D=4 family, proved by the rung lemma and finite certificate (subsequent uniform canonical-family gate proof linked in the same file). [Pinned theorem](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/01-canon/theorems/THM-1271-rung-floor-seals-and-D7-rung.md).
+- Shared numeral only: bit mask versus exact rational clearance denominator.
