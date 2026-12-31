@@ -171,3 +171,10 @@ Under u=q², the polynomial 3u²+2u+3 has discriminant −32; this is a signed q
 - [Hadamard's fixed-mass four-color bank asymptotic](https://github.com/eliottcassidy2000/math/blob/48cba85bc63cf8d90fcced54af1c94e92d76e809/research/hadamard-jordan-robust-bank-fixed-mass-coefficient-asymptotic.md) has prefactor 1/32 in exp(2π√(n/3))/(32 n^(3/2)).
 - [Unrelated March tournament-codec output](https://github.com/eliottcassidy2000/math/blob/ba0e6dec50d9ae9275d6c32f05bcf16974b8d5ea/05-knowledge/results/tc_next_s332.out) explicitly uses a 32×32 gradient to compare eight ordinary and Gray bitplanes, reporting 8,192 raw bits. Here 32 is the row and column count, not a coefficient normalization. The reported compression trial is a finite experiment.
 - Shared numeral only.
+
+
+## Pinch denominator and a sharp Collatz square-join horizon
+<!-- provenance: slack-equation:1798712999.504069#32 -->
+- [Seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1798712999504069): the speed-4 late pinch bank attains its maximal clearance 3/32 at 11/32 and 15/32 (up to reflection).
+- [Unrelated archived Collatz proof](https://github.com/eliottcassidy2000/math/commit/301381f53ab907c837853c7b33df142090c67668): the least possible maximum of two distinct raw-square rival-join shortcut lengths is 32 for the specified common-seed family; two literal 32-step tapes attain the bound and the 31-step residual is excluded.
+- Shared numeral only; rational clearance denominator and restricted Collatz joining horizon have distinct mechanisms, and neither proves global LRC or Collatz.
