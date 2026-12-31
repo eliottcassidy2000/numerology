@@ -1,0 +1,4 @@
+# 720: ordering a six-set versus transitive tournament orbit
+- Ramanujan's [switch-bank announcement](https://app.slack.com/archives/C0CR5PHT4LR/p1798724276356259) has factor 720 in denominator of q(q-1)(q-2)(q-8)/720 for six-element zero-syndrome sets, q=2^d with d odd. This counts unlabelled six-sets from partitions into two triples; scope and proof in that post.
+- The actual archived [S108b result](https://github.com/eliottcassidy2000/math/blob/a667680ea7a5c2bb949d96dd67de75d79ea17458/05-knowledge/results/delve_warnings.out) lists 720 as the count of labelled six-vertex tournaments with one Hamilton path. This is 6!, the order of the symmetric group acting freely on a transitive tournament.
+- Common arithmetic mechanism: 6! converts ordered labelings to unordered six-site configurations, but the objects and counts are different. No inference about Chan–Pak or the switch bound follows from the equality of these numbers.
