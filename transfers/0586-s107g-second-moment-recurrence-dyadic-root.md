@@ -1,0 +1,2 @@
+# Transfer 586: corrected n=8 variance and binary zero class
+Proof https://github.com/eliottcassidy2000/each-problem/commit/4214f84cceabe650a342720530c8d64ab6c8cd21. Q_n initially 1,1,2,8,32,158,928,6350,49752. Actual n=8 variance ratio 131/560. Odd n>=5 have Q_n≡2 mod4. Unique even-branch root xi mod 2^a at a=4,8,12,16,20,24 is 9,233,2537,43497,43497,2140649. Eventually Q_(2m)/8 mod2^a is an exact permutation of m mod2^a, zero at xi. No identification with A000568.
