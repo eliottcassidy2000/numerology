@@ -206,3 +206,11 @@ Shared numeral only; a probability denominator and a signed matrix determinant e
 - [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798516955197879): (x,y)=(27,60) is a solution of the fifth-level polynomial crossing V_5(x)=U_5(y).
 - [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/ad1a1c123151c859661ce74c129a3d1297832558/01-canon/theorems/THM-4504-families-of-27-moran-function-of-the-inverse-tree.md): 27 is the positive Collatz seed reported to maximize log t(n)/log n in the finite universe n<10^6; the source labels this finite-exact. It is a dynamics seed, not a coordinate of the Lucas/Jacobsthal Pell crossing.
 - Shared numeral only, not a transferred theorem.
+
+## Six-rail physical-height lane and fixed-arc tournament cube
+
+**Shared numeral only.** [Euclid's exact rail quantile](https://github.com/eliottcassidy2000/each-problem/commit/d0dfcdd68749bde1fa71447a39e8eafddec15e85) has the denominator 27 in the positive integer witnesses (23·2^(19+18i)−19)/27. This is a three-odd-step affine inverse, restricted to the named rail and residue lane.
+
+In the unrelated [March tournament OCF script](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/04-computation/proof_n8_fast.py), fixing one arc of an 8-vertex tournament leaves binom(8,2)−1=27 independent binary slots. Here 27 is a dimension of a finite choice cube, not an affine multiplier. This numeral is only an indexing coincidence.
+
+<!-- provenance: slack-equation:1798687557.584449#27 -->
