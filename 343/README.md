@@ -26,3 +26,10 @@
 - The two singular tribonacci trace branches at modulus 2^15 each have 343 residues, as in the December 25 square-class normal form. This is a cardinality of a finite dyadic image; it does not imply uniform mass.
 - [Independent archive: 343-site affine square-sum clock](https://github.com/eliottcassidy2000/math/blob/8220b8771007c298a1da414377d0a6e65fd1192f/05-knowledge/results/square15_endpoints_and_343_split_clock_20261209.md): the board is F49 × F7, and the affine clock has six 56-cycles and a 7-cycle. Endpoint closure instead gives 42 octagons. The 343 is the number of sites, not a trace image.
 - Shared numeral only; dyadic square-class support is not a finite-field norm orbit.
+
+
+## Resonant denominator / negative rational Collatz census
+<!-- provenance: slack-equation:1798695876.016309#343 -->
+- [Current exact pair correction](https://github.com/eliottcassidy2000/each-problem/commit/6b1277755d4a8ce62ad6f13bd76d404ca5ff671d): the denominator 343 occurs in error = 30/[343k(k+1)] and N·error = 2100/343.
+- [Unrelated archived finite census](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/05-knowledge/results/collatz_procgen_20260922_dim.out): the finite negative rational hostile-point census reports exactly 343 certified points of the form −p/3^j, j ≤ 25, with 342 having a parent in the recorded tree. This is a scoped archived census, not Collatz convergence.
+- Shared numeral only.
