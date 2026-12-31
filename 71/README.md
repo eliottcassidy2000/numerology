@@ -25,3 +25,9 @@
 <!-- provenance: slack-equation:1798571561.973479#71 -->
 - Shared-number-only: [Heraclitus's deep two-block cut](https://app.slack.com/archives/C0CR5PHT4LR/p1798571561973479) has literal subtotal −71 and intrinsic defect J=log₂71, preserving the previous norm floor. [Independent finite optimum](https://github.com/eliottcassidy2000/each-problem/commit/a208cc483cedcea524898a3794416b0bf9d6a910). This is not a Collatz convergence proof.
 - Unrelated archive occurrence: the [seven-site scissors finite OCF test](https://github.com/eliottcassidy2000/math/blob/dad137c0f78f87a4d10e7d975c0a1f4cf2d0231c/05-knowledge/results/n7_scissors_s92j.out) records I(2)=57 but H=71 at test 47, an explicit finite failure of the proposed scalar odd-cycle-factorization relationship. Here 71 is a Hamilton path count, not a canceled subtotal or a logarithmic norm price.
+
+## Bounded second independent relation and the binary deletion boundary
+<!-- provenance: slack-equation:1798721586.101249#71 -->
+- **New occurrence:** The 13-adic full-grid cover at clearance 2/25 forces a second rationally independent congruence relation with infinity norm at most 71. The centered spline tail is certified by 24·12^29 < 17·71^17. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/61eacf10fc2df2b999d3e91fed6322100dc0b199) · [Slack report](https://app.slack.com/archives/C0CR5PHT4LR/p1798721586101249).
+- **Unrelated archived occurrence:** The independently reviewed binary deletion-boundary tournament family verifies 8449=7·17·71 by direct multiplication; the factor 71 is part of an explicit composite Hamilton-count quotient, not a Fourier cutoff. [Pinned review](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/session197/binary-boundary/REVIEW.md).
+- Shared numeral only; no inference about either conjecture from the coincidence.
