@@ -1,0 +1,3 @@
+# 16 and 10: exact finite score regression limits
+
+[Source](https://github.com/eliottcassidy2000/math/commit/66df849d3b95ef5a2374d06224950b43f4ca8bbb); [proof](https://github.com/eliottcassidy2000/each-problem/commit/ec87411eab432bda1e60506730485186cf50ed65). The optimized square-score predictor leaves asymptotic scaled variance 16; adding fourth-score aggregate gives 10, and adding trace improves the exact finite coefficient but not 10. Previously known limiting constants now follow from the all-order rational expressions. Unoptimized centered-square residual instead has constant 24. These are variance coefficients, not Hamilton forbidden counts.
