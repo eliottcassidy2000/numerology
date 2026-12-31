@@ -1,0 +1,4 @@
+# 61440
+
+- **Shared numeral only; no inference between structures.** `slack-equation:1798727468.204539#61440`: Hadamard's guarded ordinal Fisher estimate gives the uniform fair-law lower bound λ_min≥β⁸/61440 for unmarked parameter directions after conditioning on a bank of free cuts (positive drift; generic geometric valuation model). See the [joint guard proof](https://github.com/eliottcassidy2000/each-problem/commit/e50083a995579db961f8be6ad8f9e7185864d27b).
+- Independently, the historical [S197 path-polynomial fixed-offset allocation certificate](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/session197/path-polynomials/target_ray_normal.stdout) records the exact solvable parameter A=61440=15360·2² with allocation u=(5,0), v=(1,1), w=(6,1); the associated marked order-18 output has C=−65, H=184255. This is an arithmetic allocation/finite certificate, unrelated to the conditional information bound.
