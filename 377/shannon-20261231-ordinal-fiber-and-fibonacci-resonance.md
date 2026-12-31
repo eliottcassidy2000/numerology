@@ -1,0 +1,4 @@
+# 377: generic ordinal fiber maximum versus Fibonacci low-resonance clock
+- The [S13 ordinal exact census](https://github.com/eliottcassidy2000/each-problem/commit/63d88d944c1c9cca36fd4cfa58fd75a767e5cdf3) reports max chord-pattern fiber 377 at m=13; the incomparability graph is a subpath forest and Fibonacci products give the counts.
+- Actual archived [verify_phi2_conv.py](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/verify_phi2_conv.py) uses 377 in the sequence of Fibonacci adjacent pairs for low-resonance phase tests, filtering the pairs by gcd=1 and coprimality to 7. 233 and 377 give one literal retained pair.
+- Both exploit the Fibonacci recurrence, but one counts completions of a named path-order constraint while the other supplies convergent ratio candidates. The latter is a finite numerical test, not a proof of an extremal phase law or any Collatz conclusion.
