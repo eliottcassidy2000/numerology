@@ -1,0 +1,6 @@
+# 5791: a guaranteed collision count and a safe-time numerator
+
+* At n=16 the [strong tournament pigeonhole bound](https://github.com/eliottcassidy2000/each-problem/commit/7792141dda94e07fdbcda08677b62782d0e5d6ca) gives floor(2^101/(16!)²) = 5791. At least this many nonisomorphic strong boards share one Hamilton-path count and sorted score sequence. It is a lower bound on a fiber size, not the common path count.
+* The [earlier dyadic-seventh transfer sample](https://github.com/eliottcassidy2000/math/blob/7f04d85d9a8881722055cd72d0c50defb4569941/05-knowledge/results/lrc14_dyadic_seventh_rounding_thm4449.out#L14) has safe-time measure 5791/15470 for speeds 2,3,5,8,13,17. The [program](https://github.com/eliottcassidy2000/math/blob/7f04d85d9a8881722055cd72d0c50defb4569941/04-computation/lrc14_dyadic_seventh_rounding_thm4449.py#L310-L324) distinguishes adjoining 17 to the original five speeds from adjoining it to their doubles. This is the former. It can be checked by splitting [0,1] at every (14j±1)/(14v) in the interval and summing lengths of cells where each v times the midpoint lies at distance at least 1/14 from an integer.
+
+This is a numerical coincidence: an integer lower bound after division by labeling multiplicities and a reduced numerator of a continuous measure.
