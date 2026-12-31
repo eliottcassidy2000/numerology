@@ -1,0 +1,2 @@
+# Transfer 584: size-change versus heat calibration
+Proof https://github.com/eliottcassidy2000/each-problem/commit/77781eee28775bdf618e74e91fa898ab8cf05fa0. For m/n→alpha∈(0,1), n^(3/2) times the L² difference from noise rho=m/n tends sqrt(2alpha)(1−alpha); calibrating rho=sqrt((m)_2/(n)_2) improves to n² difference→4 sqrt(2) alpha²(1−alpha). Fixed induced-subboard observations explain asymptotic fraction alpha³ of full uniform variance. These constants follow from exact factorial multipliers, not with-replacement spectator approximations.
