@@ -1,0 +1,5 @@
+# 3/32 — a critical radial coefficient and independent tree mixture
+
+- [S363 Gamma gap proof](https://github.com/eliottcassidy2000/each-problem/commit/8cf1e9e2e7924069a6a79d01a3531398d9e93a9d): for α=A R⁴ and β=B(R−1), z=B/(4√A), at cosh z=0 the paired-term normalized moment obeys j²T_j→−(3/32) z sinh z. This is an exact second-order coefficient, nonzero at the resonant roots, not a fraction of positive measure. [Slack](https://app.slack.com/archives/C0CR5PHT4LR/p1798676793616309).
+- [Session 208 independent core-geometry audit](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/session208/core-geometry/REVIEW.md): 3/32 is the smaller tree-distance mixture weight (alongside 29/32), whose audited edge averages are 157/48 on all 72 core edges. The checker explicitly transformed and recounted 144 image trees.
+- Shared rational magnitude only. The first is a signed asymptotic correction and the second is a probability weight. No graph-geometry theorem implies the complex Gaussian result, or conversely.
