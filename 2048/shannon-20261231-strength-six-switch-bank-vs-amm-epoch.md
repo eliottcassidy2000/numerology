@@ -1,0 +1,5 @@
+# 2048: tight strength-six switch bank and exact AMM dyadic epoch
+
+- [Parmenides' strength-six result](https://github.com/eliottcassidy2000/each-problem/commit/944edf12ab65347c4a4932154bb649f759af9808) identifies 2048 switches at n=24 from a tight binary orthogonal array. The marked row space is exactly large enough for the prescribed character cancellation. This is not a deterministic H-realization.
+- Actual archived [THM-3601](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/01-canon/theorems/THM-3601-amm-r2048-terminal-failure-adjoint-horizon.md) studies R=2048 as exact golden-floor epoch: last failing offset37 dies at row508, the positive integer adjoint changes sign between cuts195 and196. This is a finite exact scope, not an AMM constant.
+- Both are dyadic finite banks with a distinguished linear/character certificate; 2048=2^11 is a shared scale, not an equivalence of the two mathematical objects. No implication between strength-six array rigidity and AMM feasibility.
