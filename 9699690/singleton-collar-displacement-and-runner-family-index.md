@@ -1,0 +1,6 @@
+# 9,699,690: translating a prime collar versus placing a runner family
+
+* [Seven-prime singleton reset](https://github.com/eliottcassidy2000/each-problem/commit/83d881a0ff03e791ded9f014c60738e5aab18976). Start at 24041 and add twice the entries of (1,2,1,2,4,3,2,3,3,4,3,3,2,3,3,4,2,1,2,1) successively. Independent check: across the 21 positions the residue sets at 3,5,7,11,13,17,19 have respective sizes 2,4,6,10,12,16,18 and omit zero in every case. A translation avoids all those divisors precisely when it is zero modulo each. Preserving oddness gives the full displacement lattice 9699690 Z. This checks the exhibited word, not an actual prime occurrence or the DFS minimality claim.
+* [Older runner tower, S59g](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L1458-L1469). Here 9699690 is one less than the argument of F_12: the archive reports M(F_12(9699691)) = 12/116396303. Indeed 12·9699690+23 = 116396303. The primorial places an instance on a prescribed rung, not a period of its optimizing time.
+
+Both use the same prime product. In one case it is the entire allowed translate lattice of a given marked pattern. In the other it places a family at a tested input; it does not transport a maximizing witness to the next input. Neither result implies the other.
