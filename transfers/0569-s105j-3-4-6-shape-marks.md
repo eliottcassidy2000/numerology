@@ -1,0 +1,3 @@
+# 3,4,6 adjacency shape eigenvalues
+
+[Source](https://github.com/eliottcassidy2000/math/commit/9169dd44d11a36b3f855f13d0488cd2a28d1f0e0); [proof](https://github.com/eliottcassidy2000/each-problem/commit/d63bdbbd0ff8431511c0e263c347c8ff00ed6ea3). Four-edge path, fork and star supports have respectively 3,4,6 adjacent pairs, distinguished by the sum of two-edge inclusion projectors. These eigenvalues are exact; pure vertex deletion sees identical occupied-set labels.
