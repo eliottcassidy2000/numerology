@@ -1,0 +1,2 @@
+# Transfer 579: corrected energy numerator and cancellation
+Proof https://github.com/eliottcassidy2000/each-problem/commit/ab0432596ce9c731bcc373a32e7756f74bbf3a9a. a_(k,g)=[z^k]((1+z)/(1−z))^g, g=n−2k. For n=8,k=3 a=12, archived formula predicts16. At k²/g→λ the all-wedge factor exp(−λ/2) cancels the extra-forest factor exp(λ/2). At k³/g²→κ the exact scalar ratio a/((2g)^k/k!) tends exp(κ/12). The 12 is from 3·2² in the log-series, not the old extrapolation.
