@@ -1,0 +1,2 @@
+# Transfer 580: Newton sums via cyclic rods
+Proof https://github.com/eliottcassidy2000/each-problem/commit/a68d1d950fc59c047bc24c306c9d381006ca3502. At x=2: C3=7 (1+3·2), C5=21 (1+5·2+5·2), C8=129 rather than S8=131. General C_n=S_n−2*1_(2|n); S_n=2H_n+2H_(n+1)−H_(n+2) for the actual spine heights 1,1,1,3,5,9,... . The coincidence of the first Newton sums with familiar forbidden values gives no universal classification.
