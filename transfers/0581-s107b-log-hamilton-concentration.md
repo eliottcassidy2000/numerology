@@ -1,0 +1,2 @@
+# Transfer 581: true log variance calibration
+Proof https://github.com/eliottcassidy2000/each-problem/commit/bf60adb9cadf390901fbf21e04f2d3bf27f58e76. E log H=log(EH)−1/n+O(n^-3/2), Var(log H)=2/n+O(n^-3/2), rejecting extrapolation from the four small-order log variances. Degree-two fraction tends to 1 with first leakage 1/n, not 2/n. The finite 1/3 value is not an asymptotic constant. All claims refer to uniform random labeled tournaments.
