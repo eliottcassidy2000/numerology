@@ -76,3 +76,11 @@ An exact July dyadic danger cover at level 7 has 49 intervals. [Pinned evaluator
 - [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798084345961529): q=49 is the modulus at which the reduced-phase interval sweep drops the stated approximation-bound exponent from 9 to 3.
 - [Unrelated pinned 998001 archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/decimal_998001_synchronized_basin_cones_20261209/README.md): 49 is the cardinality of the ordered exponent pairs in {2,...,8}², all independently certified for common repetition-count basin selection.
 - Shared numeral only: modulus versus number of exponent pairs.
+
+
+## Sharp periodic trap correction and a distinct-octahedral witness
+
+<!-- provenance: slack-equation:1798710196.831899#49 -->
+- [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798710196831899): the exact absolute coefficient for the periodic lattice trapezoid correction at h=1/14 is 12/49, attained with coprime speeds 3 and 17 and zero offset.
+- [Independent octahedral chart](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/research/gauss-pollock-distinct-octahedral-window-collision-planes.md): 49 is the largest index in the six-index set (3,21,37,39,43,49), which has the same first and cubic moments as its disjoint partner (16,18,25,34,44,55). This supplies a restricted octahedral repair, not all Pollock targets.
+- Shared numeral only: a periodic correction denominator versus a named figurate index.
