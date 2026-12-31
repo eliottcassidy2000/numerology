@@ -1,0 +1,2 @@
+# Transfer 585: explicit Rényi rates
+Proof https://github.com/eliottcassidy2000/each-problem/commit/41c75fb43167036c2909f8dabfe54fe58f388c4f. For alpha>3/4 entropy 3 log n−log2+o(1); at 3/4 constant changes to −3log2+4log(exp(sqrt2)−1); between 1/2 and3/4 entropy asymptotic 2^(2alpha−1)n^(3−4alpha)/(1−alpha). At 1/2 exact 2log(F_n−1)−log V_n, asymptotic 2n log phi+log n−log10. Below 1/2 the leading rate is (1−2alpha)n log n/(1−alpha). These are on the nonempty Walsh supports, not skew matrix spectrum.
