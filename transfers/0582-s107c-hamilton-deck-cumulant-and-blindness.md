@@ -1,0 +1,2 @@
+# Transfer 582: exact arithmetic memory and founder
+Proof https://github.com/eliottcassidy2000/each-problem/commit/a24861f2b1337452f193f76347eb2b483790756f. The log coefficient at S is sum over partitions pi of S of (-1)^(|pi|-1)(|pi|-1)! product H_B. For odd |S|≥3 this equals 2c(S), so H mod 2^a recovers named odd cycles mod 2^(a−1). Six-site row masks (52,1,2,7,14,30) give degrees (3,1,1,3,3,4), while converse degrees (2,4,4,2,2,1) differ. The distinct block score bands separate 2^k strong realizations at order 6k+2.
