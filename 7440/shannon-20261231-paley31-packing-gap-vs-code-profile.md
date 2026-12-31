@@ -1,0 +1,5 @@
+# 7440: two distinct Paley31 fourth-order counts
+
+- [Ramanujan's exact mixed fourth packing announcement](https://app.slack.com/archives/C0CR5PHT4LR/p1798725139719459) gives difference 7440 between (A,A,B,D) and (A,A,B,C) ordered triangle pack counts on Paley31, with C,D its two generic λ=3 affine color orbits.
+- The actual archived [Gleason QR discriminator output](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/05-knowledge/results/gleason_qr_dplus_cbx3.out) reports 4-pattern multiplicity profile {2:7440,3:3720,4:1240} for the gauge(Paley31) code and eQR(32). This is a separate finite code statistic; equality of that single profile alone is not a code-isomorphism proof.
+- Both numerical quantities occur on Paley31 and are divisible by its square-affine group size 31·15=465 (7440=16·465). A marked orbit decomposition could explain the common multiple; no bijection between the two 7440 objects is claimed. No claim that the fourth packing count is determined by a code multiplicity histogram.
