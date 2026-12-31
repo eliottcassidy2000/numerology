@@ -47,3 +47,10 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 **Shared numeral only.** In the conditional reconstruction at degree 60/13 the prime cells have critical length X^(17/30); the endpoint prime lower bound remains unproved in the note. [Pinned derivation](https://github.com/eliottcassidy2000/math/blob/90d94b52ddc9af57468c8a9a4e283567d32b66a8/research/hardy-selberg-critical-sampling-endpoint-schur.md).
 
 Unrelated occurrence: The Fibonacci recurrence modulo 30 has minimal period π(30)=120 in the archived finite replay. This is a periodic sequence identity, not a short-prime-interval statement. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/534f76cfbc630c2a3d49af11328775f4256701b0/05-knowledge/results/fibonacci_petersen_bridge.out).
+
+
+## Resonant fast-runner correction / partition number
+<!-- provenance: slack-equation:1798695876.016309#30 -->
+- [Current exact pair correction](https://github.com/eliottcassidy2000/each-problem/commit/6b1277755d4a8ce62ad6f13bd76d404ca5ff671d): the error is 30/[343k(k+1)] on the marked offset family, refuting the unrestricted claimed rate.
+- [Unrelated archived partition identity](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/05-knowledge/results/grand_rosetta_S80.out): the integer partition number p(9)=30. This is a classical finite partition count, not a runner overlap probability.
+- Shared numeral only.
