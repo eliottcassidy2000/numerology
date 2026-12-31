@@ -1,0 +1,5 @@
+# 496: nonlinear packet atoms and relative homology census
+
+[Hadamard's December 31 panel report](https://app.slack.com/archives/C0CR5PHT4LR/p1798730817741929) counts 496 selected nonlinear two-position atoms, with 476 singleton atoms, in a finite verified Gilbreath completion certificate (feasible, not optimal).
+
+Unrelated archived occurrence: [five-site tournament quotient-link census](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/05-knowledge/results/beta2_link_structure.out#L44-L49) reports 496 of the 1024 labelled boards with H₂ relative rank zero and both kernel and image dimension 3. This is a shared integer occurrence only, not an equivalence between packet erasure and path homology. Independently, 496=2⁴(2⁵−1) is an even perfect number; no use of perfection in either cited computation.
