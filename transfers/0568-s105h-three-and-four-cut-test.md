@@ -1,0 +1,3 @@
+# Three and four: smallest gap-weight stability failure
+
+[Source](https://github.com/eliottcassidy2000/math/commit/4539b91afceeb510ec5cbebbabf28f27f8cf8332); [proof](https://github.com/eliottcassidy2000/each-problem/commit/e60d69038474a414abc9a56390d7db84fd7b92b6). At k=3,n=9, observed cut law under u=1 has weights 1,1,1,1/3. Raising only the length-three gap weight to 4 creates strictly positive association (4/3>1). The derived dense-shell longest half-length is log(k−1)/[−log(1−lambda)], with lambda from the literal saddle equation, not an extremal tournament constant.
