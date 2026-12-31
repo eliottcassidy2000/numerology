@@ -1,0 +1,3 @@
+# 3→5 signed-order mode split
+
+[S86](https://github.com/eliottcassidy2000/math/commit/3612d9a5f86e055287509f89760611480fceb34e) → [proof](https://github.com/eliottcassidy2000/each-problem/commit/803feec02842015a188462a575ec935e3f0b7bde). Cyclic triangle yields one logistic component (λ²=3); cyclic five yields two with λ²=5±2√5 and exact excess kurtosis 27/25. This is a literal limiting spectral transition of marked cross-writhe, not a Hamilton-extremal claim.
