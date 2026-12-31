@@ -1,0 +1,6 @@
+# 360 — wheel Smith multiplicity / a marked runner speed
+
+- Incoming: [Littlewood's S642 result](https://app.slack.com/archives/C0CR5PHT4LR/p1798706613941029), Dec 31, 2026: reported Smith diagonal of the Goldbach–Lemoine wheel 1155 is `1^360, 2^120, 12^24, 60^36, 120^20, 0^595`. The number 360 is the multiplicity of the unit invariant factor; [proof receipt](https://github.com/eliottcassidy2000/proven-conjectures/commit/b17698d755346384caae9d376d3d660a487f7879).
+- Unrelated archive occurrence: [pinned CONSTANTS-INDEX, tower rung F_4(91)](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/00-navigation/CONSTANTS-INDEX.md), has the runner bank `{1,…,89,91,360}`. At t=53/367, direct integer residue evaluation gives min_w min(53w mod 367,367−(53w mod 367))=4, attained precisely at w=7 and w=360. The archive also records the proposed exact maximum 4/367; the witnessing clearance, not global optimality, was independently checked here.
+
+A literal number coincidence between a Smith-factor multiplicity and a speed marking a sharp candidate clock; no mathematical equality of mechanisms is inferred.
