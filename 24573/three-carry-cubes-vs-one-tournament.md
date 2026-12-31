@@ -1,0 +1,6 @@
+# 24573: the size of a family versus one labeled board
+
+* In the [three-founder +27 carry audit](https://github.com/eliottcassidy2000/each-problem/commit/73710724f7270c3092a59a5868a9eab0b017badf), each founder contributes a full 13-bit cube less its zero word. This gives 3(8192−1) = **24573** separately marked tests. It does not give 24573 different witness times.
+* In the [older Hamilton matching-deficit output, lines 17–20](https://github.com/eliottcassidy2000/math/blob/7f04d85d9a8881722055cd72d0c50defb4569941/05-knowledge/results/hamiltonian_matching_deficit_two_prime_lane_thm4094.out#L17-L20), **24573** identifies one six-site tournament: two cyclic triangles in ordinal sum. Each triangle has three directed Hamilton paths and the component order is forced, so this board contributes one realization of 9, not 24573 realizations.
+
+Numerical echo only. A permutation of the labeled arcs can change the integer encoding of the second example without changing the path count or the size of the first test family.
