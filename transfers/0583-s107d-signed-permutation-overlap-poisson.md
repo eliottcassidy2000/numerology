@@ -1,0 +1,2 @@
+# Transfer 583: actual overlap asymptotics
+Proof https://github.com/eliottcassidy2000/each-problem/commit/3c9cc37783ba987c3ddb828859687040d1f1bcfa. G_n(a,b)=exp(u+v)[1−(u+v+2uv)/n+O(n^-2)] for u=a−1,v=b−1. Independent Poisson(1,1) limit; covariance−2/n. For annealed compatible path pairs weighted by 2^S, pgf=G_n(2a,0)/G_n(2,0)=exp(2(a−1))[1+2(a−1)/n+O(n^-2)]. Mean shared forward seams 2+2/n+O(n^-2). This is not a quenched overlap statement.
