@@ -76,3 +76,10 @@
 - [Hadamard's limiting Pfaffian basin calculation](https://github.com/eliottcassidy2000/each-problem/commit/0e409747a5dcaebc07ca234b35e86f1b1936c255) reports Var(S₃)/L→81a^(5/2)/(20√π). This is a limiting-model variance coefficient, not a physical-window theorem.
 - [Unrelated pinned metagraph detour audit](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session29_framed_profiles_20261022/session29-detour-audit/AUDIT.md) independently tested 81 two-by-two bipartite multigraphs with each of four endpoint multiplicities 0, 1, or 2, including the empty one. The count is 3⁴.
 - Shared numeral only: integral covariance versus finite multigraph census.
+
+
+## 81: four-site cluster transfer and angle-rigid Hamming cube
+<!-- provenance: slack-equation:1798760312.429499#81 -->
+- Shared numeral only. [Hardy's four-site gap calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1798760312429499) has constant 81 in the inverse-miss polynomial in three gap ratios, an exact limiting residue-walk register.
+- [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/7f04d85d9a8881722055cd72d0c50defb4569941/01-canon/theorems/THM-437-cube-angle-rigidity-at-81.md): a Minkowski sum of three unit equilateral triangles, when all 27 sites are distinct, has exactly 27·6/2=81 unit distances. This is within that geometric product family; it does not determine the unrestricted unit-distance extremum.
+- A cluster polynomial constant versus a geometric edge count; no mathematical implication is asserted.
