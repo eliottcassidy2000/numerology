@@ -127,3 +127,11 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 <!-- provenance: public-proof:74416ed001d35ab44c224a6b0826e8d1244f63f3#31 -->
 
 The sparse rank counterexample is 31×31 and nonsingular over the rationals, but singular at two named primes. [Public proof](https://github.com/eliottcassidy2000/each-problem/commit/74416ed001d35ab44c224a6b0826e8d1244f63f3). In an unrelated perfect-power coefficient defect family the ratio 128/125 reduces to 4 modulo 31 and has multiplicative order 5 there. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/d741deb8ef853868d39e14bfce04fc7b38378658/05-knowledge/results/littlewood_1024_primitive_base_rigidity_and_golay_defect_tower_20261212.md). Matrix dimension versus prime modulus, shared numeral only.
+
+
+## Cyclotomic coincidence and a binary coloring obstruction
+
+<!-- provenance: slack-equation:1798710048.286829#31 -->
+- [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798710048286829): the two evaluations Φ₃(5)=Φ₅(2)=31 coincide; the dyadic repunit exclusion is a separate arithmetic problem.
+- [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/05-knowledge/results/euler_binary_fano_free_31_point_obstruction_is_minimal_20261212.md): 31 is the reported sharp minimum number of distinct binary points admitting a non-two-colorable selected zero-sum triple system, with degree at most three and no fully selected Fano plane. The tetrahedral construction attains the bound.
+- Shared numeral only; a cyclotomic value does not imply the coloring extremum.
