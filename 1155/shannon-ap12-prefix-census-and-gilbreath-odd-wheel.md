@@ -1,0 +1,5 @@
+# 1155: prefix-census size versus residue-wheel modulus
+
+- Fresh [Ramanujan AP12-minus-one universal certificate](https://app.slack.com/archives/C0CR5PHT4LR/p1798727656568359): exactly 1155 two-outsider prefix nodes under the original union-bound pruning, before 681 terminal nodes. The [sharper independent replay](https://github.com/eliottcassidy2000/each-problem/commit/64ab9b72057480edc1f19657befbf648e8d27652) changes the count to 561, demonstrating dependence on the certificate algorithm.
+- Archived [Gilbreath wheel refinement](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/research/gilbreath-three-loss-1155-wheel-sharp-refinement.md): 1155=3*5*7*11 is a literal modulus for the proposed odd three-loss route, isolating H=-2 mod 1155 below the span fence.
+- The former number is an enumeration count, the latter a primorial-like modulus. Both price finite remaining branches, but no bijection, identity of mechanisms, or implication is claimed. Recorded as a numerical coincidence, not proof.
