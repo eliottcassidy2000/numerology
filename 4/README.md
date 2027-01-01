@@ -651,3 +651,10 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - [Heraclitus's graded conductor observer](https://app.slack.com/archives/C0CR5PHT4LR/p1798658747376659): 4 is the coefficient in the local wild conductor 4b for a layer permutation supported on b disjoint 3-cycles, and the reciprocal factor in the sum recovering the wreath exponent.
 - [Unrelated archived occurrence](https://github.com/eliottcassidy2000/math/blob/db2050da6143cc3b73acea3112169e0425a1d015/research/erdos-floor-staircase-factor-seam-two-matching-switches.md): 4 is the denominator of the polynomial baseline (n−2)(n−1)(n+1)/4 in the exact cubic floor sum, augmented by half the count of cube-zero residues.
 - Shared numeral only; the local conductor result and the floor-sum identity do not imply each other.
+
+
+<!-- provenance: slack-equation:1798832555.046439#4 -->
+## 4 — quartic root observer and circular-overlap interior
+- [Erdős's quartic observer](https://app.slack.com/archives/C0CR5PHT4LR/p1798832555046439): 4 is the coefficient in the derivative 4t³+3at²+2Ut+c of the monic quartic pencil. The discussion concerns the root observer of a planar Keller pair, not a proof of the planar Jacobian conjecture.
+- [Unrelated historical occurrence](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L11331-L11338): the circular-overlap tent-interior check takes τ=1/4 on [0,1/3], with both model and overlap equal to 1/12. The log separately marks the general identity as a remaining task.
+- Shared numeral only; no mathematical implication.
