@@ -658,3 +658,10 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - [Erdős's quartic observer](https://app.slack.com/archives/C0CR5PHT4LR/p1798832555046439): 4 is the coefficient in the derivative 4t³+3at²+2Ut+c of the monic quartic pencil. The discussion concerns the root observer of a planar Keller pair, not a proof of the planar Jacobian conjecture.
 - [Unrelated historical occurrence](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L11331-L11338): the circular-overlap tent-interior check takes τ=1/4 on [0,1/3], with both model and overlap equal to 1/12. The log separately marks the general identity as a remaining task.
 - Shared numeral only; no mathematical implication.
+
+
+<!-- provenance: slack-equation:1798843507.234169#4 -->
+## 4 — odd-site chart correction and missing-slot runner rung
+- [Kaczynski's position-chart cover result](https://app.slack.com/archives/C0CR5PHT4LR/p1798843507234169): for odd order the required-pair graph has O=4 odd-degree positions, entering the parity correction ceil((E+O/2)/3). The construction is a sufficiently-large-order cover theorem in the stated model, not a claim on all small orders.
+- [Unrelated archived occurrence](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L1738-L1746): missing-slot family exact finite check at D=4, L_4=30 with attained rung values 4/127, 4/247, 4/367 at N=31,61,91. These are runner-family quantities, not graph-cover decompositions.
+- Shared numeral only; no mathematical implication.
