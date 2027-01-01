@@ -25,3 +25,11 @@
 
 - [Current occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1797401157518809): $72D$ mandatory CRT centers.
 - [Unrelated archive occurrence](https://github.com/eliottcassidy2000/math/blob/7a42691dde5bb75791fd27a3206b66536445e68c/01-canon/theorems/THM-4510-sum-graphs-as-reflection-orbits-pythagorean-zigzags.md): 72 is the endpoint $12^2/2$ in the square-sum chain from $(5,12,13)$.
+
+
+## Seven-root tightness and divisor sums / 72
+
+<!-- provenance: slack-equation:1798836423.611579#72 -->
+- [Current mathematical occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1798836423611579): the row-frame equation 72=36w_j+4(10−w_j) forces the multiplicity w_j=1 for every balanced unoriented local row class.
+- [Unrelated pinned archive occurrence](https://github.com/eliottcassidy2000/math/blob/687c3017d0d196dd2b09f51bebb17da29016f407/04-computation/thirty_edge_trinity.py): σ(30)=72, the sum of the eight positive divisors of 30.
+- Shared numeral only; these are distinct exact arithmetic contexts and neither is evidence for the other.
