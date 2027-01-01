@@ -1,0 +1,3 @@
+# 3 and 2^r+1: source-first count transfer
+
+S71o source: https://github.com/eliottcassidy2000/math/commit/9d31c1f01af809b73750454cd539ccdc322fa81d. A directed triangle with one transitive r-vertex block and two singleton blocks has exactly 2^r+1 Hamilton paths, including the ordinary three quotient traversals and the additional split-block traversals. The exact SCC criterion in https://github.com/eliottcassidy2000/each-problem/commit/9f668bdd9b1d5d18e3772fc6e501fe08e8662a6a shows why product multiplication is strict for every r>1; the familiar Fermat-number form is exact in this marked construction, not a primality or universal realization theorem.
