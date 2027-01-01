@@ -115,3 +115,9 @@ In the March degree-two tournament cancellation the archived coefficient is 15�
 <!-- provenance: slack-equation:1797878844.649389#15 -->
 - **Current equation:** In the [tournament cycle-sector calculation](https://github.com/eliottcassidy2000/math/blob/f7a1995ad3836e5383453b2c37916fe3b99f3a8a/research/littlewood-a000568-fixed-excess-cycle-polynomial.md), the fixed-excess-six polynomial has term `(c−1)/15`.
 - **Independent occurrence:** In the [conditional Moore graph eigenlattice calculation](https://github.com/eliottcassidy2000/math/blob/79386957ef5601f30ff9fbcfce952df671b67837/research/cauchy-moore-five-adic-global-sum-and-port-checksum.md), 15 is the nonzero centered eigenvalue of `B=A+8I`, with `B²=15B+J`. **Shared number only:** no implication between the calculations.
+
+## Sixth-order switching moment and Pell exponent filter
+<!-- provenance: slack-equation:1798822425.160899#15 -->
+- [Signed six-cycle census](https://app.slack.com/archives/C0CR5PHT4LR/p1798822425160899): a finite switched/transitive–Paley mixture has oriented six-cycle expectation -2/15. The numeral is the positive denominator; the expectation is negative. This is a finite symmetry law, not an infinite exchangeable process.
+- [Unrelated Pell signed-exponent rail](https://github.com/eliottcassidy2000/math/blob/687c3017d0d196dd2b09f51bebb17da29016f407/research/collatz-1440-twisted-pell-signed-exponents-mod12.md), literal congruence 15u² ≡14 mod D for the 1440-scale Pell family under the named candidate divisibility. It follows from the Pell relation u²−2r²=1 and 30r²+1≡0 mod D. This is a restricted arithmetic filter, not Collatz convergence.
+- Shared numeral only: denominator of a finite Walsh moment versus multiplicative coefficient of a Pell congruence.
