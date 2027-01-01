@@ -246,3 +246,10 @@ Shared numeral only: permutation degree versus a named graph port.
 - Shared numeral only.
 
 <!-- provenance: slack-equation:1797907024.460589#11 -->
+
+
+## Two-outside lift and a Hamilton-maximizer diagnostic
+<!-- provenance: slack-equation:1798847165.584299#11 -->
+- **Current occurrence:** the [two-outsider CRT free-ride report](https://app.slack.com/archives/C0CR5PHT4LR/p1798847165584299) proves the exact clearance M=1/11 for a dilated ten-AP with neither outsider a multiple of 11c, under the stated primitive hypotheses. [Pinned proof](https://github.com/eliottcassidy2000/each-problem/commit/5b392cf77b0d0253e1fd3a993f5bd48935a8b9b1).
+- **Independent archive occurrence:** [March tournament checkpoint](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L68576-L68586) records the first failure among its tested odd sizes of the W(i/2)=0 Hamilton-maximizer diagnostic at n=11, with the Paley value W(i/2)=−10010. This is an archived diagnostic counterexample, not a universal theorem about all maximizers.
+- Shared numeral only; time-clearance denominator versus tournament order.
