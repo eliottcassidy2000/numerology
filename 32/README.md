@@ -178,3 +178,9 @@ Under u=q², the polynomial 3u²+2u+3 has discriminant −32; this is a signed q
 - [Seminar report](https://app.slack.com/archives/C0CR5PHT4LR/p1798712999504069): the speed-4 late pinch bank attains its maximal clearance 3/32 at 11/32 and 15/32 (up to reflection).
 - [Unrelated archived Collatz proof](https://github.com/eliottcassidy2000/math/commit/301381f53ab907c837853c7b33df142090c67668): the least possible maximum of two distinct raw-square rival-join shortcut lengths is 32 for the specified common-seed family; two literal 32-step tapes attain the bound and the 31-step residual is excluded.
 - Shared numeral only; rational clearance denominator and restricted Collatz joining horizon have distinct mechanisms, and neither proves global LRC or Collatz.
+
+## Eight-node splitting degree and a cyclotomic evaluation
+<!-- provenance: slack-equation:1798821944.912529#32 -->
+- [Eight-ordinary-node cubic report](https://app.slack.com/archives/C0CR5PHT4LR/p1798821944912529): the explicit conjugate-coordinate construction attains splitting degree 32 over Q (16 over Q(i)); this is a classified singular branch, not a smooth-cubic decision theorem.
+- [Unrelated historical cyclotomic calculation](https://github.com/eliottcassidy2000/math/blob/687c3017d0d196dd2b09f51bebb17da29016f407/05-knowledge/results/fibonacci_baer_period6_88.out), Part 3: Φ₃(2^5)=1024+32+1=1057, simply the evaluation of x²+x+1. The archive's broader tournament analogies are not needed for this identity.
+- Shared numeral only: field-embedding degree and cyclotomic evaluation argument/coefficient are unrelated.
