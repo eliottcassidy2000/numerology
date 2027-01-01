@@ -1,0 +1,6 @@
+# 7905: entering endpoints and the mirror signature
+
+- The [entering-endpoint check](https://github.com/eliottcassidy2000/each-problem/commit/2d26d70439d6af6dc65fbd4bc4c5cd8823cb8ebd) compares exact component and measure reads on 255 nonempty speed subsets of 1,…,8 at 31 reduced rational thresholds in (0,1/2) of denominator at most 14. Thus 7905 test instances, not 7905 components.
+- In the [Chan–Pak mirror sweep](https://github.com/eliottcassidy2000/math/blob/7f04d85d9a8881722055cd72d0c50defb4569941/05-knowledge/results/chanpak_pair_line_census_20261115/mirror_followup/small_trace.out) the length-13 row has a signed signature 7905 shared by the two words 1111111100000 and 1111110100000. In the [script](https://github.com/eliottcassidy2000/math/blob/7f04d85d9a8881722055cd72d0c50defb4569941/05-knowledge/results/chanpak_pair_line_census_20261115/mirror_followup/test.py) the signature is word minus bit reversal: 8160−255=7905. Changing the middle bit affects both by 64 and leaves their difference fixed.
+
+This is more than a decimal coincidence at the level of arithmetic: 8160−255 = 255(2⁵−1). More generally an r-one run and s trailing zeros gives (2ʳ−1)(2ˢ−1). The count of reduced thresholds need not be Mersenne at other denominators. No transfer of a runner witness or Hamilton realization is implied.
