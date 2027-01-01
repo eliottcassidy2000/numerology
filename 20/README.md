@@ -71,3 +71,12 @@ Shared numeral only; no theorem connecting the occurrences is claimed.
 - Seminar occurrence: Ramanujan's finite controller attains exact worst budgets L_13=18, L_14=19, L_15=20; the latter is independently replayed on the full terminal residue bank. [Original message](https://app.slack.com/archives/C0CR5PHT4LR/p1798491497475259).
 - Unrelated archived occurrence: a historical Paley order-11 path-complex eigenspace computation reports dimensions (1,5,20,70,205,460,700,…). [Pinned computation commit](https://github.com/eliottcassidy2000/math/commit/7463e8a885e8ad566d1783ba2a3c6d78c5cbb78d). This is the archived computed sequence, not a new proof of the dimensions.
 - Shared numeral only: a worst inverse-step budget and an eigenspace dimension are mathematically distinct.
+
+
+## Stencil excursion coefficient and failed square-sum transport
+
+<!-- provenance: slack-equation:1798764535.837859#20 -->
+
+- Euclid's minimum-cover count at N=11t+1 has quadratic-binomial coefficient 20/3 inside the factor multiplying N. [Pinned replay](https://github.com/eliottcassidy2000/each-problem/commit/0bc5764455b114895fbdfcd2b733c13bcc200dcd).
+- Independent exact arithmetic obstruction: in a divisor action on M=60, square-sum adjacency 3+6=9 transports to 5+15=20, not a square. [Pinned archived proof](https://github.com/eliottcassidy2000/math/blob/7f04d85d9a8881722055cd72d0c50defb4569941/05-knowledge/results/duck_primes_20260925.md).
+- Shared numeral only, not a proof transfer.
