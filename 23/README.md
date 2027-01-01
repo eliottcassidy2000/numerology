@@ -145,3 +145,10 @@ The sparse rank counterexample has determinant 23·89, with rank 30 modulo 23. [
 - [Seminar occurrence](https://app.slack.com/archives/C0CR5PHT4LR/p1798524339711039): primes p≡23 mod24 provide a sign character for the four-residue unit tiling, because −1 is nonsquare and 2,3 are squares modulo p; p=23 is an explicit example.
 - [Independent archive occurrence](https://github.com/eliottcassidy2000/math/blob/e4f525b06f56a2c90d7f681918ace1e81e349663/05-knowledge/results/hardy_signed_100_frobenius_clocks_all_23_89_digits_20261212.md): 23 is a factor of 2^11−1=23·89 and the doubled-residue clock has order 11 modulo 23, with its principal-unit lift growing at every precision. Here 23 controls conductor strata of binary polynomial factors, not the four-residue tiling condition.
 - Shared number, no theorem transferring between these roles.
+
+
+## Hamilton-count core and a runner-resonance pair
+<!-- provenance: slack-equation:1798840054.367029#23 -->
+- [Current equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798840054367029): the reported H=23 Hamilton-path fiber has four six-vertex strong cores, with the all-order spectator classification. [Public proof](https://github.com/eliottcassidy2000/each-problem/commit/9124bcb9a3c7bcef77de7d153780199ef9afbd1c).
+- [Independent historical tuple](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L12446): the earlier runner-resonance experiment explicitly compares speeds (23,45) as a near-relation pair where low-angle resonances cluster. The archive's observed W behavior is a computation, not a universal proof.
+- Shared numeral only: a Hamilton count and a speed label are separate structures.
