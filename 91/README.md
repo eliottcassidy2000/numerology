@@ -50,3 +50,10 @@ The October level-seven modular diagnostic lists a numerical CM match at discrim
 - Seminar occurrence: 91 is the denominator of the comparison bound 55/91 above the signed omitted-support maximum. [Finite window proof](https://github.com/eliottcassidy2000/each-problem/commit/59317cc8851e27482d48f2241f838b15e8893c06).
 - Unrelated archive: the literal guard word DCCCDDCD sends the state (1,2,0) to 91(1,2,0); 91 is the canonical multiplier, while the Hamilton count from this seed after the return is 273. [Pinned canonical-return proof](https://github.com/eliottcassidy2000/math/blob/6f45613c38976837b0177edb457e7579e2e0d583/05-knowledge/results/session164_emergent_20261103/profile_algebras/CANONICAL_RETURNS.md).
 - Shared numeral only; no implication between the two results.
+
+
+## January 1: polar gauge cutoff and regular seven-site tiling census
+<!-- provenance: slack-equation:1798818868.420039#91 -->
+- Seminar occurrence: Euclid's basis-invariant polygon gate certifies the sufficient inequality γ_K(n) >= 91 for the stated rank-two primitive geodesic problem. [Actual archive premise](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/01-canon/theorems/THM-2053-rank-two-parameter-plane-geodesic-terminal.md).
+- Independent historical occurrence: exactly 91 fixed-Hamiltonian-spine tilings at order seven have regular score sequence (every score equals 3). [Pinned literal score partition output](https://github.com/eliottcassidy2000/math/blob/687c3017d0d196dd2b09f51bebb17da29016f407/05-knowledge/results/tile_address_score_gf_engine_kps.out). This is a finite census, not the number of unlabeled tournaments or a Hamilton extremality claim.
+- Shared numeral only; the polar gauge threshold and regular tiling count imply nothing about one another.
