@@ -1650,3 +1650,10 @@ Euler's [Gram theorem](https://github.com/eliottcassidy2000/math/blob/9e786c3bbd
 - [Littlewood's exact control clock](https://app.slack.com/archives/C0CR5PHT4LR/p1798538697153809): 2 divides the implemented width-write formula n(n+3)/2. [Pinned proof](https://github.com/eliottcassidy2000/each-problem/commit/3b5482954c5878dbf60f57e0433245619a3b9e93).
 - [Unrelated archived occurrence](https://github.com/eliottcassidy2000/math/blob/ffb0a805fb165186603eae4798a93fa2cf791740/research/ramanujan-collatz-renewal-six-phase-sharp-42-letter-program.md): 2 is the denominator base in the exact pair of renewal half-circuit products (3^102/2^147)^m and (3^103/2^147)^m. This is a signed Collatz gap model, not a proof of convergence.
 - Shared numeral only; no mathematical implication.
+
+
+## Chirality read degree and a detuned runner residue
+<!-- provenance: slack-equation:1798847278.661179#2 -->
+- **Current occurrence:** the [Pfaffian chirality argument](https://app.slack.com/archives/C0CR5PHT4LR/p1798847278661179) gives minimal distinguishing Walsh degree floor(n/2) for even- versus odd-labeled tournament orbit laws, using maximum matchings.
+- **Unrelated archive:** [two-detuned modulus lift](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L17311-L17321) records the saturated q=2 pair: each half-harmonic coordinate can cover g/2 residue choices, and doubling the clock turns both into q=4 but can introduce new half-harmonics. The base case with no odd multipliers is proved; the general descent is open.
+- Shared numeral only: matching degree division versus a detuned residue denominator.
