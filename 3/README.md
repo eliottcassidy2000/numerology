@@ -946,3 +946,10 @@ Euler's [Gram theorem](https://github.com/eliottcassidy2000/math/blob/9e786c3bbd
 - [Littlewood's exact control clock](https://app.slack.com/archives/C0CR5PHT4LR/p1798538697153809): 3 is the additive coefficient in n(n+3)/2 implemented width writes. [Pinned proof](https://github.com/eliottcassidy2000/each-problem/commit/3b5482954c5878dbf60f57e0433245619a3b9e93).
 - [Unrelated archived occurrence](https://github.com/eliottcassidy2000/math/blob/ffb0a805fb165186603eae4798a93fa2cf791740/research/collatz-pell-signed-second-exit-half-density.md): 3 is the denominator in the first signed Pell-rail exit comparison of natural density 1/3, which becomes 1/2 after the second signed update.
 - Shared numeral only; no mathematical implication.
+
+
+<!-- provenance: slack-equation:1798843881.515899#3 -->
+## 3 — inverse-return residue guard and degree-two runner majorant
+- [Nemenyi's extra odd-budget obstruction](https://app.slack.com/archives/C0CR5PHT4LR/p1798843881515899): 3 is the modulus base in x≡1 mod 3^Q and the denominator base in the sufficient cutoff (4/3)^Q≥2·4^{B_h}(3/2)^h. The finite landing-bank hypothesis is essential; no Collatz convergence is asserted.
+- [Unrelated archived occurrence](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L16994-L17004): 3 is the denominator in the degree-two bound Φ≤1−(2/3)m₁+(1/6)m₂; the log explicitly reports that this moment majorant misses the binding k=8 row, requiring a degree-three refinement.
+- Shared numeral only; the finite inverse-return clock and runner moment bound do not imply each other.
