@@ -1,0 +1,3 @@
+# 3, 5, 7: exact pentagon-free arithmetical spectrum
+Source https://github.com/eliottcassidy2000/math/commit/5cecfeb2611de6737f07636692c499d8d4dc7602. Proof https://github.com/eliottcassidy2000/each-problem/commit/46903d942ae894192d3a067c6f058c2b53778588.
+The exact no-five-cycle Hamilton count is 3^A 5^B with least order 3A+4B. Three odd cycles first occur at seven sites (one triple and one four-component); H=15, not 7. Three separated triples at nine sites give H=27. The count-three gap closes, but H=7 remains impossible at every order. Phi_11(2)=2047=23*89 is a direct correction of the archive's mistaken equality with primitive-order prime divisors.
