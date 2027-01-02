@@ -1,0 +1,5 @@
+# 549: separate covering primes, or a dilated time denominator
+
+[The negative-clock certificate](https://github.com/eliottcassidy2000/each-problem/commit/663ad2ba8de4dca20bcaf18922c7f99907cab317) uses the prime 24737 + 2^17 = 155809. The order of two is 77904 = 2^4 · 3^2 · 541 (check 2^77904 and each prime-quotient exponent modulo 155809). At the exponent −17 only that prime can guard the row. Changing one order digit at a time needs separate covering classes. The resulting lower bound for any finite cover is 1 + 4 + 4 + 540 = 549, not an assertion of a cover or of a prime term.
+
+[An earlier runner calculation](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L4078-L4081) uses 549 as the reduced denominator of 14/549: multiplying all speeds by three pulls the marked time 14/183 back by three. The first 549 counts alternative digit choices additively; the second comes from multiplicative dilation. Numerical echo only.
