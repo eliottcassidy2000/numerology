@@ -1,0 +1,7 @@
+# 64: seven equally spaced phases versus orientations of K₂,₃
+
+In the [S86f width-14 census](https://github.com/eliottcassidy2000/each-problem/commit/e8753586bd6730063d66fcbef680dfbe655cc569), exactly **64** of the 3,003 seven-element sets anchored at zero admit a regular seven-phase time. This count has no search cost: gcd g of the offsets is at most 2, hence is a unit modulo 7. The regular-grid criterion is exactly that E represents every residue mod 7. Having fixed 0, choose one of i and i+7 for each i from 1 to 6.
+
+In [the bipartite zigzag audit](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L23815-L23819), the **64** labeled orientations of K₂,₃ include 34 with no Hamilton path. Independent replay: range over the six edge bits, and for each test all 120 vertex orders for four consecutive directed edges. Exactly 30 orientations pass.
+
+Here the binary coordinates yield an actual bijection, though not an equivalence of geometric and graph constraints. Order the six cross edges lexicographically. Orient edge i left-to-right precisely when i+7 was chosen. Swapping one lift reverses exactly its edge. Simultaneously swapping every lift reverses the whole orientation and pairs a path with its reversal. The pair {0,…,6} and {0,8,…,13} yields the two uniformly oriented graphs, both without Hamilton paths, whereas the offsets encoding an alternating spanning path are just as regular at time 1/7. No geometric regularity condition forces path existence.
