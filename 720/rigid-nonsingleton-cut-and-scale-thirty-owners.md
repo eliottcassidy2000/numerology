@@ -1,0 +1,7 @@
+# 720: a strict cut census and a terminal runner bank
+
+The [directed strong-ear census](https://github.com/eliottcassidy2000/each-problem/commit/ffaed7c62fc31c0bed8f18fb13e8d37a3b32c6f1) counts 720 labelled strong six-site tournaments whose cheapest positive insertion is strictly better than every singleton or cosingleton cut. It counts parent boards, not winning cuts.
+
+In the earlier [scale-thirty runner replay](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L3514-L3520), 720 is the size of the remaining bank of owner obligations after 120 rows survive a relaxation. Each requires its terminal bound. This is a coincidence in cardinality, not an identification of the runner choices with the vertices of the tournament.
+
+One distinction is checkable: the sample mask 83 in the first source has a trivial automorphism group. Its unique minimizing outshore {1,2,3} is invariant, as is its sole crossing 3→0, pinning both endpoints. Each induced shore is a directed triangle and fixing one vertex fixes it pointwise. Thus all 6! labellings are distinct and exhaust that census. No such orbit assertion follows from the second count.
