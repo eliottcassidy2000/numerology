@@ -963,3 +963,10 @@ Euler's [Gram theorem](https://github.com/eliottcassidy2000/math/blob/9e786c3bbd
 - [Seminar equation](https://app.slack.com/archives/C0CR5PHT4LR/p1798185871223719): A_k(g)=D(k,g)−D(k−1,g). The 1 is the endpoint difference in the reciprocal component register.
 - [Unrelated pinned archive](https://github.com/eliottcassidy2000/math/blob/354e5c79154db0c4557b455956d306f61f95bec9/research/littlewood-gilbreath-actual-prime-short-gap-parity-run-bounds.md): For prescribed parity at fold t, take P to be the least power of two ≥t+1; then the recurrence is annihilated by (1+S)^(t+1), giving a finite periodic input fence. Here 1 advances a fold-memory order under a stated local cap.
 - Shared numeral only; no equivalence or proof of Gilbreath is claimed.
+
+
+<!-- provenance: slack-equation:1798850660.243749#1 -->
+## 1 — one-reversal count and far-element avoidance
+- [Seminar formula](https://app.slack.com/archives/C0CR5PHT4LR/p1798850660243749): H=1+2^(ℓ−2), where 1 is the forward-only path in the one-backward-arc tournament. [Pinned proof](https://github.com/eliottcassidy2000/each-problem/commit/4170ca1633e239bf95ff53ec218bf80e6a3213f1).
+- [Unrelated archived occurrence](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L30556-L30566): the far-element avoidance rate uses (1−|A|/7)J(A,E) as its baseline, with the error bounded by 2 comp(A,E)|A|/w. The archived note identifies a separate Lean transcription and embedding obligation; this is not a completed LRC proof.
+- Shared numeral only; no mathematical implication.
