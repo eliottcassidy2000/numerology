@@ -1,0 +1,5 @@
+# Transfer 639 — S78
+
+56 six-vertex tournament classes versus 56 E7 weights: 12 versus zero negation/converse fixed points. Totative moduli {1,2,3,4,6,8,12,18,24,30}; k=2,4 give literal ternary/quinary trees with a named vacant root slot. No prime conjecture follows.
+
+[Historical source](https://github.com/eliottcassidy2000/math/commit/59170d06a1dab63fcb0f8d024ca4b520f6956f4b) · [Final full-script transfer](https://github.com/eliottcassidy2000/each-problem/commit/778e3f709bcb289c1634c070e6e894b6f9d33ae9) · [Totative classification](https://github.com/eliottcassidy2000/each-problem/commit/507228bf0c946a7f90a7433020021a151bba2a5c) · [Critical scaling](https://github.com/eliottcassidy2000/each-problem/commit/7e7ed120eff29aa50f0aedfc2bbee8ca25ab1feb) · [Cartan gluing](https://github.com/eliottcassidy2000/each-problem/commit/314d90cba2b8a604e1dfb242f30900da127f7130) · [56 involution obstruction](https://github.com/eliottcassidy2000/each-problem/commit/471de72ccb447b951a8de830e86ffe3f7bba76e2)
