@@ -1,0 +1,3 @@
+# 9: two equal path-volume arrangements
+
+Source https://github.com/eliottcassidy2000/math/commit/348f3a60164c4cec98c2bbe6fac4cff525b6ec05; [proof](https://github.com/eliottcassidy2000/each-problem/commit/0970f8ced376588d37e12756d38f328498233eef). H=9 for two five-vertex tournament orientations with entire cycle polynomial 1+4x, yet they give 28 versus 26 integer points already in the unit cube. Their difference at integral scale L is 2 binom(L+1,2)+binom(L+1,3). These numbers measure equality strata; they are not a Dehn invariant. Also the weighted two-nacci family at increasing fixed memory k tends to 3 with deficit asymptotic 2/3^k, not (2/3)^k.
