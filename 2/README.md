@@ -1657,3 +1657,10 @@ Euler's [Gram theorem](https://github.com/eliottcassidy2000/math/blob/9e786c3bbd
 - **Current occurrence:** the [Pfaffian chirality argument](https://app.slack.com/archives/C0CR5PHT4LR/p1798847278661179) gives minimal distinguishing Walsh degree floor(n/2) for even- versus odd-labeled tournament orbit laws, using maximum matchings.
 - **Unrelated archive:** [two-detuned modulus lift](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L17311-L17321) records the saturated q=2 pair: each half-harmonic coordinate can cover g/2 residue choices, and doubling the clock turns both into q=4 but can introduce new half-harmonics. The base case with no odd multipliers is proved; the general descent is open.
 - Shared numeral only: matching degree division versus a detuned residue denominator.
+
+
+<!-- provenance: slack-equation:1798850660.243749#2 -->
+## 2 — one-reversal Hamilton count and closed phase boundary
+- [Seminar formula](https://app.slack.com/archives/C0CR5PHT4LR/p1798850660243749): a single reversed interval arc gives H=1+2^(ℓ−2); 2 is the base and the endpoint subtraction in the binary subset enumeration. [Pinned proof](https://github.com/eliottcassidy2000/each-problem/commit/4170ca1633e239bf95ff53ec218bf80e6a3213f1).
+- [Unrelated archive](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L38726-L38736): for the AP84 colored phase grid the recorded closed-boundary bonus is 0 when 7 divides m, otherwise 2. This is a phase boundary correction in a different lonely-runner model.
+- Shared numeral only; no implication between the results.
