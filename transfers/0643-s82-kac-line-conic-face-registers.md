@@ -1,0 +1,3 @@
+# S82 — exact figures with explicit corrections
+
+Canonical [proof and source disposition](https://github.com/eliottcassidy2000/each-problem/commit/3dc6760d0051439c3a836724ae51abece4b7a2e1). 10: positive Kac labels at p=5 and literal Petersen pair carrier (different adjacency). 27=1+10+16: rooted cubic line graph. 28+28=56: K6 two-face split into equal pentagon and square classes, not 120. 3/2: Kac weight Pell sequence p=4,44,440,4360, not p=5. 2/3: exact trace-tie clock of opposite F3 supersingular twists. These are marked structures, not numerical proof of an unrelated conjecture.
