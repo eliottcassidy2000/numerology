@@ -1,0 +1,5 @@
+# 220: a one-reversal census and a radius-two minimum
+
+[The fixed-path smoothing proof](https://github.com/eliottcassidy2000/each-problem/blob/4170ca1633e239bf95ff53ec218bf80e6a3213f1/tournaments/even-graph-smoothing-confluence-and-single-triangle-H-spectrum-20270102.md) tests one reversed free arc at orders 3 through 12. There are exactly 220 labelled inputs: summing binom(n−1,2) over this range gives binom(12,3). Not 220 distinct Hamilton values: only the distance between the ends matters.
+
+[The earlier 15-runner scalar-shell experiment](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L59944-L59946) reports 220 surviving witness cells at the radius-two minimum, versus 120 at radius one. Here the number is the minimum output, not how many inputs were inspected. A numerical echo, not an identification of either search space.
